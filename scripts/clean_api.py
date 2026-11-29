@@ -75,6 +75,13 @@ def main():
         if not m.get("fetched_at"):
             m["fetched_at"] = md.get("updated_at")
             changes["fetched_at"] += 1
+        cat = m.get("category") or ""
+        m.setdefault("sport", "football" if cat.endswith("football") else cat)
+        m.setdefault("competition", m.get("source_name"))
+        m.setdefault("date_utc", None)
+        m.setdefault("venue", None)
+        m.setdefault("is_stale", False)
+        m.setdefault("source_updated_at", m.get("fetched_at"))
     md["matches_count"] = len(ms)
     save(md, mp)
     # rebuild teams from matches (single source of truth)

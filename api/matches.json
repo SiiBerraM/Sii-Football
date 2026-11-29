@@ -19,7 +19,13 @@
       "home_code": "KOR",
       "home_logo": "https://flagcdn.com/w80/kr.png",
       "away_code": "POL",
-      "away_logo": "https://flagcdn.com/w80/pl.png"
+      "away_logo": "https://flagcdn.com/w80/pl.png",
+      "sport": "football",
+      "competition": "IBSA Men's Blind Football Nations Cup",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "bli-2",
@@ -35,7 +41,13 @@
       "home_code": "KOR",
       "home_logo": "https://flagcdn.com/w80/kr.png",
       "away_code": "IND",
-      "away_logo": "https://flagcdn.com/w80/in.png"
+      "away_logo": "https://flagcdn.com/w80/in.png",
+      "sport": "football",
+      "competition": "IBSA Men's Blind Football Nations Cup",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "bli-3",
@@ -51,7 +63,13 @@
       "home_code": "ITA",
       "home_logo": "https://flagcdn.com/w80/it.png",
       "away_code": "KOR",
-      "away_logo": "https://flagcdn.com/w80/kr.png"
+      "away_logo": "https://flagcdn.com/w80/kr.png",
+      "sport": "football",
+      "competition": "IBSA Men's Blind Football Nations Cup",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "bli-4",
@@ -67,7 +85,13 @@
       "home_code": "POL",
       "home_logo": "https://flagcdn.com/w80/pl.png",
       "away_code": "IRN",
-      "away_logo": "https://flagcdn.com/w80/ir.png"
+      "away_logo": "https://flagcdn.com/w80/ir.png",
+      "sport": "football",
+      "competition": "IBSA Men's Blind Football Nations Cup",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "bli-5",
@@ -83,7 +107,13 @@
       "home_code": "POL",
       "home_logo": "https://flagcdn.com/w80/pl.png",
       "away_code": "IND",
-      "away_logo": "https://flagcdn.com/w80/in.png"
+      "away_logo": "https://flagcdn.com/w80/in.png",
+      "sport": "football",
+      "competition": "IBSA Men's Blind Football Nations Cup",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "bli-6",
@@ -99,7 +129,13 @@
       "home_code": "IRN",
       "home_logo": "https://flagcdn.com/w80/ir.png",
       "away_code": "ENG",
-      "away_logo": "https://flagcdn.com/w80/gb-eng.png"
+      "away_logo": "https://flagcdn.com/w80/gb-eng.png",
+      "sport": "football",
+      "competition": "IBSA Men's Blind Football Nations Cup",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "cpf-1",
@@ -115,7 +151,13 @@
       "home_code": "BRA",
       "home_logo": "https://flagcdn.com/w80/br.png",
       "away_code": "ESP",
-      "away_logo": "https://flagcdn.com/w80/es.png"
+      "away_logo": "https://flagcdn.com/w80/es.png",
+      "sport": "football",
+      "competition": "IFCPF Tournament Standings & Matches (View 121)",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "cpf-2",
@@ -131,7 +173,13 @@
       "home_code": "SCO",
       "home_logo": "https://flagcdn.com/w80/gb-sct.png",
       "away_code": "NED",
-      "away_logo": "https://flagcdn.com/w80/nl.png"
+      "away_logo": "https://flagcdn.com/w80/nl.png",
+      "sport": "football",
+      "competition": "IFCPF Tournament Standings & Matches (View 121)",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "cpf-3",
@@ -147,7 +195,13 @@
       "home_code": "IDN",
       "home_logo": "https://flagcdn.com/w80/id.png",
       "away_code": "IRL",
-      "away_logo": "https://flagcdn.com/w80/ie.png"
+      "away_logo": "https://flagcdn.com/w80/ie.png",
+      "sport": "football",
+      "competition": "IFCPF Tournament Standings & Matches (View 121)",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "cpf-4",
@@ -163,7 +217,13 @@
       "home_code": "AUS",
       "home_logo": "https://flagcdn.com/w80/au.png",
       "away_code": null,
-      "away_logo": null
+      "away_logo": null,
+      "sport": "football",
+      "competition": "IFCPF Tournament Standings & Matches (View 121)",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "cpf-5",
@@ -179,7 +239,13 @@
       "home_code": "JPN",
       "home_logo": "https://flagcdn.com/w80/jp.png",
       "away_code": "CAN",
-      "away_logo": "https://flagcdn.com/w80/ca.png"
+      "away_logo": "https://flagcdn.com/w80/ca.png",
+      "sport": "football",
+      "competition": "IFCPF Tournament Standings & Matches (View 121)",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "cpf-6",
@@ -195,7 +261,13 @@
       "home_code": "AUS",
       "home_logo": "https://flagcdn.com/w80/au.png",
       "away_code": "USA",
-      "away_logo": "https://flagcdn.com/w80/us.png"
+      "away_logo": "https://flagcdn.com/w80/us.png",
+      "sport": "football",
+      "competition": "IFCPF Tournament Standings & Matches (View 121)",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "cpf-7",
@@ -211,7 +283,13 @@
       "home_code": "IRL",
       "home_logo": "https://flagcdn.com/w80/ie.png",
       "away_code": "FIN",
-      "away_logo": "https://flagcdn.com/w80/fi.png"
+      "away_logo": "https://flagcdn.com/w80/fi.png",
+      "sport": "football",
+      "competition": "IFCPF Tournament Standings & Matches (View 121)",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "cpf-8",
@@ -227,7 +305,13 @@
       "home_code": "JPN",
       "home_logo": "https://flagcdn.com/w80/jp.png",
       "away_code": "NED",
-      "away_logo": "https://flagcdn.com/w80/nl.png"
+      "away_logo": "https://flagcdn.com/w80/nl.png",
+      "sport": "football",
+      "competition": "IFCPF Tournament Standings & Matches (View 121)",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "cpf-9",
@@ -243,7 +327,13 @@
       "home_code": "USA",
       "home_logo": "https://flagcdn.com/w80/us.png",
       "away_code": "ESP",
-      "away_logo": "https://flagcdn.com/w80/es.png"
+      "away_logo": "https://flagcdn.com/w80/es.png",
+      "sport": "football",
+      "competition": "IFCPF Tournament Standings & Matches (View 121)",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-25T20:31:04Z"
     },
     {
       "match_id": "fb-1",
@@ -259,7 +349,13 @@
       "home_logo": null,
       "away_code": null,
       "away_logo": null,
-      "fetched_at": "2026-11-26T04:27:46Z"
+      "fetched_at": "2026-11-26T04:27:46Z",
+      "sport": "football",
+      "competition": "Botola Pro Reference",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-26T04:27:46Z"
     },
     {
       "match_id": "bball-1",
@@ -275,7 +371,13 @@
       "home_logo": null,
       "away_code": null,
       "away_logo": null,
-      "fetched_at": "2026-11-26T04:27:46Z"
+      "fetched_at": "2026-11-26T04:27:46Z",
+      "sport": "basketball",
+      "competition": "Basketball Reference",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-26T04:27:46Z"
     },
     {
       "match_id": "vball-1",
@@ -291,7 +393,13 @@
       "home_logo": null,
       "away_code": null,
       "away_logo": null,
-      "fetched_at": "2026-11-26T04:27:46Z"
+      "fetched_at": "2026-11-26T04:27:46Z",
+      "sport": "volleyball",
+      "competition": "Volleyball Reference",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-26T04:27:46Z"
     },
     {
       "match_id": "para-ath-1",
@@ -307,7 +415,13 @@
       "home_logo": null,
       "away_code": null,
       "away_logo": null,
-      "fetched_at": "2026-11-26T04:27:46Z"
+      "fetched_at": "2026-11-26T04:27:46Z",
+      "sport": "para-athletics",
+      "competition": "Para Athletics Reference",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-26T04:27:46Z"
     },
     {
       "match_id": "football-20",
@@ -323,7 +437,13 @@
       "home_logo": null,
       "away_code": null,
       "away_logo": null,
-      "fetched_at": "2026-11-26T04:27:46Z"
+      "fetched_at": "2026-11-26T04:27:46Z",
+      "sport": "football",
+      "competition": "Sii-Football Manual Entry",
+      "date_utc": null,
+      "venue": null,
+      "is_stale": false,
+      "source_updated_at": "2026-11-26T04:27:46Z"
     }
   ]
 }
