@@ -39,7 +39,7 @@ jobs:
 
       - name: Highlightly (hourly)
         run: |
-          if [ "$(date -u +%M)" -lt 30 ] && [ $(( 10#$(date -u +%H) % 2 )) -eq 0 ]; then python scripts/fetch_highlightly.py; fi
+          if [ "$(date -u +%M)" -lt 30 ] && [ $(( 10#$(date -u +%H) % 3 )) -eq 0 ]; then python scripts/fetch_highlightly.py; fi
 
       - name: Standings, scorers, teams (every 6 hours)
         run: |
