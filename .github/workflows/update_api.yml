@@ -33,6 +33,7 @@ jobs:
           python scripts/parse_leagues.py
           python scripts/parse_standings.py
           python scripts/sanitize_news.py
+          python scripts/merge_v1.py
           python scripts/clean_api.py
           python scripts/validate_api.py
           python - << 'PY'
