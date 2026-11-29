@@ -1,4 +1,4 @@
-import json, sys, traceback
+import json, os, sys, traceback
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -29,7 +29,8 @@ def record(conn, sid, ok, err, count):
 def run_source(src):
     sid = src["id"]
     try:
-        content = fetch(src["url"])
+        hdrs = {k: os.environ.get(v, "") for k, v in (src.get("headers_env") or {}).items()}
+        content = fetch(src["url"], headers=hdrs)
         rows = PARSERS[src["type"]](content, src)
         found, skipped = rows_to_matches(rows, src, now_iso())
         if not found:

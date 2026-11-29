@@ -12,7 +12,15 @@
       "dayfirst": true,
       "row_selector": "table tr",
       "cell_selector": "td",
-      "columns": {"date": 0, "time": 1, "home": 2, "score": 3, "away": 4, "venue": 5, "status": 6}
+      "columns": {
+        "date": 0,
+        "time": 1,
+        "home": 2,
+        "score": 3,
+        "away": 4,
+        "venue": 5,
+        "status": 6
+      }
     },
     {
       "id": "example-pdf-blind",
@@ -23,8 +31,99 @@
       "competition": "ibsa-world-championships",
       "timezone": "UTC",
       "dayfirst": true,
-      "columns": {"date": 0, "time": 1, "home": 2, "score": 3, "away": 4, "venue": 5},
+      "columns": {
+        "date": 0,
+        "time": 1,
+        "home": 2,
+        "score": 3,
+        "away": 4,
+        "venue": 5
+      },
       "line_regex": "(?P<date>\\d{1,2}[./]\\d{1,2}[./]\\d{2,4})\\s+(?P<time>\\d{1,2}:\\d{2})\\s+(?P<home>.+?)\\s+(?P<score>\\d+\\s*[-:]\\s*\\d+|vs|v)\\s+(?P<away>.+)"
+    },
+    {
+      "id": "fd-premier-league",
+      "enabled": true,
+      "type": "json",
+      "url": "https://api.football-data.org/v4/competitions/PL/matches",
+      "headers_env": {
+        "X-Auth-Token": "FOOTBALL_DATA_KEY"
+      },
+      "sport": "football",
+      "competition": "premier-league",
+      "timezone": "UTC",
+      "dayfirst": false,
+      "columns": {}
+    },
+    {
+      "id": "fd-la-liga",
+      "enabled": true,
+      "type": "json",
+      "url": "https://api.football-data.org/v4/competitions/PD/matches",
+      "headers_env": {
+        "X-Auth-Token": "FOOTBALL_DATA_KEY"
+      },
+      "sport": "football",
+      "competition": "la-liga",
+      "timezone": "UTC",
+      "dayfirst": false,
+      "columns": {}
+    },
+    {
+      "id": "fd-serie-a",
+      "enabled": true,
+      "type": "json",
+      "url": "https://api.football-data.org/v4/competitions/SA/matches",
+      "headers_env": {
+        "X-Auth-Token": "FOOTBALL_DATA_KEY"
+      },
+      "sport": "football",
+      "competition": "serie-a",
+      "timezone": "UTC",
+      "dayfirst": false,
+      "columns": {}
+    },
+    {
+      "id": "fd-bundesliga",
+      "enabled": true,
+      "type": "json",
+      "url": "https://api.football-data.org/v4/competitions/BL1/matches",
+      "headers_env": {
+        "X-Auth-Token": "FOOTBALL_DATA_KEY"
+      },
+      "sport": "football",
+      "competition": "bundesliga",
+      "timezone": "UTC",
+      "dayfirst": false,
+      "columns": {}
+    },
+    {
+      "id": "fd-ligue-1",
+      "enabled": true,
+      "type": "json",
+      "url": "https://api.football-data.org/v4/competitions/FL1/matches",
+      "headers_env": {
+        "X-Auth-Token": "FOOTBALL_DATA_KEY"
+      },
+      "sport": "football",
+      "competition": "ligue-1",
+      "timezone": "UTC",
+      "dayfirst": false,
+      "columns": {}
+    },
+    {
+      "id": "fd-champions-league",
+      "enabled": true,
+      "type": "json",
+      "url": "https://api.football-data.org/v4/competitions/CL/matches",
+      "headers_env": {
+        "X-Auth-Token": "FOOTBALL_DATA_KEY"
+      },
+      "sport": "football",
+      "competition": "champions-league",
+      "timezone": "UTC",
+      "dayfirst": false,
+      "columns": {}
     }
   ]
 }

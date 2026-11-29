@@ -1,32 +1,38 @@
 {
-  "service": "Sii-Football Multi-Sport Encyclopedia API",
+  "service": "Sii-Football API",
   "owner": "Berra",
+  "consumer_app": "SiiMatchMind",
   "access": "free_open",
-  "version": "2.0.0",
-  "updated_at": "2026-11-27T02:45:34Z",
-  "sports_count": 8,
-  "sports_ids": [
-    "football",
-    "basketball",
-    "tennis",
-    "handball",
-    "volleyball",
-    "formula-1",
-    "combat-sports",
-    "athletics"
-  ],
+  "base_url": "https://siiberram.github.io/Sii-Football/api",
   "endpoints": {
-    "encyclopedia": "/api/encyclopedia.json",
-    "sports": {
-      "football": "/api/sports/football.json",
-      "basketball": "/api/sports/basketball.json",
-      "tennis": "/api/sports/tennis.json",
-      "handball": "/api/sports/handball.json",
-      "volleyball": "/api/sports/volleyball.json",
-      "formula-1": "/api/sports/formula-1.json",
-      "combat-sports": "/api/sports/combat-sports.json",
-      "athletics": "/api/sports/athletics.json"
-    },
-    "support": "/api/support.json"
-  }
+    "index": "/api/index.json",
+    "sources": "/api/sources.json",
+    "news": "/api/news.json",
+    "leagues": "/api/leagues.json",
+    "standings": "/api/standings.json",
+    "disclaimer": "/api/disclaimer.json",
+    "teams": "/api/teams.json",
+    "matches": "/api/matches.json",
+    "siimatchmind_summary": "/api/siimatchmind_summary.json"
+  },
+  "categories": [
+    "amputee-football",
+    "basketball",
+    "blind-football",
+    "cp-football",
+    "football",
+    "para-athletics",
+    "volleyball"
+  ],
+  "project": "Sii-Football",
+  "updated_at": "2026-11-29T05:17:08Z",
+  "about_page": "about.html",
+  "siimatchmind_access": {
+    "app": "SiiMatchMind",
+    "unrestricted": true,
+    "conditions": "none",
+    "scope": "all_data_and_endpoints"
+  },
+  "matches_count": 1965,
+  "teams_count": 153
 }
