@@ -53,15 +53,22 @@ def main():
     }
     with open("api/leagues.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    mp = dict(payload)
-    for k in ("by_category", "competitions_count", "competitions"):
-        mp.pop(k, None)
-    mp["license_note"] = "Structured para-football matches parsed from public sources with attribution."
-    with open("api/matches.json", "w", encoding="utf-8") as f:
-        json.dump(mp, f, ensure_ascii=False, indent=2)
-    from build_teams import build_teams
-    t = build_teams("api")
-    print("Teams: %d" % t["teams_count"])
+    # دمج لا استبدال: تبقى كل مباريات الكرة الأخرى ونستبدل مباريات كرة قدم المعاقين فقط
+    if matches:
+        PARA = {"amputee-football", "blind-football", "cp-football", "deaf-football", "powerchair-football", "short-stature-football"}
+        base = {}
+        if os.path.exists("api/matches.json"):
+            with open("api/matches.json", encoding="utf-8") as f:
+                base = json.load(f)
+        keep = [m for m in base.get("matches", []) if not (m.get("category") in PARA or str(m.get("match_id", "")).startswith("sf-"))]
+        base["matches"] = keep + matches
+        base["matches_count"] = len(base["matches"])
+        base["updated_at"] = now_iso
+        with open("api/matches.json", "w", encoding="utf-8") as f:
+            json.dump(base, f, ensure_ascii=False, indent=2)
+        print("matches.json merged: kept %d + para %d" % (len(keep), len(matches)))
+    else:
+        print("لا مباريات مُحلَّلة (full_text غير متوفر)؛ matches.json لم يُغيَّر")
     print("Done. Competitions: %d | Matches: %d | Categories: %s" % (len(competitions), len(matches), list(by_category)))
 
 
