@@ -1,4 +1,5 @@
 import json, os, sys
+from datetime import datetime, timezone
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, SCRIPT_DIR)
@@ -43,6 +44,7 @@ def main():
     kept = [m for m in mdata.get("matches", []) if not str(m.get("match_id", "")).startswith("fd-")]
     mdata["matches"] = kept + rows
     mdata["matches_count"] = len(mdata["matches"])
+    mdata["updated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     with open(MATCHES, "w", encoding="utf-8") as f:
         json.dump(mdata, f, ensure_ascii=False, indent=2)
     sync_project(BASE)
