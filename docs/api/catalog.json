@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T06:32:08Z",
+  "updated_at": "2026-11-29T14:52:38Z",
   "sports_count": 8,
   "sports": [
     {
@@ -14,8 +14,8 @@
           "country": "England",
           "discipline": null,
           "matches": 552,
-          "finished": 215,
-          "upcoming": 337
+          "finished": 216,
+          "upcoming": 336
         },
         {
           "id": "football:brasileirao-serie-a",
@@ -33,7 +33,7 @@
           "discipline": null,
           "matches": 380,
           "finished": 134,
-          "upcoming": 246
+          "upcoming": 245
         },
         {
           "id": "football:premier-league",
@@ -50,8 +50,8 @@
           "country": "Italy",
           "discipline": null,
           "matches": 380,
-          "finished": 124,
-          "upcoming": 256
+          "finished": 125,
+          "upcoming": 254
         },
         {
           "id": "football:eredivisie",
@@ -59,8 +59,8 @@
           "country": "Netherlands",
           "discipline": null,
           "matches": 306,
-          "finished": 121,
-          "upcoming": 185
+          "finished": 122,
+          "upcoming": 182
         },
         {
           "id": "football:primeira-liga",
@@ -68,8 +68,8 @@
           "country": "Portugal",
           "discipline": null,
           "matches": 306,
-          "finished": 99,
-          "upcoming": 207
+          "finished": 103,
+          "upcoming": 203
         },
         {
           "id": "football:ligue-1",
@@ -87,7 +87,7 @@
           "discipline": null,
           "matches": 306,
           "finished": 96,
-          "upcoming": 210
+          "upcoming": 209
         },
         {
           "id": "football:champions-league",

@@ -1,7 +1,7 @@
 {
   "project": "Sii-Football",
   "consumer_app": "SiiMatchMind",
-  "updated_at": "2026-11-29T06:32:08Z",
+  "updated_at": "2026-11-29T14:52:38Z",
   "teams_count": 2441,
   "teams": [
     {
@@ -25154,20 +25154,20 @@
       "id": "tm-2287",
       "name": "Vitória SC",
       "category": "football",
-      "matches_played": 11,
+      "matches_played": 12,
       "wins": 2,
-      "draws": 3,
+      "draws": 4,
       "losses": 6,
-      "goals_for": 11,
-      "goals_against": 12
+      "goals_for": 12,
+      "goals_against": 13
     },
     {
       "id": "tm-2288",
       "name": "FC Arouca",
       "category": "football",
-      "matches_played": 11,
+      "matches_played": 12,
       "wins": 6,
-      "draws": 2,
+      "draws": 3,
       "losses": 3,
       "goals_for": 13,
       "goals_against": 8
@@ -25187,11 +25187,11 @@
       "id": "tm-2290",
       "name": "Fortuna Sittard",
       "category": "football",
-      "matches_played": 13,
-      "wins": 6,
+      "matches_played": 14,
+      "wins": 7,
       "draws": 5,
       "losses": 2,
-      "goals_for": 21,
+      "goals_for": 22,
       "goals_against": 20
     },
     {
@@ -25209,23 +25209,23 @@
       "id": "tm-2292",
       "name": "ADO Den Haag",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 14,
       "wins": 2,
       "draws": 3,
-      "losses": 8,
-      "goals_for": 16,
-      "goals_against": 28
+      "losses": 9,
+      "goals_for": 19,
+      "goals_against": 32
     },
     {
       "id": "tm-2293",
       "name": "CF Estrela da Amadora",
       "category": "football",
-      "matches_played": 11,
+      "matches_played": 12,
       "wins": 2,
-      "draws": 4,
+      "draws": 5,
       "losses": 5,
-      "goals_for": 17,
-      "goals_against": 22
+      "goals_for": 18,
+      "goals_against": 23
     },
     {
       "id": "tm-2294",
@@ -25253,12 +25253,12 @@
       "id": "tm-2296",
       "name": "Feyenoord Rotterdam",
       "category": "football",
-      "matches_played": 18,
+      "matches_played": 19,
       "wins": 8,
-      "draws": 4,
+      "draws": 5,
       "losses": 6,
-      "goals_for": 42,
-      "goals_against": 32
+      "goals_for": 43,
+      "goals_against": 33
     },
     {
       "id": "tm-2297",
@@ -25275,12 +25275,12 @@
       "id": "tm-2298",
       "name": "FC Utrecht",
       "category": "football",
-      "matches_played": 13,
-      "wins": 3,
+      "matches_played": 14,
+      "wins": 4,
       "draws": 3,
       "losses": 7,
-      "goals_for": 23,
-      "goals_against": 37
+      "goals_for": 27,
+      "goals_against": 40
     },
     {
       "id": "tm-2299",
@@ -25297,23 +25297,23 @@
       "id": "tm-2300",
       "name": "AFC Ajax",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 14,
       "wins": 8,
-      "draws": 4,
+      "draws": 5,
       "losses": 1,
-      "goals_for": 35,
-      "goals_against": 15
+      "goals_for": 36,
+      "goals_against": 16
     },
     {
       "id": "tm-2301",
       "name": "SC Heerenveen",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 14,
       "wins": 7,
       "draws": 3,
-      "losses": 3,
+      "losses": 4,
       "goals_for": 27,
-      "goals_against": 17
+      "goals_against": 18
     },
     {
       "id": "tm-2302",
@@ -25341,23 +25341,23 @@
       "id": "tm-2304",
       "name": "FC Alverca",
       "category": "football",
-      "matches_played": 11,
-      "wins": 3,
+      "matches_played": 12,
+      "wins": 4,
       "draws": 3,
       "losses": 5,
-      "goals_for": 14,
-      "goals_against": 15
+      "goals_for": 16,
+      "goals_against": 16
     },
     {
       "id": "tm-2305",
       "name": "Moreirense FC",
       "category": "football",
-      "matches_played": 11,
+      "matches_played": 12,
       "wins": 4,
       "draws": 2,
-      "losses": 5,
+      "losses": 6,
       "goals_for": 13,
-      "goals_against": 18
+      "goals_against": 20
     },
     {
       "id": "tm-2306",
@@ -25385,9 +25385,9 @@
       "id": "tm-2308",
       "name": "Rio Ave FC",
       "category": "football",
-      "matches_played": 11,
+      "matches_played": 12,
       "wins": 2,
-      "draws": 1,
+      "draws": 2,
       "losses": 8,
       "goals_for": 9,
       "goals_against": 24
@@ -25407,22 +25407,22 @@
       "id": "tm-2310",
       "name": "Académico de Viseu FC",
       "category": "football",
-      "matches_played": 11,
+      "matches_played": 12,
       "wins": 6,
       "draws": 2,
-      "losses": 3,
-      "goals_for": 15,
-      "goals_against": 13
+      "losses": 4,
+      "goals_for": 16,
+      "goals_against": 15
     },
     {
       "id": "tm-2311",
       "name": "CD Santa Clara",
       "category": "football",
-      "matches_played": 11,
-      "wins": 6,
+      "matches_played": 12,
+      "wins": 7,
       "draws": 3,
       "losses": 2,
-      "goals_for": 16,
+      "goals_for": 18,
       "goals_against": 8
     },
     {
@@ -25561,11 +25561,11 @@
       "id": "tm-2324",
       "name": "Swansea City AFC",
       "category": "football",
-      "matches_played": 17,
-      "wins": 8,
+      "matches_played": 18,
+      "wins": 9,
       "draws": 3,
       "losses": 6,
-      "goals_for": 25,
+      "goals_for": 28,
       "goals_against": 22
     },
     {
@@ -25792,12 +25792,12 @@
       "id": "tm-2345",
       "name": "Cardiff City FC",
       "category": "football",
-      "matches_played": 17,
+      "matches_played": 18,
       "wins": 4,
       "draws": 6,
-      "losses": 7,
+      "losses": 8,
       "goals_for": 28,
-      "goals_against": 33
+      "goals_against": 36
     },
     {
       "id": "tm-2346",
@@ -26045,11 +26045,11 @@
       "id": "tm-2368",
       "name": "Udinese Calcio",
       "category": "football",
-      "matches_played": 12,
-      "wins": 1,
+      "matches_played": 13,
+      "wins": 2,
       "draws": 3,
       "losses": 8,
-      "goals_for": 13,
+      "goals_for": 14,
       "goals_against": 26
     },
     {
@@ -26089,12 +26089,12 @@
       "id": "tm-2372",
       "name": "Valencia CF",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 14,
       "wins": 3,
       "draws": 3,
-      "losses": 7,
-      "goals_for": 9,
-      "goals_against": 20
+      "losses": 8,
+      "goals_for": 10,
+      "goals_against": 22
     },
     {
       "id": "tm-2373",
@@ -26122,9 +26122,9 @@
       "id": "tm-2375",
       "name": "SSC Napoli",
       "category": "football",
-      "matches_played": 17,
+      "matches_played": 18,
       "wins": 6,
-      "draws": 4,
+      "draws": 5,
       "losses": 7,
       "goals_for": 27,
       "goals_against": 27
@@ -26419,9 +26419,9 @@
       "id": "tm-2402",
       "name": "US Sassuolo Calcio",
       "category": "football",
-      "matches_played": 12,
+      "matches_played": 13,
       "wins": 2,
-      "draws": 2,
+      "draws": 3,
       "losses": 8,
       "goals_for": 16,
       "goals_against": 31
@@ -26507,12 +26507,12 @@
       "id": "tm-2410",
       "name": "CA Osasuna",
       "category": "football",
-      "matches_played": 13,
-      "wins": 4,
+      "matches_played": 14,
+      "wins": 5,
       "draws": 3,
       "losses": 6,
-      "goals_for": 13,
-      "goals_against": 23
+      "goals_for": 15,
+      "goals_against": 24
     },
     {
       "id": "tm-2411",
@@ -26529,12 +26529,12 @@
       "id": "tm-2412",
       "name": "ACF Fiorentina",
       "category": "football",
-      "matches_played": 12,
+      "matches_played": 13,
       "wins": 2,
       "draws": 3,
-      "losses": 7,
+      "losses": 8,
       "goals_for": 17,
-      "goals_against": 28
+      "goals_against": 29
     },
     {
       "id": "tm-2413",
@@ -26584,12 +26584,12 @@
       "id": "tm-2417",
       "name": "RB Leipzig",
       "category": "football",
-      "matches_played": 15,
+      "matches_played": 16,
       "wins": 9,
       "draws": 0,
-      "losses": 6,
+      "losses": 7,
       "goals_for": 40,
-      "goals_against": 26
+      "goals_against": 27
     },
     {
       "id": "tm-2418",
@@ -26716,11 +26716,11 @@
       "id": "tm-2429",
       "name": "SC Freiburg",
       "category": "football",
-      "matches_played": 10,
-      "wins": 7,
+      "matches_played": 11,
+      "wins": 8,
       "draws": 1,
       "losses": 2,
-      "goals_for": 21,
+      "goals_for": 22,
       "goals_against": 10
     },
     {
