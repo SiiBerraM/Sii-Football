@@ -20,12 +20,16 @@
     "basketball",
     "blind-football",
     "cp-football",
+    "cricket",
     "football",
+    "handball",
+    "hockey",
     "para-athletics",
+    "rugby",
     "volleyball"
   ],
   "project": "Sii-Football",
-  "updated_at": "2026-11-29T06:01:17Z",
+  "updated_at": "2026-11-29T06:18:20Z",
   "about_page": "about.html",
   "siimatchmind_access": {
     "app": "SiiMatchMind",
