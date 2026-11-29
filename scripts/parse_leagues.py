@@ -133,6 +133,12 @@ def extract_matches_from_text(
                 "source_name": source_name,
                 "source_url": source_url,
                 "fetched_at": fetched_at,
+                "sport": "football",
+                "competition": source_name,
+                "date_utc": None,
+                "venue": None,
+                "is_stale": False,
+                "source_updated_at": fetched_at,
             })
 
     return matches
