@@ -1,3 +1,4 @@
+import hashlib
 import json
 import os
 from datetime import datetime, timezone
@@ -21,7 +22,7 @@ def build_teams(api_dir: str) -> dict:
             key = f"{cat}::{name.lower()}"
             if key not in teams:
                 teams[key] = {
-                    "id": f"tm-{len(teams) + 1}",
+                    "id": "tm-" + hashlib.sha1(key.encode("utf-8")).hexdigest()[:8],
                     "name": name,
                     "category": cat,
                     "matches_played": 0,

@@ -54,10 +54,20 @@ def main():
             errors.append(f"JSON decode error in {path}: {exc}")
 
     leagues = loaded.get("api/leagues.json", {})
+    ids = set()
     for m in leagues.get("matches", []):
-        for req_field in ["match_id", "category", "home_team", "away_team", "home_score", "away_score", "source_name", "source_url"]:
+        for req_field in ["match_id", "category", "competition_slug", "date", "home_team", "away_team", "status", "source_name", "source_url"]:
             if req_field not in m or m[req_field] in (None, ""):
                 errors.append(f"Match missing '{req_field}': {m}")
+        if m.get("match_id") in ids:
+            errors.append(f"Duplicate match_id {m.get('match_id')}")
+        ids.add(m.get("match_id"))
+        if m.get("home_team") == m.get("away_team"):
+            errors.append(f"Same team on both sides: {m.get('match_id')}")
+        if m.get("status") == "finished" and not (isinstance(m.get("home_score"), int) and isinstance(m.get("away_score"), int)):
+            errors.append(f"Finished match without score: {m.get('match_id')}")
+        if m.get("status") != "finished" and (m.get("home_score") is not None or m.get("away_score") is not None):
+            errors.append(f"Score on unfinished match: {m.get('match_id')}")
         cat = m.get("category")
         if cat not in EXPECTED_CATEGORIES:
             errors.append(f"Invalid match category '{cat}'")

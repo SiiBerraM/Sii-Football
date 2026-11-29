@@ -1,0 +1,61 @@
+{
+  "_note": "بطولات منسّقة يدويًا: عدّل الاسم أو أضف بطولة هنا. parser يحدّد محلّل المباريات (ifcpf | ibsa_india | ibsa_europe)، وبدونه لا تُستخرج مباريات. tz = فارق التوقيت عن UTC بالساعات.",
+  "competitions": [
+    {
+      "slug": "ifcpf-tournament-2026-fayetteville",
+      "name": "IFCPF CP Football Tournament 2026 – Fayetteville (USA)",
+      "category": "cp-football",
+      "season": "2026",
+      "start": "2026-10-14",
+      "end": "2026-10-24",
+      "location": "US Soccer National Training Center, Fayetteville (USA)",
+      "tz": -4,
+      "tz_label": "UTC-04:00",
+      "parser": "ifcpf",
+      "name_verified": false,
+      "source_urls": ["https://www.ifcpf.com/tournaments/view/121"]
+    },
+    {
+      "slug": "ibsa-nations-cup-2025-kochi",
+      "name": "IBSA Men's Blind Football Nations Cup 2025 – Kochi (India)",
+      "category": "blind-football",
+      "season": "2025",
+      "start": "2025-09-25",
+      "end": "2025-10-02",
+      "location": "United Sports Centre, Kakkanad, Kochi (India)",
+      "tz": 5.5,
+      "tz_label": "UTC+05:30",
+      "parser": "ibsa_india",
+      "name_verified": true,
+      "source_urls": ["https://www.blindfootball.in/ibsa-mens-2025"]
+    },
+    {
+      "slug": "ibsa-european-championship-2026-strasbourg",
+      "name": "IBSA European Blind Football Championship 2026 – Strasbourg (France)",
+      "category": "blind-football",
+      "season": "2026",
+      "start": "2026-08-17",
+      "end": "2026-08-23",
+      "location": "Strasbourg (France)",
+      "tz": 2,
+      "tz_label": "UTC+02:00",
+      "parser": "ibsa_europe",
+      "name_verified": true,
+      "source_urls": ["https://ibsablindeuro2026.com/en/home-2/"]
+    },
+    {
+      "slug": "waff-world-cup-2026-mexico",
+      "name": "WAFF Amputee Football World Cup 2026 – San Juan de los Lagos (Mexico)",
+      "category": "amputee-football",
+      "season": "2026",
+      "start": "2026-11-13",
+      "end": "2026-11-22",
+      "location": "San Juan de los Lagos (Mexico)",
+      "tz": -6,
+      "tz_label": "UTC-06:00",
+      "parser": null,
+      "name_verified": true,
+      "source_urls": ["https://amputeefootball.org/world-cup-2026/", "https://amputeefootball.org/Worldcup-test/"]
+    }
+  ]
+}
