@@ -124,6 +124,90 @@
       "timezone": "UTC",
       "dayfirst": false,
       "columns": {}
+    },
+    {
+      "id": "fd-brasileirao-serie-a",
+      "enabled": true,
+      "type": "json",
+      "url": "https://api.football-data.org/v4/competitions/BSA/matches",
+      "headers_env": {
+        "X-Auth-Token": "FOOTBALL_DATA_KEY"
+      },
+      "sport": "football",
+      "competition": "brasileirao-serie-a",
+      "timezone": "UTC",
+      "dayfirst": false,
+      "columns": {}
+    },
+    {
+      "id": "fd-championship",
+      "enabled": true,
+      "type": "json",
+      "url": "https://api.football-data.org/v4/competitions/ELC/matches",
+      "headers_env": {
+        "X-Auth-Token": "FOOTBALL_DATA_KEY"
+      },
+      "sport": "football",
+      "competition": "championship",
+      "timezone": "UTC",
+      "dayfirst": false,
+      "columns": {}
+    },
+    {
+      "id": "fd-european-championship",
+      "enabled": true,
+      "type": "json",
+      "url": "https://api.football-data.org/v4/competitions/EC/matches",
+      "headers_env": {
+        "X-Auth-Token": "FOOTBALL_DATA_KEY"
+      },
+      "sport": "football",
+      "competition": "european-championship",
+      "timezone": "UTC",
+      "dayfirst": false,
+      "columns": {}
+    },
+    {
+      "id": "fd-eredivisie",
+      "enabled": true,
+      "type": "json",
+      "url": "https://api.football-data.org/v4/competitions/DED/matches",
+      "headers_env": {
+        "X-Auth-Token": "FOOTBALL_DATA_KEY"
+      },
+      "sport": "football",
+      "competition": "eredivisie",
+      "timezone": "UTC",
+      "dayfirst": false,
+      "columns": {}
+    },
+    {
+      "id": "fd-primeira-liga",
+      "enabled": true,
+      "type": "json",
+      "url": "https://api.football-data.org/v4/competitions/PPL/matches",
+      "headers_env": {
+        "X-Auth-Token": "FOOTBALL_DATA_KEY"
+      },
+      "sport": "football",
+      "competition": "primeira-liga",
+      "timezone": "UTC",
+      "dayfirst": false,
+      "columns": {}
+    },
+    {
+      "id": "fd-world-cup",
+      "enabled": true,
+      "type": "json",
+      "url": "https://api.football-data.org/v4/competitions/WC/matches",
+      "headers_env": {
+        "X-Auth-Token": "FOOTBALL_DATA_KEY"
+      },
+      "sport": "football",
+      "competition": "world-cup",
+      "timezone": "UTC",
+      "dayfirst": false,
+      "columns": {}
     }
   ]
 }

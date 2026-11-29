@@ -1,4 +1,4 @@
-import json, os, sys, traceback
+import json, os, sys, time, traceback
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -61,6 +61,8 @@ def main():
     for src in cfg["sources"]:
         if src.get("enabled"):
             run_source(src)
+            if src["id"].startswith("fd-"):
+                time.sleep(7)
         else:
             print(f"[SKIP] {src['id']} (disabled)")
     mark_old_stale()
