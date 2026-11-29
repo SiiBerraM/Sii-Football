@@ -1,4 +1,4 @@
-import json, os, re, sys, requests
+import json, os, re, sys, time, requests
 from datetime import datetime, timezone
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -10,7 +10,8 @@ STORE = os.path.join(BASE, "data", "highlightly.json")
 MATCHES = os.path.join(BASE, "api", "matches.json")
 KEY = os.environ.get("HIGHLIGHTLY_KEY", "")
 SPORTS = ["football", "basketball", "hockey", "handball", "rugby", "volleyball", "cricket"]
-MAX_PAGES = 4
+MAX_PAGES = 1
+PER_RUN = 3
 RESERVE = 5
 
 
@@ -68,7 +69,8 @@ def main():
         with open(STORE, encoding="utf-8") as f:
             store = json.load(f)
     remaining, stop = None, False
-    for sport in SPORTS:
+    start = (int(time.time() // 3600) * PER_RUN) % len(SPORTS)
+    for sport in [SPORTS[(start + i) % len(SPORTS)] for i in range(PER_RUN)]:
         offset, page, added = 0, 0, 0
         while not stop:
             r = requests.get(f"https://sports.highlightly.net/{sport}/matches",
