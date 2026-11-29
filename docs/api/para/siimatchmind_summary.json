@@ -1,12 +1,12 @@
 {
   "app": "SiiMatchMind",
   "source_project": "Sii-Football",
-  "updated_at": "2026-11-29T03:53:04Z",
+  "updated_at": "2026-11-29T04:05:33Z",
   "totals": {
-    "competitions": 23,
+    "competitions": 29,
     "matches": 16,
     "standings": 12,
-    "news": 43
+    "news": 45
   },
   "categories": {
     "amputee-football": {
@@ -22,16 +22,16 @@
           "source_name": "WAFF World Cup 2026 – Mexico",
           "source_url": "https://amputeefootball.org/world-cup-2026/",
           "source_type": "html",
-          "excerpt": "WAFF World Cup 2026 – Mexico – World Ampute Football Federation HOME ABOUT WAFF Who We Are WAFF Board What is Amputee Football History of Amputee Football Documents and Forms NEWS WAFF Projects Amputee Football Junior Camps 2026/2027 supported by UEFA Foundation NEW COUNTRIES WOM",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
         },
         {
           "id": 2,
           "source_name": "WAFF World Cup 2026 – Matches & Results",
           "source_url": "https://amputeefootball.org/Worldcup-test/",
           "source_type": "html",
-          "excerpt": "WAFF AMPUTEE FOOTBALL WORLD CUP 2026 MEXICO English Español WAFF AMPUTEE FOOTBALL WORLD CUP 2026 MEXICO Close From its early international competitions in the 1980s, amputee football has grown into a truly global sport, bringing together players, teams and communities from around",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
         }
       ]
     },
@@ -51,7 +51,13 @@
           "status": "finished",
           "source_name": "IBSA Men's Blind Football Nations Cup",
           "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z",
+          "sport": "football",
+          "competition": "IBSA Men's Blind Football Nations Cup",
+          "date_utc": null,
+          "venue": null,
+          "is_stale": false,
+          "source_updated_at": "2026-11-29T04:04:02Z"
         },
         {
           "match_id": "bli-2",
@@ -63,7 +69,13 @@
           "status": "finished",
           "source_name": "IBSA Men's Blind Football Nations Cup",
           "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z",
+          "sport": "football",
+          "competition": "IBSA Men's Blind Football Nations Cup",
+          "date_utc": null,
+          "venue": null,
+          "is_stale": false,
+          "source_updated_at": "2026-11-29T04:04:02Z"
         },
         {
           "match_id": "bli-3",
@@ -75,7 +87,13 @@
           "status": "finished",
           "source_name": "IBSA Men's Blind Football Nations Cup",
           "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z",
+          "sport": "football",
+          "competition": "IBSA Men's Blind Football Nations Cup",
+          "date_utc": null,
+          "venue": null,
+          "is_stale": false,
+          "source_updated_at": "2026-11-29T04:04:02Z"
         },
         {
           "match_id": "bli-4",
@@ -87,7 +105,13 @@
           "status": "finished",
           "source_name": "IBSA Men's Blind Football Nations Cup",
           "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z",
+          "sport": "football",
+          "competition": "IBSA Men's Blind Football Nations Cup",
+          "date_utc": null,
+          "venue": null,
+          "is_stale": false,
+          "source_updated_at": "2026-11-29T04:04:02Z"
         },
         {
           "match_id": "bli-5",
@@ -99,7 +123,13 @@
           "status": "finished",
           "source_name": "IBSA Men's Blind Football Nations Cup",
           "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z",
+          "sport": "football",
+          "competition": "IBSA Men's Blind Football Nations Cup",
+          "date_utc": null,
+          "venue": null,
+          "is_stale": false,
+          "source_updated_at": "2026-11-29T04:04:02Z"
         }
       ],
       "top_standings": [
@@ -114,7 +144,7 @@
           "points": 13,
           "source_name": "IBSA Men's Blind Football Nations Cup",
           "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z"
         },
         {
           "position": 2,
@@ -127,7 +157,7 @@
           "points": 13,
           "source_name": "IBSA Men's Blind Football Nations Cup",
           "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z"
         },
         {
           "position": 3,
@@ -140,7 +170,7 @@
           "points": 9,
           "source_name": "IBSA Men's Blind Football Nations Cup",
           "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z"
         },
         {
           "position": 4,
@@ -153,7 +183,7 @@
           "points": 6,
           "source_name": "IBSA Men's Blind Football Nations Cup",
           "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z"
         },
         {
           "position": 5,
@@ -166,7 +196,7 @@
           "points": 3,
           "source_name": "IBSA Men's Blind Football Nations Cup",
           "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z"
         }
       ],
       "latest_news": [
@@ -175,24 +205,24 @@
           "source_name": "IBSA Football Historical Results",
           "source_url": "https://ibsasport.org/sports/football/about/historical-results/",
           "source_type": "html",
-          "excerpt": "IBSA | International Blind Sports IBSA - International Blind Sports Federation Contact Football Historical Results Historical Results Explore past blind football competitions, tournament results, and historical achievements. Discover the rich history of blind football through com",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
         },
         {
           "id": 4,
           "source_name": "IBSA European Blind Football Championship 2026",
           "source_url": "https://ibsablindeuro2026.com/en/home-2/",
           "source_type": "html",
-          "excerpt": "European Blind Football Championship - Strasbourg - 2026 Skip to content FR PRESS Buy tickets FR EN PRESS Buy tickets EUROPEAN BLIND FOOTBALL CHAMPIONSHIPS August 17-23, 2026 PROGRAM & TICKET OFFICE NEXT MATCHES 17 august → 13h30 Group match: Group A Greece — Germany → 16h Group ",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
         },
         {
           "id": 5,
           "source_name": "IBSA Men's Blind Football Nations Cup",
           "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
           "source_type": "html",
-          "excerpt": "The Home of Blind Football in India - Home 2025 IBSA Men’s Blind Football Nations Cup Kochi, Kerala • 22nd September – 2nd October 2025 Participating Nations England India Iran Italy Korea Poland 🏆 About the Tournament The IBSA Men’s Blind Football Nations Cup is a prestigious gl",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
         }
       ]
     },
@@ -212,7 +242,13 @@
           "status": "finished",
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z",
+          "sport": "football",
+          "competition": "IFCPF Tournament Standings & Matches (View 121)",
+          "date_utc": null,
+          "venue": null,
+          "is_stale": false,
+          "source_updated_at": "2026-11-29T04:04:02Z"
         },
         {
           "match_id": "cpf-2",
@@ -224,7 +260,13 @@
           "status": "finished",
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z",
+          "sport": "football",
+          "competition": "IFCPF Tournament Standings & Matches (View 121)",
+          "date_utc": null,
+          "venue": null,
+          "is_stale": false,
+          "source_updated_at": "2026-11-29T04:04:02Z"
         },
         {
           "match_id": "cpf-3",
@@ -236,7 +278,13 @@
           "status": "finished",
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z",
+          "sport": "football",
+          "competition": "IFCPF Tournament Standings & Matches (View 121)",
+          "date_utc": null,
+          "venue": null,
+          "is_stale": false,
+          "source_updated_at": "2026-11-29T04:04:02Z"
         },
         {
           "match_id": "cpf-4",
@@ -248,7 +296,13 @@
           "status": "finished",
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z",
+          "sport": "football",
+          "competition": "IFCPF Tournament Standings & Matches (View 121)",
+          "date_utc": null,
+          "venue": null,
+          "is_stale": false,
+          "source_updated_at": "2026-11-29T04:04:02Z"
         },
         {
           "match_id": "cpf-5",
@@ -260,7 +314,13 @@
           "status": "finished",
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z",
+          "sport": "football",
+          "competition": "IFCPF Tournament Standings & Matches (View 121)",
+          "date_utc": null,
+          "venue": null,
+          "is_stale": false,
+          "source_updated_at": "2026-11-29T04:04:02Z"
         }
       ],
       "top_standings": [
@@ -275,7 +335,7 @@
           "points": 1,
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z"
         },
         {
           "position": 3,
@@ -288,7 +348,7 @@
           "points": 0,
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z"
         },
         {
           "position": 3,
@@ -301,7 +361,7 @@
           "points": 0,
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z"
         },
         {
           "position": 7,
@@ -314,7 +374,7 @@
           "points": 7,
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z"
         },
         {
           "position": 9,
@@ -327,7 +387,7 @@
           "points": 6,
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z"
         }
       ],
       "latest_news": [
@@ -336,32 +396,32 @@
           "source_name": "IFCPF Tournaments & Results",
           "source_url": "https://www.ifcpf.com/tournaments",
           "source_type": "html",
-          "excerpt": "Tournaments - CP Football Member login Menu Tournaments Previous United States 2026-10-14 - 2026-10-24 United States 2026-10-12 - 2026-10-25 England 2026-08-15 - 2026-08-24 Thailand 2026-01-19 - 2026-01-25 Indonesia 2025-11-12 - 2025-11-23 Chile 2025-10-31 - 2025-11-10 Uruguay 20",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
         },
         {
           "id": 8,
           "source_name": "IFCPF Tournaments & Results (PDF)",
           "source_url": "https://www.ifcpf.com/static/upload/raw/f17c1cb9-92eb-4a5d-b46d-fbb532a7ec87/IFCPF+-+Competition+Rules+-+2022.pdf",
           "source_type": "pdf",
-          "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com Competition Rules 2022 IFCPF | Competition Rules | 2022 International Federation of CP Football | info@ifcpf.com | www.ifcpf.com 2 Introduction This document states the IFCPF Competition Rules which are appl",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
         },
         {
           "id": 9,
           "source_name": "IFCPF Tournaments & Results (PDF)",
-          "source_url": "https://www.ifcpf.com/static/upload/raw/dcc5743d-6f05-49b0-a01d-63755aeb6da6/2022+IFCPF+World+Cup+-+Schedules+-+Women.pdf",
+          "source_url": "https://www.ifcpf.com/static/upload/raw/71933712-5882-4625-92cb-24bbacc9067d/IFCPF+-+Modifications+to+the+Laws+of+the+Game+-+2022.pdf",
           "source_type": "pdf",
-          "excerpt": "International Federation of CP Football | PO Box 7026, Worcester Waterfront, 6864 South Africa info@ifcpf.com | www.ifcpf.com | IBAN NL93 ABNA 0542 4362 72 | KvK nr 61836915 1 Women’s World Cup 5 Teams Group A A1 JPN A2 AUS A3 ESP A4 NED A5 USA Field Date Match Group Team Team Ti",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
         }
       ]
     },
     "world-football": {
-      "competitions_count": 1,
+      "competitions_count": 2,
       "matches_count": 1,
       "standings_count": 0,
-      "news_count": 1,
+      "news_count": 2,
       "latest_matches": [
         {
           "match_id": "wor-1",
@@ -373,40 +433,36 @@
           "status": "finished",
           "source_name": "BBC Sport Football RSS",
           "source_url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "fetched_at": "2026-11-29T04:04:02Z",
+          "sport": "football",
+          "competition": "BBC Sport Football RSS",
+          "date_utc": null,
+          "venue": null,
+          "is_stale": false,
+          "source_updated_at": "2026-11-29T04:04:02Z"
         }
       ],
       "top_standings": [],
       "latest_news": [
         {
-          "id": 33,
+          "id": 34,
+          "source_name": "ESPN Soccer News RSS",
+          "source_url": "https://www.espn.com/espn/rss/soccer/news",
+          "source_type": "rss",
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
+        },
+        {
+          "id": 35,
           "source_name": "BBC Sport Football RSS",
           "source_url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
           "source_type": "rss",
-          "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/football http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/football RSS for Node Sun, 29 Nov 2026 03:52:46 GMT 15 <![CDATA[A defence fit for relegation - no Man Utd honeymoon for Pochettin",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
         }
       ]
     },
     "basketball": {
-      "competitions_count": 1,
-      "matches_count": 0,
-      "standings_count": 0,
-      "news_count": 1,
-      "latest_matches": [],
-      "top_standings": [],
-      "latest_news": [
-        {
-          "id": 35,
-          "source_name": "BBC Sport Basketball RSS",
-          "source_url": "https://feeds.bbci.co.uk/sport/basketball/rss.xml",
-          "source_type": "rss",
-          "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/basketball http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/basketball RSS for Node Sun, 29 Nov 2026 03:52:46 GMT 15 <![CDATA[NBA plans to invest 10bn euros in European arenas]]> https://",
-          "fetched_at": "2026-11-29T03:51:18Z"
-        }
-      ]
-    },
-    "motorsport": {
       "competitions_count": 2,
       "matches_count": 0,
       "standings_count": 0,
@@ -415,56 +471,106 @@
       "top_standings": [],
       "latest_news": [
         {
+          "id": 36,
+          "source_name": "ESPN NBA News RSS",
+          "source_url": "https://www.espn.com/espn/rss/nba/news",
+          "source_type": "rss",
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
+        },
+        {
           "id": 37,
+          "source_name": "BBC Sport Basketball RSS",
+          "source_url": "https://feeds.bbci.co.uk/sport/basketball/rss.xml",
+          "source_type": "rss",
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
+        }
+      ]
+    },
+    "motorsport": {
+      "competitions_count": 4,
+      "matches_count": 0,
+      "standings_count": 0,
+      "news_count": 3,
+      "latest_matches": [],
+      "top_standings": [],
+      "latest_news": [
+        {
+          "id": 38,
+          "source_name": "ESPN F1 News RSS",
+          "source_url": "https://www.espn.com/espn/rss/f1/news",
+          "source_type": "rss",
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
+        },
+        {
+          "id": 39,
           "source_name": "BBC Sport Formula 1 RSS",
           "source_url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
           "source_type": "rss",
-          "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/formula1 http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/formula1 RSS for Node Sun, 29 Nov 2026 03:52:46 GMT 15 <![CDATA[Russell looks to change 'rubbish' race performances]]> https://ww",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
         },
         {
-          "id": 42,
+          "id": 44,
           "source_name": "BBC Sport Motorsport RSS",
           "source_url": "https://feeds.bbci.co.uk/sport/motorsport/rss.xml",
           "source_type": "rss",
-          "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/motorsport http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/motorsport RSS for Node Sun, 29 Nov 2026 03:52:58 GMT 15 <![CDATA[Eight-time champion Marquez to retire from MotoGP]]> https://",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
         }
       ]
     },
     "tennis": {
-      "competitions_count": 1,
+      "competitions_count": 2,
       "matches_count": 0,
       "standings_count": 0,
-      "news_count": 1,
+      "news_count": 2,
       "latest_matches": [],
       "top_standings": [],
       "latest_news": [
         {
-          "id": 39,
+          "id": 40,
+          "source_name": "ESPN Tennis News RSS",
+          "source_url": "https://www.espn.com/espn/rss/tennis/news",
+          "source_type": "rss",
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
+        },
+        {
+          "id": 41,
           "source_name": "BBC Sport Tennis RSS",
           "source_url": "https://feeds.bbci.co.uk/sport/tennis/rss.xml",
           "source_type": "rss",
-          "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/tennis http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/tennis RSS for Node Sun, 29 Nov 2026 03:52:44 GMT 15 <![CDATA['Best in world' Alcaraz stars for Spain as GB miss out on Davis Cup f",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
         }
       ]
     },
     "multi-sport": {
-      "competitions_count": 1,
+      "competitions_count": 2,
       "matches_count": 0,
       "standings_count": 0,
-      "news_count": 1,
+      "news_count": 2,
       "latest_matches": [],
       "top_standings": [],
       "latest_news": [
         {
-          "id": 41,
+          "id": 42,
+          "source_name": "ESPN General Sports RSS",
+          "source_url": "https://www.espn.com/espn/rss/news",
+          "source_type": "rss",
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
+        },
+        {
+          "id": 43,
           "source_name": "BBC Sport All Sports RSS",
           "source_url": "https://feeds.bbci.co.uk/sport/rss.xml",
           "source_type": "rss",
-          "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport RSS for Node Sun, 29 Nov 2026 03:52:53 GMT 15 <![CDATA[A defence fit for relegation - no Man Utd honeymoon for Pochettino]]> https://www.b",
-          "fetched_at": "2026-11-29T03:51:18Z"
+          "excerpt": "",
+          "fetched_at": "2026-11-29T04:04:02Z"
         }
       ]
     }
