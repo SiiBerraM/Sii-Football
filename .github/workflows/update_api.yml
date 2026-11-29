@@ -32,6 +32,7 @@ jobs:
           python scripts/fetch_data.py
           python scripts/parse_leagues.py
           python scripts/parse_standings.py
+          python scripts/sanitize_news.py
           python scripts/validate_api.py
           python - << 'PY'
           import json, os, subprocess, sys
