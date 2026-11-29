@@ -2,7 +2,7 @@
   "project": "Sii-Football",
   "consumer_app": "SiiMatchMind",
   "updated_at": "2026-11-29T14:52:38Z",
-  "teams_count": 2444,
+  "teams_count": 2441,
   "teams": [
     {
       "id": "tm-24",
@@ -7641,12 +7641,12 @@
       "category": "blind-football",
       "code": "ENG",
       "logo": "https://flagcdn.com/w80/gb-eng.png",
-      "matches_played": 11,
-      "wins": 6,
+      "matches_played": 7,
+      "wins": 2,
       "draws": 4,
       "losses": 1,
-      "goals_for": 25,
-      "goals_against": 7
+      "goals_for": 13,
+      "goals_against": 6
     },
     {
       "id": "tm-42",
@@ -7662,43 +7662,17 @@
       "goals_against": 17
     },
     {
-      "id": "blind-football-germany",
-      "name": "Germany",
-      "category": "blind-football",
-      "code": "GER",
-      "logo": "https://flagcdn.com/w80/de.png",
-      "matches_played": 0,
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "goals_for": 0,
-      "goals_against": 0
-    },
-    {
-      "id": "blind-football-greece",
-      "name": "Greece",
-      "category": "blind-football",
-      "code": null,
-      "logo": null,
-      "matches_played": 0,
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "goals_for": 0,
-      "goals_against": 0
-    },
-    {
       "id": "tm-3",
       "name": "India",
       "category": "blind-football",
       "code": "IND",
       "logo": "https://flagcdn.com/w80/in.png",
-      "matches_played": 5,
-      "wins": 2,
+      "matches_played": 2,
+      "wins": 0,
       "draws": 0,
-      "losses": 3,
-      "goals_for": 7,
-      "goals_against": 10
+      "losses": 2,
+      "goals_for": 0,
+      "goals_against": 5
     },
     {
       "id": "tm-5",
@@ -7706,12 +7680,12 @@
       "category": "blind-football",
       "code": "IRN",
       "logo": "https://flagcdn.com/w80/ir.png",
-      "matches_played": 10,
-      "wins": 6,
+      "matches_played": 7,
+      "wins": 2,
       "draws": 2,
-      "losses": 2,
-      "goals_for": 25,
-      "goals_against": 5
+      "losses": 3,
+      "goals_for": 14,
+      "goals_against": 7
     },
     {
       "id": "tm-4",
@@ -7719,12 +7693,12 @@
       "category": "blind-football",
       "code": "ITA",
       "logo": "https://flagcdn.com/w80/it.png",
-      "matches_played": 5,
-      "wins": 3,
+      "matches_played": 1,
+      "wins": 1,
       "draws": 0,
-      "losses": 2,
-      "goals_for": 8,
-      "goals_against": 4
+      "losses": 0,
+      "goals_for": 1,
+      "goals_against": 0
     },
     {
       "id": "tm-37",
@@ -7771,25 +7745,12 @@
       "category": "blind-football",
       "code": "POL",
       "logo": "https://flagcdn.com/w80/pl.png",
-      "matches_played": 5,
-      "wins": 0,
+      "matches_played": 3,
+      "wins": 2,
       "draws": 0,
-      "losses": 5,
-      "goals_for": 0,
-      "goals_against": 11
-    },
-    {
-      "id": "blind-football-romania",
-      "name": "Romania",
-      "category": "blind-football",
-      "code": null,
-      "logo": null,
-      "matches_played": 0,
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "goals_for": 0,
-      "goals_against": 0
+      "losses": 1,
+      "goals_for": 4,
+      "goals_against": 6
     },
     {
       "id": "tm-32",
@@ -7810,12 +7771,12 @@
       "category": "blind-football",
       "code": "KOR",
       "logo": "https://flagcdn.com/w80/kr.png",
-      "matches_played": 10,
-      "wins": 1,
+      "matches_played": 8,
+      "wins": 2,
       "draws": 1,
-      "losses": 8,
-      "goals_for": 4,
-      "goals_against": 25
+      "losses": 5,
+      "goals_for": 11,
+      "goals_against": 12
     },
     {
       "id": "tm-34",
@@ -7862,12 +7823,12 @@
       "category": "cp-football",
       "code": "AUS",
       "logo": "https://flagcdn.com/w80/au.png",
-      "matches_played": 6,
-      "wins": 1,
-      "draws": 1,
-      "losses": 4,
-      "goals_for": 9,
-      "goals_against": 11
+      "matches_played": 2,
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "goals_for": 3,
+      "goals_against": 5
     },
     {
       "id": "tm-7",
@@ -7875,12 +7836,12 @@
       "category": "cp-football",
       "code": "BRA",
       "logo": "https://flagcdn.com/w80/br.png",
-      "matches_played": 6,
-      "wins": 4,
-      "draws": 1,
-      "losses": 1,
-      "goals_for": 15,
-      "goals_against": 5
+      "matches_played": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "goals_for": 3,
+      "goals_against": 0
     },
     {
       "id": "tm-16",
@@ -7888,38 +7849,38 @@
       "category": "cp-football",
       "code": "CAN",
       "logo": "https://flagcdn.com/w80/ca.png",
-      "matches_played": 6,
-      "wins": 3,
+      "matches_played": 1,
+      "wins": 1,
       "draws": 0,
-      "losses": 3,
-      "goals_for": 19,
-      "goals_against": 16
+      "losses": 0,
+      "goals_for": 4,
+      "goals_against": 0
     },
     {
-      "id": "cp-football-chile",
-      "name": "Chile",
+      "id": "tm-14",
+      "name": "Chi",
       "category": "cp-football",
       "code": null,
       "logo": null,
-      "matches_played": 6,
-      "wins": 2,
-      "draws": 1,
-      "losses": 3,
-      "goals_for": 11,
-      "goals_against": 19
-    },
-    {
-      "id": "cp-football-england",
-      "name": "England",
-      "category": "cp-football",
-      "code": "ENG",
-      "logo": "https://flagcdn.com/w80/gb-eng.png",
-      "matches_played": 6,
-      "wins": 6,
+      "matches_played": 1,
+      "wins": 1,
       "draws": 0,
       "losses": 0,
-      "goals_for": 20,
-      "goals_against": 2
+      "goals_for": 2,
+      "goals_against": 1
+    },
+    {
+      "id": "tm-18",
+      "name": "Finland",
+      "category": "cp-football",
+      "code": "FIN",
+      "logo": "https://flagcdn.com/w80/fi.png",
+      "matches_played": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "goals_for": 4,
+      "goals_against": 3
     },
     {
       "id": "tm-11",
@@ -7927,12 +7888,12 @@
       "category": "cp-football",
       "code": "IDN",
       "logo": "https://flagcdn.com/w80/id.png",
-      "matches_played": 6,
-      "wins": 2,
+      "matches_played": 1,
+      "wins": 0,
       "draws": 0,
-      "losses": 4,
-      "goals_for": 16,
-      "goals_against": 21
+      "losses": 1,
+      "goals_for": 6,
+      "goals_against": 7
     },
     {
       "id": "tm-12",
@@ -7940,12 +7901,12 @@
       "category": "cp-football",
       "code": "IRL",
       "logo": "https://flagcdn.com/w80/ie.png",
-      "matches_played": 6,
-      "wins": 2,
+      "matches_played": 2,
+      "wins": 1,
       "draws": 0,
-      "losses": 4,
-      "goals_for": 13,
-      "goals_against": 27
+      "losses": 1,
+      "goals_for": 10,
+      "goals_against": 10
     },
     {
       "id": "tm-15",
@@ -7953,12 +7914,12 @@
       "category": "cp-football",
       "code": "JPN",
       "logo": "https://flagcdn.com/w80/jp.png",
-      "matches_played": 6,
-      "wins": 0,
+      "matches_played": 2,
+      "wins": 1,
       "draws": 0,
-      "losses": 6,
+      "losses": 1,
       "goals_for": 3,
-      "goals_against": 22
+      "goals_against": 6
     },
     {
       "id": "tm-10",
@@ -7966,12 +7927,12 @@
       "category": "cp-football",
       "code": "NED",
       "logo": "https://flagcdn.com/w80/nl.png",
-      "matches_played": 6,
-      "wins": 4,
+      "matches_played": 2,
+      "wins": 1,
       "draws": 0,
-      "losses": 2,
-      "goals_for": 29,
-      "goals_against": 12
+      "losses": 1,
+      "goals_for": 14,
+      "goals_against": 4
     },
     {
       "id": "tm-9",
@@ -7979,12 +7940,12 @@
       "category": "cp-football",
       "code": "SCO",
       "logo": "https://flagcdn.com/w80/gb-sct.png",
-      "matches_played": 6,
-      "wins": 2,
+      "matches_played": 1,
+      "wins": 0,
       "draws": 0,
-      "losses": 4,
-      "goals_for": 14,
-      "goals_against": 31
+      "losses": 1,
+      "goals_for": 1,
+      "goals_against": 12
     },
     {
       "id": "tm-8",
@@ -7992,12 +7953,12 @@
       "category": "cp-football",
       "code": "ESP",
       "logo": "https://flagcdn.com/w80/es.png",
-      "matches_played": 6,
-      "wins": 3,
-      "draws": 1,
+      "matches_played": 2,
+      "wins": 0,
+      "draws": 0,
       "losses": 2,
-      "goals_for": 8,
-      "goals_against": 9
+      "goals_for": 0,
+      "goals_against": 5
     },
     {
       "id": "tm-17",
@@ -8005,12 +7966,12 @@
       "category": "cp-football",
       "code": "USA",
       "logo": "https://flagcdn.com/w80/us.png",
-      "matches_played": 6,
-      "wins": 5,
+      "matches_played": 2,
+      "wins": 2,
       "draws": 0,
-      "losses": 1,
-      "goals_for": 21,
-      "goals_against": 3
+      "losses": 0,
+      "goals_for": 5,
+      "goals_against": 2
     },
     {
       "id": "tm-2150",
