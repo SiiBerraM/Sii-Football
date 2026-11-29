@@ -1,0 +1,3400 @@
+{
+  "updated_at": "2026-11-29T06:15:24Z",
+  "sports_count": 8,
+  "sports": [
+    {
+      "id": "football",
+      "name": "Football",
+      "competitions_count": 157,
+      "matches_count": 3995,
+      "competitions": [
+        {
+          "id": "football:championship",
+          "name": "EFL Championship",
+          "country": "England",
+          "discipline": null,
+          "matches": 552,
+          "finished": 215,
+          "upcoming": 337
+        },
+        {
+          "id": "football:brasileirao-serie-a",
+          "name": "Brasileirão Série A",
+          "country": "Brazil",
+          "discipline": null,
+          "matches": 380,
+          "finished": 364,
+          "upcoming": 16
+        },
+        {
+          "id": "football:la-liga",
+          "name": "La Liga",
+          "country": "Spain",
+          "discipline": null,
+          "matches": 380,
+          "finished": 130,
+          "upcoming": 250
+        },
+        {
+          "id": "football:premier-league",
+          "name": "Premier League",
+          "country": "England",
+          "discipline": null,
+          "matches": 380,
+          "finished": 114,
+          "upcoming": 266
+        },
+        {
+          "id": "football:serie-a",
+          "name": "Serie A",
+          "country": "Italy",
+          "discipline": null,
+          "matches": 380,
+          "finished": 124,
+          "upcoming": 256
+        },
+        {
+          "id": "football:eredivisie",
+          "name": "Eredivisie",
+          "country": "Netherlands",
+          "discipline": null,
+          "matches": 306,
+          "finished": 121,
+          "upcoming": 185
+        },
+        {
+          "id": "football:primeira-liga",
+          "name": "Primeira Liga",
+          "country": "Portugal",
+          "discipline": null,
+          "matches": 306,
+          "finished": 99,
+          "upcoming": 207
+        },
+        {
+          "id": "football:ligue-1",
+          "name": "Ligue 1",
+          "country": "France",
+          "discipline": null,
+          "matches": 306,
+          "finished": 105,
+          "upcoming": 201
+        },
+        {
+          "id": "football:bundesliga",
+          "name": "Bundesliga",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 306,
+          "finished": 96,
+          "upcoming": 210
+        },
+        {
+          "id": "football:champions-league",
+          "name": "UEFA Champions League",
+          "country": "Europe",
+          "discipline": null,
+          "matches": 144,
+          "finished": 90,
+          "upcoming": 54
+        },
+        {
+          "id": "football:world-cup",
+          "name": "FIFA World Cup",
+          "country": "World",
+          "discipline": null,
+          "matches": 104,
+          "finished": 104,
+          "upcoming": 0
+        },
+        {
+          "id": "football:european-championship",
+          "name": "UEFA European Championship",
+          "country": "Europe",
+          "discipline": null,
+          "matches": 51,
+          "finished": 51,
+          "upcoming": 0
+        },
+        {
+          "id": "football:france-coupe-de-france",
+          "name": "Coupe de France",
+          "country": "France",
+          "discipline": null,
+          "matches": 11,
+          "finished": 0,
+          "upcoming": 11
+        },
+        {
+          "id": "football:paraguay-division-profesional-clausura",
+          "name": "Division Profesional - Clausura",
+          "country": "Paraguay",
+          "discipline": null,
+          "matches": 9,
+          "finished": 0,
+          "upcoming": 8
+        },
+        {
+          "id": "football:ghana-premier-league",
+          "name": "Premier League",
+          "country": "Ghana",
+          "discipline": null,
+          "matches": 9,
+          "finished": 0,
+          "upcoming": 9
+        },
+        {
+          "id": "football:sweden-allsvenskan",
+          "name": "Allsvenskan",
+          "country": "Sweden",
+          "discipline": null,
+          "matches": 8,
+          "finished": 0,
+          "upcoming": 8
+        },
+        {
+          "id": "football:portugal-liga-3",
+          "name": "Liga 3",
+          "country": "Portugal",
+          "discipline": null,
+          "matches": 7,
+          "finished": 0,
+          "upcoming": 7
+        },
+        {
+          "id": "football:nigeria-npfl",
+          "name": "NPFL",
+          "country": "Nigeria",
+          "discipline": null,
+          "matches": 7,
+          "finished": 0,
+          "upcoming": 7
+        },
+        {
+          "id": "football:luxembourg-national-division",
+          "name": "National Division",
+          "country": "Luxembourg",
+          "discipline": null,
+          "matches": 7,
+          "finished": 0,
+          "upcoming": 7
+        },
+        {
+          "id": "football:tunisia-ligue-2",
+          "name": "Ligue 2",
+          "country": "Tunisia",
+          "discipline": null,
+          "matches": 7,
+          "finished": 0,
+          "upcoming": 7
+        },
+        {
+          "id": "football:chile-primera-divisi-n",
+          "name": "Primera División",
+          "country": "Chile",
+          "discipline": null,
+          "matches": 6,
+          "finished": 0,
+          "upcoming": 6
+        },
+        {
+          "id": "football:brazil-serie-a",
+          "name": "Serie A",
+          "country": "Brazil",
+          "discipline": null,
+          "matches": 6,
+          "finished": 0,
+          "upcoming": 6
+        },
+        {
+          "id": "football:england-premier-league",
+          "name": "Premier League",
+          "country": "England",
+          "discipline": null,
+          "matches": 6,
+          "finished": 0,
+          "upcoming": 6
+        },
+        {
+          "id": "football:netherlands-eredivisie",
+          "name": "Eredivisie",
+          "country": "Netherlands",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "football:norway-eliteserien",
+          "name": "Eliteserien",
+          "country": "Norway",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "football:malta-challenge-league",
+          "name": "Challenge League",
+          "country": "Malta",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "football:cameroon-elite-one",
+          "name": "Elite One",
+          "country": "Cameroon",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:ivory-coast-ligue-1",
+          "name": "Ligue 1",
+          "country": "Ivory Coast",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "football:zambia-super-league",
+          "name": "Super League",
+          "country": "Zambia",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "football:malawi-super-league",
+          "name": "Super League",
+          "country": "Malawi",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "football:kenya-super-league",
+          "name": "Super League",
+          "country": "Kenya",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "football:spain-la-liga",
+          "name": "La Liga",
+          "country": "Spain",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:spain-segunda-divisi-n",
+          "name": "Segunda División",
+          "country": "Spain",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:italy-serie-a",
+          "name": "Serie A",
+          "country": "Italy",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:world-caf-confederation-cup",
+          "name": "CAF Confederation Cup",
+          "country": "World",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:lebanon-premier-league",
+          "name": "Premier League",
+          "country": "Lebanon",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:greece-super-league-1",
+          "name": "Super League 1",
+          "country": "Greece",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:italy-serie-b",
+          "name": "Serie B",
+          "country": "Italy",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:belgium-jupiler-pro-league",
+          "name": "Jupiler Pro League",
+          "country": "Belgium",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:morocco-botola-2",
+          "name": "Botola 2",
+          "country": "Morocco",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:czech-republic-czech-liga",
+          "name": "Czech Liga",
+          "country": "Czech Republic",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:denmark-superliga",
+          "name": "Superliga",
+          "country": "Denmark",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:iraq-iraqi-league",
+          "name": "Iraqi League",
+          "country": "Iraq",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:ethiopia-premier-league",
+          "name": "Premier League",
+          "country": "Ethiopia",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:benin-championnat-national",
+          "name": "Championnat National",
+          "country": "Benin",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:san-marino-campionato",
+          "name": "Campionato",
+          "country": "San Marino",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:burundi-ligue-a",
+          "name": "Ligue A",
+          "country": "Burundi",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:montenegro-second-league",
+          "name": "Second League",
+          "country": "Montenegro",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "football:bolivia-primera-divisi-n",
+          "name": "Primera División",
+          "country": "Bolivia",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:world-friendlies-women",
+          "name": "Friendlies Women",
+          "country": "World",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:jamaica-premier-league",
+          "name": "Premier League",
+          "country": "Jamaica",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:france-ligue-1",
+          "name": "Ligue 1",
+          "country": "France",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:poland-ekstraklasa",
+          "name": "Ekstraklasa",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:world-caf-champions-league",
+          "name": "CAF Champions League",
+          "country": "World",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:andorra-1a-divisi",
+          "name": "1a Divisió",
+          "country": "Andorra",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:germany-3-liga",
+          "name": "3. Liga",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:germany-bundesliga",
+          "name": "Bundesliga",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:botswana-premier-league",
+          "name": "Premier League",
+          "country": "Botswana",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:russia-premier-league",
+          "name": "Premier League",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:libya-premier-league",
+          "name": "Premier League",
+          "country": "Libya",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:croatia-first-nl",
+          "name": "First NL",
+          "country": "Croatia",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:turkey-1-lig",
+          "name": "1. Lig",
+          "country": "Turkey",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:austria-bundesliga",
+          "name": "Bundesliga",
+          "country": "Austria",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:oman-sultan-cup",
+          "name": "Sultan Cup",
+          "country": "Oman",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:switzerland-super-league",
+          "name": "Super League",
+          "country": "Switzerland",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:congo-ligue-1",
+          "name": "Ligue 1",
+          "country": "Congo",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:lesotho-premier-league",
+          "name": "Premier League",
+          "country": "Lesotho",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:turkmenistan-okary-liga",
+          "name": "Ýokary Liga",
+          "country": "Turkmenistan",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:russia-first-league",
+          "name": "First League",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:eswatini-premier-league",
+          "name": "Premier League",
+          "country": "Eswatini",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:sudan-sudani-premier-league",
+          "name": "Sudani Premier League",
+          "country": "Sudan",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:greece-super-league-2",
+          "name": "Super League 2",
+          "country": "Greece",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:rwanda-national-soccer-league",
+          "name": "National Soccer League",
+          "country": "Rwanda",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:kenya-fkf-premier-league",
+          "name": "FKF Premier League",
+          "country": "Kenya",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:turkey-2-lig",
+          "name": "2. Lig",
+          "country": "Turkey",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:germany-2-bundesliga",
+          "name": "2. Bundesliga",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:bulgaria-second-league",
+          "name": "Second League",
+          "country": "Bulgaria",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "football:argentina-liga-profesional-argentina",
+          "name": "Liga Profesional Argentina",
+          "country": "Argentina",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:argentina-torneo-federal-a",
+          "name": "Torneo Federal A",
+          "country": "Argentina",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:world-premier-division",
+          "name": "Premier Division",
+          "country": "World",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:costa-rica-liga-de-ascenso",
+          "name": "Liga de Ascenso",
+          "country": "Costa Rica",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:world-eerste-divisie",
+          "name": "Eerste Divisie",
+          "country": "World",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:chile-segunda-divisi-n",
+          "name": "Segunda División",
+          "country": "Chile",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:portugal-primeira-liga",
+          "name": "Primeira Liga",
+          "country": "Portugal",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:peru-segunda-divisi-n",
+          "name": "Segunda División",
+          "country": "Peru",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:argentina-primera-c",
+          "name": "Primera C",
+          "country": "Argentina",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:brazil-pernambucano-1",
+          "name": "Pernambucano - 1",
+          "country": "Brazil",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:gibraltar-premier-division",
+          "name": "Premier Division",
+          "country": "Gibraltar",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:belgium-challenger-pro-league",
+          "name": "Challenger Pro League",
+          "country": "Belgium",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:romania-liga-i",
+          "name": "Liga I",
+          "country": "Romania",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:slovakia-super-liga",
+          "name": "Super Liga",
+          "country": "Slovakia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:croatia-hnl",
+          "name": "HNL",
+          "country": "Croatia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:kuwait-premier-league",
+          "name": "Premier League",
+          "country": "Kuwait",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:malta-premier-league",
+          "name": "Premier League",
+          "country": "Malta",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:slovenia-1-snl",
+          "name": "1. SNL",
+          "country": "Slovenia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:mexico-liga-mx-u21",
+          "name": "Liga MX U21",
+          "country": "Mexico",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:south-africa-premier-soccer-league",
+          "name": "Premier Soccer League",
+          "country": "South Africa",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:turkey-s-per-lig",
+          "name": "Süper Lig",
+          "country": "Turkey",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:montenegro-first-league",
+          "name": "First League",
+          "country": "Montenegro",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:poland-i-liga",
+          "name": "I Liga",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:serbia-super-liga",
+          "name": "Super Liga",
+          "country": "Serbia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:netherlands-eerste-divisie",
+          "name": "Eerste Divisie",
+          "country": "Netherlands",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:qatar-stars-league",
+          "name": "Stars League",
+          "country": "Qatar",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:hungary-nb-i",
+          "name": "NB I",
+          "country": "Hungary",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:kosovo-superliga",
+          "name": "Superliga",
+          "country": "Kosovo",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:bahrain-premier-league",
+          "name": "Premier League",
+          "country": "Bahrain",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:england-premier-league-2-division-one",
+          "name": "Premier League 2 Division One",
+          "country": "England",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:saudi-arabia-first-division-league-fdl",
+          "name": "First Division League (FDL)",
+          "country": "Saudi Arabia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:angola-girabola",
+          "name": "Girabola",
+          "country": "Angola",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:congo-dr-ligue-1",
+          "name": "Ligue 1",
+          "country": "Congo DR",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:india-indian-super-league",
+          "name": "Indian Super League",
+          "country": "India",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:hungary-nb-ii",
+          "name": "NB II",
+          "country": "Hungary",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:bulgaria-first-league",
+          "name": "First League",
+          "country": "Bulgaria",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:czech-republic-fnl",
+          "name": "FNL",
+          "country": "Czech Republic",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:tunisia-ligue-1",
+          "name": "Ligue 1",
+          "country": "Tunisia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:united-arab-emirates-division-1",
+          "name": "Division 1",
+          "country": "United Arab Emirates",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:thailand-thai-league-1",
+          "name": "Thai League 1",
+          "country": "Thailand",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:serbia-prva-liga",
+          "name": "Prva Liga",
+          "country": "Serbia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:singapore-premier-league",
+          "name": "Premier League",
+          "country": "Singapore",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "football:colombia-primera-a",
+          "name": "Primera A",
+          "country": "Colombia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:venezuela-primera-divisi-n",
+          "name": "Primera División",
+          "country": "Venezuela",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:brazil-copa-fares-lopes",
+          "name": "Copa Fares Lopes",
+          "country": "Brazil",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:morocco-botola-pro",
+          "name": "Botola Pro",
+          "country": "Morocco",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:peru-primera-divisi-n",
+          "name": "Primera División",
+          "country": "Peru",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:peru-copa-per",
+          "name": "Copa Perú",
+          "country": "Peru",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:bolivia-nacional-b",
+          "name": "Nacional B",
+          "country": "Bolivia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:dominican-republic-liga-mayor",
+          "name": "Liga Mayor",
+          "country": "Dominican Republic",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:brazil-sergipano-2",
+          "name": "Sergipano - 2",
+          "country": "Brazil",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:brazil-carioca-b2",
+          "name": "Carioca B2",
+          "country": "Brazil",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:brazil-copa-santa-catarina",
+          "name": "Copa Santa Catarina",
+          "country": "Brazil",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:albania-superliga",
+          "name": "Superliga",
+          "country": "Albania",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:cyprus-first-division",
+          "name": "First Division",
+          "country": "Cyprus",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:bosnia-premijer-liga",
+          "name": "Premijer Liga",
+          "country": "Bosnia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:mauritania-premier-league",
+          "name": "Premier League",
+          "country": "Mauritania",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:tanzania-ligi-kuu-bara",
+          "name": "Ligi kuu Bara",
+          "country": "Tanzania",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:ukraine-premier-league",
+          "name": "Premier League",
+          "country": "Ukraine",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:burkina-faso-ligue-1",
+          "name": "Ligue 1",
+          "country": "Burkina Faso",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:united-arab-emirates-super-cup",
+          "name": "Super Cup",
+          "country": "United Arab Emirates",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:armenia-premier-league",
+          "name": "Premier League",
+          "country": "Armenia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:scotland-premiership",
+          "name": "Premiership",
+          "country": "Scotland",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:portugal-liga-portugal-2",
+          "name": "Liga Portugal 2",
+          "country": "Portugal",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:norway-first-division",
+          "name": "First Division",
+          "country": "Norway",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:england-fa-women-s-cup",
+          "name": "FA Women's Cup",
+          "country": "England",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:india-i-league",
+          "name": "I-League",
+          "country": "India",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:moldova-super-liga",
+          "name": "Super Liga",
+          "country": "Moldova",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:world-azerbaijan-premier-league",
+          "name": "Azerbaijan Premier League",
+          "country": "World",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:malaysia-super-league",
+          "name": "Super League",
+          "country": "Malaysia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:denmark-1st-division",
+          "name": "1st Division",
+          "country": "Denmark",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:brazil-paraense-u20",
+          "name": "Paraense U20",
+          "country": "Brazil",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:cyprus-second-division",
+          "name": "Second Division\r\n",
+          "country": "Cyprus",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:russia-youth-championship",
+          "name": "Youth Championship",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:indonesia-liga-2",
+          "name": "Liga 2",
+          "country": "Indonesia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:indonesia-liga-1",
+          "name": "Liga 1",
+          "country": "Indonesia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:ukraine-persha-liga",
+          "name": "Persha Liga",
+          "country": "Ukraine",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:england-championship",
+          "name": "Championship",
+          "country": "England",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:ukraine-druha-liga",
+          "name": "Druha Liga",
+          "country": "Ukraine",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "football:uzbekistan-super-league",
+          "name": "Super League",
+          "country": "Uzbekistan",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        }
+      ]
+    },
+    {
+      "id": "para-football",
+      "name": "Para Football",
+      "competitions_count": 4,
+      "matches_count": 69,
+      "competitions": [
+        {
+          "id": "para-football:ibsa-world-championships",
+          "name": "IBSA World Championships",
+          "country": null,
+          "discipline": "Blind Football (IBSA)",
+          "matches": 44,
+          "finished": 44,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:waff-world-cup",
+          "name": "WAFF World Cup",
+          "country": null,
+          "discipline": "Amputee Football (WAFF)",
+          "matches": 10,
+          "finished": 10,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:ifcpf-tournament-standings-matches-view-121",
+          "name": "IFCPF Tournament",
+          "country": null,
+          "discipline": "CP Football (IFCPF)",
+          "matches": 9,
+          "finished": 9,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:ibsa-men-s-blind-football-nations-cup",
+          "name": "IBSA Men's Blind Football Nations Cup",
+          "country": null,
+          "discipline": "Blind Football (IBSA)",
+          "matches": 6,
+          "finished": 6,
+          "upcoming": 0
+        }
+      ]
+    },
+    {
+      "id": "basketball",
+      "name": "Basketball",
+      "competitions_count": 57,
+      "matches_count": 288,
+      "competitions": [
+        {
+          "id": "basketball:usa-ncaa-women",
+          "name": "NCAA Women",
+          "country": "USA",
+          "discipline": null,
+          "matches": 74,
+          "finished": 9,
+          "upcoming": 65
+        },
+        {
+          "id": "basketball:usa-ncaa",
+          "name": "NCAA",
+          "country": "USA",
+          "discipline": null,
+          "matches": 60,
+          "finished": 12,
+          "upcoming": 48
+        },
+        {
+          "id": "basketball:world-world-cup",
+          "name": "World Cup",
+          "country": "World",
+          "discipline": null,
+          "matches": 14,
+          "finished": 0,
+          "upcoming": 14
+        },
+        {
+          "id": "basketball:usa-nba-g-league",
+          "name": "NBA G League",
+          "country": "USA",
+          "discipline": null,
+          "matches": 12,
+          "finished": 3,
+          "upcoming": 9
+        },
+        {
+          "id": "basketball:usa-nba",
+          "name": "NBA",
+          "country": "USA",
+          "discipline": null,
+          "matches": 11,
+          "finished": 3,
+          "upcoming": 8
+        },
+        {
+          "id": "basketball:italy-serie-a2",
+          "name": "Serie A2",
+          "country": "Italy",
+          "discipline": null,
+          "matches": 6,
+          "finished": 0,
+          "upcoming": 6
+        },
+        {
+          "id": "basketball:spain-leb-plata",
+          "name": "LEB Plata",
+          "country": "Spain",
+          "discipline": null,
+          "matches": 6,
+          "finished": 0,
+          "upcoming": 6
+        },
+        {
+          "id": "basketball:italy-serie-a1-women",
+          "name": "Serie A1 Women",
+          "country": "Italy",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "basketball:greece-a1-women",
+          "name": "A1 Women",
+          "country": "Greece",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "basketball:russia-premier-league-women",
+          "name": "Premier League Women",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "basketball:europe-eurobasket",
+          "name": "EuroBasket",
+          "country": "Europe",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "basketball:sweden-basketligan-women",
+          "name": "Basketligan Women",
+          "country": "Sweden",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "basketball:sweden-basketettan-women",
+          "name": "Basketettan Women",
+          "country": "Sweden",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "basketball:argentina-liga-femenina",
+          "name": "Liga Femenina",
+          "country": "Argentina",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "basketball:croatia-premijer-liga-women",
+          "name": "Premijer Liga Women",
+          "country": "Croatia",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "basketball:poland-energa-basket-liga-women",
+          "name": "Energa Basket Liga Women",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "basketball:czech-republic-zbl-women",
+          "name": "ZBL Women",
+          "country": "Czech Republic",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "basketball:germany-1-dbbl-women",
+          "name": "1. DBBL Women",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "basketball:finland-i-divisioona-a",
+          "name": "I Divisioona A",
+          "country": "Finland",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "basketball:france-french-league-women",
+          "name": "French League Women",
+          "country": "France",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "basketball:portugal-lfb-women",
+          "name": "LFB Women",
+          "country": "Portugal",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "basketball:finland-i-divisioona-women",
+          "name": "I Divisioona Women",
+          "country": "Finland",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "basketball:world-fiba-asia-cup",
+          "name": "FIBA Asia Cup",
+          "country": "World",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "basketball:bolivia-libobasquet",
+          "name": "Libobasquet",
+          "country": "Bolivia",
+          "discipline": null,
+          "matches": 3,
+          "finished": 3,
+          "upcoming": 0
+        },
+        {
+          "id": "basketball:portugal-proliga",
+          "name": "Proliga",
+          "country": "Portugal",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "basketball:europe-cewl-women",
+          "name": "CEWL Women",
+          "country": "Europe",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "basketball:croatia-prva-liga",
+          "name": "Prva Liga",
+          "country": "Croatia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "basketball:switzerland-sb-league-women",
+          "name": "SB League Women",
+          "country": "Switzerland",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "basketball:serbia-1-zls-women",
+          "name": "1. ZLS Women",
+          "country": "Serbia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "basketball:ukraine-fbu-superleague",
+          "name": "FBU Superleague",
+          "country": "Ukraine",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "basketball:denmark-danish-cup-women",
+          "name": "Danish Cup Women",
+          "country": "Denmark",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "basketball:lithuania-moteru-lyga-women",
+          "name": "Moteru Lyga Women",
+          "country": "Lithuania",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "basketball:ukraine-superleague-women",
+          "name": "SuperLeague Women",
+          "country": "Ukraine",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "basketball:spain-liga-femenina-women",
+          "name": "Liga Femenina Women",
+          "country": "Spain",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "basketball:belarus-premier-league",
+          "name": "Premier League",
+          "country": "Belarus",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "basketball:australia-wnbl",
+          "name": "WNBL",
+          "country": "Australia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 1,
+          "upcoming": 0
+        },
+        {
+          "id": "basketball:world-bosnia-and-herzegovina-championship-women",
+          "name": "Bosnia and Herzegovina Championship Women",
+          "country": "World",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:brazil-nbb",
+          "name": "NBB",
+          "country": "Brazil",
+          "discipline": null,
+          "matches": 1,
+          "finished": 1,
+          "upcoming": 0
+        },
+        {
+          "id": "basketball:poland-1-liga",
+          "name": "1 Liga",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:czech-republic-1-liga",
+          "name": "1. Liga",
+          "country": "Czech Republic",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:france-coupe-de-france",
+          "name": "Coupe de France",
+          "country": "France",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:russia-russian-super-league",
+          "name": "Russian Super League",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:montenegro-prva-a-liga",
+          "name": "Prva A Liga",
+          "country": "Montenegro",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:israel-ligat-ha-al-women",
+          "name": "Ligat Ha'Al Women",
+          "country": "Israel",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:romania-liga-national-women",
+          "name": "Liga National Women",
+          "country": "Romania",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:united-kingdom-wbbl-women",
+          "name": "WBBL Women",
+          "country": "United Kingdom",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:albania-superliga",
+          "name": "Superliga",
+          "country": "Albania",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:turkey-tkbl-women",
+          "name": "TKBL Women",
+          "country": "Turkey",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:belgium-top-division-women",
+          "name": "Top Division Women",
+          "country": "Belgium",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:finland-korisliiga-women",
+          "name": "Korisliiga Women",
+          "country": "Finland",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:turkey-kbsl-women",
+          "name": "KBSL Women",
+          "country": "Turkey",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:turkey-tb2l",
+          "name": "TB2L",
+          "country": "Turkey",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:turkey-tbl",
+          "name": "TBL",
+          "country": "Turkey",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:china-cn-wcba-women",
+          "name": "CN WCBA Women",
+          "country": "China",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:world-p-league",
+          "name": "P. LEAGUE+",
+          "country": "World",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:south-korea-wkbl-women",
+          "name": "WKBL Women",
+          "country": "South Korea",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:new-zealand-tauihi-women",
+          "name": "Tauihi Women",
+          "country": "New Zealand",
+          "discipline": null,
+          "matches": 1,
+          "finished": 1,
+          "upcoming": 0
+        }
+      ]
+    },
+    {
+      "id": "hockey",
+      "name": "Hockey",
+      "competitions_count": 40,
+      "matches_count": 187,
+      "competitions": [
+        {
+          "id": "hockey:usa-nhl",
+          "name": "NHL",
+          "country": "USA",
+          "discipline": null,
+          "matches": 14,
+          "finished": 10,
+          "upcoming": 3
+        },
+        {
+          "id": "hockey:usa-ncaa",
+          "name": "NCAA",
+          "country": "USA",
+          "discipline": null,
+          "matches": 11,
+          "finished": 6,
+          "upcoming": 5
+        },
+        {
+          "id": "hockey:usa-ahl",
+          "name": "AHL",
+          "country": "USA",
+          "discipline": null,
+          "matches": 11,
+          "finished": 6,
+          "upcoming": 4
+        },
+        {
+          "id": "hockey:usa-echl",
+          "name": "ECHL",
+          "country": "USA",
+          "discipline": null,
+          "matches": 10,
+          "finished": 4,
+          "upcoming": 6
+        },
+        {
+          "id": "hockey:canada-ohl",
+          "name": "OHL",
+          "country": "Canada",
+          "discipline": null,
+          "matches": 9,
+          "finished": 5,
+          "upcoming": 4
+        },
+        {
+          "id": "hockey:canada-whl",
+          "name": "WHL",
+          "country": "Canada",
+          "discipline": null,
+          "matches": 8,
+          "finished": 7,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:germany-del",
+          "name": "DEL",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 7,
+          "finished": 0,
+          "upcoming": 7
+        },
+        {
+          "id": "hockey:germany-del2",
+          "name": "DEL2",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 7,
+          "finished": 0,
+          "upcoming": 7
+        },
+        {
+          "id": "hockey:austria-ice-hockey-league",
+          "name": "ICE Hockey League",
+          "country": "Austria",
+          "discipline": null,
+          "matches": 7,
+          "finished": 0,
+          "upcoming": 7
+        },
+        {
+          "id": "hockey:germany-oberliga-s-d",
+          "name": "Oberliga Süd",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 7,
+          "finished": 0,
+          "upcoming": 7
+        },
+        {
+          "id": "hockey:czech-republic-extraliga",
+          "name": "Extraliga",
+          "country": "Czech Republic",
+          "discipline": null,
+          "matches": 7,
+          "finished": 0,
+          "upcoming": 7
+        },
+        {
+          "id": "hockey:canada-qmjhl",
+          "name": "QMJHL",
+          "country": "Canada",
+          "discipline": null,
+          "matches": 6,
+          "finished": 0,
+          "upcoming": 6
+        },
+        {
+          "id": "hockey:germany-oberliga-nord",
+          "name": "Oberliga Nord",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 6,
+          "finished": 0,
+          "upcoming": 6
+        },
+        {
+          "id": "hockey:usa-ushl",
+          "name": "USHL",
+          "country": "USA",
+          "discipline": null,
+          "matches": 6,
+          "finished": 6,
+          "upcoming": 0
+        },
+        {
+          "id": "hockey:france-ligue-magnus",
+          "name": "Ligue Magnus",
+          "country": "France",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "hockey:switzerland-swiss-league",
+          "name": "Swiss League",
+          "country": "Switzerland",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "hockey:slovakia-extraliga",
+          "name": "Extraliga",
+          "country": "Slovakia",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "hockey:poland-polish-hockey-league",
+          "name": "Polish Hockey League",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "hockey:russia-mhl",
+          "name": "MHL",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "hockey:united-kingdom-elite-league",
+          "name": "Elite League",
+          "country": "United Kingdom",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "hockey:hungary-erste-liga",
+          "name": "Erste Liga",
+          "country": "Hungary",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "hockey:finland-suomi-sarja",
+          "name": "Suomi-sarja",
+          "country": "Finland",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "hockey:russia-vhl",
+          "name": "VHL",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "hockey:denmark-metal-ligaen",
+          "name": "Metal Ligaen",
+          "country": "Denmark",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "hockey:russia-khl",
+          "name": "KHL",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "hockey:sweden-sdhl-women",
+          "name": "SDHL Women",
+          "country": "Sweden",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "hockey:usa-fphl",
+          "name": "FPHL",
+          "country": "USA",
+          "discipline": null,
+          "matches": 3,
+          "finished": 3,
+          "upcoming": 0
+        },
+        {
+          "id": "hockey:belarus-extraliga",
+          "name": "Extraliga",
+          "country": "Belarus",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "hockey:switzerland-national-league",
+          "name": "National League",
+          "country": "Switzerland",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "hockey:world-asia-league-ice-hockey",
+          "name": "Asia League Ice Hockey",
+          "country": "World",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "hockey:usa-sphl",
+          "name": "SPHL",
+          "country": "USA",
+          "discipline": null,
+          "matches": 2,
+          "finished": 2,
+          "upcoming": 0
+        },
+        {
+          "id": "hockey:canada-lnah",
+          "name": "LNAH",
+          "country": "Canada",
+          "discipline": null,
+          "matches": 2,
+          "finished": 2,
+          "upcoming": 0
+        },
+        {
+          "id": "hockey:romania-campionatul-national",
+          "name": "Campionatul National",
+          "country": "Romania",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:sweden-hockey-allsvenskan",
+          "name": "Hockey Allsvenskan",
+          "country": "Sweden",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:finland-liiga",
+          "name": "Liiga",
+          "country": "Finland",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:spain-lnhh",
+          "name": "LNHH",
+          "country": "Spain",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:austria-alps-hockey-league",
+          "name": "Alps Hockey League",
+          "country": "Austria",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:turkey-s-per-lig",
+          "name": "Süper Lig",
+          "country": "Turkey",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:latvia-optibet-hokeja-l-ga",
+          "name": "Optibet hokeja līga",
+          "country": "Latvia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:russia-whl-women",
+          "name": "WHL Women",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        }
+      ]
+    },
+    {
+      "id": "handball",
+      "name": "Handball",
+      "competitions_count": 23,
+      "matches_count": 63,
+      "competitions": [
+        {
+          "id": "handball:poland-i-liga",
+          "name": "I Liga",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 6,
+          "finished": 0,
+          "upcoming": 6
+        },
+        {
+          "id": "handball:europe-european-cup",
+          "name": "European Cup",
+          "country": "Europe",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "handball:norway-1-division",
+          "name": "1. Division",
+          "country": "Norway",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "handball:norway-rema-1000-ligaen",
+          "name": "REMA 1000-ligaen",
+          "country": "Norway",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "handball:world-superleague",
+          "name": "Superleague",
+          "country": "World",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "handball:sweden-handbollsligan",
+          "name": "Handbollsligan",
+          "country": "Sweden",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "handball:denmark-1-division",
+          "name": "1. Division",
+          "country": "Denmark",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "handball:denmark-herre-handbold-ligaen",
+          "name": "Herre Handbold Ligaen",
+          "country": "Denmark",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "handball:germany-bundesliga",
+          "name": "Bundesliga",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "handball:poland-superliga",
+          "name": "Superliga",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "handball:germany-2-bundesliga",
+          "name": "2. Bundesliga",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "handball:sweden-allsvenskan",
+          "name": "Allsvenskan",
+          "country": "Sweden",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "handball:belarus-division-1",
+          "name": "Division 1",
+          "country": "Belarus",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "handball:france-starligue",
+          "name": "Starligue",
+          "country": "France",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "handball:sweden-allsvenskan-women",
+          "name": "Allsvenskan Women",
+          "country": "Sweden",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "handball:spain-divisi-n-de-honor-plata",
+          "name": "División de Honor Plata",
+          "country": "Spain",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "handball:spain-liga-asobal",
+          "name": "Liga ASOBAL",
+          "country": "Spain",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "handball:hungary-nb-i",
+          "name": "NB I",
+          "country": "Hungary",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "handball:poland-i-liga-women",
+          "name": "I Liga Women",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "handball:world-friendly-international-women",
+          "name": "Friendly International Women",
+          "country": "World",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "handball:romania-liga-nationala",
+          "name": "Liga Nationala",
+          "country": "Romania",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "handball:russia-superleague",
+          "name": "Superleague",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "handball:czech-republic-czech-cup-women",
+          "name": "Czech Cup Women",
+          "country": "Czech Republic",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        }
+      ]
+    },
+    {
+      "id": "rugby",
+      "name": "Rugby",
+      "competitions_count": 7,
+      "matches_count": 12,
+      "competitions": [
+        {
+          "id": "rugby:france-elite-1-women",
+          "name": "Elite 1 Women",
+          "country": "France",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "rugby:world-nations-championship",
+          "name": "Nations Championship",
+          "country": "World",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "rugby:portugal-cn-honra",
+          "name": "CN Honra",
+          "country": "Portugal",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "rugby:georgia-didi-10",
+          "name": "Didi 10",
+          "country": "Georgia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "rugby:france-top-14",
+          "name": "Top 14",
+          "country": "France",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "rugby:italy-top10",
+          "name": "Top10",
+          "country": "Italy",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "rugby:england-premier-15s-women",
+          "name": "Premier 15s Women",
+          "country": "England",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        }
+      ]
+    },
+    {
+      "id": "volleyball",
+      "name": "Volleyball",
+      "competitions_count": 68,
+      "matches_count": 151,
+      "competitions": [
+        {
+          "id": "volleyball:portugal-1-divis-o-women",
+          "name": "1. Divisão Women",
+          "country": "Portugal",
+          "discipline": null,
+          "matches": 6,
+          "finished": 0,
+          "upcoming": 6
+        },
+        {
+          "id": "volleyball:italy-superlega",
+          "name": "SuperLega",
+          "country": "Italy",
+          "discipline": null,
+          "matches": 6,
+          "finished": 0,
+          "upcoming": 6
+        },
+        {
+          "id": "volleyball:turkey-sultanlar-ligi-women",
+          "name": "Sultanlar Ligi Women",
+          "country": "Turkey",
+          "discipline": null,
+          "matches": 6,
+          "finished": 0,
+          "upcoming": 6
+        },
+        {
+          "id": "volleyball:turkey-1-ligi",
+          "name": "1. Ligi",
+          "country": "Turkey",
+          "discipline": null,
+          "matches": 6,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "volleyball:italy-serie-a2",
+          "name": "Serie A2",
+          "country": "Italy",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "volleyball:italy-serie-a1-women",
+          "name": "Serie A1 Women",
+          "country": "Italy",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "volleyball:italy-serie-a2-women",
+          "name": "Serie A2 Women",
+          "country": "Italy",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "volleyball:russia-vysshaya-liga-a",
+          "name": "Vysshaya Liga A",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "volleyball:peru-lnsv-women",
+          "name": "LNSV Women",
+          "country": "Peru",
+          "discipline": null,
+          "matches": 4,
+          "finished": 1,
+          "upcoming": 3
+        },
+        {
+          "id": "volleyball:argentina-lva",
+          "name": "LVA",
+          "country": "Argentina",
+          "discipline": null,
+          "matches": 4,
+          "finished": 1,
+          "upcoming": 3
+        },
+        {
+          "id": "volleyball:austria-2-bundesliga",
+          "name": "2. Bundesliga",
+          "country": "Austria",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "volleyball:germany-2-bundesliga-north-women",
+          "name": "2. Bundesliga North Women",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "volleyball:austria-2-bundesliga-women",
+          "name": "2. Bundesliga Women",
+          "country": "Austria",
+          "discipline": null,
+          "matches": 4,
+          "finished": 1,
+          "upcoming": 3
+        },
+        {
+          "id": "volleyball:china-cvl",
+          "name": "CVL",
+          "country": "China",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
+          "id": "volleyball:japan-sv-league-women",
+          "name": "SV.League Women",
+          "country": "Japan",
+          "discipline": null,
+          "matches": 4,
+          "finished": 1,
+          "upcoming": 0
+        },
+        {
+          "id": "volleyball:hungary-extraliga-women",
+          "name": "Extraliga Women",
+          "country": "Hungary",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "volleyball:russia-superliga",
+          "name": "Superliga",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "volleyball:latvia-nacion-l-l-ga",
+          "name": "Nacionālā Līga",
+          "country": "Latvia",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "volleyball:ukraine-superleague",
+          "name": "Superleague",
+          "country": "Ukraine",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "volleyball:estonia-esiliiga",
+          "name": "Esiliiga",
+          "country": "Estonia",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "volleyball:poland-tauron-liga-women",
+          "name": "TAURON Liga Women",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:denmark-1-division-east",
+          "name": "1. Division East",
+          "country": "Denmark",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:belgium-lotto-volley-league",
+          "name": "Lotto Volley League",
+          "country": "Belgium",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:england-super-league",
+          "name": "Super League",
+          "country": "England",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:denmark-volleyligaen-women",
+          "name": "Volleyligaen Women",
+          "country": "Denmark",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:germany-2-bundesliga-south",
+          "name": "2. Bundesliga South",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:poland-1-liga",
+          "name": "1. Liga",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 2,
+          "finished": 1,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:germany-1-bundesliga-women",
+          "name": "1. Bundesliga Women",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:finland-mestaruusliiga-women",
+          "name": "Mestaruusliiga Women",
+          "country": "Finland",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:finland-mestaruusliiga",
+          "name": "Mestaruusliiga",
+          "country": "Finland",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:austria-avl-women",
+          "name": "AVL Women",
+          "country": "Austria",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:bulgaria-superliga-women",
+          "name": "Superliga Women",
+          "country": "Bulgaria",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:kazakhstan-national-league-women",
+          "name": "National League Women",
+          "country": "Kazakhstan",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:latvia-nacion-l-l-ga-women",
+          "name": "Nacionālā Līga Women",
+          "country": "Latvia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:spain-superliga-femenina",
+          "name": "Superliga Femenina",
+          "country": "Spain",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:japan-sv-league",
+          "name": "SV.League",
+          "country": "Japan",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "volleyball:czech-republic-czech-cup",
+          "name": "Czech Cup",
+          "country": "Czech Republic",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:croatia-superliga",
+          "name": "Superliga",
+          "country": "Croatia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:portugal-campeonato-nacional",
+          "name": "Campeonato Nacional",
+          "country": "Portugal",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:bulgaria-superliga",
+          "name": "SuperLiga",
+          "country": "Bulgaria",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:denmark-1-division-west",
+          "name": "1. Division West",
+          "country": "Denmark",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:slovakia-extraliga-women",
+          "name": "Extraliga Women",
+          "country": "Slovakia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:spain-superliga",
+          "name": "Superliga",
+          "country": "Spain",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:slovakia-extraliga",
+          "name": "Extraliga",
+          "country": "Slovakia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:germany-1-bundesliga",
+          "name": "1. Bundesliga",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:netherlands-eredivisie",
+          "name": "Eredivisie",
+          "country": "Netherlands",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:switzerland-nla-women",
+          "name": "NLA Women",
+          "country": "Switzerland",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:estonia-meistriliiga-women",
+          "name": "Meistriliiga Women",
+          "country": "Estonia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:croatia-prva-liga",
+          "name": "Prva Liga",
+          "country": "Croatia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:croatia-superliga-women",
+          "name": "Superliga Women",
+          "country": "Croatia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:germany-2-bundesliga-north",
+          "name": "2. Bundesliga North",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:switzerland-nla",
+          "name": "NLA",
+          "country": "Switzerland",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:germany-2-bundesliga-south-women",
+          "name": "2. Bundesliga South Women",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:netherlands-eredivisie-women",
+          "name": "Eredivisie Women",
+          "country": "Netherlands",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:turkey-efeler-ligi",
+          "name": "Efeler Ligi",
+          "country": "Turkey",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:poland-plusliga",
+          "name": "PlusLiga",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:austria-avl",
+          "name": "AVL",
+          "country": "Austria",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:sweden-elitserien",
+          "name": "Elitserien",
+          "country": "Sweden",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:croatia-prva-liga-women",
+          "name": "Prva Liga Women",
+          "country": "Croatia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:sweden-elitserien-women",
+          "name": "Elitserien Women",
+          "country": "Sweden",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:norway-eliteserien-women",
+          "name": "Eliteserien Women",
+          "country": "Norway",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:denmark-1-division-west-women",
+          "name": "1. Division West Women",
+          "country": "Denmark",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:poland-1-liga-women",
+          "name": "1. Liga Women",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:denmark-1-division-east-women",
+          "name": "1. Division East Women",
+          "country": "Denmark",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:south-korea-volleyball-league-women",
+          "name": "Volleyball League Women",
+          "country": "South Korea",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:south-korea-volleyball-league",
+          "name": "Volleyball League",
+          "country": "South Korea",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "volleyball:brazil-superliga",
+          "name": "SuperLiga",
+          "country": "Brazil",
+          "discipline": null,
+          "matches": 1,
+          "finished": 1,
+          "upcoming": 0
+        },
+        {
+          "id": "volleyball:denmark-volleyligaen",
+          "name": "Volleyligaen",
+          "country": "Denmark",
+          "discipline": null,
+          "matches": 1,
+          "finished": 1,
+          "upcoming": 0
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "name": "Cricket",
+      "competitions_count": 14,
+      "matches_count": 28,
+      "competitions": [
+        {
+          "id": "cricket:pakistan-quaid-e-azam-trophy-silver-league",
+          "name": "Quaid-e-Azam Trophy Silver League",
+          "country": "Pakistan",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:new-zealand-nzc-women-s-one-day-competition",
+          "name": "NZC Women's One Day Competition",
+          "country": "New Zealand",
+          "discipline": null,
+          "matches": 3,
+          "finished": 3,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:new-zealand-plunket-shield",
+          "name": "Plunket Shield",
+          "country": "New Zealand",
+          "discipline": null,
+          "matches": 3,
+          "finished": 1,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:pakistan-quaid-e-azam-trophy-gold",
+          "name": "Quaid-e-Azam Trophy Gold",
+          "country": "Pakistan",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:nepal-u19-men-s-national-cricket-tournament",
+          "name": "U19 Men's National Cricket Tournament",
+          "country": "Nepal",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:united-arab-emirates-international-league-t20",
+          "name": "International League T20",
+          "country": "United Arab Emirates",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "cricket:south-africa-csa-women-pro20-series",
+          "name": "CSA Women Pro20 Series",
+          "country": "South Africa",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "cricket:australia-women-s-big-bash-league",
+          "name": "Women's Big Bash League",
+          "country": "Australia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 1,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:south-africa-csa-4-day-series-division-1",
+          "name": "CSA 4-Day Series Division 1",
+          "country": "South Africa",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:pakistan-asia-cup-rising-stars",
+          "name": "Asia Cup Rising Stars",
+          "country": "Pakistan",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "cricket:hong-kong-hkpl-one-day-tournament",
+          "name": "HKPL One-Day Tournament",
+          "country": "Hong Kong",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:south-africa-csa-provincial-one-day-challenge-division-two",
+          "name": "CSA Provincial One-Day Challenge Division Two",
+          "country": "South Africa",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "cricket:world-england-in-australia",
+          "name": "England in Australia",
+          "country": "World",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "cricket:world-india-in-new-zealand",
+          "name": "India in New Zealand",
+          "country": "World",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 0
+        }
+      ]
+    }
+  ]
+}

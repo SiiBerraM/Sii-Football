@@ -45,10 +45,13 @@ jobs:
         run: |
           if [ $(( 10#$(date -u +%H) % 6 )) -eq 0 ] && [ "$(date -u +%M)" -lt 30 ]; then python scripts/fetch_football_extra.py; fi
 
+      - name: Organize by sport and competition
+        run: python scripts/organize.py
+
       - name: Publish to docs
         run: |
-          cp api/matches.json api/teams.json api/index.json docs/api/
-          cp api/matches.json api/teams.json api/index.json docs/api/para/
+          cp api/matches.json api/teams.json api/index.json api/catalog.json docs/api/
+          cp api/matches.json api/teams.json api/index.json api/catalog.json docs/api/para/
 
       - name: Commit and push
         run: |
