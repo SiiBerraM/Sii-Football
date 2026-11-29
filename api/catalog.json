@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-29T06:23:22Z",
+  "updated_at": "2026-11-29T06:29:39Z",
   "sports_count": 8,
   "sports": [
     {
       "id": "football",
       "name": "Football",
-      "competitions_count": 157,
-      "matches_count": 3995,
+      "competitions_count": 148,
+      "matches_count": 3961,
       "competitions": [
         {
           "id": "football:championship",
@@ -127,7 +127,7 @@
         },
         {
           "id": "football:paraguay-division-profesional-clausura",
-          "name": "Division Profesional - Clausura",
+          "name": "Division Profesional - Clausura (Paraguay)",
           "country": "Paraguay",
           "discipline": null,
           "matches": 9,
@@ -136,7 +136,7 @@
         },
         {
           "id": "football:ghana-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Ghana)",
           "country": "Ghana",
           "discipline": null,
           "matches": 9,
@@ -145,7 +145,7 @@
         },
         {
           "id": "football:sweden-allsvenskan",
-          "name": "Allsvenskan",
+          "name": "Allsvenskan (Sweden)",
           "country": "Sweden",
           "discipline": null,
           "matches": 8,
@@ -154,7 +154,7 @@
         },
         {
           "id": "football:portugal-liga-3",
-          "name": "Liga 3",
+          "name": "Liga 3 (Portugal)",
           "country": "Portugal",
           "discipline": null,
           "matches": 7,
@@ -163,7 +163,7 @@
         },
         {
           "id": "football:nigeria-npfl",
-          "name": "NPFL",
+          "name": "NPFL (Nigeria)",
           "country": "Nigeria",
           "discipline": null,
           "matches": 7,
@@ -172,7 +172,7 @@
         },
         {
           "id": "football:luxembourg-national-division",
-          "name": "National Division",
+          "name": "National Division (Luxembourg)",
           "country": "Luxembourg",
           "discipline": null,
           "matches": 7,
@@ -181,7 +181,7 @@
         },
         {
           "id": "football:tunisia-ligue-2",
-          "name": "Ligue 2",
+          "name": "Ligue 2 (Tunisia)",
           "country": "Tunisia",
           "discipline": null,
           "matches": 7,
@@ -190,7 +190,7 @@
         },
         {
           "id": "football:chile-primera-divisi-n",
-          "name": "Primera División",
+          "name": "Primera División (Chile)",
           "country": "Chile",
           "discipline": null,
           "matches": 6,
@@ -198,35 +198,8 @@
           "upcoming": 6
         },
         {
-          "id": "football:brazil-serie-a",
-          "name": "Serie A",
-          "country": "Brazil",
-          "discipline": null,
-          "matches": 6,
-          "finished": 0,
-          "upcoming": 6
-        },
-        {
-          "id": "football:england-premier-league",
-          "name": "Premier League",
-          "country": "England",
-          "discipline": null,
-          "matches": 6,
-          "finished": 0,
-          "upcoming": 6
-        },
-        {
-          "id": "football:netherlands-eredivisie",
-          "name": "Eredivisie",
-          "country": "Netherlands",
-          "discipline": null,
-          "matches": 5,
-          "finished": 0,
-          "upcoming": 5
-        },
-        {
           "id": "football:norway-eliteserien",
-          "name": "Eliteserien",
+          "name": "Eliteserien (Norway)",
           "country": "Norway",
           "discipline": null,
           "matches": 5,
@@ -235,7 +208,7 @@
         },
         {
           "id": "football:malta-challenge-league",
-          "name": "Challenge League",
+          "name": "Challenge League (Malta)",
           "country": "Malta",
           "discipline": null,
           "matches": 5,
@@ -244,7 +217,7 @@
         },
         {
           "id": "football:cameroon-elite-one",
-          "name": "Elite One",
+          "name": "Elite One (Cameroon)",
           "country": "Cameroon",
           "discipline": null,
           "matches": 5,
@@ -253,7 +226,7 @@
         },
         {
           "id": "football:ivory-coast-ligue-1",
-          "name": "Ligue 1",
+          "name": "Ligue 1 (Ivory Coast)",
           "country": "Ivory Coast",
           "discipline": null,
           "matches": 5,
@@ -262,7 +235,7 @@
         },
         {
           "id": "football:zambia-super-league",
-          "name": "Super League",
+          "name": "Super League (Zambia)",
           "country": "Zambia",
           "discipline": null,
           "matches": 5,
@@ -271,7 +244,7 @@
         },
         {
           "id": "football:malawi-super-league",
-          "name": "Super League",
+          "name": "Super League (Malawi)",
           "country": "Malawi",
           "discipline": null,
           "matches": 5,
@@ -280,7 +253,7 @@
         },
         {
           "id": "football:kenya-super-league",
-          "name": "Super League",
+          "name": "Super League (Kenya)",
           "country": "Kenya",
           "discipline": null,
           "matches": 5,
@@ -288,27 +261,9 @@
           "upcoming": 5
         },
         {
-          "id": "football:spain-la-liga",
-          "name": "La Liga",
-          "country": "Spain",
-          "discipline": null,
-          "matches": 4,
-          "finished": 0,
-          "upcoming": 4
-        },
-        {
           "id": "football:spain-segunda-divisi-n",
-          "name": "Segunda División",
+          "name": "Segunda División (Spain)",
           "country": "Spain",
-          "discipline": null,
-          "matches": 4,
-          "finished": 0,
-          "upcoming": 4
-        },
-        {
-          "id": "football:italy-serie-a",
-          "name": "Serie A",
-          "country": "Italy",
           "discipline": null,
           "matches": 4,
           "finished": 0,
@@ -325,7 +280,7 @@
         },
         {
           "id": "football:lebanon-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Lebanon)",
           "country": "Lebanon",
           "discipline": null,
           "matches": 4,
@@ -334,7 +289,7 @@
         },
         {
           "id": "football:greece-super-league-1",
-          "name": "Super League 1",
+          "name": "Super League 1 (Greece)",
           "country": "Greece",
           "discipline": null,
           "matches": 4,
@@ -343,7 +298,7 @@
         },
         {
           "id": "football:italy-serie-b",
-          "name": "Serie B",
+          "name": "Serie B (Italy)",
           "country": "Italy",
           "discipline": null,
           "matches": 4,
@@ -352,7 +307,7 @@
         },
         {
           "id": "football:belgium-jupiler-pro-league",
-          "name": "Jupiler Pro League",
+          "name": "Jupiler Pro League (Belgium)",
           "country": "Belgium",
           "discipline": null,
           "matches": 4,
@@ -361,7 +316,7 @@
         },
         {
           "id": "football:morocco-botola-2",
-          "name": "Botola 2",
+          "name": "Botola 2 (Morocco)",
           "country": "Morocco",
           "discipline": null,
           "matches": 4,
@@ -370,7 +325,7 @@
         },
         {
           "id": "football:czech-republic-czech-liga",
-          "name": "Czech Liga",
+          "name": "Czech Liga (Czech Republic)",
           "country": "Czech Republic",
           "discipline": null,
           "matches": 4,
@@ -379,7 +334,7 @@
         },
         {
           "id": "football:denmark-superliga",
-          "name": "Superliga",
+          "name": "Superliga (Denmark)",
           "country": "Denmark",
           "discipline": null,
           "matches": 4,
@@ -397,7 +352,7 @@
         },
         {
           "id": "football:ethiopia-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Ethiopia)",
           "country": "Ethiopia",
           "discipline": null,
           "matches": 4,
@@ -406,7 +361,7 @@
         },
         {
           "id": "football:benin-championnat-national",
-          "name": "Championnat National",
+          "name": "Championnat National (Benin)",
           "country": "Benin",
           "discipline": null,
           "matches": 4,
@@ -415,7 +370,7 @@
         },
         {
           "id": "football:san-marino-campionato",
-          "name": "Campionato",
+          "name": "Campionato (San Marino)",
           "country": "San Marino",
           "discipline": null,
           "matches": 4,
@@ -424,7 +379,7 @@
         },
         {
           "id": "football:burundi-ligue-a",
-          "name": "Ligue A",
+          "name": "Ligue A (Burundi)",
           "country": "Burundi",
           "discipline": null,
           "matches": 4,
@@ -433,7 +388,7 @@
         },
         {
           "id": "football:montenegro-second-league",
-          "name": "Second League",
+          "name": "Second League (Montenegro)",
           "country": "Montenegro",
           "discipline": null,
           "matches": 4,
@@ -442,7 +397,7 @@
         },
         {
           "id": "football:bolivia-primera-divisi-n",
-          "name": "Primera División",
+          "name": "Primera División (Bolivia)",
           "country": "Bolivia",
           "discipline": null,
           "matches": 3,
@@ -460,7 +415,7 @@
         },
         {
           "id": "football:jamaica-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Jamaica)",
           "country": "Jamaica",
           "discipline": null,
           "matches": 3,
@@ -468,17 +423,8 @@
           "upcoming": 3
         },
         {
-          "id": "football:france-ligue-1",
-          "name": "Ligue 1",
-          "country": "France",
-          "discipline": null,
-          "matches": 3,
-          "finished": 0,
-          "upcoming": 3
-        },
-        {
           "id": "football:poland-ekstraklasa",
-          "name": "Ekstraklasa",
+          "name": "Ekstraklasa (Poland)",
           "country": "Poland",
           "discipline": null,
           "matches": 3,
@@ -496,7 +442,7 @@
         },
         {
           "id": "football:andorra-1a-divisi",
-          "name": "1a Divisió",
+          "name": "1a Divisió (Andorra)",
           "country": "Andorra",
           "discipline": null,
           "matches": 3,
@@ -505,16 +451,7 @@
         },
         {
           "id": "football:germany-3-liga",
-          "name": "3. Liga",
-          "country": "Germany",
-          "discipline": null,
-          "matches": 3,
-          "finished": 0,
-          "upcoming": 3
-        },
-        {
-          "id": "football:germany-bundesliga",
-          "name": "Bundesliga",
+          "name": "3. Liga (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 3,
@@ -523,7 +460,7 @@
         },
         {
           "id": "football:botswana-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Botswana)",
           "country": "Botswana",
           "discipline": null,
           "matches": 3,
@@ -532,7 +469,7 @@
         },
         {
           "id": "football:russia-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Russia)",
           "country": "Russia",
           "discipline": null,
           "matches": 3,
@@ -541,7 +478,7 @@
         },
         {
           "id": "football:libya-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Libya)",
           "country": "Libya",
           "discipline": null,
           "matches": 3,
@@ -550,7 +487,7 @@
         },
         {
           "id": "football:croatia-first-nl",
-          "name": "First NL",
+          "name": "First NL (Croatia)",
           "country": "Croatia",
           "discipline": null,
           "matches": 3,
@@ -559,7 +496,7 @@
         },
         {
           "id": "football:turkey-1-lig",
-          "name": "1. Lig",
+          "name": "1. Lig (Turkey)",
           "country": "Turkey",
           "discipline": null,
           "matches": 3,
@@ -568,7 +505,7 @@
         },
         {
           "id": "football:austria-bundesliga",
-          "name": "Bundesliga",
+          "name": "Bundesliga (Austria)",
           "country": "Austria",
           "discipline": null,
           "matches": 3,
@@ -577,7 +514,7 @@
         },
         {
           "id": "football:oman-sultan-cup",
-          "name": "Sultan Cup",
+          "name": "Sultan Cup (Oman)",
           "country": "Oman",
           "discipline": null,
           "matches": 3,
@@ -586,7 +523,7 @@
         },
         {
           "id": "football:switzerland-super-league",
-          "name": "Super League",
+          "name": "Super League (Switzerland)",
           "country": "Switzerland",
           "discipline": null,
           "matches": 3,
@@ -595,7 +532,7 @@
         },
         {
           "id": "football:congo-ligue-1",
-          "name": "Ligue 1",
+          "name": "Ligue 1 (Congo)",
           "country": "Congo",
           "discipline": null,
           "matches": 3,
@@ -604,7 +541,7 @@
         },
         {
           "id": "football:lesotho-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Lesotho)",
           "country": "Lesotho",
           "discipline": null,
           "matches": 3,
@@ -613,7 +550,7 @@
         },
         {
           "id": "football:turkmenistan-okary-liga",
-          "name": "Ýokary Liga",
+          "name": "Ýokary Liga (Turkmenistan)",
           "country": "Turkmenistan",
           "discipline": null,
           "matches": 3,
@@ -622,7 +559,7 @@
         },
         {
           "id": "football:russia-first-league",
-          "name": "First League",
+          "name": "First League (Russia)",
           "country": "Russia",
           "discipline": null,
           "matches": 3,
@@ -631,7 +568,7 @@
         },
         {
           "id": "football:eswatini-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Eswatini)",
           "country": "Eswatini",
           "discipline": null,
           "matches": 3,
@@ -649,7 +586,7 @@
         },
         {
           "id": "football:greece-super-league-2",
-          "name": "Super League 2",
+          "name": "Super League 2 (Greece)",
           "country": "Greece",
           "discipline": null,
           "matches": 3,
@@ -658,7 +595,7 @@
         },
         {
           "id": "football:rwanda-national-soccer-league",
-          "name": "National Soccer League",
+          "name": "National Soccer League (Rwanda)",
           "country": "Rwanda",
           "discipline": null,
           "matches": 3,
@@ -667,7 +604,7 @@
         },
         {
           "id": "football:kenya-fkf-premier-league",
-          "name": "FKF Premier League",
+          "name": "FKF Premier League (Kenya)",
           "country": "Kenya",
           "discipline": null,
           "matches": 3,
@@ -676,7 +613,7 @@
         },
         {
           "id": "football:turkey-2-lig",
-          "name": "2. Lig",
+          "name": "2. Lig (Turkey)",
           "country": "Turkey",
           "discipline": null,
           "matches": 3,
@@ -685,7 +622,7 @@
         },
         {
           "id": "football:germany-2-bundesliga",
-          "name": "2. Bundesliga",
+          "name": "2. Bundesliga (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 3,
@@ -694,7 +631,7 @@
         },
         {
           "id": "football:bulgaria-second-league",
-          "name": "Second League",
+          "name": "Second League (Bulgaria)",
           "country": "Bulgaria",
           "discipline": null,
           "matches": 3,
@@ -712,7 +649,7 @@
         },
         {
           "id": "football:argentina-torneo-federal-a",
-          "name": "Torneo Federal A",
+          "name": "Torneo Federal A (Argentina)",
           "country": "Argentina",
           "discipline": null,
           "matches": 2,
@@ -730,7 +667,7 @@
         },
         {
           "id": "football:costa-rica-liga-de-ascenso",
-          "name": "Liga de Ascenso",
+          "name": "Liga de Ascenso (Costa Rica)",
           "country": "Costa Rica",
           "discipline": null,
           "matches": 2,
@@ -748,7 +685,7 @@
         },
         {
           "id": "football:chile-segunda-divisi-n",
-          "name": "Segunda División",
+          "name": "Segunda División (Chile)",
           "country": "Chile",
           "discipline": null,
           "matches": 2,
@@ -756,17 +693,8 @@
           "upcoming": 2
         },
         {
-          "id": "football:portugal-primeira-liga",
-          "name": "Primeira Liga",
-          "country": "Portugal",
-          "discipline": null,
-          "matches": 2,
-          "finished": 0,
-          "upcoming": 2
-        },
-        {
           "id": "football:peru-segunda-divisi-n",
-          "name": "Segunda División",
+          "name": "Segunda División (Peru)",
           "country": "Peru",
           "discipline": null,
           "matches": 2,
@@ -775,7 +703,7 @@
         },
         {
           "id": "football:argentina-primera-c",
-          "name": "Primera C",
+          "name": "Primera C (Argentina)",
           "country": "Argentina",
           "discipline": null,
           "matches": 2,
@@ -784,7 +712,7 @@
         },
         {
           "id": "football:brazil-pernambucano-1",
-          "name": "Pernambucano - 1",
+          "name": "Pernambucano - 1 (Brazil)",
           "country": "Brazil",
           "discipline": null,
           "matches": 2,
@@ -793,7 +721,7 @@
         },
         {
           "id": "football:gibraltar-premier-division",
-          "name": "Premier Division",
+          "name": "Premier Division (Gibraltar)",
           "country": "Gibraltar",
           "discipline": null,
           "matches": 2,
@@ -802,7 +730,7 @@
         },
         {
           "id": "football:belgium-challenger-pro-league",
-          "name": "Challenger Pro League",
+          "name": "Challenger Pro League (Belgium)",
           "country": "Belgium",
           "discipline": null,
           "matches": 2,
@@ -811,7 +739,7 @@
         },
         {
           "id": "football:romania-liga-i",
-          "name": "Liga I",
+          "name": "Liga I (Romania)",
           "country": "Romania",
           "discipline": null,
           "matches": 2,
@@ -820,7 +748,7 @@
         },
         {
           "id": "football:slovakia-super-liga",
-          "name": "Super Liga",
+          "name": "Super Liga (Slovakia)",
           "country": "Slovakia",
           "discipline": null,
           "matches": 2,
@@ -829,7 +757,7 @@
         },
         {
           "id": "football:croatia-hnl",
-          "name": "HNL",
+          "name": "HNL (Croatia)",
           "country": "Croatia",
           "discipline": null,
           "matches": 2,
@@ -838,7 +766,7 @@
         },
         {
           "id": "football:kuwait-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Kuwait)",
           "country": "Kuwait",
           "discipline": null,
           "matches": 2,
@@ -847,7 +775,7 @@
         },
         {
           "id": "football:malta-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Malta)",
           "country": "Malta",
           "discipline": null,
           "matches": 2,
@@ -856,7 +784,7 @@
         },
         {
           "id": "football:slovenia-1-snl",
-          "name": "1. SNL",
+          "name": "1. SNL (Slovenia)",
           "country": "Slovenia",
           "discipline": null,
           "matches": 2,
@@ -865,7 +793,7 @@
         },
         {
           "id": "football:mexico-liga-mx-u21",
-          "name": "Liga MX U21",
+          "name": "Liga MX U21 (Mexico)",
           "country": "Mexico",
           "discipline": null,
           "matches": 2,
@@ -874,7 +802,7 @@
         },
         {
           "id": "football:south-africa-premier-soccer-league",
-          "name": "Premier Soccer League",
+          "name": "Premier Soccer League (South Africa)",
           "country": "South Africa",
           "discipline": null,
           "matches": 2,
@@ -883,7 +811,7 @@
         },
         {
           "id": "football:turkey-s-per-lig",
-          "name": "Süper Lig",
+          "name": "Süper Lig (Turkey)",
           "country": "Turkey",
           "discipline": null,
           "matches": 2,
@@ -892,7 +820,7 @@
         },
         {
           "id": "football:montenegro-first-league",
-          "name": "First League",
+          "name": "First League (Montenegro)",
           "country": "Montenegro",
           "discipline": null,
           "matches": 2,
@@ -901,7 +829,7 @@
         },
         {
           "id": "football:poland-i-liga",
-          "name": "I Liga",
+          "name": "I Liga (Poland)",
           "country": "Poland",
           "discipline": null,
           "matches": 2,
@@ -910,7 +838,7 @@
         },
         {
           "id": "football:serbia-super-liga",
-          "name": "Super Liga",
+          "name": "Super Liga (Serbia)",
           "country": "Serbia",
           "discipline": null,
           "matches": 2,
@@ -919,7 +847,7 @@
         },
         {
           "id": "football:netherlands-eerste-divisie",
-          "name": "Eerste Divisie",
+          "name": "Eerste Divisie (Netherlands)",
           "country": "Netherlands",
           "discipline": null,
           "matches": 2,
@@ -928,7 +856,7 @@
         },
         {
           "id": "football:qatar-stars-league",
-          "name": "Stars League",
+          "name": "Stars League (Qatar)",
           "country": "Qatar",
           "discipline": null,
           "matches": 2,
@@ -937,7 +865,7 @@
         },
         {
           "id": "football:hungary-nb-i",
-          "name": "NB I",
+          "name": "NB I (Hungary)",
           "country": "Hungary",
           "discipline": null,
           "matches": 2,
@@ -946,7 +874,7 @@
         },
         {
           "id": "football:kosovo-superliga",
-          "name": "Superliga",
+          "name": "Superliga (Kosovo)",
           "country": "Kosovo",
           "discipline": null,
           "matches": 2,
@@ -955,7 +883,7 @@
         },
         {
           "id": "football:bahrain-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Bahrain)",
           "country": "Bahrain",
           "discipline": null,
           "matches": 2,
@@ -964,7 +892,7 @@
         },
         {
           "id": "football:england-premier-league-2-division-one",
-          "name": "Premier League 2 Division One",
+          "name": "Premier League 2 Division One (England)",
           "country": "England",
           "discipline": null,
           "matches": 2,
@@ -973,7 +901,7 @@
         },
         {
           "id": "football:saudi-arabia-first-division-league-fdl",
-          "name": "First Division League (FDL)",
+          "name": "First Division League (FDL) (Saudi Arabia)",
           "country": "Saudi Arabia",
           "discipline": null,
           "matches": 2,
@@ -982,7 +910,7 @@
         },
         {
           "id": "football:angola-girabola",
-          "name": "Girabola",
+          "name": "Girabola (Angola)",
           "country": "Angola",
           "discipline": null,
           "matches": 2,
@@ -991,7 +919,7 @@
         },
         {
           "id": "football:congo-dr-ligue-1",
-          "name": "Ligue 1",
+          "name": "Ligue 1 (Congo DR)",
           "country": "Congo DR",
           "discipline": null,
           "matches": 2,
@@ -1009,7 +937,7 @@
         },
         {
           "id": "football:hungary-nb-ii",
-          "name": "NB II",
+          "name": "NB II (Hungary)",
           "country": "Hungary",
           "discipline": null,
           "matches": 2,
@@ -1018,7 +946,7 @@
         },
         {
           "id": "football:bulgaria-first-league",
-          "name": "First League",
+          "name": "First League (Bulgaria)",
           "country": "Bulgaria",
           "discipline": null,
           "matches": 2,
@@ -1027,7 +955,7 @@
         },
         {
           "id": "football:czech-republic-fnl",
-          "name": "FNL",
+          "name": "FNL (Czech Republic)",
           "country": "Czech Republic",
           "discipline": null,
           "matches": 2,
@@ -1036,7 +964,7 @@
         },
         {
           "id": "football:tunisia-ligue-1",
-          "name": "Ligue 1",
+          "name": "Ligue 1 (Tunisia)",
           "country": "Tunisia",
           "discipline": null,
           "matches": 2,
@@ -1045,7 +973,7 @@
         },
         {
           "id": "football:united-arab-emirates-division-1",
-          "name": "Division 1",
+          "name": "Division 1 (United Arab Emirates)",
           "country": "United Arab Emirates",
           "discipline": null,
           "matches": 2,
@@ -1054,7 +982,7 @@
         },
         {
           "id": "football:thailand-thai-league-1",
-          "name": "Thai League 1",
+          "name": "Thai League 1 (Thailand)",
           "country": "Thailand",
           "discipline": null,
           "matches": 2,
@@ -1063,7 +991,7 @@
         },
         {
           "id": "football:serbia-prva-liga",
-          "name": "Prva Liga",
+          "name": "Prva Liga (Serbia)",
           "country": "Serbia",
           "discipline": null,
           "matches": 2,
@@ -1072,7 +1000,7 @@
         },
         {
           "id": "football:singapore-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Singapore)",
           "country": "Singapore",
           "discipline": null,
           "matches": 2,
@@ -1081,7 +1009,7 @@
         },
         {
           "id": "football:colombia-primera-a",
-          "name": "Primera A",
+          "name": "Primera A (Colombia)",
           "country": "Colombia",
           "discipline": null,
           "matches": 1,
@@ -1090,7 +1018,7 @@
         },
         {
           "id": "football:venezuela-primera-divisi-n",
-          "name": "Primera División",
+          "name": "Primera División (Venezuela)",
           "country": "Venezuela",
           "discipline": null,
           "matches": 1,
@@ -1099,7 +1027,7 @@
         },
         {
           "id": "football:brazil-copa-fares-lopes",
-          "name": "Copa Fares Lopes",
+          "name": "Copa Fares Lopes (Brazil)",
           "country": "Brazil",
           "discipline": null,
           "matches": 1,
@@ -1108,7 +1036,7 @@
         },
         {
           "id": "football:morocco-botola-pro",
-          "name": "Botola Pro",
+          "name": "Botola Pro (Morocco)",
           "country": "Morocco",
           "discipline": null,
           "matches": 1,
@@ -1117,7 +1045,7 @@
         },
         {
           "id": "football:peru-primera-divisi-n",
-          "name": "Primera División",
+          "name": "Primera División (Peru)",
           "country": "Peru",
           "discipline": null,
           "matches": 1,
@@ -1126,7 +1054,7 @@
         },
         {
           "id": "football:peru-copa-per",
-          "name": "Copa Perú",
+          "name": "Copa Perú (Peru)",
           "country": "Peru",
           "discipline": null,
           "matches": 1,
@@ -1135,7 +1063,7 @@
         },
         {
           "id": "football:bolivia-nacional-b",
-          "name": "Nacional B",
+          "name": "Nacional B (Bolivia)",
           "country": "Bolivia",
           "discipline": null,
           "matches": 1,
@@ -1144,7 +1072,7 @@
         },
         {
           "id": "football:dominican-republic-liga-mayor",
-          "name": "Liga Mayor",
+          "name": "Liga Mayor (Dominican Republic)",
           "country": "Dominican Republic",
           "discipline": null,
           "matches": 1,
@@ -1153,7 +1081,7 @@
         },
         {
           "id": "football:brazil-sergipano-2",
-          "name": "Sergipano - 2",
+          "name": "Sergipano - 2 (Brazil)",
           "country": "Brazil",
           "discipline": null,
           "matches": 1,
@@ -1162,7 +1090,7 @@
         },
         {
           "id": "football:brazil-carioca-b2",
-          "name": "Carioca B2",
+          "name": "Carioca B2 (Brazil)",
           "country": "Brazil",
           "discipline": null,
           "matches": 1,
@@ -1171,7 +1099,7 @@
         },
         {
           "id": "football:brazil-copa-santa-catarina",
-          "name": "Copa Santa Catarina",
+          "name": "Copa Santa Catarina (Brazil)",
           "country": "Brazil",
           "discipline": null,
           "matches": 1,
@@ -1180,7 +1108,7 @@
         },
         {
           "id": "football:albania-superliga",
-          "name": "Superliga",
+          "name": "Superliga (Albania)",
           "country": "Albania",
           "discipline": null,
           "matches": 1,
@@ -1189,7 +1117,7 @@
         },
         {
           "id": "football:cyprus-first-division",
-          "name": "First Division",
+          "name": "First Division (Cyprus)",
           "country": "Cyprus",
           "discipline": null,
           "matches": 1,
@@ -1198,7 +1126,7 @@
         },
         {
           "id": "football:bosnia-premijer-liga",
-          "name": "Premijer Liga",
+          "name": "Premijer Liga (Bosnia)",
           "country": "Bosnia",
           "discipline": null,
           "matches": 1,
@@ -1207,7 +1135,7 @@
         },
         {
           "id": "football:mauritania-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Mauritania)",
           "country": "Mauritania",
           "discipline": null,
           "matches": 1,
@@ -1216,7 +1144,7 @@
         },
         {
           "id": "football:tanzania-ligi-kuu-bara",
-          "name": "Ligi kuu Bara",
+          "name": "Ligi kuu Bara (Tanzania)",
           "country": "Tanzania",
           "discipline": null,
           "matches": 1,
@@ -1225,7 +1153,7 @@
         },
         {
           "id": "football:ukraine-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Ukraine)",
           "country": "Ukraine",
           "discipline": null,
           "matches": 1,
@@ -1234,7 +1162,7 @@
         },
         {
           "id": "football:burkina-faso-ligue-1",
-          "name": "Ligue 1",
+          "name": "Ligue 1 (Burkina Faso)",
           "country": "Burkina Faso",
           "discipline": null,
           "matches": 1,
@@ -1243,7 +1171,7 @@
         },
         {
           "id": "football:united-arab-emirates-super-cup",
-          "name": "Super Cup",
+          "name": "Super Cup (United Arab Emirates)",
           "country": "United Arab Emirates",
           "discipline": null,
           "matches": 1,
@@ -1252,7 +1180,7 @@
         },
         {
           "id": "football:armenia-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Armenia)",
           "country": "Armenia",
           "discipline": null,
           "matches": 1,
@@ -1261,7 +1189,7 @@
         },
         {
           "id": "football:scotland-premiership",
-          "name": "Premiership",
+          "name": "Premiership (Scotland)",
           "country": "Scotland",
           "discipline": null,
           "matches": 1,
@@ -1279,7 +1207,7 @@
         },
         {
           "id": "football:norway-first-division",
-          "name": "First Division",
+          "name": "First Division (Norway)",
           "country": "Norway",
           "discipline": null,
           "matches": 1,
@@ -1288,7 +1216,7 @@
         },
         {
           "id": "football:england-fa-women-s-cup",
-          "name": "FA Women's Cup",
+          "name": "FA Women's Cup (England)",
           "country": "England",
           "discipline": null,
           "matches": 1,
@@ -1297,7 +1225,7 @@
         },
         {
           "id": "football:india-i-league",
-          "name": "I-League",
+          "name": "I-League (India)",
           "country": "India",
           "discipline": null,
           "matches": 1,
@@ -1306,7 +1234,7 @@
         },
         {
           "id": "football:moldova-super-liga",
-          "name": "Super Liga",
+          "name": "Super Liga (Moldova)",
           "country": "Moldova",
           "discipline": null,
           "matches": 1,
@@ -1324,7 +1252,7 @@
         },
         {
           "id": "football:malaysia-super-league",
-          "name": "Super League",
+          "name": "Super League (Malaysia)",
           "country": "Malaysia",
           "discipline": null,
           "matches": 1,
@@ -1333,7 +1261,7 @@
         },
         {
           "id": "football:denmark-1st-division",
-          "name": "1st Division",
+          "name": "1st Division (Denmark)",
           "country": "Denmark",
           "discipline": null,
           "matches": 1,
@@ -1342,7 +1270,7 @@
         },
         {
           "id": "football:brazil-paraense-u20",
-          "name": "Paraense U20",
+          "name": "Paraense U20 (Brazil)",
           "country": "Brazil",
           "discipline": null,
           "matches": 1,
@@ -1351,7 +1279,7 @@
         },
         {
           "id": "football:cyprus-second-division",
-          "name": "Second Division\r\n",
+          "name": "Second Division\r\n (Cyprus)",
           "country": "Cyprus",
           "discipline": null,
           "matches": 1,
@@ -1360,7 +1288,7 @@
         },
         {
           "id": "football:russia-youth-championship",
-          "name": "Youth Championship",
+          "name": "Youth Championship (Russia)",
           "country": "Russia",
           "discipline": null,
           "matches": 1,
@@ -1369,7 +1297,7 @@
         },
         {
           "id": "football:indonesia-liga-2",
-          "name": "Liga 2",
+          "name": "Liga 2 (Indonesia)",
           "country": "Indonesia",
           "discipline": null,
           "matches": 1,
@@ -1378,7 +1306,7 @@
         },
         {
           "id": "football:indonesia-liga-1",
-          "name": "Liga 1",
+          "name": "Liga 1 (Indonesia)",
           "country": "Indonesia",
           "discipline": null,
           "matches": 1,
@@ -1387,7 +1315,7 @@
         },
         {
           "id": "football:ukraine-persha-liga",
-          "name": "Persha Liga",
+          "name": "Persha Liga (Ukraine)",
           "country": "Ukraine",
           "discipline": null,
           "matches": 1,
@@ -1395,17 +1323,8 @@
           "upcoming": 1
         },
         {
-          "id": "football:england-championship",
-          "name": "Championship",
-          "country": "England",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
           "id": "football:ukraine-druha-liga",
-          "name": "Druha Liga",
+          "name": "Druha Liga (Ukraine)",
           "country": "Ukraine",
           "discipline": null,
           "matches": 1,
@@ -1414,7 +1333,7 @@
         },
         {
           "id": "football:uzbekistan-super-league",
-          "name": "Super League",
+          "name": "Super League (Uzbekistan)",
           "country": "Uzbekistan",
           "discipline": null,
           "matches": 1,
@@ -1475,7 +1394,7 @@
       "competitions": [
         {
           "id": "basketball:usa-ncaa-women",
-          "name": "NCAA Women",
+          "name": "NCAA Women (USA)",
           "country": "USA",
           "discipline": null,
           "matches": 74,
@@ -1484,7 +1403,7 @@
         },
         {
           "id": "basketball:usa-ncaa",
-          "name": "NCAA",
+          "name": "NCAA (USA)",
           "country": "USA",
           "discipline": null,
           "matches": 60,
@@ -1502,7 +1421,7 @@
         },
         {
           "id": "basketball:usa-nba-g-league",
-          "name": "NBA G League",
+          "name": "NBA G League (USA)",
           "country": "USA",
           "discipline": null,
           "matches": 12,
@@ -1511,7 +1430,7 @@
         },
         {
           "id": "basketball:usa-nba",
-          "name": "NBA",
+          "name": "NBA (USA)",
           "country": "USA",
           "discipline": null,
           "matches": 11,
@@ -1520,7 +1439,7 @@
         },
         {
           "id": "basketball:italy-serie-a2",
-          "name": "Serie A2",
+          "name": "Serie A2 (Italy)",
           "country": "Italy",
           "discipline": null,
           "matches": 6,
@@ -1529,7 +1448,7 @@
         },
         {
           "id": "basketball:spain-leb-plata",
-          "name": "LEB Plata",
+          "name": "LEB Plata (Spain)",
           "country": "Spain",
           "discipline": null,
           "matches": 6,
@@ -1538,7 +1457,7 @@
         },
         {
           "id": "basketball:italy-serie-a1-women",
-          "name": "Serie A1 Women",
+          "name": "Serie A1 Women (Italy)",
           "country": "Italy",
           "discipline": null,
           "matches": 5,
@@ -1547,7 +1466,7 @@
         },
         {
           "id": "basketball:greece-a1-women",
-          "name": "A1 Women",
+          "name": "A1 Women (Greece)",
           "country": "Greece",
           "discipline": null,
           "matches": 5,
@@ -1556,7 +1475,7 @@
         },
         {
           "id": "basketball:russia-premier-league-women",
-          "name": "Premier League Women",
+          "name": "Premier League Women (Russia)",
           "country": "Russia",
           "discipline": null,
           "matches": 5,
@@ -1574,7 +1493,7 @@
         },
         {
           "id": "basketball:sweden-basketligan-women",
-          "name": "Basketligan Women",
+          "name": "Basketligan Women (Sweden)",
           "country": "Sweden",
           "discipline": null,
           "matches": 4,
@@ -1583,7 +1502,7 @@
         },
         {
           "id": "basketball:sweden-basketettan-women",
-          "name": "Basketettan Women",
+          "name": "Basketettan Women (Sweden)",
           "country": "Sweden",
           "discipline": null,
           "matches": 4,
@@ -1592,7 +1511,7 @@
         },
         {
           "id": "basketball:argentina-liga-femenina",
-          "name": "Liga Femenina",
+          "name": "Liga Femenina (Argentina)",
           "country": "Argentina",
           "discipline": null,
           "matches": 3,
@@ -1601,7 +1520,7 @@
         },
         {
           "id": "basketball:croatia-premijer-liga-women",
-          "name": "Premijer Liga Women",
+          "name": "Premijer Liga Women (Croatia)",
           "country": "Croatia",
           "discipline": null,
           "matches": 3,
@@ -1610,7 +1529,7 @@
         },
         {
           "id": "basketball:poland-energa-basket-liga-women",
-          "name": "Energa Basket Liga Women",
+          "name": "Energa Basket Liga Women (Poland)",
           "country": "Poland",
           "discipline": null,
           "matches": 3,
@@ -1619,7 +1538,7 @@
         },
         {
           "id": "basketball:czech-republic-zbl-women",
-          "name": "ZBL Women",
+          "name": "ZBL Women (Czech Republic)",
           "country": "Czech Republic",
           "discipline": null,
           "matches": 3,
@@ -1628,7 +1547,7 @@
         },
         {
           "id": "basketball:germany-1-dbbl-women",
-          "name": "1. DBBL Women",
+          "name": "1. DBBL Women (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 3,
@@ -1637,7 +1556,7 @@
         },
         {
           "id": "basketball:finland-i-divisioona-a",
-          "name": "I Divisioona A",
+          "name": "I Divisioona A (Finland)",
           "country": "Finland",
           "discipline": null,
           "matches": 3,
@@ -1646,7 +1565,7 @@
         },
         {
           "id": "basketball:france-french-league-women",
-          "name": "French League Women",
+          "name": "French League Women (France)",
           "country": "France",
           "discipline": null,
           "matches": 3,
@@ -1655,7 +1574,7 @@
         },
         {
           "id": "basketball:portugal-lfb-women",
-          "name": "LFB Women",
+          "name": "LFB Women (Portugal)",
           "country": "Portugal",
           "discipline": null,
           "matches": 3,
@@ -1664,7 +1583,7 @@
         },
         {
           "id": "basketball:finland-i-divisioona-women",
-          "name": "I Divisioona Women",
+          "name": "I Divisioona Women (Finland)",
           "country": "Finland",
           "discipline": null,
           "matches": 3,
@@ -1682,7 +1601,7 @@
         },
         {
           "id": "basketball:bolivia-libobasquet",
-          "name": "Libobasquet",
+          "name": "Libobasquet (Bolivia)",
           "country": "Bolivia",
           "discipline": null,
           "matches": 3,
@@ -1691,7 +1610,7 @@
         },
         {
           "id": "basketball:portugal-proliga",
-          "name": "Proliga",
+          "name": "Proliga (Portugal)",
           "country": "Portugal",
           "discipline": null,
           "matches": 2,
@@ -1709,7 +1628,7 @@
         },
         {
           "id": "basketball:croatia-prva-liga",
-          "name": "Prva Liga",
+          "name": "Prva Liga (Croatia)",
           "country": "Croatia",
           "discipline": null,
           "matches": 2,
@@ -1718,7 +1637,7 @@
         },
         {
           "id": "basketball:switzerland-sb-league-women",
-          "name": "SB League Women",
+          "name": "SB League Women (Switzerland)",
           "country": "Switzerland",
           "discipline": null,
           "matches": 2,
@@ -1727,7 +1646,7 @@
         },
         {
           "id": "basketball:serbia-1-zls-women",
-          "name": "1. ZLS Women",
+          "name": "1. ZLS Women (Serbia)",
           "country": "Serbia",
           "discipline": null,
           "matches": 2,
@@ -1736,7 +1655,7 @@
         },
         {
           "id": "basketball:ukraine-fbu-superleague",
-          "name": "FBU Superleague",
+          "name": "FBU Superleague (Ukraine)",
           "country": "Ukraine",
           "discipline": null,
           "matches": 2,
@@ -1745,7 +1664,7 @@
         },
         {
           "id": "basketball:denmark-danish-cup-women",
-          "name": "Danish Cup Women",
+          "name": "Danish Cup Women (Denmark)",
           "country": "Denmark",
           "discipline": null,
           "matches": 2,
@@ -1754,7 +1673,7 @@
         },
         {
           "id": "basketball:lithuania-moteru-lyga-women",
-          "name": "Moteru Lyga Women",
+          "name": "Moteru Lyga Women (Lithuania)",
           "country": "Lithuania",
           "discipline": null,
           "matches": 2,
@@ -1763,7 +1682,7 @@
         },
         {
           "id": "basketball:ukraine-superleague-women",
-          "name": "SuperLeague Women",
+          "name": "SuperLeague Women (Ukraine)",
           "country": "Ukraine",
           "discipline": null,
           "matches": 2,
@@ -1772,7 +1691,7 @@
         },
         {
           "id": "basketball:spain-liga-femenina-women",
-          "name": "Liga Femenina Women",
+          "name": "Liga Femenina Women (Spain)",
           "country": "Spain",
           "discipline": null,
           "matches": 2,
@@ -1781,7 +1700,7 @@
         },
         {
           "id": "basketball:belarus-premier-league",
-          "name": "Premier League",
+          "name": "Premier League (Belarus)",
           "country": "Belarus",
           "discipline": null,
           "matches": 2,
@@ -1790,7 +1709,7 @@
         },
         {
           "id": "basketball:australia-wnbl",
-          "name": "WNBL",
+          "name": "WNBL (Australia)",
           "country": "Australia",
           "discipline": null,
           "matches": 2,
@@ -1808,7 +1727,7 @@
         },
         {
           "id": "basketball:brazil-nbb",
-          "name": "NBB",
+          "name": "NBB (Brazil)",
           "country": "Brazil",
           "discipline": null,
           "matches": 1,
@@ -1817,7 +1736,7 @@
         },
         {
           "id": "basketball:poland-1-liga",
-          "name": "1 Liga",
+          "name": "1 Liga (Poland)",
           "country": "Poland",
           "discipline": null,
           "matches": 1,
@@ -1826,7 +1745,7 @@
         },
         {
           "id": "basketball:czech-republic-1-liga",
-          "name": "1. Liga",
+          "name": "1. Liga (Czech Republic)",
           "country": "Czech Republic",
           "discipline": null,
           "matches": 1,
@@ -1853,7 +1772,7 @@
         },
         {
           "id": "basketball:montenegro-prva-a-liga",
-          "name": "Prva A Liga",
+          "name": "Prva A Liga (Montenegro)",
           "country": "Montenegro",
           "discipline": null,
           "matches": 1,
@@ -1862,7 +1781,7 @@
         },
         {
           "id": "basketball:israel-ligat-ha-al-women",
-          "name": "Ligat Ha'Al Women",
+          "name": "Ligat Ha'Al Women (Israel)",
           "country": "Israel",
           "discipline": null,
           "matches": 1,
@@ -1871,7 +1790,7 @@
         },
         {
           "id": "basketball:romania-liga-national-women",
-          "name": "Liga National Women",
+          "name": "Liga National Women (Romania)",
           "country": "Romania",
           "discipline": null,
           "matches": 1,
@@ -1880,7 +1799,7 @@
         },
         {
           "id": "basketball:united-kingdom-wbbl-women",
-          "name": "WBBL Women",
+          "name": "WBBL Women (United Kingdom)",
           "country": "United Kingdom",
           "discipline": null,
           "matches": 1,
@@ -1889,7 +1808,7 @@
         },
         {
           "id": "basketball:albania-superliga",
-          "name": "Superliga",
+          "name": "Superliga (Albania)",
           "country": "Albania",
           "discipline": null,
           "matches": 1,
@@ -1898,7 +1817,7 @@
         },
         {
           "id": "basketball:turkey-tkbl-women",
-          "name": "TKBL Women",
+          "name": "TKBL Women (Turkey)",
           "country": "Turkey",
           "discipline": null,
           "matches": 1,
@@ -1907,7 +1826,7 @@
         },
         {
           "id": "basketball:belgium-top-division-women",
-          "name": "Top Division Women",
+          "name": "Top Division Women (Belgium)",
           "country": "Belgium",
           "discipline": null,
           "matches": 1,
@@ -1916,7 +1835,7 @@
         },
         {
           "id": "basketball:finland-korisliiga-women",
-          "name": "Korisliiga Women",
+          "name": "Korisliiga Women (Finland)",
           "country": "Finland",
           "discipline": null,
           "matches": 1,
@@ -1925,7 +1844,7 @@
         },
         {
           "id": "basketball:turkey-kbsl-women",
-          "name": "KBSL Women",
+          "name": "KBSL Women (Turkey)",
           "country": "Turkey",
           "discipline": null,
           "matches": 1,
@@ -1934,7 +1853,7 @@
         },
         {
           "id": "basketball:turkey-tb2l",
-          "name": "TB2L",
+          "name": "TB2L (Turkey)",
           "country": "Turkey",
           "discipline": null,
           "matches": 1,
@@ -1943,7 +1862,7 @@
         },
         {
           "id": "basketball:turkey-tbl",
-          "name": "TBL",
+          "name": "TBL (Turkey)",
           "country": "Turkey",
           "discipline": null,
           "matches": 1,
@@ -1952,7 +1871,7 @@
         },
         {
           "id": "basketball:china-cn-wcba-women",
-          "name": "CN WCBA Women",
+          "name": "CN WCBA Women (China)",
           "country": "China",
           "discipline": null,
           "matches": 1,
@@ -1970,7 +1889,7 @@
         },
         {
           "id": "basketball:south-korea-wkbl-women",
-          "name": "WKBL Women",
+          "name": "WKBL Women (South Korea)",
           "country": "South Korea",
           "discipline": null,
           "matches": 1,
@@ -1979,7 +1898,7 @@
         },
         {
           "id": "basketball:new-zealand-tauihi-women",
-          "name": "Tauihi Women",
+          "name": "Tauihi Women (New Zealand)",
           "country": "New Zealand",
           "discipline": null,
           "matches": 1,
@@ -1996,7 +1915,7 @@
       "competitions": [
         {
           "id": "hockey:usa-nhl",
-          "name": "NHL",
+          "name": "NHL (USA)",
           "country": "USA",
           "discipline": null,
           "matches": 14,
@@ -2005,7 +1924,7 @@
         },
         {
           "id": "hockey:usa-ncaa",
-          "name": "NCAA",
+          "name": "NCAA (USA)",
           "country": "USA",
           "discipline": null,
           "matches": 11,
@@ -2014,7 +1933,7 @@
         },
         {
           "id": "hockey:usa-ahl",
-          "name": "AHL",
+          "name": "AHL (USA)",
           "country": "USA",
           "discipline": null,
           "matches": 11,
@@ -2023,7 +1942,7 @@
         },
         {
           "id": "hockey:usa-echl",
-          "name": "ECHL",
+          "name": "ECHL (USA)",
           "country": "USA",
           "discipline": null,
           "matches": 10,
@@ -2032,7 +1951,7 @@
         },
         {
           "id": "hockey:canada-ohl",
-          "name": "OHL",
+          "name": "OHL (Canada)",
           "country": "Canada",
           "discipline": null,
           "matches": 9,
@@ -2041,7 +1960,7 @@
         },
         {
           "id": "hockey:canada-whl",
-          "name": "WHL",
+          "name": "WHL (Canada)",
           "country": "Canada",
           "discipline": null,
           "matches": 8,
@@ -2050,7 +1969,7 @@
         },
         {
           "id": "hockey:germany-del",
-          "name": "DEL",
+          "name": "DEL (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 7,
@@ -2059,7 +1978,7 @@
         },
         {
           "id": "hockey:germany-del2",
-          "name": "DEL2",
+          "name": "DEL2 (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 7,
@@ -2068,7 +1987,7 @@
         },
         {
           "id": "hockey:austria-ice-hockey-league",
-          "name": "ICE Hockey League",
+          "name": "ICE Hockey League (Austria)",
           "country": "Austria",
           "discipline": null,
           "matches": 7,
@@ -2077,7 +1996,7 @@
         },
         {
           "id": "hockey:germany-oberliga-s-d",
-          "name": "Oberliga Süd",
+          "name": "Oberliga Süd (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 7,
@@ -2086,7 +2005,7 @@
         },
         {
           "id": "hockey:czech-republic-extraliga",
-          "name": "Extraliga",
+          "name": "Extraliga (Czech Republic)",
           "country": "Czech Republic",
           "discipline": null,
           "matches": 7,
@@ -2095,7 +2014,7 @@
         },
         {
           "id": "hockey:canada-qmjhl",
-          "name": "QMJHL",
+          "name": "QMJHL (Canada)",
           "country": "Canada",
           "discipline": null,
           "matches": 6,
@@ -2104,7 +2023,7 @@
         },
         {
           "id": "hockey:germany-oberliga-nord",
-          "name": "Oberliga Nord",
+          "name": "Oberliga Nord (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 6,
@@ -2113,7 +2032,7 @@
         },
         {
           "id": "hockey:usa-ushl",
-          "name": "USHL",
+          "name": "USHL (USA)",
           "country": "USA",
           "discipline": null,
           "matches": 6,
@@ -2122,7 +2041,7 @@
         },
         {
           "id": "hockey:france-ligue-magnus",
-          "name": "Ligue Magnus",
+          "name": "Ligue Magnus (France)",
           "country": "France",
           "discipline": null,
           "matches": 5,
@@ -2131,7 +2050,7 @@
         },
         {
           "id": "hockey:switzerland-swiss-league",
-          "name": "Swiss League",
+          "name": "Swiss League (Switzerland)",
           "country": "Switzerland",
           "discipline": null,
           "matches": 5,
@@ -2140,7 +2059,7 @@
         },
         {
           "id": "hockey:slovakia-extraliga",
-          "name": "Extraliga",
+          "name": "Extraliga (Slovakia)",
           "country": "Slovakia",
           "discipline": null,
           "matches": 5,
@@ -2149,7 +2068,7 @@
         },
         {
           "id": "hockey:poland-polish-hockey-league",
-          "name": "Polish Hockey League",
+          "name": "Polish Hockey League (Poland)",
           "country": "Poland",
           "discipline": null,
           "matches": 5,
@@ -2158,7 +2077,7 @@
         },
         {
           "id": "hockey:russia-mhl",
-          "name": "MHL",
+          "name": "MHL (Russia)",
           "country": "Russia",
           "discipline": null,
           "matches": 5,
@@ -2167,7 +2086,7 @@
         },
         {
           "id": "hockey:united-kingdom-elite-league",
-          "name": "Elite League",
+          "name": "Elite League (United Kingdom)",
           "country": "United Kingdom",
           "discipline": null,
           "matches": 4,
@@ -2176,7 +2095,7 @@
         },
         {
           "id": "hockey:hungary-erste-liga",
-          "name": "Erste Liga",
+          "name": "Erste Liga (Hungary)",
           "country": "Hungary",
           "discipline": null,
           "matches": 4,
@@ -2185,7 +2104,7 @@
         },
         {
           "id": "hockey:finland-suomi-sarja",
-          "name": "Suomi-sarja",
+          "name": "Suomi-sarja (Finland)",
           "country": "Finland",
           "discipline": null,
           "matches": 4,
@@ -2194,7 +2113,7 @@
         },
         {
           "id": "hockey:russia-vhl",
-          "name": "VHL",
+          "name": "VHL (Russia)",
           "country": "Russia",
           "discipline": null,
           "matches": 4,
@@ -2203,7 +2122,7 @@
         },
         {
           "id": "hockey:denmark-metal-ligaen",
-          "name": "Metal Ligaen",
+          "name": "Metal Ligaen (Denmark)",
           "country": "Denmark",
           "discipline": null,
           "matches": 3,
@@ -2212,7 +2131,7 @@
         },
         {
           "id": "hockey:russia-khl",
-          "name": "KHL",
+          "name": "KHL (Russia)",
           "country": "Russia",
           "discipline": null,
           "matches": 3,
@@ -2221,7 +2140,7 @@
         },
         {
           "id": "hockey:sweden-sdhl-women",
-          "name": "SDHL Women",
+          "name": "SDHL Women (Sweden)",
           "country": "Sweden",
           "discipline": null,
           "matches": 3,
@@ -2230,7 +2149,7 @@
         },
         {
           "id": "hockey:usa-fphl",
-          "name": "FPHL",
+          "name": "FPHL (USA)",
           "country": "USA",
           "discipline": null,
           "matches": 3,
@@ -2239,7 +2158,7 @@
         },
         {
           "id": "hockey:belarus-extraliga",
-          "name": "Extraliga",
+          "name": "Extraliga (Belarus)",
           "country": "Belarus",
           "discipline": null,
           "matches": 2,
@@ -2248,7 +2167,7 @@
         },
         {
           "id": "hockey:switzerland-national-league",
-          "name": "National League",
+          "name": "National League (Switzerland)",
           "country": "Switzerland",
           "discipline": null,
           "matches": 2,
@@ -2266,7 +2185,7 @@
         },
         {
           "id": "hockey:usa-sphl",
-          "name": "SPHL",
+          "name": "SPHL (USA)",
           "country": "USA",
           "discipline": null,
           "matches": 2,
@@ -2275,7 +2194,7 @@
         },
         {
           "id": "hockey:canada-lnah",
-          "name": "LNAH",
+          "name": "LNAH (Canada)",
           "country": "Canada",
           "discipline": null,
           "matches": 2,
@@ -2284,7 +2203,7 @@
         },
         {
           "id": "hockey:romania-campionatul-national",
-          "name": "Campionatul National",
+          "name": "Campionatul National (Romania)",
           "country": "Romania",
           "discipline": null,
           "matches": 1,
@@ -2293,7 +2212,7 @@
         },
         {
           "id": "hockey:sweden-hockey-allsvenskan",
-          "name": "Hockey Allsvenskan",
+          "name": "Hockey Allsvenskan (Sweden)",
           "country": "Sweden",
           "discipline": null,
           "matches": 1,
@@ -2302,7 +2221,7 @@
         },
         {
           "id": "hockey:finland-liiga",
-          "name": "Liiga",
+          "name": "Liiga (Finland)",
           "country": "Finland",
           "discipline": null,
           "matches": 1,
@@ -2311,7 +2230,7 @@
         },
         {
           "id": "hockey:spain-lnhh",
-          "name": "LNHH",
+          "name": "LNHH (Spain)",
           "country": "Spain",
           "discipline": null,
           "matches": 1,
@@ -2320,7 +2239,7 @@
         },
         {
           "id": "hockey:austria-alps-hockey-league",
-          "name": "Alps Hockey League",
+          "name": "Alps Hockey League (Austria)",
           "country": "Austria",
           "discipline": null,
           "matches": 1,
@@ -2329,7 +2248,7 @@
         },
         {
           "id": "hockey:turkey-s-per-lig",
-          "name": "Süper Lig",
+          "name": "Süper Lig (Turkey)",
           "country": "Turkey",
           "discipline": null,
           "matches": 1,
@@ -2338,7 +2257,7 @@
         },
         {
           "id": "hockey:latvia-optibet-hokeja-l-ga",
-          "name": "Optibet hokeja līga",
+          "name": "Optibet hokeja līga (Latvia)",
           "country": "Latvia",
           "discipline": null,
           "matches": 1,
@@ -2347,7 +2266,7 @@
         },
         {
           "id": "hockey:russia-whl-women",
-          "name": "WHL Women",
+          "name": "WHL Women (Russia)",
           "country": "Russia",
           "discipline": null,
           "matches": 1,
@@ -2364,7 +2283,7 @@
       "competitions": [
         {
           "id": "handball:poland-i-liga",
-          "name": "I Liga",
+          "name": "I Liga (Poland)",
           "country": "Poland",
           "discipline": null,
           "matches": 6,
@@ -2382,7 +2301,7 @@
         },
         {
           "id": "handball:norway-1-division",
-          "name": "1. Division",
+          "name": "1. Division (Norway)",
           "country": "Norway",
           "discipline": null,
           "matches": 5,
@@ -2391,7 +2310,7 @@
         },
         {
           "id": "handball:norway-rema-1000-ligaen",
-          "name": "REMA 1000-ligaen",
+          "name": "REMA 1000-ligaen (Norway)",
           "country": "Norway",
           "discipline": null,
           "matches": 4,
@@ -2409,7 +2328,7 @@
         },
         {
           "id": "handball:sweden-handbollsligan",
-          "name": "Handbollsligan",
+          "name": "Handbollsligan (Sweden)",
           "country": "Sweden",
           "discipline": null,
           "matches": 4,
@@ -2418,7 +2337,7 @@
         },
         {
           "id": "handball:denmark-1-division",
-          "name": "1. Division",
+          "name": "1. Division (Denmark)",
           "country": "Denmark",
           "discipline": null,
           "matches": 4,
@@ -2427,7 +2346,7 @@
         },
         {
           "id": "handball:denmark-herre-handbold-ligaen",
-          "name": "Herre Handbold Ligaen",
+          "name": "Herre Handbold Ligaen (Denmark)",
           "country": "Denmark",
           "discipline": null,
           "matches": 3,
@@ -2436,7 +2355,7 @@
         },
         {
           "id": "handball:germany-bundesliga",
-          "name": "Bundesliga",
+          "name": "Bundesliga (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 3,
@@ -2445,7 +2364,7 @@
         },
         {
           "id": "handball:poland-superliga",
-          "name": "Superliga",
+          "name": "Superliga (Poland)",
           "country": "Poland",
           "discipline": null,
           "matches": 3,
@@ -2454,7 +2373,7 @@
         },
         {
           "id": "handball:germany-2-bundesliga",
-          "name": "2. Bundesliga",
+          "name": "2. Bundesliga (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 3,
@@ -2463,7 +2382,7 @@
         },
         {
           "id": "handball:sweden-allsvenskan",
-          "name": "Allsvenskan",
+          "name": "Allsvenskan (Sweden)",
           "country": "Sweden",
           "discipline": null,
           "matches": 3,
@@ -2472,7 +2391,7 @@
         },
         {
           "id": "handball:belarus-division-1",
-          "name": "Division 1",
+          "name": "Division 1 (Belarus)",
           "country": "Belarus",
           "discipline": null,
           "matches": 3,
@@ -2481,7 +2400,7 @@
         },
         {
           "id": "handball:france-starligue",
-          "name": "Starligue",
+          "name": "Starligue (France)",
           "country": "France",
           "discipline": null,
           "matches": 2,
@@ -2490,7 +2409,7 @@
         },
         {
           "id": "handball:sweden-allsvenskan-women",
-          "name": "Allsvenskan Women",
+          "name": "Allsvenskan Women (Sweden)",
           "country": "Sweden",
           "discipline": null,
           "matches": 2,
@@ -2499,7 +2418,7 @@
         },
         {
           "id": "handball:spain-divisi-n-de-honor-plata",
-          "name": "División de Honor Plata",
+          "name": "División de Honor Plata (Spain)",
           "country": "Spain",
           "discipline": null,
           "matches": 2,
@@ -2508,7 +2427,7 @@
         },
         {
           "id": "handball:spain-liga-asobal",
-          "name": "Liga ASOBAL",
+          "name": "Liga ASOBAL (Spain)",
           "country": "Spain",
           "discipline": null,
           "matches": 1,
@@ -2517,7 +2436,7 @@
         },
         {
           "id": "handball:hungary-nb-i",
-          "name": "NB I",
+          "name": "NB I (Hungary)",
           "country": "Hungary",
           "discipline": null,
           "matches": 1,
@@ -2526,7 +2445,7 @@
         },
         {
           "id": "handball:poland-i-liga-women",
-          "name": "I Liga Women",
+          "name": "I Liga Women (Poland)",
           "country": "Poland",
           "discipline": null,
           "matches": 1,
@@ -2544,7 +2463,7 @@
         },
         {
           "id": "handball:romania-liga-nationala",
-          "name": "Liga Nationala",
+          "name": "Liga Nationala (Romania)",
           "country": "Romania",
           "discipline": null,
           "matches": 1,
@@ -2553,7 +2472,7 @@
         },
         {
           "id": "handball:russia-superleague",
-          "name": "Superleague",
+          "name": "Superleague (Russia)",
           "country": "Russia",
           "discipline": null,
           "matches": 1,
@@ -2562,7 +2481,7 @@
         },
         {
           "id": "handball:czech-republic-czech-cup-women",
-          "name": "Czech Cup Women",
+          "name": "Czech Cup Women (Czech Republic)",
           "country": "Czech Republic",
           "discipline": null,
           "matches": 1,
@@ -2579,7 +2498,7 @@
       "competitions": [
         {
           "id": "rugby:france-elite-1-women",
-          "name": "Elite 1 Women",
+          "name": "Elite 1 Women (France)",
           "country": "France",
           "discipline": null,
           "matches": 3,
@@ -2597,7 +2516,7 @@
         },
         {
           "id": "rugby:portugal-cn-honra",
-          "name": "CN Honra",
+          "name": "CN Honra (Portugal)",
           "country": "Portugal",
           "discipline": null,
           "matches": 2,
@@ -2606,7 +2525,7 @@
         },
         {
           "id": "rugby:georgia-didi-10",
-          "name": "Didi 10",
+          "name": "Didi 10 (Georgia)",
           "country": "Georgia",
           "discipline": null,
           "matches": 2,
@@ -2615,7 +2534,7 @@
         },
         {
           "id": "rugby:france-top-14",
-          "name": "Top 14",
+          "name": "Top 14 (France)",
           "country": "France",
           "discipline": null,
           "matches": 1,
@@ -2624,7 +2543,7 @@
         },
         {
           "id": "rugby:italy-top10",
-          "name": "Top10",
+          "name": "Top10 (Italy)",
           "country": "Italy",
           "discipline": null,
           "matches": 1,
@@ -2633,7 +2552,7 @@
         },
         {
           "id": "rugby:england-premier-15s-women",
-          "name": "Premier 15s Women",
+          "name": "Premier 15s Women (England)",
           "country": "England",
           "discipline": null,
           "matches": 1,
@@ -2650,7 +2569,7 @@
       "competitions": [
         {
           "id": "volleyball:portugal-1-divis-o-women",
-          "name": "1. Divisão Women",
+          "name": "1. Divisão Women (Portugal)",
           "country": "Portugal",
           "discipline": null,
           "matches": 6,
@@ -2659,7 +2578,7 @@
         },
         {
           "id": "volleyball:italy-superlega",
-          "name": "SuperLega",
+          "name": "SuperLega (Italy)",
           "country": "Italy",
           "discipline": null,
           "matches": 6,
@@ -2668,7 +2587,7 @@
         },
         {
           "id": "volleyball:turkey-sultanlar-ligi-women",
-          "name": "Sultanlar Ligi Women",
+          "name": "Sultanlar Ligi Women (Turkey)",
           "country": "Turkey",
           "discipline": null,
           "matches": 6,
@@ -2677,7 +2596,7 @@
         },
         {
           "id": "volleyball:turkey-1-ligi",
-          "name": "1. Ligi",
+          "name": "1. Ligi (Turkey)",
           "country": "Turkey",
           "discipline": null,
           "matches": 6,
@@ -2686,7 +2605,7 @@
         },
         {
           "id": "volleyball:italy-serie-a2",
-          "name": "Serie A2",
+          "name": "Serie A2 (Italy)",
           "country": "Italy",
           "discipline": null,
           "matches": 5,
@@ -2695,7 +2614,7 @@
         },
         {
           "id": "volleyball:italy-serie-a1-women",
-          "name": "Serie A1 Women",
+          "name": "Serie A1 Women (Italy)",
           "country": "Italy",
           "discipline": null,
           "matches": 5,
@@ -2704,7 +2623,7 @@
         },
         {
           "id": "volleyball:italy-serie-a2-women",
-          "name": "Serie A2 Women",
+          "name": "Serie A2 Women (Italy)",
           "country": "Italy",
           "discipline": null,
           "matches": 5,
@@ -2713,7 +2632,7 @@
         },
         {
           "id": "volleyball:russia-vysshaya-liga-a",
-          "name": "Vysshaya Liga A",
+          "name": "Vysshaya Liga A (Russia)",
           "country": "Russia",
           "discipline": null,
           "matches": 5,
@@ -2722,7 +2641,7 @@
         },
         {
           "id": "volleyball:peru-lnsv-women",
-          "name": "LNSV Women",
+          "name": "LNSV Women (Peru)",
           "country": "Peru",
           "discipline": null,
           "matches": 4,
@@ -2731,7 +2650,7 @@
         },
         {
           "id": "volleyball:argentina-lva",
-          "name": "LVA",
+          "name": "LVA (Argentina)",
           "country": "Argentina",
           "discipline": null,
           "matches": 4,
@@ -2740,7 +2659,7 @@
         },
         {
           "id": "volleyball:austria-2-bundesliga",
-          "name": "2. Bundesliga",
+          "name": "2. Bundesliga (Austria)",
           "country": "Austria",
           "discipline": null,
           "matches": 4,
@@ -2749,7 +2668,7 @@
         },
         {
           "id": "volleyball:germany-2-bundesliga-north-women",
-          "name": "2. Bundesliga North Women",
+          "name": "2. Bundesliga North Women (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 4,
@@ -2758,7 +2677,7 @@
         },
         {
           "id": "volleyball:austria-2-bundesliga-women",
-          "name": "2. Bundesliga Women",
+          "name": "2. Bundesliga Women (Austria)",
           "country": "Austria",
           "discipline": null,
           "matches": 4,
@@ -2767,7 +2686,7 @@
         },
         {
           "id": "volleyball:china-cvl",
-          "name": "CVL",
+          "name": "CVL (China)",
           "country": "China",
           "discipline": null,
           "matches": 4,
@@ -2776,7 +2695,7 @@
         },
         {
           "id": "volleyball:japan-sv-league-women",
-          "name": "SV.League Women",
+          "name": "SV.League Women (Japan)",
           "country": "Japan",
           "discipline": null,
           "matches": 4,
@@ -2785,7 +2704,7 @@
         },
         {
           "id": "volleyball:hungary-extraliga-women",
-          "name": "Extraliga Women",
+          "name": "Extraliga Women (Hungary)",
           "country": "Hungary",
           "discipline": null,
           "matches": 3,
@@ -2794,7 +2713,7 @@
         },
         {
           "id": "volleyball:russia-superliga",
-          "name": "Superliga",
+          "name": "Superliga (Russia)",
           "country": "Russia",
           "discipline": null,
           "matches": 3,
@@ -2803,7 +2722,7 @@
         },
         {
           "id": "volleyball:latvia-nacion-l-l-ga",
-          "name": "Nacionālā Līga",
+          "name": "Nacionālā Līga (Latvia)",
           "country": "Latvia",
           "discipline": null,
           "matches": 3,
@@ -2812,7 +2731,7 @@
         },
         {
           "id": "volleyball:ukraine-superleague",
-          "name": "Superleague",
+          "name": "Superleague (Ukraine)",
           "country": "Ukraine",
           "discipline": null,
           "matches": 3,
@@ -2821,7 +2740,7 @@
         },
         {
           "id": "volleyball:estonia-esiliiga",
-          "name": "Esiliiga",
+          "name": "Esiliiga (Estonia)",
           "country": "Estonia",
           "discipline": null,
           "matches": 3,
@@ -2830,7 +2749,7 @@
         },
         {
           "id": "volleyball:poland-tauron-liga-women",
-          "name": "TAURON Liga Women",
+          "name": "TAURON Liga Women (Poland)",
           "country": "Poland",
           "discipline": null,
           "matches": 2,
@@ -2839,7 +2758,7 @@
         },
         {
           "id": "volleyball:denmark-1-division-east",
-          "name": "1. Division East",
+          "name": "1. Division East (Denmark)",
           "country": "Denmark",
           "discipline": null,
           "matches": 2,
@@ -2848,7 +2767,7 @@
         },
         {
           "id": "volleyball:belgium-lotto-volley-league",
-          "name": "Lotto Volley League",
+          "name": "Lotto Volley League (Belgium)",
           "country": "Belgium",
           "discipline": null,
           "matches": 2,
@@ -2857,7 +2776,7 @@
         },
         {
           "id": "volleyball:england-super-league",
-          "name": "Super League",
+          "name": "Super League (England)",
           "country": "England",
           "discipline": null,
           "matches": 2,
@@ -2866,7 +2785,7 @@
         },
         {
           "id": "volleyball:denmark-volleyligaen-women",
-          "name": "Volleyligaen Women",
+          "name": "Volleyligaen Women (Denmark)",
           "country": "Denmark",
           "discipline": null,
           "matches": 2,
@@ -2875,7 +2794,7 @@
         },
         {
           "id": "volleyball:germany-2-bundesliga-south",
-          "name": "2. Bundesliga South",
+          "name": "2. Bundesliga South (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 2,
@@ -2884,7 +2803,7 @@
         },
         {
           "id": "volleyball:poland-1-liga",
-          "name": "1. Liga",
+          "name": "1. Liga (Poland)",
           "country": "Poland",
           "discipline": null,
           "matches": 2,
@@ -2893,7 +2812,7 @@
         },
         {
           "id": "volleyball:germany-1-bundesliga-women",
-          "name": "1. Bundesliga Women",
+          "name": "1. Bundesliga Women (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 2,
@@ -2902,7 +2821,7 @@
         },
         {
           "id": "volleyball:finland-mestaruusliiga-women",
-          "name": "Mestaruusliiga Women",
+          "name": "Mestaruusliiga Women (Finland)",
           "country": "Finland",
           "discipline": null,
           "matches": 2,
@@ -2911,7 +2830,7 @@
         },
         {
           "id": "volleyball:finland-mestaruusliiga",
-          "name": "Mestaruusliiga",
+          "name": "Mestaruusliiga (Finland)",
           "country": "Finland",
           "discipline": null,
           "matches": 2,
@@ -2920,7 +2839,7 @@
         },
         {
           "id": "volleyball:austria-avl-women",
-          "name": "AVL Women",
+          "name": "AVL Women (Austria)",
           "country": "Austria",
           "discipline": null,
           "matches": 2,
@@ -2929,7 +2848,7 @@
         },
         {
           "id": "volleyball:bulgaria-superliga-women",
-          "name": "Superliga Women",
+          "name": "Superliga Women (Bulgaria)",
           "country": "Bulgaria",
           "discipline": null,
           "matches": 2,
@@ -2938,7 +2857,7 @@
         },
         {
           "id": "volleyball:kazakhstan-national-league-women",
-          "name": "National League Women",
+          "name": "National League Women (Kazakhstan)",
           "country": "Kazakhstan",
           "discipline": null,
           "matches": 2,
@@ -2947,7 +2866,7 @@
         },
         {
           "id": "volleyball:latvia-nacion-l-l-ga-women",
-          "name": "Nacionālā Līga Women",
+          "name": "Nacionālā Līga Women (Latvia)",
           "country": "Latvia",
           "discipline": null,
           "matches": 2,
@@ -2956,7 +2875,7 @@
         },
         {
           "id": "volleyball:spain-superliga-femenina",
-          "name": "Superliga Femenina",
+          "name": "Superliga Femenina (Spain)",
           "country": "Spain",
           "discipline": null,
           "matches": 2,
@@ -2965,7 +2884,7 @@
         },
         {
           "id": "volleyball:japan-sv-league",
-          "name": "SV.League",
+          "name": "SV.League (Japan)",
           "country": "Japan",
           "discipline": null,
           "matches": 2,
@@ -2974,7 +2893,7 @@
         },
         {
           "id": "volleyball:czech-republic-czech-cup",
-          "name": "Czech Cup",
+          "name": "Czech Cup (Czech Republic)",
           "country": "Czech Republic",
           "discipline": null,
           "matches": 1,
@@ -2983,7 +2902,7 @@
         },
         {
           "id": "volleyball:croatia-superliga",
-          "name": "Superliga",
+          "name": "Superliga (Croatia)",
           "country": "Croatia",
           "discipline": null,
           "matches": 1,
@@ -2992,7 +2911,7 @@
         },
         {
           "id": "volleyball:portugal-campeonato-nacional",
-          "name": "Campeonato Nacional",
+          "name": "Campeonato Nacional (Portugal)",
           "country": "Portugal",
           "discipline": null,
           "matches": 1,
@@ -3001,7 +2920,7 @@
         },
         {
           "id": "volleyball:bulgaria-superliga",
-          "name": "SuperLiga",
+          "name": "SuperLiga (Bulgaria)",
           "country": "Bulgaria",
           "discipline": null,
           "matches": 1,
@@ -3010,7 +2929,7 @@
         },
         {
           "id": "volleyball:denmark-1-division-west",
-          "name": "1. Division West",
+          "name": "1. Division West (Denmark)",
           "country": "Denmark",
           "discipline": null,
           "matches": 1,
@@ -3019,7 +2938,7 @@
         },
         {
           "id": "volleyball:slovakia-extraliga-women",
-          "name": "Extraliga Women",
+          "name": "Extraliga Women (Slovakia)",
           "country": "Slovakia",
           "discipline": null,
           "matches": 1,
@@ -3028,7 +2947,7 @@
         },
         {
           "id": "volleyball:spain-superliga",
-          "name": "Superliga",
+          "name": "Superliga (Spain)",
           "country": "Spain",
           "discipline": null,
           "matches": 1,
@@ -3037,7 +2956,7 @@
         },
         {
           "id": "volleyball:slovakia-extraliga",
-          "name": "Extraliga",
+          "name": "Extraliga (Slovakia)",
           "country": "Slovakia",
           "discipline": null,
           "matches": 1,
@@ -3046,7 +2965,7 @@
         },
         {
           "id": "volleyball:germany-1-bundesliga",
-          "name": "1. Bundesliga",
+          "name": "1. Bundesliga (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 1,
@@ -3055,7 +2974,7 @@
         },
         {
           "id": "volleyball:netherlands-eredivisie",
-          "name": "Eredivisie",
+          "name": "Eredivisie (Netherlands)",
           "country": "Netherlands",
           "discipline": null,
           "matches": 1,
@@ -3064,7 +2983,7 @@
         },
         {
           "id": "volleyball:switzerland-nla-women",
-          "name": "NLA Women",
+          "name": "NLA Women (Switzerland)",
           "country": "Switzerland",
           "discipline": null,
           "matches": 1,
@@ -3073,7 +2992,7 @@
         },
         {
           "id": "volleyball:estonia-meistriliiga-women",
-          "name": "Meistriliiga Women",
+          "name": "Meistriliiga Women (Estonia)",
           "country": "Estonia",
           "discipline": null,
           "matches": 1,
@@ -3082,7 +3001,7 @@
         },
         {
           "id": "volleyball:croatia-prva-liga",
-          "name": "Prva Liga",
+          "name": "Prva Liga (Croatia)",
           "country": "Croatia",
           "discipline": null,
           "matches": 1,
@@ -3091,7 +3010,7 @@
         },
         {
           "id": "volleyball:croatia-superliga-women",
-          "name": "Superliga Women",
+          "name": "Superliga Women (Croatia)",
           "country": "Croatia",
           "discipline": null,
           "matches": 1,
@@ -3100,7 +3019,7 @@
         },
         {
           "id": "volleyball:germany-2-bundesliga-north",
-          "name": "2. Bundesliga North",
+          "name": "2. Bundesliga North (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 1,
@@ -3109,7 +3028,7 @@
         },
         {
           "id": "volleyball:switzerland-nla",
-          "name": "NLA",
+          "name": "NLA (Switzerland)",
           "country": "Switzerland",
           "discipline": null,
           "matches": 1,
@@ -3118,7 +3037,7 @@
         },
         {
           "id": "volleyball:germany-2-bundesliga-south-women",
-          "name": "2. Bundesliga South Women",
+          "name": "2. Bundesliga South Women (Germany)",
           "country": "Germany",
           "discipline": null,
           "matches": 1,
@@ -3127,7 +3046,7 @@
         },
         {
           "id": "volleyball:netherlands-eredivisie-women",
-          "name": "Eredivisie Women",
+          "name": "Eredivisie Women (Netherlands)",
           "country": "Netherlands",
           "discipline": null,
           "matches": 1,
@@ -3136,7 +3055,7 @@
         },
         {
           "id": "volleyball:turkey-efeler-ligi",
-          "name": "Efeler Ligi",
+          "name": "Efeler Ligi (Turkey)",
           "country": "Turkey",
           "discipline": null,
           "matches": 1,
@@ -3145,7 +3064,7 @@
         },
         {
           "id": "volleyball:poland-plusliga",
-          "name": "PlusLiga",
+          "name": "PlusLiga (Poland)",
           "country": "Poland",
           "discipline": null,
           "matches": 1,
@@ -3154,7 +3073,7 @@
         },
         {
           "id": "volleyball:austria-avl",
-          "name": "AVL",
+          "name": "AVL (Austria)",
           "country": "Austria",
           "discipline": null,
           "matches": 1,
@@ -3163,7 +3082,7 @@
         },
         {
           "id": "volleyball:sweden-elitserien",
-          "name": "Elitserien",
+          "name": "Elitserien (Sweden)",
           "country": "Sweden",
           "discipline": null,
           "matches": 1,
@@ -3172,7 +3091,7 @@
         },
         {
           "id": "volleyball:croatia-prva-liga-women",
-          "name": "Prva Liga Women",
+          "name": "Prva Liga Women (Croatia)",
           "country": "Croatia",
           "discipline": null,
           "matches": 1,
@@ -3181,7 +3100,7 @@
         },
         {
           "id": "volleyball:sweden-elitserien-women",
-          "name": "Elitserien Women",
+          "name": "Elitserien Women (Sweden)",
           "country": "Sweden",
           "discipline": null,
           "matches": 1,
@@ -3190,7 +3109,7 @@
         },
         {
           "id": "volleyball:norway-eliteserien-women",
-          "name": "Eliteserien Women",
+          "name": "Eliteserien Women (Norway)",
           "country": "Norway",
           "discipline": null,
           "matches": 1,
@@ -3199,7 +3118,7 @@
         },
         {
           "id": "volleyball:denmark-1-division-west-women",
-          "name": "1. Division West Women",
+          "name": "1. Division West Women (Denmark)",
           "country": "Denmark",
           "discipline": null,
           "matches": 1,
@@ -3208,7 +3127,7 @@
         },
         {
           "id": "volleyball:poland-1-liga-women",
-          "name": "1. Liga Women",
+          "name": "1. Liga Women (Poland)",
           "country": "Poland",
           "discipline": null,
           "matches": 1,
@@ -3217,7 +3136,7 @@
         },
         {
           "id": "volleyball:denmark-1-division-east-women",
-          "name": "1. Division East Women",
+          "name": "1. Division East Women (Denmark)",
           "country": "Denmark",
           "discipline": null,
           "matches": 1,
@@ -3226,7 +3145,7 @@
         },
         {
           "id": "volleyball:south-korea-volleyball-league-women",
-          "name": "Volleyball League Women",
+          "name": "Volleyball League Women (South Korea)",
           "country": "South Korea",
           "discipline": null,
           "matches": 1,
@@ -3235,7 +3154,7 @@
         },
         {
           "id": "volleyball:south-korea-volleyball-league",
-          "name": "Volleyball League",
+          "name": "Volleyball League (South Korea)",
           "country": "South Korea",
           "discipline": null,
           "matches": 1,
@@ -3244,7 +3163,7 @@
         },
         {
           "id": "volleyball:brazil-superliga",
-          "name": "SuperLiga",
+          "name": "SuperLiga (Brazil)",
           "country": "Brazil",
           "discipline": null,
           "matches": 1,
@@ -3253,7 +3172,7 @@
         },
         {
           "id": "volleyball:denmark-volleyligaen",
-          "name": "Volleyligaen",
+          "name": "Volleyligaen (Denmark)",
           "country": "Denmark",
           "discipline": null,
           "matches": 1,
@@ -3270,7 +3189,7 @@
       "competitions": [
         {
           "id": "cricket:pakistan-quaid-e-azam-trophy-silver-league",
-          "name": "Quaid-e-Azam Trophy Silver League",
+          "name": "Quaid-e-Azam Trophy Silver League (Pakistan)",
           "country": "Pakistan",
           "discipline": null,
           "matches": 4,
@@ -3279,7 +3198,7 @@
         },
         {
           "id": "cricket:new-zealand-nzc-women-s-one-day-competition",
-          "name": "NZC Women's One Day Competition",
+          "name": "NZC Women's One Day Competition (New Zealand)",
           "country": "New Zealand",
           "discipline": null,
           "matches": 3,
@@ -3288,7 +3207,7 @@
         },
         {
           "id": "cricket:new-zealand-plunket-shield",
-          "name": "Plunket Shield",
+          "name": "Plunket Shield (New Zealand)",
           "country": "New Zealand",
           "discipline": null,
           "matches": 3,
@@ -3297,7 +3216,7 @@
         },
         {
           "id": "cricket:pakistan-quaid-e-azam-trophy-gold",
-          "name": "Quaid-e-Azam Trophy Gold",
+          "name": "Quaid-e-Azam Trophy Gold (Pakistan)",
           "country": "Pakistan",
           "discipline": null,
           "matches": 3,
@@ -3306,7 +3225,7 @@
         },
         {
           "id": "cricket:nepal-u19-men-s-national-cricket-tournament",
-          "name": "U19 Men's National Cricket Tournament",
+          "name": "U19 Men's National Cricket Tournament (Nepal)",
           "country": "Nepal",
           "discipline": null,
           "matches": 2,
@@ -3315,7 +3234,7 @@
         },
         {
           "id": "cricket:united-arab-emirates-international-league-t20",
-          "name": "International League T20",
+          "name": "International League T20 (United Arab Emirates)",
           "country": "United Arab Emirates",
           "discipline": null,
           "matches": 2,
@@ -3324,7 +3243,7 @@
         },
         {
           "id": "cricket:south-africa-csa-women-pro20-series",
-          "name": "CSA Women Pro20 Series",
+          "name": "CSA Women Pro20 Series (South Africa)",
           "country": "South Africa",
           "discipline": null,
           "matches": 2,
@@ -3333,7 +3252,7 @@
         },
         {
           "id": "cricket:australia-women-s-big-bash-league",
-          "name": "Women's Big Bash League",
+          "name": "Women's Big Bash League (Australia)",
           "country": "Australia",
           "discipline": null,
           "matches": 2,
@@ -3342,7 +3261,7 @@
         },
         {
           "id": "cricket:south-africa-csa-4-day-series-division-1",
-          "name": "CSA 4-Day Series Division 1",
+          "name": "CSA 4-Day Series Division 1 (South Africa)",
           "country": "South Africa",
           "discipline": null,
           "matches": 2,
@@ -3351,7 +3270,7 @@
         },
         {
           "id": "cricket:pakistan-asia-cup-rising-stars",
-          "name": "Asia Cup Rising Stars",
+          "name": "Asia Cup Rising Stars (Pakistan)",
           "country": "Pakistan",
           "discipline": null,
           "matches": 1,
@@ -3360,7 +3279,7 @@
         },
         {
           "id": "cricket:hong-kong-hkpl-one-day-tournament",
-          "name": "HKPL One-Day Tournament",
+          "name": "HKPL One-Day Tournament (Hong Kong)",
           "country": "Hong Kong",
           "discipline": null,
           "matches": 1,
@@ -3369,7 +3288,7 @@
         },
         {
           "id": "cricket:south-africa-csa-provincial-one-day-challenge-division-two",
-          "name": "CSA Provincial One-Day Challenge Division Two",
+          "name": "CSA Provincial One-Day Challenge Division Two (South Africa)",
           "country": "South Africa",
           "discipline": null,
           "matches": 1,

@@ -40,6 +40,8 @@ def classify(m):
     sport = cat if cat in SPORTS else slug(cat)
     country = m.get("country")
     name = comp or pretty(sport)
+    if country and country not in ("World", "Europe") and country.lower() not in name.lower():
+        name = f"{name} ({country})"
     cid = f"{sport}:{slug(country)}-{slug(comp)}" if country else f"{sport}:{slug(comp)}"
     return sport, cid, name, country, None
 
@@ -47,6 +49,12 @@ def classify(m):
 def main():
     with open(MATCHES, encoding="utf-8") as f:
         mdata = json.load(f)
+    dup = {"football:england-premier-league", "football:england-championship", "football:spain-la-liga",
+           "football:italy-serie-a", "football:germany-bundesliga", "football:france-ligue-1",
+           "football:netherlands-eredivisie", "football:portugal-primeira-liga", "football:brazil-serie-a"}
+    mdata["matches"] = [m for m in mdata.get("matches", [])
+                        if not (str(m.get("match_id", "")).startswith("hl-") and classify(m)[1] in dup)]
+    mdata["matches_count"] = len(mdata["matches"])
     sports = {}
     for m in mdata.get("matches", []):
         sid, cid, cname, country, disc = classify(m)
