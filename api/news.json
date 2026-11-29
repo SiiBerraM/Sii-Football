@@ -2,8 +2,8 @@
   "project": "Sii-Football",
   "consumer_app": "SiiMatchMind",
   "license_note": "Aggregated from public para-football HTML and PDF sources with attribution.",
-  "updated_at": "2026-11-28T19:37:25Z",
-  "count": 45,
+  "updated_at": "2026-11-29T03:51:18Z",
+  "count": 43,
   "items": [
     {
       "id": 1,
@@ -15,7 +15,7 @@
       "discovered_pdfs": [],
       "excerpt": "WAFF World Cup 2026 – Mexico – World Ampute Football Federation HOME ABOUT WAFF Who We Are WAFF Board What is Amputee Football History of Amputee Football Documents and Forms NEWS WAFF Projects Amputee Football Junior Camps 2026/2027 supported by UEFA Foundation NEW COUNTRIES WOM",
       "char_length": 8322,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
       "id": 2,
@@ -27,7 +27,7 @@
       "discovered_pdfs": [],
       "excerpt": "WAFF AMPUTEE FOOTBALL WORLD CUP 2026 MEXICO English Español WAFF AMPUTEE FOOTBALL WORLD CUP 2026 MEXICO Close From its early international competitions in the 1980s, amputee football has grown into a truly global sport, bringing together players, teams and communities from around",
       "char_length": 4163,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
       "id": 3,
@@ -39,7 +39,7 @@
       "discovered_pdfs": [],
       "excerpt": "IBSA | International Blind Sports IBSA - International Blind Sports Federation Contact Football Historical Results Historical Results Explore past blind football competitions, tournament results, and historical achievements. Discover the rich history of blind football through com",
       "char_length": 337,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
       "id": 4,
@@ -53,7 +53,7 @@
       ],
       "excerpt": "European Blind Football Championship - Strasbourg - 2026 Skip to content FR PRESS Buy tickets FR EN PRESS Buy tickets EUROPEAN BLIND FOOTBALL CHAMPIONSHIPS August 17-23, 2026 PROGRAM & TICKET OFFICE NEXT MATCHES 17 august → 13h30 Group match: Group A Greece — Germany → 16h Group ",
       "char_length": 4527,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
       "id": 5,
@@ -68,7 +68,7 @@
       ],
       "excerpt": "The Home of Blind Football in India - Home 2025 IBSA Men’s Blind Football Nations Cup Kochi, Kerala • 22nd September – 2nd October 2025 Participating Nations England India Iran Italy Korea Poland 🏆 About the Tournament The IBSA Men’s Blind Football Nations Cup is a prestigious gl",
       "char_length": 4908,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
       "id": 6,
@@ -79,7 +79,7 @@
       "status": "ok",
       "excerpt": "BLIND FOOTBALL – GRASSROOTS DEVELOPMENT PLAN 1. INTRODUCTION Blind Football is a rapidly growing para-sport that promotes inclusion, physical fitness, confidence building, and competitive excellence among persons with visual impairment. The Indian Blind Football Federation (IBFF)",
       "char_length": 8008,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
       "id": 7,
@@ -100,7 +100,7 @@
       ],
       "excerpt": "Tournaments - CP Football Member login Menu Tournaments Previous United States 2026-10-14 - 2026-10-24 United States 2026-10-12 - 2026-10-25 England 2026-08-15 - 2026-08-24 Thailand 2026-01-19 - 2026-01-25 Indonesia 2025-11-12 - 2025-11-23 Chile 2025-10-31 - 2025-11-10 Uruguay 20",
       "char_length": 2061,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
       "id": 8,
@@ -111,21 +111,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com Competition Rules 2022 IFCPF | Competition Rules | 2022 International Federation of CP Football | info@ifcpf.com | www.ifcpf.com 2 Introduction This document states the IFCPF Competition Rules which are appl",
       "char_length": 26916,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
       "id": 9,
-      "source_name": "IFCPF Tournaments & Results (PDF)",
-      "source_url": "https://www.ifcpf.com/static/upload/raw/71933712-5882-4625-92cb-24bbacc9067d/IFCPF+-+Modifications+to+the+Laws+of+the+Game+-+2022.pdf",
-      "source_type": "pdf",
-      "category": "cp-football",
-      "status": "ok",
-      "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com Modifications to the IFAB Laws of the Game 2022 IFCPF | Modifications to the IFAB Laws of the Game | 2022 International Federation of CP Football | info@ifcpf.com | www.ifcpf.com 2 Introduction This document",
-      "char_length": 15620,
-      "fetched_at": "2026-11-28T19:37:25Z"
-    },
-    {
-      "id": 10,
       "source_name": "IFCPF Tournaments & Results (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/dcc5743d-6f05-49b0-a01d-63755aeb6da6/2022+IFCPF+World+Cup+-+Schedules+-+Women.pdf",
       "source_type": "pdf",
@@ -133,10 +122,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | PO Box 7026, Worcester Waterfront, 6864 South Africa info@ifcpf.com | www.ifcpf.com | IBAN NL93 ABNA 0542 4362 72 | KvK nr 61836915 1 Women’s World Cup 5 Teams Group A A1 JPN A2 AUS A3 ESP A4 NED A5 USA Field Date Match Group Team Team Ti",
       "char_length": 653,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 11,
+      "id": 10,
       "source_name": "IFCPF Tournaments & Results (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/bc11b7db-b385-47f9-8321-d8f813a2d9c4/2022+IFCPF+World+Cup+-+Schedules+-+Men.pdf",
       "source_type": "pdf",
@@ -144,10 +133,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | PO Box 7026, Worcester Waterfront, 6864 South Africa info@ifcpf.com | www.ifcpf.com | IBAN NL93 ABNA 0542 4362 72 | KvK nr 61836915 1 Men’s World Cup 15 Teams Group A Group B Group C Group D A1 ENG B1 BRA C1 IRI D1 UKR A2 NED B2 IRE C2 US",
       "char_length": 3461,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 12,
+      "id": 11,
       "source_name": "IFCPF Tournaments & Results (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/718b9093-aec3-46af-bb3b-18280dfa80c0/20220323+Draw+procedure+Women%27s+World+Cup+Spain.pdf",
       "source_type": "pdf",
@@ -155,10 +144,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com | 2022 IFCPF Women’s World Cup Draw Procedure Location: Salou, Spain Dates: 7th May– 18th May 2022 1. The five (5) teams taking part in the World Cup will be placed into one (1) group of five (5) teams, play",
       "char_length": 929,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 13,
+      "id": 12,
       "source_name": "IFCPF Tournaments & Results (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/41ad350f-472e-4758-b1b5-3ae46df631a4/20220323+Draw+procedure+Men%27s+World+Cup+Spain.pdf",
       "source_type": "pdf",
@@ -166,10 +155,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com | 2022 IFCPF Men’s World Cup Draw Procedure Location: Salou, Spain Dates: 27th April – 16th May 2022 1. The fifteen (15) teams taking part in the World Cup shall be divided into four (4) groups of four (4/3)",
       "char_length": 2330,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 14,
+      "id": 13,
       "source_name": "IFCPF Tournaments & Results (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/4abe972b-6d87-4173-b41d-a8d833493c7b/IFCPF+-+AD+-+Results+Management+Procedures+Guide.pdf",
       "source_type": "pdf",
@@ -177,10 +166,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | P O Box 738 - Worcester 6849 - South Africa | www.ifcpf.com A.2 Analytical ADRV (Anti-Doping Rule Violation) Initial Review: • Reception by the TA (Testing Authority) of an Adverse Analytical Finding (AAF) issued by a WADA- accredited lab",
       "char_length": 6946,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 15,
+      "id": 14,
       "source_name": "IFCPF Tournaments & Results (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/71cbe2b1-a44d-47f0-a371-6837cb604ee6/IFCPF+-+2019++Clean+Sports+Report.pdf",
       "source_type": "pdf",
@@ -188,10 +177,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com CP Football: Clean Sport, Compliant Sport Anti-doping action within CP Football was implemented this 2019 year, not only to meet with fair competition criteria but also for IFCPF compliance tasks ensuring ap",
       "char_length": 2143,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 16,
+      "id": 15,
       "source_name": "IFCPF Official Results Page",
       "source_url": "https://www.ifcpf.com/tournaments/results",
       "source_type": "html",
@@ -209,10 +198,10 @@
       ],
       "excerpt": "Results - CP Football Member login Menu Match reports Showing 1 to 10 of 837 entries Show 10 25 50 100 entries Date Match Final Result Half time Tournament 2026-10-24 ENG - USA 2 - 1 0 - 0 2026 IFCPF Men's World Cup 2026-10-24 BRA - ESP 3 - 0 2 - 0 2026 IFCPF Men's World Cup 2026",
       "char_length": 1118,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 17,
+      "id": 16,
       "source_name": "IFCPF Official Results Page (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/f17c1cb9-92eb-4a5d-b46d-fbb532a7ec87/IFCPF+-+Competition+Rules+-+2022.pdf",
       "source_type": "pdf",
@@ -220,21 +209,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com Competition Rules 2022 IFCPF | Competition Rules | 2022 International Federation of CP Football | info@ifcpf.com | www.ifcpf.com 2 Introduction This document states the IFCPF Competition Rules which are appl",
       "char_length": 26916,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 18,
-      "source_name": "IFCPF Official Results Page (PDF)",
-      "source_url": "https://www.ifcpf.com/static/upload/raw/71933712-5882-4625-92cb-24bbacc9067d/IFCPF+-+Modifications+to+the+Laws+of+the+Game+-+2022.pdf",
-      "source_type": "pdf",
-      "category": "cp-football",
-      "status": "ok",
-      "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com Modifications to the IFAB Laws of the Game 2022 IFCPF | Modifications to the IFAB Laws of the Game | 2022 International Federation of CP Football | info@ifcpf.com | www.ifcpf.com 2 Introduction This document",
-      "char_length": 15620,
-      "fetched_at": "2026-11-28T19:37:25Z"
-    },
-    {
-      "id": 19,
+      "id": 17,
       "source_name": "IFCPF Official Results Page (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/dcc5743d-6f05-49b0-a01d-63755aeb6da6/2022+IFCPF+World+Cup+-+Schedules+-+Women.pdf",
       "source_type": "pdf",
@@ -242,10 +220,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | PO Box 7026, Worcester Waterfront, 6864 South Africa info@ifcpf.com | www.ifcpf.com | IBAN NL93 ABNA 0542 4362 72 | KvK nr 61836915 1 Women’s World Cup 5 Teams Group A A1 JPN A2 AUS A3 ESP A4 NED A5 USA Field Date Match Group Team Team Ti",
       "char_length": 653,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 20,
+      "id": 18,
       "source_name": "IFCPF Official Results Page (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/bc11b7db-b385-47f9-8321-d8f813a2d9c4/2022+IFCPF+World+Cup+-+Schedules+-+Men.pdf",
       "source_type": "pdf",
@@ -253,10 +231,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | PO Box 7026, Worcester Waterfront, 6864 South Africa info@ifcpf.com | www.ifcpf.com | IBAN NL93 ABNA 0542 4362 72 | KvK nr 61836915 1 Men’s World Cup 15 Teams Group A Group B Group C Group D A1 ENG B1 BRA C1 IRI D1 UKR A2 NED B2 IRE C2 US",
       "char_length": 3461,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 21,
+      "id": 19,
       "source_name": "IFCPF Official Results Page (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/718b9093-aec3-46af-bb3b-18280dfa80c0/20220323+Draw+procedure+Women%27s+World+Cup+Spain.pdf",
       "source_type": "pdf",
@@ -264,10 +242,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com | 2022 IFCPF Women’s World Cup Draw Procedure Location: Salou, Spain Dates: 7th May– 18th May 2022 1. The five (5) teams taking part in the World Cup will be placed into one (1) group of five (5) teams, play",
       "char_length": 929,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 22,
+      "id": 20,
       "source_name": "IFCPF Official Results Page (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/41ad350f-472e-4758-b1b5-3ae46df631a4/20220323+Draw+procedure+Men%27s+World+Cup+Spain.pdf",
       "source_type": "pdf",
@@ -275,10 +253,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com | 2022 IFCPF Men’s World Cup Draw Procedure Location: Salou, Spain Dates: 27th April – 16th May 2022 1. The fifteen (15) teams taking part in the World Cup shall be divided into four (4) groups of four (4/3)",
       "char_length": 2330,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 23,
+      "id": 21,
       "source_name": "IFCPF Official Results Page (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/4abe972b-6d87-4173-b41d-a8d833493c7b/IFCPF+-+AD+-+Results+Management+Procedures+Guide.pdf",
       "source_type": "pdf",
@@ -286,10 +264,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | P O Box 738 - Worcester 6849 - South Africa | www.ifcpf.com A.2 Analytical ADRV (Anti-Doping Rule Violation) Initial Review: • Reception by the TA (Testing Authority) of an Adverse Analytical Finding (AAF) issued by a WADA- accredited lab",
       "char_length": 6946,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 24,
+      "id": 22,
       "source_name": "IFCPF Official Results Page (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/71cbe2b1-a44d-47f0-a371-6837cb604ee6/IFCPF+-+2019++Clean+Sports+Report.pdf",
       "source_type": "pdf",
@@ -297,10 +275,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com CP Football: Clean Sport, Compliant Sport Anti-doping action within CP Football was implemented this 2019 year, not only to meet with fair competition criteria but also for IFCPF compliance tasks ensuring ap",
       "char_length": 2143,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 25,
+      "id": 23,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
       "source_type": "html",
@@ -318,10 +296,10 @@
       ],
       "excerpt": "Tournaments - CP Football Member login Menu 2026-10-25 The world stage isn't complete. But Fayetteville showed what it's missing. News More news Groups Group A mp w d l pts USA 3 3 0 0 9 Netherlands 3 2 0 1 6 Scotland 3 1 0 2 3 Canada 3 0 0 3 0 Group B mp w d l pts Brazil 3 2 1 0",
       "char_length": 4445,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 26,
+      "id": 24,
       "source_name": "IFCPF Tournament Standings & Matches (View 121) (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/f17c1cb9-92eb-4a5d-b46d-fbb532a7ec87/IFCPF+-+Competition+Rules+-+2022.pdf",
       "source_type": "pdf",
@@ -329,10 +307,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com Competition Rules 2022 IFCPF | Competition Rules | 2022 International Federation of CP Football | info@ifcpf.com | www.ifcpf.com 2 Introduction This document states the IFCPF Competition Rules which are appl",
       "char_length": 26916,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 27,
+      "id": 25,
       "source_name": "IFCPF Tournament Standings & Matches (View 121) (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/71933712-5882-4625-92cb-24bbacc9067d/IFCPF+-+Modifications+to+the+Laws+of+the+Game+-+2022.pdf",
       "source_type": "pdf",
@@ -340,10 +318,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com Modifications to the IFAB Laws of the Game 2022 IFCPF | Modifications to the IFAB Laws of the Game | 2022 International Federation of CP Football | info@ifcpf.com | www.ifcpf.com 2 Introduction This document",
       "char_length": 15620,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 28,
+      "id": 26,
       "source_name": "IFCPF Tournament Standings & Matches (View 121) (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/dcc5743d-6f05-49b0-a01d-63755aeb6da6/2022+IFCPF+World+Cup+-+Schedules+-+Women.pdf",
       "source_type": "pdf",
@@ -351,10 +329,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | PO Box 7026, Worcester Waterfront, 6864 South Africa info@ifcpf.com | www.ifcpf.com | IBAN NL93 ABNA 0542 4362 72 | KvK nr 61836915 1 Women’s World Cup 5 Teams Group A A1 JPN A2 AUS A3 ESP A4 NED A5 USA Field Date Match Group Team Team Ti",
       "char_length": 653,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 29,
+      "id": 27,
       "source_name": "IFCPF Tournament Standings & Matches (View 121) (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/bc11b7db-b385-47f9-8321-d8f813a2d9c4/2022+IFCPF+World+Cup+-+Schedules+-+Men.pdf",
       "source_type": "pdf",
@@ -362,10 +340,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | PO Box 7026, Worcester Waterfront, 6864 South Africa info@ifcpf.com | www.ifcpf.com | IBAN NL93 ABNA 0542 4362 72 | KvK nr 61836915 1 Men’s World Cup 15 Teams Group A Group B Group C Group D A1 ENG B1 BRA C1 IRI D1 UKR A2 NED B2 IRE C2 US",
       "char_length": 3461,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 30,
+      "id": 28,
       "source_name": "IFCPF Tournament Standings & Matches (View 121) (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/718b9093-aec3-46af-bb3b-18280dfa80c0/20220323+Draw+procedure+Women%27s+World+Cup+Spain.pdf",
       "source_type": "pdf",
@@ -373,10 +351,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com | 2022 IFCPF Women’s World Cup Draw Procedure Location: Salou, Spain Dates: 7th May– 18th May 2022 1. The five (5) teams taking part in the World Cup will be placed into one (1) group of five (5) teams, play",
       "char_length": 929,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 31,
+      "id": 29,
       "source_name": "IFCPF Tournament Standings & Matches (View 121) (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/41ad350f-472e-4758-b1b5-3ae46df631a4/20220323+Draw+procedure+Men%27s+World+Cup+Spain.pdf",
       "source_type": "pdf",
@@ -384,10 +362,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com | 2022 IFCPF Men’s World Cup Draw Procedure Location: Salou, Spain Dates: 27th April – 16th May 2022 1. The fifteen (15) teams taking part in the World Cup shall be divided into four (4) groups of four (4/3)",
       "char_length": 2330,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 32,
+      "id": 30,
       "source_name": "IFCPF Tournament Standings & Matches (View 121) (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/4abe972b-6d87-4173-b41d-a8d833493c7b/IFCPF+-+AD+-+Results+Management+Procedures+Guide.pdf",
       "source_type": "pdf",
@@ -395,10 +373,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | P O Box 738 - Worcester 6849 - South Africa | www.ifcpf.com A.2 Analytical ADRV (Anti-Doping Rule Violation) Initial Review: • Reception by the TA (Testing Authority) of an Adverse Analytical Finding (AAF) issued by a WADA- accredited lab",
       "char_length": 6946,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 33,
+      "id": 31,
       "source_name": "IFCPF Tournament Standings & Matches (View 121) (PDF)",
       "source_url": "https://www.ifcpf.com/static/upload/raw/71cbe2b1-a44d-47f0-a371-6837cb604ee6/IFCPF+-+2019++Clean+Sports+Report.pdf",
       "source_type": "pdf",
@@ -406,10 +384,10 @@
       "status": "ok",
       "excerpt": "International Federation of CP Football | info@ifcpf.com | www.ifcpf.com CP Football: Clean Sport, Compliant Sport Anti-doping action within CP Football was implemented this 2019 year, not only to meet with fair competition criteria but also for IFCPF compliance tasks ensuring ap",
       "char_length": 2143,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 34,
+      "id": 32,
       "source_name": "ESPN Soccer News RSS",
       "source_url": "https://www.espn.com/espn/rss/soccer/news",
       "source_type": "rss",
@@ -418,22 +396,22 @@
       "discovered_pdfs": [],
       "excerpt": "",
       "char_length": 0,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 35,
+      "id": 33,
       "source_name": "BBC Sport Football RSS",
       "source_url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "source_type": "rss",
       "category": "world-football",
       "status": "ok",
       "discovered_pdfs": [],
-      "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/football http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/football RSS for Node Sat, 28 Nov 2026 19:39:04 GMT 15 <![CDATA[From jeers to European dreams - how Farke transformed Leeds]]> ht",
-      "char_length": 13991,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/football http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/football RSS for Node Sun, 29 Nov 2026 03:52:46 GMT 15 <![CDATA[A defence fit for relegation - no Man Utd honeymoon for Pochettin",
+      "char_length": 13708,
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 36,
+      "id": 34,
       "source_name": "ESPN NBA News RSS",
       "source_url": "https://www.espn.com/espn/rss/nba/news",
       "source_type": "rss",
@@ -442,22 +420,22 @@
       "discovered_pdfs": [],
       "excerpt": "",
       "char_length": 0,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 37,
+      "id": 35,
       "source_name": "BBC Sport Basketball RSS",
       "source_url": "https://feeds.bbci.co.uk/sport/basketball/rss.xml",
       "source_type": "rss",
       "category": "basketball",
       "status": "ok",
       "discovered_pdfs": [],
-      "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/basketball http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/basketball RSS for Node Sat, 28 Nov 2026 19:39:06 GMT 15 <![CDATA[NBA plans to invest 10bn euros in European arenas]]> https://",
+      "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/basketball http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/basketball RSS for Node Sun, 29 Nov 2026 03:52:46 GMT 15 <![CDATA[NBA plans to invest 10bn euros in European arenas]]> https://",
       "char_length": 4375,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 38,
+      "id": 36,
       "source_name": "ESPN F1 News RSS",
       "source_url": "https://www.espn.com/espn/rss/f1/news",
       "source_type": "rss",
@@ -466,22 +444,22 @@
       "discovered_pdfs": [],
       "excerpt": "",
       "char_length": 0,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 39,
+      "id": 37,
       "source_name": "BBC Sport Formula 1 RSS",
       "source_url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "source_type": "rss",
       "category": "motorsport",
       "status": "ok",
       "discovered_pdfs": [],
-      "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/formula1 http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/formula1 RSS for Node Sat, 28 Nov 2026 19:39:04 GMT 15 <![CDATA[Mercedes set pace in eventful Qatar second practice]]> https://ww",
-      "char_length": 15174,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/formula1 http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/formula1 RSS for Node Sun, 29 Nov 2026 03:52:46 GMT 15 <![CDATA[Russell looks to change 'rubbish' race performances]]> https://ww",
+      "char_length": 15571,
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 40,
+      "id": 38,
       "source_name": "ESPN Tennis News RSS",
       "source_url": "https://www.espn.com/espn/rss/tennis/news",
       "source_type": "rss",
@@ -490,22 +468,22 @@
       "discovered_pdfs": [],
       "excerpt": "",
       "char_length": 0,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 41,
+      "id": 39,
       "source_name": "BBC Sport Tennis RSS",
       "source_url": "https://feeds.bbci.co.uk/sport/tennis/rss.xml",
       "source_type": "rss",
       "category": "tennis",
       "status": "ok",
       "discovered_pdfs": [],
-      "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/tennis http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/tennis RSS for Node Sat, 28 Nov 2026 19:39:15 GMT 15 <![CDATA['Best in world' Alcaraz stars for Spain as GB miss out on Davis Cup f",
-      "char_length": 13452,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/tennis http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/tennis RSS for Node Sun, 29 Nov 2026 03:52:44 GMT 15 <![CDATA['Best in world' Alcaraz stars for Spain as GB miss out on Davis Cup f",
+      "char_length": 13445,
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 42,
+      "id": 40,
       "source_name": "ESPN General Sports RSS",
       "source_url": "https://www.espn.com/espn/rss/news",
       "source_type": "rss",
@@ -514,34 +492,34 @@
       "discovered_pdfs": [],
       "excerpt": "",
       "char_length": 0,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 43,
+      "id": 41,
       "source_name": "BBC Sport All Sports RSS",
       "source_url": "https://feeds.bbci.co.uk/sport/rss.xml",
       "source_type": "rss",
       "category": "multi-sport",
       "status": "ok",
       "discovered_pdfs": [],
-      "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport RSS for Node Sat, 28 Nov 2026 19:39:10 GMT 15 <![CDATA[All Blacks take revenge on untidy England in Twickenham rain]]> https://www.bbc.co.",
-      "char_length": 13545,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport RSS for Node Sun, 29 Nov 2026 03:52:53 GMT 15 <![CDATA[A defence fit for relegation - no Man Utd honeymoon for Pochettino]]> https://www.b",
+      "char_length": 15130,
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 44,
+      "id": 42,
       "source_name": "BBC Sport Motorsport RSS",
       "source_url": "https://feeds.bbci.co.uk/sport/motorsport/rss.xml",
       "source_type": "rss",
       "category": "motorsport",
       "status": "ok",
       "discovered_pdfs": [],
-      "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/motorsport http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/motorsport RSS for Node Sat, 28 Nov 2026 19:39:13 GMT 15 <![CDATA[Eight-time champion Marquez to retire from MotoGP]]> https://",
+      "excerpt": "<![CDATA[BBC Sport]]> https://www.bbc.co.uk/sport/motorsport http://news.bbc.co.uk/sol/shared/img/sport_120x60.gif BBC Sport https://www.bbc.co.uk/sport/motorsport RSS for Node Sun, 29 Nov 2026 03:52:58 GMT 15 <![CDATA[Eight-time champion Marquez to retire from MotoGP]]> https://",
       "char_length": 4861,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     },
     {
-      "id": 45,
+      "id": 43,
       "source_name": "ESPN Formula 1 RSS",
       "source_url": "https://www.espn.com/espn/rss/rpm/news",
       "source_type": "rss",
@@ -550,7 +528,7 @@
       "discovered_pdfs": [],
       "excerpt": "",
       "char_length": 0,
-      "fetched_at": "2026-11-28T19:37:25Z"
+      "fetched_at": "2026-11-29T03:51:18Z"
     }
   ]
 }

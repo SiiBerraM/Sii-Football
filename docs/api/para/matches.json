@@ -8,38 +8,50 @@
     {
       "match_id": "bli-1",
       "category": "blind-football",
-      "home_team": "Korea",
+      "home_team": "South Korea",
       "away_team": "Poland",
       "home_score": 6,
       "away_score": 0,
       "status": "finished",
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "KOR",
+      "home_logo": "https://flagcdn.com/w80/kr.png",
+      "away_code": "POL",
+      "away_logo": "https://flagcdn.com/w80/pl.png"
     },
     {
       "match_id": "bli-2",
       "category": "blind-football",
-      "home_team": "Korea",
+      "home_team": "South Korea",
       "away_team": "India",
       "home_score": 3,
       "away_score": 0,
       "status": "finished",
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "KOR",
+      "home_logo": "https://flagcdn.com/w80/kr.png",
+      "away_code": "IND",
+      "away_logo": "https://flagcdn.com/w80/in.png"
     },
     {
       "match_id": "bli-3",
       "category": "blind-football",
       "home_team": "Italy",
-      "away_team": "Korea",
+      "away_team": "South Korea",
       "home_score": 1,
       "away_score": 0,
       "status": "finished",
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "ITA",
+      "home_logo": "https://flagcdn.com/w80/it.png",
+      "away_code": "KOR",
+      "away_logo": "https://flagcdn.com/w80/kr.png"
     },
     {
       "match_id": "bli-4",
@@ -51,7 +63,11 @@
       "status": "finished",
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "POL",
+      "home_logo": "https://flagcdn.com/w80/pl.png",
+      "away_code": "IRN",
+      "away_logo": "https://flagcdn.com/w80/ir.png"
     },
     {
       "match_id": "bli-5",
@@ -63,7 +79,11 @@
       "status": "finished",
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "POL",
+      "home_logo": "https://flagcdn.com/w80/pl.png",
+      "away_code": "IND",
+      "away_logo": "https://flagcdn.com/w80/in.png"
     },
     {
       "match_id": "bli-6",
@@ -75,115 +95,155 @@
       "status": "finished",
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "IRN",
+      "home_logo": "https://flagcdn.com/w80/ir.png",
+      "away_code": "ENG",
+      "away_logo": "https://flagcdn.com/w80/gb-eng.png"
     },
     {
       "match_id": "cpf-1",
       "category": "cp-football",
-      "home_team": "Bra",
-      "away_team": "Esp",
+      "home_team": "Brazil",
+      "away_team": "Spain",
       "home_score": 3,
       "away_score": 0,
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "BRA",
+      "home_logo": "https://flagcdn.com/w80/br.png",
+      "away_code": "ESP",
+      "away_logo": "https://flagcdn.com/w80/es.png"
     },
     {
       "match_id": "cpf-2",
       "category": "cp-football",
-      "home_team": "Sco",
-      "away_team": "Ned",
+      "home_team": "Scotland",
+      "away_team": "Netherlands",
       "home_score": 1,
       "away_score": 12,
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "SCO",
+      "home_logo": "https://flagcdn.com/w80/gb-sct.png",
+      "away_code": "NED",
+      "away_logo": "https://flagcdn.com/w80/nl.png"
     },
     {
       "match_id": "cpf-3",
       "category": "cp-football",
-      "home_team": "Idn",
-      "away_team": "Irl",
+      "home_team": "Indonesia",
+      "away_team": "Ireland",
       "home_score": 6,
       "away_score": 7,
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "IDN",
+      "home_logo": "https://flagcdn.com/w80/id.png",
+      "away_code": "IRL",
+      "away_logo": "https://flagcdn.com/w80/ie.png"
     },
     {
       "match_id": "cpf-4",
       "category": "cp-football",
-      "home_team": "Aus",
+      "home_team": "Australia",
       "away_team": "Chi",
       "home_score": 1,
       "away_score": 2,
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "AUS",
+      "home_logo": "https://flagcdn.com/w80/au.png",
+      "away_code": null,
+      "away_logo": null
     },
     {
       "match_id": "cpf-5",
       "category": "cp-football",
-      "home_team": "Jpn",
-      "away_team": "Can",
+      "home_team": "Japan",
+      "away_team": "Canada",
       "home_score": 0,
       "away_score": 4,
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "JPN",
+      "home_logo": "https://flagcdn.com/w80/jp.png",
+      "away_code": "CAN",
+      "away_logo": "https://flagcdn.com/w80/ca.png"
     },
     {
       "match_id": "cpf-6",
       "category": "cp-football",
-      "home_team": "Aus",
-      "away_team": "Usa",
+      "home_team": "Australia",
+      "away_team": "USA",
       "home_score": 2,
       "away_score": 3,
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "AUS",
+      "home_logo": "https://flagcdn.com/w80/au.png",
+      "away_code": "USA",
+      "away_logo": "https://flagcdn.com/w80/us.png"
     },
     {
       "match_id": "cpf-7",
       "category": "cp-football",
-      "home_team": "Irl",
-      "away_team": "Fin",
+      "home_team": "Ireland",
+      "away_team": "Finland",
       "home_score": 3,
       "away_score": 4,
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "IRL",
+      "home_logo": "https://flagcdn.com/w80/ie.png",
+      "away_code": "FIN",
+      "away_logo": "https://flagcdn.com/w80/fi.png"
     },
     {
       "match_id": "cpf-8",
       "category": "cp-football",
-      "home_team": "Jpn",
-      "away_team": "Ned",
+      "home_team": "Japan",
+      "away_team": "Netherlands",
       "home_score": 3,
       "away_score": 2,
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "JPN",
+      "home_logo": "https://flagcdn.com/w80/jp.png",
+      "away_code": "NED",
+      "away_logo": "https://flagcdn.com/w80/nl.png"
     },
     {
       "match_id": "cpf-9",
       "category": "cp-football",
-      "home_team": "Usa",
-      "away_team": "Esp",
+      "home_team": "USA",
+      "away_team": "Spain",
       "home_score": 2,
       "away_score": 0,
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-11-25T20:31:04Z"
+      "fetched_at": "2026-11-25T20:31:04Z",
+      "home_code": "USA",
+      "home_logo": "https://flagcdn.com/w80/us.png",
+      "away_code": "ESP",
+      "away_logo": "https://flagcdn.com/w80/es.png"
     },
     {
       "match_id": "fb-1",
@@ -194,7 +254,12 @@
       "away_score": 1,
       "status": "finished",
       "source_name": "Botola Pro Reference",
-      "source_url": "https://siiberram.github.io/Sii-Football/"
+      "source_url": "https://siiberram.github.io/Sii-Football/",
+      "home_code": null,
+      "home_logo": null,
+      "away_code": null,
+      "away_logo": null,
+      "fetched_at": "2026-11-26T04:27:46Z"
     },
     {
       "match_id": "bball-1",
@@ -205,7 +270,12 @@
       "away_score": 74,
       "status": "finished",
       "source_name": "Basketball Reference",
-      "source_url": "https://siiberram.github.io/Sii-Football/"
+      "source_url": "https://siiberram.github.io/Sii-Football/",
+      "home_code": null,
+      "home_logo": null,
+      "away_code": null,
+      "away_logo": null,
+      "fetched_at": "2026-11-26T04:27:46Z"
     },
     {
       "match_id": "vball-1",
@@ -216,7 +286,12 @@
       "away_score": 1,
       "status": "finished",
       "source_name": "Volleyball Reference",
-      "source_url": "https://siiberram.github.io/Sii-Football/"
+      "source_url": "https://siiberram.github.io/Sii-Football/",
+      "home_code": null,
+      "home_logo": null,
+      "away_code": null,
+      "away_logo": null,
+      "fetched_at": "2026-11-26T04:27:46Z"
     },
     {
       "match_id": "para-ath-1",
@@ -227,7 +302,12 @@
       "away_score": 2,
       "status": "finished",
       "source_name": "Para Athletics Reference",
-      "source_url": "https://siiberram.github.io/Sii-Football/"
+      "source_url": "https://siiberram.github.io/Sii-Football/",
+      "home_code": null,
+      "home_logo": null,
+      "away_code": null,
+      "away_logo": null,
+      "fetched_at": "2026-11-26T04:27:46Z"
     },
     {
       "match_id": "football-20",
@@ -238,7 +318,12 @@
       "away_score": 1,
       "status": "finished",
       "source_name": "Sii-Football Manual Entry",
-      "source_url": "https://siiberram.github.io/Sii-Football/"
+      "source_url": "https://siiberram.github.io/Sii-Football/",
+      "home_code": null,
+      "home_logo": null,
+      "away_code": null,
+      "away_logo": null,
+      "fetched_at": "2026-11-26T04:27:46Z"
     }
   ]
 }
