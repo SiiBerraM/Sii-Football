@@ -1,0 +1,9 @@
+{
+  "datasets": [
+    {
+      "id": "morocco-amateur-d10",
+      "name": "الدوري المغربي للهواة - الدرجة 10",
+      "url": "/api/manual/morocco-amateur-d10.json"
+    }
+  ]
+}
