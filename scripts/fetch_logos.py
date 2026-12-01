@@ -99,11 +99,28 @@ def pick_team(name, sport, teams):
             "country": t.get("strCountry"), "tsdb_id": t.get("idTeam"), "match": best[2]}
 
 
+SUFFIX = re.compile(r"\s+(women|woman|ladies|femenino|w)$", re.I)
+
+
+def variants(name):
+    out, v = [name], name
+    while True:
+        m = SUFFIX.sub("", v).strip()
+        if not m or m == v:
+            return out
+        out.append(m)
+        v = m
+
+
 def find_team(name, sport, cache):
-    def go():
-        d = fetch_json(BASE + "searchteams.php?t=" + urllib.parse.quote(name))
-        return pick_team(name, sport, (d or {}).get("teams"))
-    return cached(cache, f"team|{sport}|{norm(name)}", go)
+    for i, v in enumerate(variants(name)):
+        def go(v=v):
+            d = fetch_json(BASE + "searchteams.php?t=" + urllib.parse.quote(v))
+            return pick_team(v, sport, (d or {}).get("teams"))
+        r = cached(cache, f"team|{sport}|{norm(v)}", go)
+        if r:
+            return dict(r, match="variant", note="base club crest (women's team)") if i else r
+    return None
 
 
 def find_league(name, all_leagues, cache):
