@@ -56,9 +56,9 @@
       "away_team": "نادي الرعب",
       "home_team_id": "najm-ifriquia-04",
       "away_team_id": "nadi-al-raab",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 12,
+      "away_score": 2,
+      "status": "played",
       "venue": null
     }
   ],
