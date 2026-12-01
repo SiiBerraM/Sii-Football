@@ -36,6 +36,7 @@ jobs:
           python scripts/merge_v1.py
           python scripts/clean_api.py
           python scripts/validate_api.py
+          TSDB_MAX_NEW=300 python scripts/fetch_logos.py || echo "::warning::logo import failed"
           python - << 'PY'
           import json, os, subprocess, sys
 
@@ -95,7 +96,7 @@ jobs:
 
       - name: Sync para-football API to docs/api
         run: |
-          python3 -c 'import shutil, os; os.makedirs("docs/api/para", exist_ok=True); files = ["siimatchmind_summary.json", "leagues.json", "matches.json", "teams.json", "standings.json", "news.json", "sources.json", "disclaimer.json"]; [ (shutil.copy2(os.path.join("api", f), os.path.join("docs/api", f)), shutil.copy2(os.path.join("api", f), os.path.join("docs/api/para", f))) for f in files if os.path.exists(os.path.join("api", f)) ]; shutil.copy2("api/index.json", "docs/api/para/index.json")'
+          python3 -c 'import shutil, os; os.makedirs("docs/api/para", exist_ok=True); files = ["siimatchmind_summary.json", "leagues.json", "matches.json", "teams.json", "standings.json", "news.json", "sources.json", "disclaimer.json", "logos.json"]; [ (shutil.copy2(os.path.join("api", f), os.path.join("docs/api", f)), shutil.copy2(os.path.join("api", f), os.path.join("docs/api/para", f))) for f in files if os.path.exists(os.path.join("api", f)) ]; shutil.copy2("api/index.json", "docs/api/para/index.json")'
       - name: Commit and push updated API files
         run: |
           git config user.name "github-actions[bot]"
