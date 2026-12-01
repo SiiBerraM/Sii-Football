@@ -1,0 +1,566 @@
+{
+  "team|Soccer|angola": {
+    "t": 1796156724.560244,
+    "res": {
+      "name": "Angola",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bm2gzt1553208021.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ghcmgt1725671617.png",
+      "country": "Angola",
+      "tsdb_id": "136485",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|brazil": {
+    "t": 1796156728.808586,
+    "res": {
+      "name": "Brazil",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jl6dip1726167280.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/isajst1668434350.png",
+      "country": "Brazil",
+      "tsdb_id": "134496",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|egypt": {
+    "t": 1796156733.1112714,
+    "res": {
+      "name": "Egypt",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uheyzo1742102234.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/0ewzff1740102372.png",
+      "country": "Egypt",
+      "tsdb_id": "136138",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|england": {
+    "t": 1796156737.4107985,
+    "res": {
+      "name": "England",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vf5ttc1726166739.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/3eklex1591997885.png",
+      "country": "England",
+      "tsdb_id": "133914",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|ghana": {
+    "t": 1796156741.6993678,
+    "res": {
+      "name": "Ghana",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j589xw1751526124.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/jhalsc1740105058.png",
+      "country": "Ghana",
+      "tsdb_id": "134513",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|iraq": {
+    "t": 1796156746.241806,
+    "res": {
+      "name": "Iraq",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/aqidfn1742100110.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/14jl2g1761234378.png",
+      "country": "Iraq",
+      "tsdb_id": "140148",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|italy": {
+    "t": 1796156750.4447672,
+    "res": {
+      "name": "Italy",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fxijcp1726167035.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/tzlhkz1672949939.png",
+      "country": "Italy",
+      "tsdb_id": "133910",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|morocco": {
+    "t": 1796156755.0288422,
+    "res": {
+      "name": "Morocco",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hbmwkj1731791275.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/4yyad31742006394.png",
+      "country": "Morocco",
+      "tsdb_id": "136139",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|poland": {
+    "t": 1796156759.322517,
+    "res": {
+      "name": "Poland",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ttvrxy1455466076.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/jb4qdb1779476365.png",
+      "country": "Poland",
+      "tsdb_id": "133901",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|turkey": {
+    "t": 1796156763.5951934,
+    "res": {
+      "name": "Turkey",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vhi9951794738535.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/lwrfk61780503784.png",
+      "country": "Turkey",
+      "tsdb_id": "135985",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|usa": {
+    "t": 1796156767.8712885,
+    "res": {
+      "name": "USA",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/21f0oi1597948195.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/b09tk51597948183.png",
+      "country": "United States",
+      "tsdb_id": "134514",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|argentina": {
+    "t": 1796156772.1475832,
+    "res": {
+      "name": "Argentina",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3zplhu1726167477.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/r7pn8c1726167467.png",
+      "country": "Argentina",
+      "tsdb_id": "134509",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|china": {
+    "t": 1796156776.3572073,
+    "res": {
+      "name": "China",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pycrnz1710606856.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/2rtjkn1597945645.png",
+      "country": "China",
+      "tsdb_id": "134579",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|colombia": {
+    "t": 1796156780.593242,
+    "res": {
+      "name": "Colombia",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4ymyku1691180081.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/216ygz1691180247.png",
+      "country": "Colombia",
+      "tsdb_id": "134501",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|costarica": {
+    "t": 1796156784.8765237,
+    "res": {
+      "name": "Costa Rica",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bss90a1637840151.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ynwza91597946027.png",
+      "country": "Costa Rica",
+      "tsdb_id": "134505",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|france": {
+    "t": 1796156789.099007,
+    "res": {
+      "name": "France",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ejx5za1788198941.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/a9iwwu1590266006.png",
+      "country": "France",
+      "tsdb_id": "133913",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|india": {
+    "t": 1796156793.3762803,
+    "res": {
+      "name": "India",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kgpver1597857601.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/md2gam1597857600.png",
+      "country": "India",
+      "tsdb_id": "140157",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|iran": {
+    "t": 1796156797.7657301,
+    "res": {
+      "name": "Iran",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uttpvw1455465617.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/qjzw4e1597860577.png",
+      "country": "Iran",
+      "tsdb_id": "134511",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|mali": {
+    "t": 1796156801.9822001,
+    "res": {
+      "name": "Mali",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/urrruy1455465656.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/dhrh451740107466.png",
+      "country": "Mali",
+      "tsdb_id": "134580",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|mexico": {
+    "t": 1796156806.3559582,
+    "res": {
+      "name": "Mexico",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3rmosi1748525208.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/76mvr81597946801.png",
+      "country": "Mexico",
+      "tsdb_id": "134497",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|russia": {
+    "t": 1796156810.6245542,
+    "res": {
+      "name": "Russia",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/nz50i51689197440.png",
+      "logo": null,
+      "country": "Russia",
+      "tsdb_id": "133903",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|southkorea": {
+    "t": 1796156814.9484243,
+    "res": {
+      "name": "South Korea",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/a8nqfs1589564916.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/4r9qrc1597947773.png",
+      "country": "South Korea",
+      "tsdb_id": "134517",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|spain": {
+    "t": 1796156819.226206,
+    "res": {
+      "name": "Spain",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ncgqyr1726166942.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/5p8fhy1616514698.png",
+      "country": "Spain",
+      "tsdb_id": "133909",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|thailand": {
+    "t": 1796156823.4885862,
+    "res": {
+      "name": "Thailand",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/mx57ux1597937566.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/p3lnxd1597937565.png",
+      "country": "Thailand",
+      "tsdb_id": "140162",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|australia": {
+    "t": 1796156827.7112095,
+    "res": {
+      "name": "Australia",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/eylq8x1781926138.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/pmbrbx1597946657.png",
+      "country": "Australia",
+      "tsdb_id": "134500",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|canada": {
+    "t": 1796156831.9506376,
+    "res": {
+      "name": "Canada",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2t631f1595154867.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/kvexmu1595154868.png",
+      "country": "Canada",
+      "tsdb_id": "140073",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|chi": {
+    "t": 1796156836.2656496,
+    "res": null
+  },
+  "team|Soccer|finland": {
+    "t": 1796156840.4920187,
+    "res": {
+      "name": "Finland",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wgvfd21730303889.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/m0srbu1794972323.png",
+      "country": "Finland",
+      "tsdb_id": "136468",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|indonesia": {
+    "t": 1796156844.7702441,
+    "res": {
+      "name": "Indonesia",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hkg0st1656933330.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/cna1rf1597858043.png",
+      "country": "Indonesia",
+      "tsdb_id": "140164",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|ireland": {
+    "t": 1796156848.9856958,
+    "res": {
+      "name": "Ireland",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3vq2cl1679073105.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/4ry88x1794972651.png",
+      "country": "Ireland",
+      "tsdb_id": "133911",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|japan": {
+    "t": 1796156853.2357683,
+    "res": {
+      "name": "Japan",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ffsyxz1591989843.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/i6gb8y1779185584.png",
+      "country": "Japan",
+      "tsdb_id": "134503",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|netherlands": {
+    "t": 1796156857.484591,
+    "res": {
+      "name": "Netherlands",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1p0hr41593787110.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/eo30rc1668866416.png",
+      "country": "The Netherlands",
+      "tsdb_id": "133905",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|scotland": {
+    "t": 1796156861.8383462,
+    "res": {
+      "name": "Scotland",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3691i11552945146.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/kz9e6m1718110195.png",
+      "country": "Scotland",
+      "tsdb_id": "136450",
+      "match": "exact"
+    }
+  },
+  "all_leagues": {
+    "t": 1796156866.0153491,
+    "res": [
+      {
+        "idLeague": "4328",
+        "strLeague": "English Premier League",
+        "strSport": "Soccer",
+        "strLeagueAlternate": null
+      },
+      {
+        "idLeague": "4329",
+        "strLeague": "English League Championship",
+        "strSport": "Soccer",
+        "strLeagueAlternate": null
+      },
+      {
+        "idLeague": "4330",
+        "strLeague": "Scottish Premier League",
+        "strSport": "Soccer",
+        "strLeagueAlternate": null
+      },
+      {
+        "idLeague": "4331",
+        "strLeague": "German Bundesliga",
+        "strSport": "Soccer",
+        "strLeagueAlternate": null
+      },
+      {
+        "idLeague": "4332",
+        "strLeague": "Italian Serie A",
+        "strSport": "Soccer",
+        "strLeagueAlternate": null
+      },
+      {
+        "idLeague": "4334",
+        "strLeague": "French Ligue 1",
+        "strSport": "Soccer",
+        "strLeagueAlternate": null
+      },
+      {
+        "idLeague": "4335",
+        "strLeague": "Spanish La Liga",
+        "strSport": "Soccer",
+        "strLeagueAlternate": null
+      },
+      {
+        "idLeague": "4336",
+        "strLeague": "Greek Super League 1",
+        "strSport": "Soccer",
+        "strLeagueAlternate": null
+      },
+      {
+        "idLeague": "4337",
+        "strLeague": "Dutch Eredivisie",
+        "strSport": "Soccer",
+        "strLeagueAlternate": null
+      },
+      {
+        "idLeague": "4338",
+        "strLeague": "Belgian Pro League",
+        "strSport": "Soccer",
+        "strLeagueAlternate": null
+      }
+    ]
+  },
+  "league|englishpremierleague": {
+    "t": 1796156870.269641,
+    "res": {
+      "name": "English Premier League",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+      "logo": "https://r2.thesportsdb.com/images/media/league/logo/4c377s1535214890.png",
+      "country": "England",
+      "tsdb_id": "4328",
+      "match": "exact"
+    }
+  },
+  "league|englishleaguechampionship": {
+    "t": 1796156874.49583,
+    "res": {
+      "name": "English League Championship",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/ty5a681688770169.png",
+      "logo": "https://r2.thesportsdb.com/images/media/league/logo/opr0go1785040327.png",
+      "country": "England",
+      "tsdb_id": "4329",
+      "match": "exact"
+    }
+  },
+  "league|spanishlaliga": {
+    "t": 1796156878.6722536,
+    "res": {
+      "name": "Spanish La Liga",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+      "logo": "https://r2.thesportsdb.com/images/media/league/logo/gq4b1r1687707889.png",
+      "country": "Spain",
+      "tsdb_id": "4335",
+      "match": "exact"
+    }
+  },
+  "league|germanbundesliga": {
+    "t": 1796156882.905557,
+    "res": {
+      "name": "German Bundesliga",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
+      "logo": "https://r2.thesportsdb.com/images/media/league/logo/620ayu1534764709.png",
+      "country": "Germany",
+      "tsdb_id": "4331",
+      "match": "exact"
+    }
+  },
+  "league|italianseriea": {
+    "t": 1796156887.1270661,
+    "res": {
+      "name": "Italian Serie A",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png",
+      "logo": "https://r2.thesportsdb.com/images/media/league/logo/b0hv7o1719640507.png",
+      "country": "Italy",
+      "tsdb_id": "4332",
+      "match": "exact"
+    }
+  },
+  "league|frenchligue1": {
+    "t": 1796157023.3544157,
+    "res": {
+      "name": "French Ligue 1",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/9f7z9d1742983155.png",
+      "logo": "https://r2.thesportsdb.com/images/media/league/logo/pp71fp1719637991.png",
+      "country": "France",
+      "tsdb_id": "4334",
+      "match": "exact"
+    }
+  },
+  "league|dutcheredivisie": {
+    "t": 1796157032.5361216,
+    "res": {
+      "name": "Dutch Eredivisie",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/5cdsu21725984946.png",
+      "logo": "https://r2.thesportsdb.com/images/media/league/logo/eqkp6y1730021212.png",
+      "country": "The Netherlands",
+      "tsdb_id": "4337",
+      "match": "exact"
+    }
+  },
+  "league|scottishpremierleague": {
+    "t": 1796157050.5822737,
+    "res": {
+      "name": "Scottish Premier League",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/72d3zc1688333496.png",
+      "logo": "https://r2.thesportsdb.com/images/media/league/logo/a5712p1688333933.png",
+      "country": "Scotland",
+      "tsdb_id": "4330",
+      "match": "exact"
+    }
+  },
+  "all_sports": {
+    "t": 1796157072.1541085,
+    "res": [
+      {
+        "strSport": "Soccer",
+        "icon": "https://www.thesportsdb.com/images/icons/sports/soccer.png",
+        "thumb": "https://www.thesportsdb.com/images/sports/soccer.jpg"
+      },
+      {
+        "strSport": "Motorsport",
+        "icon": "https://www.thesportsdb.com/images/icons/sports/motorsport.png",
+        "thumb": "https://www.thesportsdb.com/images/sports/motorsport.jpg"
+      }
+    ]
+  }
+}
