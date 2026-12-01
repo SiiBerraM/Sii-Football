@@ -104,8 +104,16 @@ jobs:
           git add -A
           if ! git diff --staged --quiet; then
             git commit -m "chore: update para-football API endpoints [skip ci]"
-            git pull --rebase origin main
-            git push origin main
+            ok=0
+            for i in 1 2 3; do
+              if git pull --rebase -X theirs origin main && git push origin main; then
+                ok=1
+                break
+              fi
+              git rebase --abort || true
+              sleep 10
+            done
+            [ "$ok" = 1 ] || exit 1
           fi
 
       - name: Notify on workflow failure
