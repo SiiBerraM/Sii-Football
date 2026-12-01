@@ -1430,5 +1430,1709 @@
   "team|Basketball|essexrebelswomen": {
     "t": 1796158089.8241541,
     "res": null
+  },
+  "team|Basketball|esteponawomen": {
+    "t": 1796159142.4110794,
+    "res": null
+  },
+  "team|Basketball|estudiantesb": {
+    "t": 1796159146.7320187,
+    "res": {
+      "name": "Estudiantes B",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/t9lm7v1785573889.png",
+      "logo": null,
+      "country": "Spain",
+      "tsdb_id": "156417",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|fairfield": {
+    "t": 1796159151.0392072,
+    "res": {
+      "name": "Fairfield",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6359z81581953410.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/fa8y021581953467.png",
+      "country": "United States",
+      "tsdb_id": "138691",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|fairleighdickinsonwomen": {
+    "t": 1796159155.2013228,
+    "res": null
+  },
+  "team|Basketball|falconwomen": {
+    "t": 1796159159.3696015,
+    "res": null
+  },
+  "team|Basketball|fiji": {
+    "t": 1796159163.6928253,
+    "res": null
+  },
+  "team|Basketball|floridaatlantic": {
+    "t": 1796159167.8562315,
+    "res": null
+  },
+  "team|Basketball|floridagulfcoast": {
+    "t": 1796159172.1729105,
+    "res": {
+      "name": "Florida Gulf Coast",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4fmtag1582053319.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/hwa39v1582053342.png",
+      "country": "United States",
+      "tsdb_id": "138791",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|floridagulfcoastwomen": {
+    "t": 1796159176.323546,
+    "res": {
+      "name": "Florida Gulf Coast Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/anrdiz1767782740.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "154284",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|floridainternationalwomen": {
+    "t": 1796159180.4668977,
+    "res": null
+  },
+  "team|Basketball|floridastate": {
+    "t": 1796159184.7300668,
+    "res": null
+  },
+  "team|Basketball|fordhamramswomen": {
+    "t": 1796159188.8901532,
+    "res": null
+  },
+  "team|Basketball|fortitudobologna": {
+    "t": 1796159193.0461097,
+    "res": {
+      "name": "Fortitudo Pallacanestro Bologna",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/o3b8lm1677775500.png",
+      "logo": null,
+      "country": "Italy",
+      "tsdb_id": "137319",
+      "match": "alias"
+    }
+  },
+  "team|Basketball|frankivskhalichinawomen": {
+    "t": 1796159197.3195522,
+    "res": null
+  },
+  "team|Basketball|freiburgwomen": {
+    "t": 1796159201.612109,
+    "res": null
+  },
+  "team|Basketball|fresnostatebulldogs": {
+    "t": 1796159205.921773,
+    "res": null
+  },
+  "team|Basketball|fryshusetbasketwomen": {
+    "t": 1796159210.200574,
+    "res": null
+  },
+  "team|Basketball|furmanpaladinswomen": {
+    "t": 1796159214.5311196,
+    "res": null
+  },
+  "team|Basketball|gdessabarreirowomen": {
+    "t": 1796159218.8040624,
+    "res": null
+  },
+  "team|Basketball|gkksibenka": {
+    "t": 1796159223.098006,
+    "res": {
+      "name": "GKK Šibenka",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/mma3jz1760009830.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/nqk6661760009829.png",
+      "country": "Croatia",
+      "tsdb_id": "153500",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|georgiabulldogs": {
+    "t": 1796159227.2469745,
+    "res": null
+  },
+  "team|Basketball|georgiasouthern": {
+    "t": 1796159231.544687,
+    "res": null
+  },
+  "team|Basketball|georgiasouthernwomen": {
+    "t": 1796159235.8458977,
+    "res": null
+  },
+  "team|Basketball|georgiastatepantherswomen": {
+    "t": 1796159240.12544,
+    "res": null
+  },
+  "team|Basketball|gianninawomen": {
+    "t": 1796159244.398644,
+    "res": null
+  },
+  "team|Basketball|gonzagabulldogswomen": {
+    "t": 1796159248.6718144,
+    "res": null
+  },
+  "team|Basketball|gorica": {
+    "t": 1796159252.9506247,
+    "res": null
+  },
+  "team|Basketball|gorzowazsajpwomen": {
+    "t": 1796159257.228331,
+    "res": null
+  },
+  "team|Basketball|goverla": {
+    "t": 1796159391.641668,
+    "res": {
+      "name": "BC Prykarpattia-Goverla",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/e1upor1713955914.png",
+      "logo": null,
+      "country": "Ukraine",
+      "tsdb_id": "148297",
+      "match": "alias"
+    }
+  },
+  "team|Basketball|gramblingst": {
+    "t": 1796159395.9198897,
+    "res": null
+  },
+  "team|Basketball|grandrapidsgold": {
+    "t": 1796159400.0734978,
+    "res": {
+      "name": "Grand Rapids Gold",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/67kr511629981718.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ejer6v1629981695.png",
+      "country": "United States",
+      "tsdb_id": "134896",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|greatbritain": {
+    "t": 1796159404.3420856,
+    "res": null
+  },
+  "team|Basketball|greece": {
+    "t": 1796159408.6150658,
+    "res": null
+  },
+  "team|Basketball|guangdongwomen": {
+    "t": 1796159412.7592998,
+    "res": null
+  },
+  "team|Basketball|hbamarskyhelsinkiwomen": {
+    "t": 1796159416.9129605,
+    "res": null
+  },
+  "team|Basketball|hnmkywomen": {
+    "t": 1796159421.0482543,
+    "res": null
+  },
+  "team|Basketball|hamptonpirates": {
+    "t": 1796159425.198004,
+    "res": null
+  },
+  "team|Basketball|hapoeljerusalemwomen": {
+    "t": 1796159429.3729339,
+    "res": null
+  },
+  "team|Basketball|hapoelrishonlezionwomen": {
+    "t": 1796159433.4963632,
+    "res": null
+  },
+  "team|Basketball|hawaiirainbowwahinewomen": {
+    "t": 1796159437.6727703,
+    "res": null
+  },
+  "team|Basketball|helsinginnmky": {
+    "t": 1796159441.8313854,
+    "res": null
+  },
+  "team|Basketball|hernertcwomen": {
+    "t": 1796159446.074413,
+    "res": {
+      "name": "Herner TC Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/9h5lg71767104868.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "154124",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|highpointpantherswomen": {
+    "t": 1796159450.2286713,
+    "res": {
+      "name": "High Point Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wiospy1738493368.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "150739",
+      "match": "alias"
+    }
+  },
+  "team|Basketball|hofstrapride": {
+    "t": 1796159454.360904,
+    "res": null
+  },
+  "team|Basketball|hofstrapridewomen": {
+    "t": 1796159458.6816328,
+    "res": null
+  },
+  "team|Basketball|hogsbobasketwomen": {
+    "t": 1796159462.8308203,
+    "res": null
+  },
+  "team|Basketball|holycrosscrusaders": {
+    "t": 1796159597.165204,
+    "res": null
+  },
+  "team|Basketball|hongkong": {
+    "t": 1796159601.4423473,
+    "res": null
+  },
+  "team|Basketball|horsholm79erswomen": {
+    "t": 1796159605.7019331,
+    "res": null
+  },
+  "team|Basketball|houstonchristianhuskieswomen": {
+    "t": 1796159609.9796913,
+    "res": null
+  },
+  "team|Basketball|houstoncougars": {
+    "t": 1796159614.2440968,
+    "res": null
+  },
+  "team|Basketball|houstoncougarswomen": {
+    "t": 1796159618.4015052,
+    "res": null
+  },
+  "team|Basketball|houstonrockets": {
+    "t": 1796159622.7015834,
+    "res": {
+      "name": "Houston Rockets",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/en4lqw1778227643.png",
+      "country": "United States",
+      "tsdb_id": "134876",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|howardbison": {
+    "t": 1796159626.8517778,
+    "res": null
+  },
+  "team|Basketball|huesca": {
+    "t": 1796159631.1335583,
+    "res": null
+  },
+  "team|Basketball|huima": {
+    "t": 1796159635.283272,
+    "res": null
+  },
+  "team|Basketball|huimawomen": {
+    "t": 1796159639.5576746,
+    "res": null
+  },
+  "team|Basketball|iuindianapolisgreyhounds": {
+    "t": 1796159643.8347278,
+    "res": null
+  },
+  "team|Basketball|iceland": {
+    "t": 1796159647.9866128,
+    "res": null
+  },
+  "team|Basketball|idahostatewomen": {
+    "t": 1796159652.2700822,
+    "res": {
+      "name": "Idaho State Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qao50l1787085849.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/uwks9m1787085806.png",
+      "country": "United States",
+      "tsdb_id": "156722",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|ilklersehriusak": {
+    "t": 1796159656.4528825,
+    "res": null
+  },
+  "team|Basketball|illinoisfightingilliniwomen": {
+    "t": 1796159660.7211163,
+    "res": null
+  },
+  "team|Basketball|incarnatewordwomen": {
+    "t": 1796159664.8800228,
+    "res": null
+  },
+  "team|Basketball|indianapacers": {
+    "t": 1796159669.0034583,
+    "res": {
+      "name": "Indiana Pacers",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/181w9y1778228339.png",
+      "country": "United States",
+      "tsdb_id": "134873",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|indianastatesycamoreswomen": {
+    "t": 1796159673.1577392,
+    "res": null
+  },
+  "team|Basketball|indonesia": {
+    "t": 1796159677.3263307,
+    "res": null
+  },
+  "team|Basketball|ionagaels": {
+    "t": 1796159681.4720614,
+    "res": null
+  },
+  "team|Basketball|iowastatecycloneswomen": {
+    "t": 1796159685.6197312,
+    "res": null
+  },
+  "team|Basketball|iowawolves": {
+    "t": 1796159689.778969,
+    "res": {
+      "name": "Iowa Wolves",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/0uyczv1586422339.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "139602",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|iran": {
+    "t": 1796159693.8267329,
+    "res": null
+  },
+  "team|Basketball|iraurgisb": {
+    "t": 1796159828.1116464,
+    "res": {
+      "name": "Iraurgi SB",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/p2pckx1730304217.png",
+      "logo": null,
+      "country": "Spain",
+      "tsdb_id": "144620",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|italy": {
+    "t": 1796159832.1535437,
+    "res": null
+  },
+  "team|Basketball|ivanovoenergywomen": {
+    "t": 1796159836.3105726,
+    "res": null
+  },
+  "team|Basketball|jacksonstatetigerswomen": {
+    "t": 1796159840.4602737,
+    "res": null
+  },
+  "team|Basketball|jairiswomen": {
+    "t": 1796159844.6133053,
+    "res": null
+  },
+  "team|Basketball|jamesmadisondukes": {
+    "t": 1796159848.7852678,
+    "res": null
+  },
+  "team|Basketball|japan": {
+    "t": 1796159852.9119127,
+    "res": null
+  },
+  "team|Basketball|jordan": {
+    "t": 1796159857.0421925,
+    "res": null
+  },
+  "team|Basketball|juvicremona": {
+    "t": 1796159861.2294416,
+    "res": {
+      "name": "Ju-Vi Cremona",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/chvcl11677612541.png",
+      "logo": null,
+      "country": "Italy",
+      "tsdb_id": "147251",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|jyvaskylabawomen": {
+    "t": 1796159865.3865051,
+    "res": null
+  },
+  "team|Basketball|kazlsplitwomen": {
+    "t": 1796159999.6088161,
+    "res": null
+  },
+  "team|Basketball|kahramanmaras": {
+    "t": 1796160003.779308,
+    "res": null
+  },
+  "team|Basketball|kansasstatewildcatswomen": {
+    "t": 1796160007.9612477,
+    "res": null
+  },
+  "team|Basketball|karkkila": {
+    "t": 1796160012.124269,
+    "res": null
+  },
+  "team|Basketball|kelternwomen": {
+    "t": 1796160016.2870586,
+    "res": null
+  },
+  "team|Basketball|kentstate": {
+    "t": 1796160020.4480298,
+    "res": null
+  },
+  "team|Basketball|kentstatewomen": {
+    "t": 1796160024.5991125,
+    "res": {
+      "name": "Kent State Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dcpqzn1787091120.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "156733",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|khmelnitsky": {
+    "t": 1796160028.7485437,
+    "res": null
+  },
+  "team|Basketball|kirklareliwomen": {
+    "t": 1796160032.913996,
+    "res": null
+  },
+  "team|Basketball|konyabbsk": {
+    "t": 1796160037.0861058,
+    "res": {
+      "name": "Konya BBSK",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/m0aspx1757583283.png",
+      "logo": null,
+      "country": "Turkey",
+      "tsdb_id": "153153",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|kronoswomen": {
+    "t": 1796160041.2851727,
+    "res": null
+  },
+  "team|Basketball|kvarnbylionswomen": {
+    "t": 1796160175.5457718,
+    "res": null
+  },
+  "team|Basketball|kyivbasketwomen": {
+    "t": 1796160179.707409,
+    "res": null
+  },
+  "team|Basketball|lccwomen": {
+    "t": 1796160183.872318,
+    "res": null
+  },
+  "team|Basketball|ldlcasvelwomen": {
+    "t": 1796160188.0113482,
+    "res": null
+  },
+  "team|Basketball|lasierrawomen": {
+    "t": 1796160192.1528034,
+    "res": null
+  },
+  "team|Basketball|lafayette": {
+    "t": 1796160196.3116708,
+    "res": null
+  },
+  "team|Basketball|lafayettewomen": {
+    "t": 1796160200.4677026,
+    "res": {
+      "name": "Lafayette Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wor6q11787091396.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/aihura1787091487.png",
+      "country": "United States",
+      "tsdb_id": "156735",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|lakelandmagic": {
+    "t": 1796160204.6251287,
+    "res": {
+      "name": "Osceola Magic",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ysurko1761917764.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "136321",
+      "match": "alias"
+    }
+  },
+  "team|Basketball|landeswomen": {
+    "t": 1796160208.7763894,
+    "res": {
+      "name": "Basket Landes Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/b9kc4z1757703518.png",
+      "logo": null,
+      "country": "France",
+      "tsdb_id": "144039",
+      "match": "alias"
+    }
+  },
+  "team|Basketball|lapuankobrat": {
+    "t": 1796160212.9475784,
+    "res": null
+  },
+  "team|Basketball|lattesmontpellierwomen": {
+    "t": 1796160217.107886,
+    "res": null
+  },
+  "team|Basketball|lavoviwomen": {
+    "t": 1796160221.2727027,
+    "res": null
+  },
+  "team|Basketball|lemoyne": {
+    "t": 1796160355.4940362,
+    "res": {
+      "name": "Le Moyne",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ne1pdx1764343855.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "151517",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|lemoynedolphinswomen": {
+    "t": 1796160359.6643744,
+    "res": null
+  },
+  "team|Basketball|lebanon": {
+    "t": 1796160363.7052894,
+    "res": null
+  },
+  "team|Basketball|leyendaslapaz": {
+    "t": 1796160367.8677971,
+    "res": null
+  },
+  "team|Basketball|liaoningflyingeagleswomen": {
+    "t": 1796160372.0133731,
+    "res": null
+  },
+  "team|Basketball|libertaslivorno": {
+    "t": 1796160376.1787987,
+    "res": {
+      "name": "Libertas Livorno",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kz9fjq1720344886.png",
+      "logo": null,
+      "country": "Italy",
+      "tsdb_id": "148700",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|limberane": {
+    "t": 1796160380.3321593,
+    "res": null
+  },
+  "team|Basketball|limontacostamasnagawomen": {
+    "t": 1796160384.4938037,
+    "res": null
+  },
+  "team|Basketball|lipscombbisons": {
+    "t": 1796160388.6406283,
+    "res": null
+  },
+  "team|Basketball|lithuania": {
+    "t": 1796160392.7908633,
+    "res": null
+  },
+  "team|Basketball|logrono": {
+    "t": 1796160396.9511788,
+    "res": null
+  },
+  "team|Basketball|longwoodlancers": {
+    "t": 1796160401.1239328,
+    "res": null
+  },
+  "team|Basketball|losamigos": {
+    "t": 1796160535.390362,
+    "res": null
+  },
+  "team|Basketball|losangeleslakers": {
+    "t": 1796160539.5567868,
+    "res": {
+      "name": "Los Angeles Lakers",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/dezp651778228551.png",
+      "country": "United States",
+      "tsdb_id": "134867",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|louisianamonroe": {
+    "t": 1796160543.7214777,
+    "res": {
+      "name": "Louisiana-Monroe",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/oal8sx1641185750.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/d2udks1583505691.png",
+      "country": "United States",
+      "tsdb_id": "138548",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|louisianatechbulldogswomen": {
+    "t": 1796160547.8707314,
+    "res": null
+  },
+  "team|Basketball|louisianasragincajunswomen": {
+    "t": 1796160552.014965,
+    "res": null
+  },
+  "team|Basketball|louisvillecardinalswomen": {
+    "t": 1796160556.167219,
+    "res": null
+  },
+  "team|Basketball|loyolachicago": {
+    "t": 1796160560.347824,
+    "res": null
+  },
+  "team|Basketball|loyolachicagowomen": {
+    "t": 1796160564.5368643,
+    "res": {
+      "name": "Loyola Chicago Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/umypql1787094390.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "156746",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|loyolamarymountlions": {
+    "t": 1796160568.6996772,
+    "res": null
+  },
+  "team|Basketball|lummenbbcwomen": {
+    "t": 1796160572.8665335,
+    "res": null
+  },
+  "team|Basketball|lund2women": {
+    "t": 1796160577.0175827,
+    "res": null
+  },
+  "team|Basketball|lusitaniaexpert": {
+    "t": 1796160581.1644454,
+    "res": null
+  },
+  "team|Basketball|lynxliberec": {
+    "t": 1796160585.3243349,
+    "res": null
+  },
+  "team|Basketball|maineblackbears": {
+    "t": 1796160719.5899975,
+    "res": null
+  },
+  "team|Basketball|malaysianationalteam": {
+    "t": 1796160723.756224,
+    "res": null
+  },
+  "team|Basketball|malbasmalmo2women": {
+    "t": 1796160727.934208,
+    "res": null
+  },
+  "team|Basketball|malonepioneers": {
+    "t": 1796160732.1014059,
+    "res": null
+  },
+  "team|Basketball|manhattanwomen": {
+    "t": 1796160736.269231,
+    "res": {
+      "name": "Manhattan Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/7j5wds1787094939.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "156749",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|manisabb": {
+    "t": 1796160740.466066,
+    "res": {
+      "name": "Manisa BB",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/h1wyf41792767838.png",
+      "logo": null,
+      "country": "Turkey",
+      "tsdb_id": "147001",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|maristwomen": {
+    "t": 1796160744.630037,
+    "res": {
+      "name": "Marist Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/t2lcdj1787095076.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "156750",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|marquettegoldeneagleswomen": {
+    "t": 1796160748.790122,
+    "res": null
+  },
+  "team|Basketball|marsonia": {
+    "t": 1796160752.9479554,
+    "res": null
+  },
+  "team|Basketball|marylandeasternshorehawks": {
+    "t": 1796160757.1213593,
+    "res": null
+  },
+  "team|Basketball|melilla": {
+    "t": 1796160761.2698288,
+    "res": null
+  },
+  "team|Basketball|memphisgrizzlies": {
+    "t": 1796160895.5865464,
+    "res": {
+      "name": "Memphis Grizzlies",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/v44qp21778197640.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/sfci6r1778228370.png",
+      "country": "United States",
+      "tsdb_id": "134877",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|memphishustle": {
+    "t": 1796160899.7227669,
+    "res": {
+      "name": "Memphis Hustle",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fzyjuf1550085820.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "136322",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|memphistigers": {
+    "t": 1796160903.8847458,
+    "res": null
+  },
+  "team|Basketball|memphistigerswomen": {
+    "t": 1796160908.0535388,
+    "res": null
+  },
+  "team|Basketball|mercer": {
+    "t": 1796160912.1977353,
+    "res": null
+  },
+  "team|Basketball|mercyhurstlakerswomen": {
+    "t": 1796160916.3467846,
+    "res": null
+  },
+  "team|Basketball|merrimackwarriors": {
+    "t": 1796160920.5116937,
+    "res": {
+      "name": "Merrimack",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tsv0db1638206024.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "144670",
+      "match": "alias"
+    }
+  },
+  "team|Basketball|mexicocitycapitanes": {
+    "t": 1796160924.6748111,
+    "res": null
+  },
+  "team|Basketball|miamiheat": {
+    "t": 1796160928.8222523,
+    "res": {
+      "name": "Miami Heat",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/b9tye31778226616.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/zui4v11778228670.png",
+      "country": "United States",
+      "tsdb_id": "134882",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|miamihurricaneswomen": {
+    "t": 1796160933.1317694,
+    "res": null
+  },
+  "team|Basketball|michiganstatespartanswomen": {
+    "t": 1796160937.290711,
+    "res": null
+  },
+  "team|Basketball|midnorthwhaiwomen": {
+    "t": 1796160941.4546344,
+    "res": null
+  },
+  "team|Basketball|milwaukeebucks": {
+    "t": 1796161075.8033192,
+    "res": {
+      "name": "Milwaukee Bucks",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/mw4xqi1778228713.png",
+      "country": "United States",
+      "tsdb_id": "134874",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|milwaukeepanthers": {
+    "t": 1796161079.9804728,
+    "res": null
+  },
+  "team|Basketball|minnesotagoldengophers": {
+    "t": 1796161084.2420158,
+    "res": null
+  },
+  "team|Basketball|misericordiacougarswomen": {
+    "t": 1796161088.3992176,
+    "res": null
+  },
+  "team|Basketball|mississippivalleystatedeviletteswomen": {
+    "t": 1796161092.549292,
+    "res": null
+  },
+  "team|Basketball|mitchell": {
+    "t": 1796161096.721753,
+    "res": null
+  },
+  "team|Basketball|mladikrajisnikwomen": {
+    "t": 1796161100.8895214,
+    "res": null
+  },
+  "team|Basketball|mongolia": {
+    "t": 1796161105.053834,
+    "res": null
+  },
+  "team|Basketball|monmouth": {
+    "t": 1796161109.2097995,
+    "res": null
+  },
+  "team|Basketball|monmouthwomen": {
+    "t": 1796161113.3631508,
+    "res": {
+      "name": "Monmouth Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gr5b311787475249.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "156823",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|monroenymustangswomen": {
+    "t": 1796161117.6303313,
+    "res": null
+  },
+  "team|Basketball|montanaladygrizwomen": {
+    "t": 1796161121.7740483,
+    "res": null
+  },
+  "team|Basketball|montecatini": {
+    "t": 1796161125.9207077,
+    "res": {
+      "name": "Montecatini",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/nv1h9i1792763623.png",
+      "logo": null,
+      "country": "Italy",
+      "tsdb_id": "156900",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|montenegro": {
+    "t": 1796161130.0749977,
+    "res": null
+  },
+  "team|Basketball|moreheadstate": {
+    "t": 1796161264.3304176,
+    "res": null
+  },
+  "team|Basketball|motorcitycruise": {
+    "t": 1796161268.5575724,
+    "res": {
+      "name": "Motor City Cruise",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dhaaf01677249187.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "135746",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|mountolivetrojanswomen": {
+    "t": 1796161272.8437374,
+    "res": null
+  },
+  "team|Basketball|njithighlanders": {
+    "t": 1796161277.1328106,
+    "res": null
+  },
+  "team|Basketball|nadezhdawomen": {
+    "t": 1796161281.3874266,
+    "res": null
+  },
+  "team|Basketball|nancysluc": {
+    "t": 1796161285.6577053,
+    "res": null
+  },
+  "team|Basketball|nassjowomen": {
+    "t": 1796161289.8163996,
+    "res": null
+  },
+  "team|Basketball|neftyanikomskwomen": {
+    "t": 1796161294.106508,
+    "res": null
+  },
+  "team|Basketball|neptunasklaipedawomen": {
+    "t": 1796161298.3681276,
+    "res": null
+  },
+  "team|Basketball|nevadawolfpackwomen": {
+    "t": 1796161302.5183535,
+    "res": null
+  },
+  "team|Basketball|newhampshirewildcats": {
+    "t": 1796161306.8139215,
+    "res": null
+  },
+  "team|Basketball|newhampshirewildcatswomen": {
+    "t": 1796161310.9708004,
+    "res": null
+  },
+  "team|Basketball|newhavenchargers": {
+    "t": 1796161315.2441323,
+    "res": {
+      "name": "New Haven",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gs0ax01787549314.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "156869",
+      "match": "alias"
+    }
+  },
+  "team|Basketball|newmexicolobos": {
+    "t": 1796161319.52234,
+    "res": null
+  },
+  "team|Basketball|newmexicostateaggieswomen": {
+    "t": 1796161323.7668066,
+    "res": null
+  },
+  "team|Basketball|neworleanspelicans": {
+    "t": 1796161328.0570128,
+    "res": {
+      "name": "New Orleans Pelicans",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xoxjsr1778226698.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/p5bj9f1778228984.png",
+      "country": "United States",
+      "tsdb_id": "134878",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|neworleansprivateers": {
+    "t": 1796161332.3363497,
+    "res": null
+  },
+  "team|Basketball|neworleansprivateerswomen": {
+    "t": 1796161336.6134162,
+    "res": null
+  },
+  "team|Basketball|newyorkknicks": {
+    "t": 1796161340.748975,
+    "res": {
+      "name": "New York Knicks",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4k8obt1778226764.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/k6nlj91778228924.png",
+      "country": "United States",
+      "tsdb_id": "134862",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|newzealand": {
+    "t": 1796161345.0253656,
+    "res": null
+  },
+  "team|Basketball|niagarapurpleeagles": {
+    "t": 1796161349.3167987,
+    "res": null
+  },
+  "team|Basketball|niagarapurpleeagleswomen": {
+    "t": 1796161353.5835564,
+    "res": null
+  },
+  "team|Basketball|nichollsstatecolonels": {
+    "t": 1796161357.7348373,
+    "res": null
+  },
+  "team|Basketball|noblesvilleboom": {
+    "t": 1796161362.0192356,
+    "res": {
+      "name": "Noblesville Boom",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/k156kd1757851663.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/xbc17b1757851709.png",
+      "country": "United States",
+      "tsdb_id": "134895",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|norfolkstatespartanswomen": {
+    "t": 1796161366.157458,
+    "res": null
+  },
+  "team|Basketball|norrkopingwomen": {
+    "t": 1796161370.321027,
+    "res": null
+  },
+  "team|Basketball|northcarolinawomen": {
+    "t": 1796161374.4839644,
+    "res": {
+      "name": "North Carolina Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dgs1qy1767529942.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "154208",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|northdakotafightinghawks": {
+    "t": 1796161378.6470997,
+    "res": null
+  },
+  "team|Basketball|northdakotafightinghawkswomen": {
+    "t": 1796161382.8071587,
+    "res": null
+  },
+  "team|Basketball|northdakotastatebison": {
+    "t": 1796161386.9694016,
+    "res": null
+  },
+  "team|Basketball|northtexasmeangreen": {
+    "t": 1796161391.138887,
+    "res": null
+  },
+  "team|Basketball|northernillinoishuskieswomen": {
+    "t": 1796161395.2912474,
+    "res": null
+  },
+  "team|Basketball|northernkahuwomen": {
+    "t": 1796161399.4569247,
+    "res": null
+  },
+  "team|Basketball|notredamefightingirish": {
+    "t": 1796161403.6059747,
+    "res": null
+  },
+  "team|Basketball|novizagreb": {
+    "t": 1796161407.7430928,
+    "res": null
+  },
+  "team|Basketball|novosadskanovisadwomen": {
+    "t": 1796161411.9113514,
+    "res": null
+  },
+  "team|Basketball|nymburkhradeckralovewomen": {
+    "t": 1796161416.0708153,
+    "res": null
+  },
+  "team|Basketball|nyonwomen": {
+    "t": 1796161420.2173383,
+    "res": null
+  },
+  "team|Basketball|oaklandswolveswomen": {
+    "t": 1796161424.371558,
+    "res": null
+  },
+  "team|Basketball|obrassanitariaswomen": {
+    "t": 1796161558.6311822,
+    "res": null
+  },
+  "team|Basketball|ohiostatebuckeyes": {
+    "t": 1796161562.7855768,
+    "res": null
+  },
+  "team|Basketball|oklahomacitythunder": {
+    "t": 1796161566.9639952,
+    "res": {
+      "name": "Oklahoma City Thunder",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/w7r38h1778228812.png",
+      "country": "United States",
+      "tsdb_id": "134887",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|oklahomastatecowboys": {
+    "t": 1796161571.1153996,
+    "res": null
+  },
+  "team|Basketball|olemissrebelswomen": {
+    "t": 1796161575.2613025,
+    "res": null
+  },
+  "team|Basketball|onsalawomen": {
+    "t": 1796161579.5877206,
+    "res": null
+  },
+  "team|Basketball|oregonstatebeavers": {
+    "t": 1796161583.7381926,
+    "res": null
+  },
+  "team|Basketball|orlandomagic": {
+    "t": 1796161587.9061208,
+    "res": {
+      "name": "Orlando Magic",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j0mpu81778198371.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/0f5nlg1748975162.png",
+      "country": "United States",
+      "tsdb_id": "134883",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|osnabruckwomen": {
+    "t": 1796161592.277988,
+    "res": null
+  },
+  "team|Basketball|ostersundwomen": {
+    "t": 1796161596.4418914,
+    "res": null
+  },
+  "team|Basketball|ostravawomen": {
+    "t": 1796161600.6185114,
+    "res": null
+  },
+  "team|Basketball|ourladyofthelakesaintswomen": {
+    "t": 1796161604.7712774,
+    "res": null
+  },
+  "team|Basketball|oxigenbucurestiwomen": {
+    "t": 1796161608.9570038,
+    "res": null
+  },
+  "team|Basketball|paokwomen": {
+    "t": 1796161613.1089163,
+    "res": null
+  },
+  "team|Basketball|pallacanestroforli2015": {
+    "t": 1796161617.307498,
+    "res": null
+  },
+  "team|Basketball|panama": {
+    "t": 1796161621.4560063,
+    "res": null
+  },
+  "team|Basketball|panathinaikoswomen": {
+    "t": 1796161755.6728702,
+    "res": null
+  },
+  "team|Basketball|panathlitikoswomen": {
+    "t": 1796161759.8399312,
+    "res": null
+  },
+  "team|Basketball|panseraikoswomen": {
+    "t": 1796161764.0014002,
+    "res": null
+  },
+  "team|Basketball|pantterit": {
+    "t": 1796161768.1645224,
+    "res": null
+  },
+  "team|Basketball|pantteritwomen": {
+    "t": 1796161772.3247964,
+    "res": null
+  },
+  "team|Basketball|parkpirateswomen": {
+    "t": 1796161776.4994283,
+    "res": null
+  },
+  "team|Basketball|penarolwomen": {
+    "t": 1796161780.660572,
+    "res": null
+  },
+  "team|Basketball|pennquakerswomen": {
+    "t": 1796161784.8601503,
+    "res": null
+  },
+  "team|Basketball|philadelphia76ers": {
+    "t": 1796161789.0063028,
+    "res": {
+      "name": "Philadelphia 76ers",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j6rlbi1778226857.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/8t8nvz1778229063.png",
+      "country": "United States",
+      "tsdb_id": "134863",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|philippines": {
+    "t": 1796161793.1634874,
+    "res": null
+  },
+  "team|Basketball|phoenixsuns": {
+    "t": 1796161797.354283,
+    "res": {
+      "name": "Phoenix Suns",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xfyknc1778198971.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/4zpte51778229171.png",
+      "country": "United States",
+      "tsdb_id": "134868",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|piestanskecajkywomen": {
+    "t": 1796161801.504948,
+    "res": {
+      "name": "Piešťanské Čajky Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6leox61741164788.png",
+      "logo": null,
+      "country": "Slovakia",
+      "tsdb_id": "151535",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|pistoia": {
+    "t": 1796161935.9075725,
+    "res": {
+      "name": "Pistoia Basket",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zy7bpu1571681090.png",
+      "logo": null,
+      "country": "Italy",
+      "tsdb_id": "135385",
+      "match": "alias"
+    }
+  },
+  "team|Basketball|pointchargers": {
+    "t": 1796161940.174829,
+    "res": null
+  },
+  "team|Basketball|poloniawarszawa": {
+    "t": 1796161944.3229463,
+    "res": null
+  },
+  "team|Basketball|poloniawarszawawomen": {
+    "t": 1796161948.5989614,
+    "res": null
+  },
+  "team|Basketball|ponferrada": {
+    "t": 1796161952.8708143,
+    "res": null
+  },
+  "team|Basketball|portland": {
+    "t": 1796161957.153394,
+    "res": {
+      "name": "Portland",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/7azdcf1585080806.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/8t5nin1585080815.png",
+      "country": "United States",
+      "tsdb_id": "138582",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|portlandstatevikings": {
+    "t": 1796161961.3118227,
+    "res": null
+  },
+  "team|Basketball|portlandtrailblazers": {
+    "t": 1796161965.5773847,
+    "res": {
+      "name": "Portland Trail Blazers",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/qd37bk1778229935.png",
+      "country": "United States",
+      "tsdb_id": "134888",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|portugalnationalteam": {
+    "t": 1796161969.8580463,
+    "res": null
+  },
+  "team|Basketball|poznan": {
+    "t": 1796161974.1258824,
+    "res": null
+  },
+  "team|Basketball|pratjoventut": {
+    "t": 1796161978.2785046,
+    "res": null
+  },
+  "team|Basketball|proteasvoulaswomen": {
+    "t": 1796161982.4462812,
+    "res": null
+  },
+  "team|Basketball|pruszkowwomen": {
+    "t": 1796161986.599572,
+    "res": null
+  },
+  "team|Basketball|purduewomen": {
+    "t": 1796161990.750117,
+    "res": {
+      "name": "Purdue Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/w45bdk1767531417.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "154214",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|qatar": {
+    "t": 1796161994.916776,
+    "res": null
+  },
+  "team|Basketball|queensroyals": {
+    "t": 1796161999.0663328,
+    "res": {
+      "name": "Queens Royals",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/69vaxe1713514010.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "148232",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|quinnipiacbobcats": {
+    "t": 1796162003.2172132,
+    "res": null
+  },
+  "team|Basketball|quinnipiacbobcatswomen": {
+    "t": 1796162007.367477,
+    "res": null
+  },
+  "team|Basketball|quintadoslomboswomen": {
+    "t": 1796162011.5283656,
+    "res": null
+  },
+  "team|Basketball|rsumerkswomen": {
+    "t": 1796162015.6858184,
+    "res": null
+  },
+  "team|Basketball|radford": {
+    "t": 1796162084.998085,
+    "res": {
+      "name": "Radford",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4e6dwb1585082691.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/wfu11l1585082707.png",
+      "country": "United States",
+      "tsdb_id": "138687",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|radfordwomen": {
+    "t": 1796162089.3662357,
+    "res": null
+  },
+  "team|Basketball|radivojkoracwomen": {
+    "t": 1796162093.645056,
+    "res": null
+  },
+  "team|Basketball|radotin": {
+    "t": 1796162097.9551697,
+    "res": null
+  },
+  "team|Basketball|ragusadubrovnikwomen": {
+    "t": 1796162167.2682402,
+    "res": null
+  },
+  "team|Basketball|raholanpyrkiva": {
+    "t": 1796162171.5734723,
+    "res": null
+  },
+  "team|Basketball|raptors905": {
+    "t": 1796162175.8572712,
+    "res": {
+      "name": "Raptors 905",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/o2059p1712419087.png",
+      "logo": null,
+      "country": "Canada",
+      "tsdb_id": "135744",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|riceowls": {
+    "t": 1796162180.137309,
+    "res": null
+  },
+  "team|Basketball|rider": {
+    "t": 1796162184.4271424,
+    "res": {
+      "name": "Rider",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zvw7g81585147057.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ypoe4j1585147082.png",
+      "country": "United States",
+      "tsdb_id": "138698",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|riograndevalleyvipers": {
+    "t": 1796162188.6995654,
+    "res": {
+      "name": "Rio Grande Valley Vipers",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xxwsyp1425590343.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "134901",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|ripcityremix": {
+    "t": 1796162192.8536475,
+    "res": {
+      "name": "Rip City Remix",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ga7kah1696412492.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ww3z5a1696412863.png",
+      "country": "United States",
+      "tsdb_id": "147786",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|robertmorriswomen": {
+    "t": 1796162197.1479824,
+    "res": null
+  },
+  "team|Basketball|rokiskiswomen": {
+    "t": 1796162201.2961428,
+    "res": null
+  },
+  "team|Basketball|romania": {
+    "t": 1796162205.4491637,
+    "res": null
+  },
+  "team|Basketball|rosetowomen": {
+    "t": 1796162209.6187632,
+    "res": {
+      "name": "Panthers Roseto",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wsah8l1767855541.png",
+      "logo": null,
+      "country": "Italy",
+      "tsdb_id": "154305",
+      "match": "alias"
+    }
+  },
+  "team|Basketball|rubonii": {
+    "t": 1796162213.774966,
+    "res": null
+  },
+  "team|Basketball|rusichikursk": {
+    "t": 1796162217.9342356,
+    "res": null
+  },
+  "team|Basketball|ruvodipuglia": {
+    "t": 1796162222.0891607,
+    "res": null
+  },
+  "team|Basketball|sdushorminsk": {
+    "t": 1796162226.2534604,
+    "res": null
+  },
+  "team|Basketball|semissouristatewomen": {
+    "t": 1796162230.4134407,
+    "res": null
+  },
+  "team|Basketball|syntainicsmbcwomen": {
+    "t": 1796162234.5860598,
+    "res": null
+  },
+  "team|Basketball|saarlouisroyalswomen": {
+    "t": 1796162238.7377508,
+    "res": null
+  },
+  "team|Basketball|sacramentostatehornetswomen": {
+    "t": 1796162242.9387357,
+    "res": null
+  },
+  "team|Basketball|sacredheartpioneers": {
+    "t": 1796162247.0853598,
+    "res": null
+  },
+  "team|Basketball|saintjosephshawks": {
+    "t": 1796162251.275683,
+    "res": null
+  },
+  "team|Basketball|saintjosephshawkswomen": {
+    "t": 1796162255.4344676,
+    "res": null
+  },
+  "team|Basketball|saintmarysgaelswomen": {
+    "t": 1796162259.605745,
+    "res": null
+  },
+  "team|Basketball|saltlakecitystars": {
+    "t": 1796162263.7696931,
+    "res": {
+      "name": "Salt Lake City Stars",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/y0jbcn1757851068.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "135741",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|samarawomen": {
+    "t": 1796162398.0391498,
+    "res": null
+  },
+  "team|Basketball|samfordbulldogs": {
+    "t": 1796162402.2018082,
+    "res": null
+  },
+  "team|Basketball|samfordbulldogswomen": {
+    "t": 1796162406.4240444,
+    "res": null
+  },
+  "team|Basketball|samsungblueminxwomen": {
+    "t": 1796162410.6466572,
+    "res": null
+  },
+  "team|Basketball|sanantoniospurs": {
+    "t": 1796162414.7866533,
+    "res": {
+      "name": "San Antonio Spurs",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/vey2yz1778229255.png",
+      "country": "United States",
+      "tsdb_id": "134879",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|sandiegostateaztecswomen": {
+    "t": 1796162418.9329693,
+    "res": null
+  },
+  "team|Basketball|sanfranciscodons": {
+    "t": 1796162423.0857341,
+    "res": null
+  },
+  "team|Basketball|sangiovanniwomen": {
+    "t": 1796162427.264462,
+    "res": null
+  },
+  "team|Basketball|sanjose": {
+    "t": 1796162431.4262064,
+    "res": null
+  },
+  "team|Basketball|sanjosestatespartanswomen": {
+    "t": 1796162435.6977615,
+    "res": null
+  },
+  "team|Basketball|sanmartinowomen": {
+    "t": 1796162440.0066803,
+    "res": null
+  },
+  "team|Basketball|santaclarabroncos": {
+    "t": 1796162509.3136353,
+    "res": null
+  },
+  "team|Basketball|santacruzwarriors": {
+    "t": 1796162513.6025634,
+    "res": {
+      "name": "Santa Cruz Warriors",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8lwky91574003946.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "134907",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|sassari": {
+    "t": 1796162517.882374,
+    "res": null
+  },
+  "team|Basketball|saudiarabia": {
+    "t": 1796162522.2642636,
+    "res": null
+  },
+  "team|Basketball|seattleredhawkswomen": {
+    "t": 1796162526.5603373,
+    "res": null
+  },
+  "team|Basketball|serbia": {
+    "t": 1796162530.832805,
+    "res": null
+  },
+  "team|Basketball|setonhallpirateswomen": {
+    "t": 1796162535.1041598,
+    "res": null
+  },
+  "team|Basketball|siouxfallsskyforce": {
+    "t": 1796162539.3742514,
+    "res": {
+      "name": "Sioux Falls Skyforce",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/arsbhp1677250166.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "134898",
+      "match": "exact"
+    }
+  },
+  "team|Basketball|siuedwardsville": {
+    "t": 1796162543.6703632,
+    "res": {
+      "name": "Southern Illinois-Edwardsville",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1lvo6p1585576592.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/1qyxda1585576603.png",
+      "country": "United States",
+      "tsdb_id": "138573",
+      "match": "alias"
+    }
   }
 }
