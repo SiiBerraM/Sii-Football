@@ -3,7 +3,7 @@
   "owner": "Berra",
   "manual": true,
   "note": "Hand-maintained data. Not touched by automated pipelines.",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "league": {
     "id": "morocco-amateur-d10",
     "name": "الدوري المغربي للهواة - الدرجة 10",
@@ -41,10 +41,11 @@
       "away_team": "نادي الرعب",
       "home_team_id": "najm-ifriquia-04",
       "away_team_id": "nadi-al-raab",
-      "home_score": null,
-      "away_score": null,
-      "status": "scheduled",
+      "home_score": 6,
+      "away_score": 0,
+      "status": "played",
       "venue": null
     }
-  ]
+  ],
+  "posts": []
 }
