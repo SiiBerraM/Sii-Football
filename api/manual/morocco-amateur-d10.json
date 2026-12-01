@@ -45,6 +45,21 @@
       "away_score": 0,
       "status": "played",
       "venue": null
+    },
+    {
+      "match_id": "ma-a10-2026-11-27-najm-ifriquia-04-nadi-al-raab",
+      "round": null,
+      "league_id": "morocco-amateur-d10",
+      "date": "2026-11-27",
+      "time": null,
+      "home_team": "AC Ifriquia 04",
+      "away_team": "نادي الرعب",
+      "home_team_id": "najm-ifriquia-04",
+      "away_team_id": "nadi-al-raab",
+      "home_score": null,
+      "away_score": null,
+      "status": "scheduled",
+      "venue": null
     }
   ],
   "posts": []
