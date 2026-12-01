@@ -19,6 +19,8 @@ DEFAULT_LEAGUES = ["English Premier League", "English League Championship", "Spa
                    "Brazilian Serie A", "UEFA Champions League", "UEFA Europa League", "FIFA World Cup",
                    "UEFA European Championship", "African Cup of Nations", "Scottish Premier League"]
 _last = [0.0]
+MAX_NEW = int(os.environ.get("TSDB_MAX_NEW", "120"))   # new lookups per run (resume next run)
+_new = [0]
 
 
 def fetch_json(url):
@@ -59,6 +61,9 @@ def cached(cache, key, fn):
     e = cache.get(key)
     if e and time.time() - e["t"] < (FOUND_TTL if e["res"] else MISS_TTL):
         return e["res"]
+    if _new[0] >= MAX_NEW:
+        return None
+    _new[0] += 1
     try:
         res = fn()
     except RuntimeError as err:
@@ -71,7 +76,7 @@ def cached(cache, key, fn):
 
 
 def pick_team(name, sport, teams):
-    n, best = norm(name), None
+    n, best, scored = norm(name), None, []
     for t in teams or []:
         if t.get("strSport") != sport:
             continue
@@ -81,9 +86,10 @@ def pick_team(name, sport, teams):
         kind = "exact" if norm(t.get("strTeam")) == n else "alias"
         score = (kind == "exact", t.get("strGender") in (None, "", "Male"),
                  any(k in (t.get("strLeague") or "") for k in ("World Cup", "Nations", "Friendl")))
+        scored.append(score)
         if best is None or score > best[0]:
             best = (score, t, kind)
-    if not best:
+    if not best or scored.count(best[0]) > 1:      # no match, or ambiguous (several equal candidates): never guess
         return None
     t = best[1]
     badge = t.get("strBadge") or t.get("strTeamBadge")
