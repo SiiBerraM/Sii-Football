@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:05:42Z",
+  "updated_at": "2026-12-01T23:41:06Z",
   "source": "TheSportsDB",
   "attribution": "Logos and badges: TheSportsDB (thesportsdb.com). Trademarks belong to their respective owners.",
   "teams": {
@@ -175,6 +175,16 @@
       "tsdb_id": "134880",
       "match": "exact"
     },
+    "basketball|bbctroistorrentswomen": {
+      "name": "BBC Troistorrents",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/q2webt1758031770.png",
+      "logo": null,
+      "country": "Switzerland",
+      "tsdb_id": "153185",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
     "basketball|bcdnipro": {
       "name": "BC Dnipro",
       "sport": "Basketball",
@@ -247,6 +257,16 @@
       "tsdb_id": "151467",
       "match": "exact"
     },
+    "basketball|broniwomen": {
+      "name": "Broni",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/28i6kj1767854259.png",
+      "logo": null,
+      "country": "Italy",
+      "tsdb_id": "154304",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
     "basketball|bryantuniversity": {
       "name": "Bryant",
       "sport": "Basketball",
@@ -255,6 +275,16 @@
       "country": "United States",
       "tsdb_id": "138643",
       "match": "alias"
+    },
+    "basketball|bryantuniversitywomen": {
+      "name": "Bryant",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/q2yfu71581092884.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/w8m1vk1581538249.png",
+      "country": "United States",
+      "tsdb_id": "138643",
+      "match": "variant",
+      "note": "base club crest (women's team)"
     },
     "basketball|bucknellwomen": {
       "name": "Bucknell Women",
@@ -273,6 +303,26 @@
       "country": "Spain",
       "tsdb_id": "154112",
       "match": "exact"
+    },
+    "basketball|cbkmersinwomen": {
+      "name": "ÇBK Mersin",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4r00d11785263235.png",
+      "logo": null,
+      "country": "Turkey",
+      "tsdb_id": "146723",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
+    "basketball|canberracapitalswomen": {
+      "name": "Canberra Capitals",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/cuus1y1755702433.png",
+      "logo": null,
+      "country": "Australia",
+      "tsdb_id": "144428",
+      "match": "variant",
+      "note": "base club crest (women's team)"
     },
     "basketball|centralarkansaswomen": {
       "name": "Central Arkansas Women",
@@ -427,6 +477,16 @@
       "tsdb_id": "156031",
       "match": "exact"
     },
+    "basketball|essexrebelswomen": {
+      "name": "Essex Rebels",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lmldvm1637980780.png",
+      "logo": null,
+      "country": "England",
+      "tsdb_id": "144554",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
     "basketball|estudiantesb": {
       "name": "Estudiantes B",
       "sport": "Basketball",
@@ -445,6 +505,16 @@
       "tsdb_id": "138691",
       "match": "exact"
     },
+    "basketball|fairleighdickinsonwomen": {
+      "name": "Fairleigh Dickinson",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/klgulp1679819851.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/4ou8ak1581953549.png",
+      "country": "United States",
+      "tsdb_id": "138645",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
     "basketball|floridagulfcoast": {
       "name": "Florida Gulf Coast",
       "sport": "Basketball",
@@ -462,6 +532,16 @@
       "country": "United States",
       "tsdb_id": "154284",
       "match": "exact"
+    },
+    "basketball|floridainternationalwomen": {
+      "name": "Florida International",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/d2bwxd1582053610.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/m0z1z51582053624.png",
+      "country": "United States",
+      "tsdb_id": "138715",
+      "match": "variant",
+      "note": "base club crest (women's team)"
     },
     "basketball|fortitudobologna": {
       "name": "Fortitudo Pallacanestro Bologna",
@@ -589,6 +669,16 @@
       "tsdb_id": "153153",
       "match": "exact"
     },
+    "basketball|kyivbasketwomen": {
+      "name": "Kyiv-Basket",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ubfrmw1637980749.png",
+      "logo": null,
+      "country": "Ukraine",
+      "tsdb_id": "144547",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
     "basketball|lafayettewomen": {
       "name": "Lafayette Women",
       "sport": "Basketball",
@@ -624,6 +714,16 @@
       "country": "United States",
       "tsdb_id": "151517",
       "match": "exact"
+    },
+    "basketball|liaoningflyingeagleswomen": {
+      "name": "Liaoning Flying Eagles",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uof29m1638031928.png",
+      "logo": null,
+      "country": "China",
+      "tsdb_id": "144595",
+      "match": "variant",
+      "note": "base club crest (women's team)"
     },
     "basketball|libertaslivorno": {
       "name": "Libertas Livorno",
@@ -760,6 +860,16 @@
       "tsdb_id": "135746",
       "match": "exact"
     },
+    "basketball|mountolivetrojanswomen": {
+      "name": "Mount Olive Trojans",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1mcqhn1713453523.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "148225",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
     "basketball|newhavenchargers": {
       "name": "New Haven",
       "sport": "Basketball",
@@ -804,6 +914,26 @@
       "country": "United States",
       "tsdb_id": "154208",
       "match": "exact"
+    },
+    "basketball|oaklandswolveswomen": {
+      "name": "Oaklands Wolves",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/us0mi71740344039.png",
+      "logo": null,
+      "country": "England",
+      "tsdb_id": "144561",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
+    "basketball|obrassanitariaswomen": {
+      "name": "Obras Sanitarias",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hlof491648565519.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/f8d2mq1624026077.png",
+      "country": "Argentina",
+      "tsdb_id": "140476",
+      "match": "variant",
+      "note": "base club crest (women's team)"
     },
     "basketball|oklahomacitythunder": {
       "name": "Oklahoma City Thunder",
@@ -904,6 +1034,16 @@
       "tsdb_id": "138687",
       "match": "exact"
     },
+    "basketball|radfordwomen": {
+      "name": "Radford",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4e6dwb1585082691.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/wfu11l1585082707.png",
+      "country": "United States",
+      "tsdb_id": "138687",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
     "basketball|raptors905": {
       "name": "Raptors 905",
       "sport": "Basketball",
@@ -949,6 +1089,16 @@
       "tsdb_id": "154305",
       "match": "alias"
     },
+    "basketball|saarlouisroyalswomen": {
+      "name": "Saarlouis Royals",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/o8l0a61758038844.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "153193",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
     "basketball|saltlakecitystars": {
       "name": "Salt Lake City Stars",
       "sport": "Basketball",
@@ -993,6 +1143,191 @@
       "country": "United States",
       "tsdb_id": "138573",
       "match": "alias"
+    },
+    "basketball|southbaylakers": {
+      "name": "Los Angeles D-Fenders",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/32pgg81586422595.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "134905",
+      "match": "alias"
+    },
+    "basketball|southsideflyerswomen": {
+      "name": "Southside Flyers",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5vdgew1755701651.png",
+      "logo": null,
+      "country": "Australia",
+      "tsdb_id": "144431",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
+    "basketball|spanishbasketballacademy": {
+      "name": "Spanish Basketball Academy",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ixzdi31767095364.png",
+      "logo": null,
+      "country": "Spain",
+      "tsdb_id": "154119",
+      "match": "exact"
+    },
+    "basketball|tainantsgghosthawks": {
+      "name": "TSG GhostHawks",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vcxwqs1737237924.png",
+      "logo": null,
+      "country": "Taiwan",
+      "tsdb_id": "150585",
+      "match": "alias"
+    },
+    "basketball|taoyuanpauianpilots": {
+      "name": "Taoyuan Pauian Pilots",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1q29av1746362558.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/t0ystk1746362685.png",
+      "country": "Taiwan",
+      "tsdb_id": "151982",
+      "match": "exact"
+    },
+    "basketball|tasmaniajewelswomen": {
+      "name": "Tasmania Jewels",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jhkz6l1787576823.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/m303qo1787576874.png",
+      "country": "Australia",
+      "tsdb_id": "156873",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
+    "basketball|texaslegends": {
+      "name": "Texas Legends",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/trdln41573339276.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ttyqtu1425590883.png",
+      "country": "United States",
+      "tsdb_id": "134902",
+      "match": "exact"
+    },
+    "basketball|texaslonghornswomen": {
+      "name": "Texas",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ji7fzc1583873324.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/cvjtmn1583873931.png",
+      "country": "United States",
+      "tsdb_id": "138594",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
+    "basketball|torontoraptors": {
+      "name": "Toronto Raptors",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/0akzl21778229983.png",
+      "country": "Canada",
+      "tsdb_id": "134864",
+      "match": "exact"
+    },
+    "basketball|ucdavisaggieswomen": {
+      "name": "UC Davis Aggies",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rnt10l1760702522.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "153567",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
+    "basketball|uclabruinswomen": {
+      "name": "UCLA Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1bbmp21738496259.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "150742",
+      "match": "alias"
+    },
+    "basketball|uconnwomen": {
+      "name": "UConn Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zarllb1738415419.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/915eyz1738415466.png",
+      "country": "United States",
+      "tsdb_id": "150726",
+      "match": "exact"
+    },
+    "basketball|ummcekaterinburgwomen": {
+      "name": "UMMC Ekaterinburg Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/w095f91718441226.png",
+      "logo": null,
+      "country": "Russia",
+      "tsdb_id": "144028",
+      "match": "exact"
+    },
+    "basketball|uncgreensborospartanswomen": {
+      "name": "UNC Greensboro Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ixxh791785568585.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "156415",
+      "match": "alias"
+    },
+    "basketball|uscupstate": {
+      "name": "USC Upstate",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/89vxdz1587324836.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/gux4h51587324846.png",
+      "country": "United States",
+      "tsdb_id": "138798",
+      "match": "exact"
+    },
+    "basketball|uskprahawomen": {
+      "name": "USK Praha Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/eyip5r1757704013.png",
+      "logo": null,
+      "country": "Czechia",
+      "tsdb_id": "144031",
+      "match": "exact"
+    },
+    "basketball|utsaroadrunners": {
+      "name": "UTSA",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pjsuq81587325951.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/lysgf91587325969.png",
+      "country": "United States",
+      "tsdb_id": "138725",
+      "match": "alias"
+    },
+    "basketball|utahjazz": {
+      "name": "Utah Jazz",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/trct8w1778198868.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/gdma6i1751703386.png",
+      "country": "United States",
+      "tsdb_id": "134889",
+      "match": "exact"
+    },
+    "basketball|valleysuns": {
+      "name": "Valley Suns",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/04d5361725021178.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "149266",
+      "match": "exact"
+    },
+    "basketball|vanderbiltcommodoreswomen": {
+      "name": "Vanderbilt",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wv46q31586289942.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/imexgj1586290045.png",
+      "country": "United States",
+      "tsdb_id": "138511",
+      "match": "variant",
+      "note": "base club crest (women's team)"
     },
     "soccer|argentina": {
       "name": "Argentina",
@@ -1198,6 +1533,16 @@
       "country": "Scotland",
       "tsdb_id": "136450",
       "match": "exact"
+    },
+    "soccer|argentinawomen": {
+      "name": "Argentina",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3zplhu1726167477.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/r7pn8c1726167467.png",
+      "country": "Argentina",
+      "tsdb_id": "134509",
+      "match": "variant",
+      "note": "national team crest, not a para team crest"
     }
   },
   "leagues": {
@@ -1321,7 +1666,6 @@
       "Austria",
       "Avenir Chartres Women",
       "BBC Genève Women",
-      "BBC Troistorrents Women",
       "BCF Elfic Fribourg Women",
       "BK Zaporozhye",
       "Badajoz",
@@ -1350,13 +1694,10 @@
       "Brest 2",
       "Brindisi",
       "Brod na Savi Women",
-      "Broni Women",
       "Brown Bears Women",
-      "Bryant University Women",
       "Budivelnyk Kyiv Women",
       "Busan BNK Sum",
       "CAB Galomar",
-      "CBK Mersin Women",
       "CDEFF Women",
       "Cal State Bakersfield Roadrunners Women",
       "California Golden Bears",
@@ -1364,7 +1705,6 @@
       "Campobasso Women",
       "Can Oruro",
       "Canada",
-      "Canberra Capitals Women",
       "Canisius Golden Griffins",
       "Canisius Golden Griffins Women",
       "Capital City Go-Go",
@@ -1407,13 +1747,10 @@
       "Eastern Washington Eagles Women",
       "El Talar Women",
       "Enisey Krasnoyarsk Women",
-      "Essex Rebels Women",
       "Estepona Women",
-      "Fairleigh Dickinson Women",
       "Falcon Women",
       "Fiji",
       "Florida Atlantic",
-      "Florida International Women",
       "Florida State",
       "Fordham Rams Women",
       "Frankivsk Halichina Women",
@@ -1482,7 +1819,6 @@
       "Kirklareli Women",
       "Kronos Women",
       "Kvarnby Lions Women",
-      "Kyiv Basket Women",
       "LCC Women",
       "LDLC ASVEL Women",
       "La Sierra Women",
@@ -1493,7 +1829,6 @@
       "Le Moyne Dolphins Women",
       "Lebanon",
       "Leyendas La Paz",
-      "Liaoning Flying Eagles Women",
       "Lim Berane",
       "Limonta Costa Masnaga Women",
       "Lipscomb Bisons",
@@ -1538,7 +1873,6 @@
       "Montana Lady Griz Women",
       "Montenegro",
       "Morehead State",
-      "Mount Olive Trojans Women",
       "NJIT Highlanders",
       "Nadezhda Women",
       "Nancy SLUC",
@@ -1569,8 +1903,6 @@
       "Novosadska Novi Sad Women",
       "Nymburk Hradec Kralove Women",
       "Nyon Women",
-      "Oaklands Wolves Women",
-      "Obras Sanitarias Women",
       "Ohio State Buckeyes",
       "Oklahoma State Cowboys",
       "Ole Miss Rebels Women",
@@ -1608,7 +1940,6 @@
       "Quinnipiac Bobcats Women",
       "Quinta Dos Lombos Women",
       "RSU Merks Women",
-      "Radford Women",
       "Radivoj Korac Women",
       "Radotin",
       "Ragusa Dubrovnik Women",
@@ -1623,7 +1954,6 @@
       "SDUSHOR Minsk",
       "SE Missouri State Women",
       "SYNTAINICS MBC Women",
-      "Saarlouis Royals Women",
       "Sacramento State Hornets Women",
       "Sacred Heart Pioneers",
       "Saint Joseph's Hawks",
@@ -1652,7 +1982,6 @@
       "Sodertalje 2 Women",
       "Sodertalje Women",
       "South Alabama Jaguars Women",
-      "South Bay Lakers",
       "South Carolina State Bulldogs",
       "South Carolina State Bulldogs Women",
       "South Dakota State Jackrabbits",
@@ -1661,9 +1990,7 @@
       "Southern Illinois Salukis",
       "Southern Methodist Mustangs Women",
       "Southern Miss Golden Eagles",
-      "Southside Flyers Women",
       "Spain",
-      "Spanish Basketball Academy",
       "Spartak Moscow Women",
       "Sporting CP Women",
       "St. Bonaventure Bonnies Women",
@@ -1679,22 +2006,16 @@
       "Subotica Women",
       "Switzerland",
       "Syria",
-      "Tainan TSG GhostHawks",
-      "Taoyuan Pauian Pilots",
       "Tapiolan Honka II Women",
       "Tarleton Texans",
-      "Tasmania Jewels Women",
       "Tennessee Lady Volunteers Women",
       "Tennessee State Tigers",
-      "Texas Legends",
-      "Texas Longhorns Women",
       "Texas Southern Tigers",
       "Texas State Bobcats",
       "Thailand",
       "Thiel Women",
       "Toledo Rockets",
       "Toledo Rockets Women",
-      "Toronto Raptors",
       "Torun Women",
       "Transylvania Women",
       "Troy Trojans Women",
@@ -1704,37 +2025,26 @@
       "Turkey",
       "U-BT Cluj-Napoca Women",
       "UAB Blazers Women",
-      "UC Davis Aggies Women",
       "UC Irvine Anteaters Women",
       "UC Riverside Highlanders Women",
       "UC San Diego Tritons",
-      "UCLA Bruins Women",
-      "UConn Women",
       "UIC Flames",
       "UMKC Roos Women",
-      "UMMC Ekaterinburg Women",
       "UMass Lowell River Hawks",
       "UMass Minutemen",
       "UMass Minutewomen",
-      "UNC Greensboro Spartans Women",
       "UNC Wilmington Seahawks Women",
       "USC Trojans Women",
-      "USC Upstate",
-      "USK Praha Women",
       "UT Martin Skyhawks Women",
-      "UTSA Roadrunners",
       "Ukraine",
       "Umea Women",
       "Unifacisa",
       "Uppsala Women",
-      "Utah Jazz",
       "Utah State Aggies",
       "Utah State Aggies Women",
       "Utah Valley Wolverines Women",
       "Valencia Women",
-      "Valley Suns",
       "Valparaiso Beacons Women",
-      "Vanderbilt Commodores Women",
       "Vaxjo Women",
       "Velez Sarsfield Women",
       "Venezia Women",
@@ -1920,7 +2230,6 @@
       "Ararat",
       "Arda Kardzhali",
       "Arezzo",
-      "Argentina Women",
       "Ariana",
       "Aris",
       "Aris Thessaloniki",
