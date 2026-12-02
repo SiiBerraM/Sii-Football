@@ -150,6 +150,10 @@ def main():
     team_rows = teams_doc.get("teams", [])
     out = {"updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "source": "TheSportsDB",
            "attribution": ATTRIBUTION, "teams": {}, "leagues": {}, "sports": {}, "unmatched": {"teams": [], "leagues": []}}
+    for name in load(os.path.join(CONF, "extra_teams.json"), {}).get("teams", []):
+        r = find_team(name, "Soccer", cache)
+        if r:
+            out["teams"][f"soccer|{norm(name)}"] = r
     for t in team_rows:
         sport = CAT_SPORT.get(t.get("category"), "Soccer")
         r = find_team(t["name"], sport, cache)
@@ -160,10 +164,6 @@ def main():
             out["teams"][key] = r
         else:
             out["unmatched"]["teams"].append(t["name"])
-    for name in load(os.path.join(CONF, "extra_teams.json"), {}).get("teams", []):
-        r = find_team(name, "Soccer", cache)
-        if r:
-            out["teams"][f"soccer|{norm(name)}"] = r
     _new[0] = 0  # leagues get their own request budget
     targets = list(DEFAULT_LEAGUES) + load(os.path.join(CONF, "logo_targets.json"), {}).get("leagues", [])
     comps = load(os.path.join(DATA, "api", "v1", "competitions.json"), {}).get("data", [])
