@@ -6846,5 +6846,2637 @@
   "team|Soccer|cardiffcityfc": {
     "t": 1796178547.9723644,
     "res": null
+  },
+  "team|Soccer|carlosamannucci": {
+    "t": 1796178613.565044,
+    "res": {
+      "name": "Carlos A. Mannucci",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uejyj61736447860.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/yxe5rn1736454023.png",
+      "country": "Peru",
+      "tsdb_id": "138317",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|casadeportugal": {
+    "t": 1796178617.7884312,
+    "res": {
+      "name": "Casa de Portugal",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/68swkm1789008684.png",
+      "logo": null,
+      "country": "Andorra",
+      "tsdb_id": "154392",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|casapiaac": {
+    "t": 1796178621.989186,
+    "res": null
+  },
+  "team|Soccer|castellon": {
+    "t": 1796178626.2075236,
+    "res": {
+      "name": "Castellón",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ywibjw1733456820.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/b7c4tp1616437461.png",
+      "country": "Spain",
+      "tsdb_id": "138286",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|cavaliersc": {
+    "t": 1796178630.4333618,
+    "res": {
+      "name": "Cavalier",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ij6fwe1624889066.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/lguzm41624889067.png",
+      "country": "Jamaica",
+      "tsdb_id": "141864",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|cavaliers": {
+    "t": 1796178634.6463432,
+    "res": null
+  },
+  "team|Soccer|cearaii": {
+    "t": 1796178638.8558779,
+    "res": null
+  },
+  "team|Soccer|celje": {
+    "t": 1796178643.1021495,
+    "res": {
+      "name": "Celje",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/amvs371681106952.png",
+      "logo": null,
+      "country": "Slovenia",
+      "tsdb_id": "134318",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|celtic": {
+    "t": 1796178647.3137774,
+    "res": {
+      "name": "Celtic",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3uv1641758780002.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ulbq2a1727776234.png",
+      "country": "Scotland",
+      "tsdb_id": "133647",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|centralsc": {
+    "t": 1796178651.8599236,
+    "res": {
+      "name": "Central SC",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ta12m11774627070.png",
+      "logo": null,
+      "country": "Brazil",
+      "tsdb_id": "142914",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|centrechiefs": {
+    "t": 1796178786.179613,
+    "res": null
+  },
+  "team|Soccer|cerroporteno": {
+    "t": 1796178790.3964589,
+    "res": {
+      "name": "Cerro Porteño",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xkxqtz1652126507.png",
+      "logo": null,
+      "country": "Paraguay",
+      "tsdb_id": "138290",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|chababbenguerir": {
+    "t": 1796178794.6200514,
+    "res": {
+      "name": "Chabab Ben Guerir",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/nekdnw1674614179.png",
+      "logo": null,
+      "country": "Morocco",
+      "tsdb_id": "138851",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|chababmohammedia": {
+    "t": 1796178798.8378408,
+    "res": {
+      "name": "Chabab Mohammédia",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5evxcx1609193564.png",
+      "logo": null,
+      "country": "Morocco",
+      "tsdb_id": "136418",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|chapecoenseaf": {
+    "t": 1796178803.0822952,
+    "res": null
+  },
+  "team|Soccer|charltonathleticfc": {
+    "t": 1796178807.2979069,
+    "res": null
+  },
+  "team|Soccer|chassieudecines": {
+    "t": 1796178811.509688,
+    "res": {
+      "name": "Chassieu Décines",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wn2y381793506356.png",
+      "logo": null,
+      "country": "France",
+      "tsdb_id": "157620",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|chelseafc": {
+    "t": 1796178815.7245865,
+    "res": {
+      "name": "Chelsea",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/urupss1421777612.png",
+      "country": "England",
+      "tsdb_id": "133610",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|chelyabinsk": {
+    "t": 1796178819.930184,
+    "res": {
+      "name": "Chelyabinsk",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/l9klk21743522954.png",
+      "logo": null,
+      "country": "Russia",
+      "tsdb_id": "143102",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|cheminots": {
+    "t": 1796178824.1376119,
+    "res": null
+  },
+  "team|Soccer|chitipaunited": {
+    "t": 1796178958.4572062,
+    "res": null
+  },
+  "team|Soccer|cipolletti": {
+    "t": 1796178962.6728346,
+    "res": {
+      "name": "Cipolletti",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/h7u4011678854593.png",
+      "logo": null,
+      "country": "Argentina",
+      "tsdb_id": "142487",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|clubatleticodemadrid": {
+    "t": 1796178966.889525,
+    "res": {
+      "name": "Atlético Madrid",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/5hx8pq1773917511.png",
+      "country": "Spain",
+      "tsdb_id": "133729",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|clubbruggekv": {
+    "t": 1796178971.097326,
+    "res": null
+  },
+  "team|Soccer|clubguarani": {
+    "t": 1796178975.31535,
+    "res": {
+      "name": "Club Guaraní",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rlsr7u1579989354.png",
+      "logo": null,
+      "country": "Paraguay",
+      "tsdb_id": "138293",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|clubspsanlorenzo": {
+    "t": 1796178979.5441875,
+    "res": null
+  },
+  "team|Soccer|clubedoremo": {
+    "t": 1796178983.769254,
+    "res": {
+      "name": "Remo",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/u36jfy1579341655.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/uwxl7o1767713665.png",
+      "country": "Brazil",
+      "tsdb_id": "137818",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|coastalunion": {
+    "t": 1796178987.9788103,
+    "res": {
+      "name": "Coastal Union",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ieg7p91732238583.png",
+      "logo": null,
+      "country": "Tanzania",
+      "tsdb_id": "149933",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|cobresal": {
+    "t": 1796178992.1745698,
+    "res": {
+      "name": "Cobresal",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/36tqoo1602187477.png",
+      "logo": null,
+      "country": "Chile",
+      "tsdb_id": "137723",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|colombe": {
+    "t": 1796178996.401128,
+    "res": null
+  },
+  "team|Soccer|como1907": {
+    "t": 1796179000.625885,
+    "res": null
+  },
+  "team|Soccer|concepcion": {
+    "t": 1796179134.9190388,
+    "res": null
+  },
+  "team|Soccer|congodr": {
+    "t": 1796179139.121298,
+    "res": null
+  },
+  "team|Soccer|cordoba": {
+    "t": 1796179143.3621442,
+    "res": {
+      "name": "Córdoba",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ttyyvy1473503827.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ryssxv1424538783.png",
+      "country": "Spain",
+      "tsdb_id": "134627",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|coritibafbc": {
+    "t": 1796179147.578326,
+    "res": null
+  },
+  "team|Soccer|coronieboys": {
+    "t": 1796179151.8131135,
+    "res": {
+      "name": "Coronie Boys",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/78aaf21792164970.png",
+      "logo": null,
+      "country": "Suriname",
+      "tsdb_id": "157428",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|cotonsportouidah": {
+    "t": 1796179156.039776,
+    "res": {
+      "name": "Coton Sport Ouidah",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zr6wih1768924370.png",
+      "logo": null,
+      "country": "Benin",
+      "tsdb_id": "145649",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|cotonsport": {
+    "t": 1796179160.2695086,
+    "res": null
+  },
+  "team|Soccer|coventrycityfc": {
+    "t": 1796179164.4760785,
+    "res": null
+  },
+  "team|Soccer|cremonese": {
+    "t": 1796179168.6820745,
+    "res": {
+      "name": "Cremonese",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6ng2vy1579708291.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ga456j1776937783.png",
+      "country": "Italy",
+      "tsdb_id": "134224",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|croatia": {
+    "t": 1796179172.911031,
+    "res": {
+      "name": "Croatia",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/84cfeg1789271106.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/s3gxxc1720451284.png",
+      "country": "Croatia",
+      "tsdb_id": "133912",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|croatiazmijavci": {
+    "t": 1796179177.1283724,
+    "res": {
+      "name": "Croatia Zmijavci",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2lox6d1615834063.png",
+      "logo": null,
+      "country": "Croatia",
+      "tsdb_id": "141075",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|cruzeiroec": {
+    "t": 1796179181.3522835,
+    "res": null
+  },
+  "team|Soccer|crystalpalacefc": {
+    "t": 1796179315.6353455,
+    "res": null
+  },
+  "team|Soccer|crystalpalaceu21": {
+    "t": 1796179319.8717356,
+    "res": {
+      "name": "Crystal Palace U21",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3ddytn1626550106.png",
+      "logo": null,
+      "country": "England",
+      "tsdb_id": "143000",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|csakvar": {
+    "t": 1796179324.1066144,
+    "res": {
+      "name": "Csákvár",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/byvjok1617288426.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/unacbh1617288427.png",
+      "country": "Hungary",
+      "tsdb_id": "141218",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|curacao": {
+    "t": 1796179328.329749,
+    "res": {
+      "name": "Curaçao",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/itygvb1600955363.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/x5uzc11600955378.png",
+      "country": "Curacao",
+      "tsdb_id": "140271",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|czechia": {
+    "t": 1796179332.5424373,
+    "res": null
+  },
+  "team|Soccer|damac": {
+    "t": 1796179336.7911468,
+    "res": {
+      "name": "Damac",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/z2l4w31677530963.png",
+      "logo": null,
+      "country": "Saudi Arabia",
+      "tsdb_id": "137852",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|degraafschap": {
+    "t": 1796179340.9889457,
+    "res": {
+      "name": "De Graafschap",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/36habq1718289995.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/kru2381730637181.png",
+      "country": "The Netherlands",
+      "tsdb_id": "133771",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|debibiunited": {
+    "t": 1796179345.203074,
+    "res": {
+      "name": "Debibi United",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/nfo6nz1784910812.png",
+      "logo": null,
+      "country": "Ghana",
+      "tsdb_id": "156310",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|dedzadynamos": {
+    "t": 1796179349.4210258,
+    "res": null
+  },
+  "team|Soccer|degerforsif": {
+    "t": 1796179353.638906,
+    "res": {
+      "name": "Degerfors",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wrytvq1429977939.png",
+      "logo": null,
+      "country": "Sweden",
+      "tsdb_id": "134728",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|dender": {
+    "t": 1796179357.8558125,
+    "res": {
+      "name": "Dender",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/r4ihc61654884430.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/nz1t4s1654884428.png",
+      "country": "Belgium",
+      "tsdb_id": "133863",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|denmark": {
+    "t": 1796179362.100125,
+    "res": {
+      "name": "Denmark",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/e13arj1717365623.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/1zhxiu1794972216.png",
+      "country": "Denmark",
+      "tsdb_id": "133906",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|deportesrengo": {
+    "t": 1796179496.4087336,
+    "res": {
+      "name": "Deportes Rengo",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ay1au91719394353.png",
+      "logo": null,
+      "country": "Chile",
+      "tsdb_id": "148530",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|deportivaagropecuaria": {
+    "t": 1796179500.6392126,
+    "res": null
+  },
+  "team|Soccer|deportivoalaves": {
+    "t": 1796179504.9017959,
+    "res": {
+      "name": "Deportivo Alavés",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/mfn99h1734673842.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/bryb7j1596049688.png",
+      "country": "Spain",
+      "tsdb_id": "134221",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|deportivotachira": {
+    "t": 1796179509.2047632,
+    "res": {
+      "name": "Deportivo Táchira",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bdwm1e1734241932.png",
+      "logo": null,
+      "country": "Venezuela",
+      "tsdb_id": "137634",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|derbycountyfc": {
+    "t": 1796179513.401851,
+    "res": null
+  },
+  "team|Soccer|decic": {
+    "t": 1796179517.6135912,
+    "res": {
+      "name": "Dečić",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/khom7w1721284656.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/hlkccl1597441489.png",
+      "country": "Montenegro",
+      "tsdb_id": "140118",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|dibbaalfujairah": {
+    "t": 1796179521.833105,
+    "res": null
+  },
+  "team|Soccer|digenismorphou": {
+    "t": 1796179526.062436,
+    "res": null
+  },
+  "team|Soccer|dinamomoscow": {
+    "t": 1796179530.2700548,
+    "res": null
+  },
+  "team|Soccer|dinamozagreb": {
+    "t": 1796179534.4743953,
+    "res": {
+      "name": "Dinamo Zagreb",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zcb6f61784988620.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/wuwqwt1473792508.png",
+      "country": "Croatia",
+      "tsdb_id": "133961",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|diyala": {
+    "t": 1796179538.7178805,
+    "res": {
+      "name": "Diyala",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/55dls91727194652.png",
+      "logo": null,
+      "country": "Iraq",
+      "tsdb_id": "149362",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|diosgyorivtk": {
+    "t": 1796179673.0469873,
+    "res": null
+  },
+  "team|Soccer|djurgardensif": {
+    "t": 1796179677.2706983,
+    "res": null
+  },
+  "team|Soccer|domagnano": {
+    "t": 1796179681.5174572,
+    "res": {
+      "name": "Domagnano",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bl96iw1579450305.png",
+      "logo": null,
+      "country": "San Marino",
+      "tsdb_id": "138084",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|dominicanrepublicwomen": {
+    "t": 1796179685.746255,
+    "res": {
+      "name": "Dominican Republic Women",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1l9ygx1774758585.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/fro3iw1774758710.png",
+      "country": "Dominican Republic",
+      "tsdb_id": "148188",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|douglashaig": {
+    "t": 1796179689.9614155,
+    "res": {
+      "name": "Douglas Haig",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/f421mu1615318408.png",
+      "logo": null,
+      "country": "Argentina",
+      "tsdb_id": "140805",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|doxa": {
+    "t": 1796179694.2021637,
+    "res": null
+  },
+  "team|Soccer|dreams": {
+    "t": 1796179698.4321828,
+    "res": {
+      "name": "Dreams FC",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/df5ms11617287185.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/k7il3o1617287186.png",
+      "country": "Ghana",
+      "tsdb_id": "141194",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|drita": {
+    "t": 1796179702.6521523,
+    "res": {
+      "name": "Drita",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/o1gp0h1596487425.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/y7hm351596487469.png",
+      "country": "Kosovo",
+      "tsdb_id": "140098",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|duhok": {
+    "t": 1796179706.8718877,
+    "res": {
+      "name": "Duhok",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4j4o8h1727195057.png",
+      "logo": null,
+      "country": "Iraq",
+      "tsdb_id": "147067",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|dunbeholden": {
+    "t": 1796179711.0895622,
+    "res": {
+      "name": "Dunbeholden",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kau9lb1624889070.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/suw98e1624889071.png",
+      "country": "Jamaica",
+      "tsdb_id": "141865",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|dynamomakhachkalau19": {
+    "t": 1796179715.329553,
+    "res": null
+  },
+  "team|Soccer|dynamodedouala": {
+    "t": 1796179719.5453537,
+    "res": null
+  },
+  "team|Soccer|ecbahia": {
+    "t": 1796179853.8547885,
+    "res": null
+  },
+  "team|Soccer|ecvitoria": {
+    "t": 1796179858.0844417,
+    "res": null
+  },
+  "team|Soccer|egsgafsa": {
+    "t": 1796179862.2926807,
+    "res": null
+  },
+  "team|Soccer|esagboville": {
+    "t": 1796179866.7893414,
+    "res": {
+      "name": "ES Agboville",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/icb4qq1755367665.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/odsuob1755367665.png",
+      "country": "Ivory Coast",
+      "tsdb_id": "152899",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|estroyesac": {
+    "t": 1796179871.0546765,
+    "res": null
+  },
+  "team|Soccer|eastbengalii": {
+    "t": 1796179875.2799902,
+    "res": null
+  },
+  "team|Soccer|ecuador": {
+    "t": 1796179879.4895632,
+    "res": {
+      "name": "Ecuador",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/47wv2y1591989301.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/suv9my1591989309.png",
+      "country": "Ecuador",
+      "tsdb_id": "134507",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|egnatiarrogozhine": {
+    "t": 1796179883.709005,
+    "res": null
+  },
+  "team|Soccer|eintrachtbraunschweig": {
+    "t": 1796179887.9197779,
+    "res": {
+      "name": "Eintracht Braunschweig",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lrrq0z1599820707.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "134302",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|eintrachtfrankfurt": {
+    "t": 1796179892.1129,
+    "res": {
+      "name": "Eintracht Frankfurt",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rurwpy1473453269.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/jp4d3k1540544782.png",
+      "country": "Germany",
+      "tsdb_id": "133814",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|ekhaya": {
+    "t": 1796179896.3101993,
+    "res": null
+  },
+  "team|Soccer|elmassira": {
+    "t": 1796179900.545113,
+    "res": null
+  },
+  "team|Soccer|elchecf": {
+    "t": 1796180034.8758864,
+    "res": {
+      "name": "Elche",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/e4vaw51655594332.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ttpw5m1604828714.png",
+      "country": "Spain",
+      "tsdb_id": "134384",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|energiecottbus": {
+    "t": 1796180039.0909314,
+    "res": {
+      "name": "Energie Cottbus",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8ks84j1750352338.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "133853",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|enyimba": {
+    "t": 1796180043.307851,
+    "res": {
+      "name": "Enyimba",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uiz3l01786855143.png",
+      "logo": null,
+      "country": "Nigeria",
+      "tsdb_id": "139746",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|equitybank": {
+    "t": 1796180047.5111089,
+    "res": null
+  },
+  "team|Soccer|erbil": {
+    "t": 1796180051.7209406,
+    "res": {
+      "name": "Erbil",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/b41q2g1624721445.png",
+      "logo": null,
+      "country": "Iraq",
+      "tsdb_id": "141853",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|erokspor": {
+    "t": 1796180055.9321947,
+    "res": null
+  },
+  "team|Soccer|erzinspor": {
+    "t": 1796180060.1596653,
+    "res": {
+      "name": "İskenderunspor",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/835c6p1755845130.png",
+      "logo": null,
+      "country": "Turkey",
+      "tsdb_id": "146463",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|erzurumbb": {
+    "t": 1796180064.4670677,
+    "res": null
+  },
+  "team|Soccer|estrelladelsur": {
+    "t": 1796180068.6883993,
+    "res": {
+      "name": "Estrella del Sur",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/t4dfk91736615940.png",
+      "logo": null,
+      "country": "Argentina",
+      "tsdb_id": "150553",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|etarvelikotarnovo": {
+    "t": 1796180072.897362,
+    "res": {
+      "name": "Etar Veliko Tarnovo",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/64nh2k1726158284.png",
+      "logo": null,
+      "country": "Bulgaria",
+      "tsdb_id": "137917",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|etoiledelest": {
+    "t": 1796180077.1035395,
+    "res": {
+      "name": "Etoile de l'Est",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yesln01787610546.png",
+      "logo": null,
+      "country": "Rwanda",
+      "tsdb_id": "145576",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|etzellaettelbruck": {
+    "t": 1796180081.3257444,
+    "res": {
+      "name": "Etzella Ettelbruck",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/t7sfx21689527342.png",
+      "logo": null,
+      "country": "Luxembourg",
+      "tsdb_id": "138343",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|europa": {
+    "t": 1796180215.6108804,
+    "res": {
+      "name": "Europa FC",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6sjygh1596488495.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/hagwbq1596488496.png",
+      "country": "Gibraltar",
+      "tsdb_id": "140099",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|europapoint": {
+    "t": 1796180219.8360991,
+    "res": {
+      "name": "Europa Point",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/okaey91617287483.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/b6if0a1617287483.png",
+      "country": "Gibraltar",
+      "tsdb_id": "141208",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|evertonfc": {
+    "t": 1796180224.0360389,
+    "res": null
+  },
+  "team|Soccer|evertondevina": {
+    "t": 1796180228.2515433,
+    "res": null
+  },
+  "team|Soccer|excelsiorvirton": {
+    "t": 1796180232.4714444,
+    "res": null
+  },
+  "team|Soccer|eyupspor": {
+    "t": 1796180236.707746,
+    "res": {
+      "name": "Eyüpspor",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/7fb0ub1626445710.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/9pgaiv1626445709.png",
+      "country": "Turkey",
+      "tsdb_id": "138977",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|ezulwiniunited": {
+    "t": 1796180240.9136302,
+    "res": {
+      "name": "Ezulwini United",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/urc5ra1789833510.png",
+      "logo": null,
+      "country": "Swaziland",
+      "tsdb_id": "149290",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|f91dudelange": {
+    "t": 1796180245.1149757,
+    "res": {
+      "name": "F91 Dudelange",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2azngc1751838514.png",
+      "logo": null,
+      "country": "Luxembourg",
+      "tsdb_id": "133947",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fcalverca": {
+    "t": 1796180249.3323028,
+    "res": null
+  },
+  "team|Soccer|fcarouca": {
+    "t": 1796180253.5428364,
+    "res": {
+      "name": "Arouca",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vgbzjq1628853833.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/lrf4331732397160.png",
+      "country": "Portugal",
+      "tsdb_id": "134387",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|fcaugsburg": {
+    "t": 1796180257.803391,
+    "res": {
+      "name": "Augsburg",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xqyyvq1473453233.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/zrun961535564057.png",
+      "country": "Germany",
+      "tsdb_id": "133652",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|fcbarcelona": {
+    "t": 1796180262.0305142,
+    "res": null
+  },
+  "team|Soccer|fcbayernmunchen": {
+    "t": 1796180396.337448,
+    "res": {
+      "name": "Bayern Munich",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/01ogkh1716960412.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/gs99p51532295294.png",
+      "country": "Germany",
+      "tsdb_id": "133664",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|fcbotosani": {
+    "t": 1796180400.5725434,
+    "res": {
+      "name": "Botoșani",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1volx41719994247.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/qob4hj1657632749.png",
+      "country": "Romania",
+      "tsdb_id": "138191",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|fccopenhagen": {
+    "t": 1796180404.7982283,
+    "res": {
+      "name": "FC Copenhagen",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/styqtr1473535513.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/xli9w21654192410.png",
+      "country": "Denmark",
+      "tsdb_id": "133898",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fcdifferdange03": {
+    "t": 1796180409.048793,
+    "res": null
+  },
+  "team|Soccer|fceindhoven": {
+    "t": 1796180413.3173528,
+    "res": {
+      "name": "FC Eindhoven",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fulsp11656015568.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/69gr5a1730639052.png",
+      "country": "The Netherlands",
+      "tsdb_id": "137997",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fcfamalicao": {
+    "t": 1796180417.5518029,
+    "res": null
+  },
+  "team|Soccer|fcfredericia": {
+    "t": 1796180421.7650928,
+    "res": {
+      "name": "Fredericia",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/aq1xqm1780641007.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/esv0c51765483709.png",
+      "country": "Denmark",
+      "tsdb_id": "138451",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|fcgroningen": {
+    "t": 1796180425.9467034,
+    "res": null
+  },
+  "team|Soccer|fcingolstadt04": {
+    "t": 1796180430.1739283,
+    "res": {
+      "name": "Ingolstadt",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5rcchm1677552691.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/rqrpxx1447593308.png",
+      "country": "Germany",
+      "tsdb_id": "134694",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|fcinternazionalemilano": {
+    "t": 1796180434.3729007,
+    "res": null
+  },
+  "team|Soccer|fclorient": {
+    "t": 1796180438.6170833,
+    "res": {
+      "name": "Lorient",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/sxsttw1473504748.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/2iap981608508627.png",
+      "country": "France",
+      "tsdb_id": "133715",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|fclugano": {
+    "t": 1796180572.9287317,
+    "res": null
+  },
+  "team|Soccer|fcluzern": {
+    "t": 1796180577.1463664,
+    "res": {
+      "name": "Luzern",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rsupty1473587847.png",
+      "logo": null,
+      "country": "Switzerland",
+      "tsdb_id": "134123",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|fcmagdeburg": {
+    "t": 1796180581.4165447,
+    "res": null
+  },
+  "team|Soccer|fcmidtjylland": {
+    "t": 1796180585.764072,
+    "res": {
+      "name": "FC Midtjylland",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rdwwg71792340273.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/nwl2qp1654279625.png",
+      "country": "Denmark",
+      "tsdb_id": "133891",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fcmkdekinshasa": {
+    "t": 1796180589.9798825,
+    "res": null
+  },
+  "team|Soccer|fcporto": {
+    "t": 1796180594.20172,
+    "res": null
+  },
+  "team|Soccer|fcportob": {
+    "t": 1796180598.4275057,
+    "res": null
+  },
+  "team|Soccer|fcrostov": {
+    "t": 1796180602.6274488,
+    "res": null
+  },
+  "team|Soccer|fcsantacoloma": {
+    "t": 1796180606.839198,
+    "res": {
+      "name": "FC Santa Coloma",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/oazed11693288887.png",
+      "logo": null,
+      "country": "Andorra",
+      "tsdb_id": "134346",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fcschalke04": {
+    "t": 1796180611.0664241,
+    "res": null
+  },
+  "team|Soccer|fcsion": {
+    "t": 1796180615.279382,
+    "res": {
+      "name": "Sion",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gzpfmv1689085319.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/dxryil1689085318.png",
+      "country": "Switzerland",
+      "tsdb_id": "135947",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|fcstgallen": {
+    "t": 1796180619.4920115,
+    "res": null
+  },
+  "team|Soccer|fcthun": {
+    "t": 1796180753.805458,
+    "res": {
+      "name": "Thun",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/sovjgl1699462359.png",
+      "logo": null,
+      "country": "Switzerland",
+      "tsdb_id": "134394",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|fctwente65": {
+    "t": 1796180758.0283427,
+    "res": null
+  },
+  "team|Soccer|fcutrecht": {
+    "t": 1796180762.2755735,
+    "res": null
+  },
+  "team|Soccer|fcviktoriakoln": {
+    "t": 1796180766.4990935,
+    "res": null
+  },
+  "team|Soccer|fcvolendam": {
+    "t": 1796180770.7250872,
+    "res": null
+  },
+  "team|Soccer|fkbodglimt": {
+    "t": 1796180774.9552379,
+    "res": null
+  },
+  "team|Soccer|fkcrvenazvezda": {
+    "t": 1796180779.18527,
+    "res": null
+  },
+  "team|Soccer|fkjablonec": {
+    "t": 1796180783.4066353,
+    "res": null
+  },
+  "team|Soccer|fkneftekhimik": {
+    "t": 1796180787.6083415,
+    "res": null
+  },
+  "team|Soccer|fksarajevo": {
+    "t": 1796180791.844069,
+    "res": {
+      "name": "FK Sarajevo",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/znka271579113347.png",
+      "logo": null,
+      "country": "Bosnia and Herzegovina",
+      "tsdb_id": "134013",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fkshakhtardonetsk": {
+    "t": 1796180796.0598145,
+    "res": null
+  },
+  "team|Soccer|fkvozdovac": {
+    "t": 1796180800.2917478,
+    "res": {
+      "name": "Voždovac",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/oevgdv1578920600.png",
+      "logo": null,
+      "country": "Serbia",
+      "tsdb_id": "137857",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|fafe": {
+    "t": 1796180934.5913165,
+    "res": {
+      "name": "Fafe",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/t3jwzz1690674575.png",
+      "logo": null,
+      "country": "Portugal",
+      "tsdb_id": "143709",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fatihkaragumruk": {
+    "t": 1796180938.804395,
+    "res": {
+      "name": "Fatih Karagümrük",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bfb84y1580847945.png",
+      "logo": null,
+      "country": "Turkey",
+      "tsdb_id": "138983",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fcluanda": {
+    "t": 1796180943.035449,
+    "res": {
+      "name": "FC Luanda",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jtvxyb1786944560.png",
+      "logo": null,
+      "country": "Angola",
+      "tsdb_id": "156680",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fcrenaissance": {
+    "t": 1796180947.2485728,
+    "res": null
+  },
+  "team|Soccer|felgueiras1932": {
+    "t": 1796180951.473005,
+    "res": null
+  },
+  "team|Soccer|fenerbahce": {
+    "t": 1796180955.665048,
+    "res": {
+      "name": "Fenerbahçe",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/twxxvs1448199691.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/rvcnj21714107868.png",
+      "country": "Turkey",
+      "tsdb_id": "133807",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fenerbahcesk": {
+    "t": 1796180959.885845,
+    "res": null
+  },
+  "team|Soccer|ferencvarositc": {
+    "t": 1796180964.1089892,
+    "res": null
+  },
+  "team|Soccer|feronikeli": {
+    "t": 1796180968.3358161,
+    "res": {
+      "name": "Feronikeli",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/m3w3br1785388125.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/n3x30h1594393711.png",
+      "country": "Kosovo",
+      "tsdb_id": "140039",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fethiyespor": {
+    "t": 1796180972.552296,
+    "res": {
+      "name": "Fethiyespor",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vthet81657455636.png",
+      "logo": null,
+      "country": "Turkey",
+      "tsdb_id": "146462",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|feyenoordrotterdam": {
+    "t": 1796180976.7865446,
+    "res": {
+      "name": "Feyenoord",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uturtx1473534803.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/dvyrvy1764435249.png",
+      "country": "The Netherlands",
+      "tsdb_id": "133758",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|flora": {
+    "t": 1796180980.9960527,
+    "res": {
+      "name": "Flora",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/sb4klq1767995100.png",
+      "logo": null,
+      "country": "Suriname",
+      "tsdb_id": "154378",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fluminensefc": {
+    "t": 1796181115.2867367,
+    "res": null
+  },
+  "team|Soccer|fortevirtus": {
+    "t": 1796181119.5139654,
+    "res": {
+      "name": "Forte Virtus",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ee9st71796009128.png",
+      "logo": null,
+      "country": "United Arab Emirates",
+      "tsdb_id": "157553",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fortunakoln": {
+    "t": 1796181123.7325256,
+    "res": {
+      "name": "Fortuna Köln",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/y41n8f1626204303.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ms7wi21626204303.png",
+      "country": "Germany",
+      "tsdb_id": "138402",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fortunasittard": {
+    "t": 1796181127.9588513,
+    "res": {
+      "name": "Fortuna Sittard",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/aqr7it1685596947.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/n0dp1z1722777186.png",
+      "country": "The Netherlands",
+      "tsdb_id": "134264",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|fredrikstad": {
+    "t": 1796181132.1649823,
+    "res": {
+      "name": "Fredrikstad",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/9se6qv1690695269.png",
+      "logo": null,
+      "country": "Norway",
+      "tsdb_id": "134749",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|freipaulistano": {
+    "t": 1796181136.3986554,
+    "res": null
+  },
+  "team|Soccer|frosinonecalcio": {
+    "t": 1796181140.6493201,
+    "res": null
+  },
+  "team|Soccer|frejusstraphael": {
+    "t": 1796181144.8580282,
+    "res": null
+  },
+  "team|Soccer|fulhamfc": {
+    "t": 1796181149.0990462,
+    "res": {
+      "name": "Fulham",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/dk83vs1549368400.png",
+      "country": "England",
+      "tsdb_id": "133600",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|gais": {
+    "t": 1796181153.3019426,
+    "res": {
+      "name": "GAIS",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3pahks1639779139.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/79hz5m1717852799.png",
+      "country": "Sweden",
+      "tsdb_id": "134725",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|gdestorilpraia": {
+    "t": 1796181157.5333416,
+    "res": {
+      "name": "Estoril Praia",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lq9h8m1628854051.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/wpqxxu1420410242.png",
+      "country": "Portugal",
+      "tsdb_id": "134106",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|gaboroneunited": {
+    "t": 1796181161.745433,
+    "res": {
+      "name": "Gaborone United",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/le0kmq1787330742.png",
+      "logo": null,
+      "country": "Botswana",
+      "tsdb_id": "145563",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|galatasaraysk": {
+    "t": 1796181296.0248306,
+    "res": null
+  },
+  "team|Soccer|galaxy": {
+    "t": 1796181300.2423184,
+    "res": null
+  },
+  "team|Soccer|geitagold": {
+    "t": 1796181304.5162704,
+    "res": {
+      "name": "Geita Gold",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/a2pyn81660439096.png",
+      "logo": null,
+      "country": "Tanzania",
+      "tsdb_id": "146780",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|genk": {
+    "t": 1796181308.747137,
+    "res": {
+      "name": "Genk",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ijp86h1788968480.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/qrdtho1717950065.png",
+      "country": "Belgium",
+      "tsdb_id": "133779",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|genoacfc": {
+    "t": 1796181312.990835,
+    "res": {
+      "name": "Genoa",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/52s8dn1655553600.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/oeln6w1655553599.png",
+      "country": "Italy",
+      "tsdb_id": "133675",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|gent": {
+    "t": 1796181317.211044,
+    "res": {
+      "name": "Gent",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/48e27o1750703124.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/n0ytf21767533234.png",
+      "country": "Belgium",
+      "tsdb_id": "133781",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|georgia": {
+    "t": 1796181321.4324062,
+    "res": null
+  },
+  "team|Soccer|germany": {
+    "t": 1796181325.679109,
+    "res": {
+      "name": "Germany",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1xysi51726167152.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/1048po1718110681.png",
+      "country": "Germany",
+      "tsdb_id": "133907",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|germanywomen": {
+    "t": 1796181329.9315434,
+    "res": {
+      "name": "Germany Women",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ojy0ha1789271894.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/rqa6rd1789271893.png",
+      "country": "Germany",
+      "tsdb_id": "136805",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|getafecf": {
+    "t": 1796181334.1576052,
+    "res": {
+      "name": "Getafe",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/eyh2891655594452.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/4fusa31532348058.png",
+      "country": "Spain",
+      "tsdb_id": "133731",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|gilvicentefc": {
+    "t": 1796181338.3636823,
+    "res": null
+  },
+  "team|Soccer|gimnasialaplata": {
+    "t": 1796181472.6630044,
+    "res": null
+  },
+  "team|Soccer|gjilani": {
+    "t": 1796181476.885969,
+    "res": {
+      "name": "Gjilani",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/giv3yc1753896542.png",
+      "logo": null,
+      "country": "Kosovo",
+      "tsdb_id": "140102",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|goaheadeagles": {
+    "t": 1796181481.0928218,
+    "res": {
+      "name": "Go Ahead Eagles",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3hq2cy1685597026.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/wtsppr1426153479.png",
+      "country": "The Netherlands",
+      "tsdb_id": "134304",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|goa": {
+    "t": 1796181485.32988,
+    "res": {
+      "name": "Goa",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/7z8ueq1583254723.png",
+      "logo": null,
+      "country": "India",
+      "tsdb_id": "139371",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|gorilla": {
+    "t": 1796181489.5969875,
+    "res": {
+      "name": "Gorilla",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ua1jhk1764194331.png",
+      "logo": null,
+      "country": "Rwanda",
+      "tsdb_id": "145579",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|granadacf": {
+    "t": 1796181493.8143194,
+    "res": {
+      "name": "Granada",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/f9iss11677472689.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/c5jtgv1560023722.png",
+      "country": "Spain",
+      "tsdb_id": "133721",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|grbalj": {
+    "t": 1796181498.0176702,
+    "res": {
+      "name": "Grbalj",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hpsnzi1579467203.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/qc4rjn1579467210.png",
+      "country": "Montenegro",
+      "tsdb_id": "138079",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|greencity": {
+    "t": 1796181502.2617457,
+    "res": {
+      "name": "Green City",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xjwab21778827042.png",
+      "logo": null,
+      "country": "Antigua and Barbuda",
+      "tsdb_id": "155595",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|greeneagles": {
+    "t": 1796181506.4937422,
+    "res": {
+      "name": "Green Eagles",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gybh3q1721322613.png",
+      "logo": null,
+      "country": "Zambia",
+      "tsdb_id": "139755",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|greenmamba": {
+    "t": 1796181510.732676,
+    "res": {
+      "name": "Green Mamba",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rbgr741747982607.png",
+      "logo": null,
+      "country": "Swaziland",
+      "tsdb_id": "139770",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|gremiofbpa": {
+    "t": 1796181514.9350927,
+    "res": null
+  },
+  "team|Soccer|guadalajarachivasu21": {
+    "t": 1796181519.1604493,
+    "res": null
+  },
+  "team|Soccer|guchastars": {
+    "t": 1796181653.4683485,
+    "res": null
+  },
+  "team|Soccer|gudjaunited": {
+    "t": 1796181657.6791327,
+    "res": {
+      "name": "Gudja United",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/axtu0q1579535521.png",
+      "logo": null,
+      "country": "Malta",
+      "tsdb_id": "138138",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|guimaraesb": {
+    "t": 1796181661.8952668,
+    "res": null
+  },
+  "team|Soccer|hnkcibalia": {
+    "t": 1796181666.1189823,
+    "res": null
+  },
+  "team|Soccer|hnkgorica": {
+    "t": 1796181670.343873,
+    "res": {
+      "name": "HNK Gorica",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/v77ket1579955421.png",
+      "logo": null,
+      "country": "Croatia",
+      "tsdb_id": "137794",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|hnkhajduksplit": {
+    "t": 1796181674.562233,
+    "res": null
+  },
+  "team|Soccer|haidobennahud": {
+    "t": 1796181678.7653081,
+    "res": null
+  },
+  "team|Soccer|haiti": {
+    "t": 1796181682.9970784,
+    "res": {
+      "name": "Haiti",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gml8wx1598135302.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/hla5gm1740070974.png",
+      "country": "Haiti",
+      "tsdb_id": "140175",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|halideedipadvar": {
+    "t": 1796181687.2032933,
+    "res": {
+      "name": "Beyoğlu Yeni Çarşı",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zy1q8p1726287068.png",
+      "logo": null,
+      "country": "Turkey",
+      "tsdb_id": "147640",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|halmstad": {
+    "t": 1796181691.4053352,
+    "res": {
+      "name": "Halmstad",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/26hnaj1639778271.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/x4l7zq1718050577.png",
+      "country": "Sweden",
+      "tsdb_id": "134167",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|hamburgersv": {
+    "t": 1796181695.6446297,
+    "res": null
+  },
+  "team|Soccer|hammarbyff": {
+    "t": 1796181699.8534374,
+    "res": null
+  },
+  "team|Soccer|hautslyonnais": {
+    "t": 1796181834.1267278,
+    "res": {
+      "name": "Hauts Lyonnais",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hizxau1731298961.png",
+      "logo": null,
+      "country": "France",
+      "tsdb_id": "149686",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|heartofmidlothian": {
+    "t": 1796181838.3165936,
+    "res": {
+      "name": "Heart of Midlothian",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/twqvyt1447597939.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/lefe8p1549480194.png",
+      "country": "Scotland",
+      "tsdb_id": "133643",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|heartsu21": {
+    "t": 1796181842.5293183,
+    "res": {
+      "name": "Heart of Midlothian B",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5kduda1657283329.png",
+      "logo": null,
+      "country": "Scotland",
+      "tsdb_id": "146449",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|heartsofoak": {
+    "t": 1796181846.7670095,
+    "res": {
+      "name": "Hearts of Oak",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/v3eyvw1617287212.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/36ygtr1617287213.png",
+      "country": "Ghana",
+      "tsdb_id": "141199",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|hiberniansfc": {
+    "t": 1796181850.9672773,
+    "res": null
+  },
+  "team|Soccer|highlanders": {
+    "t": 1796181855.182177,
+    "res": {
+      "name": "Highlanders",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lt4hdb1792292460.png",
+      "logo": null,
+      "country": "Zimbabwe",
+      "tsdb_id": "145611",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|hobro": {
+    "t": 1796181859.3986373,
+    "res": {
+      "name": "Hobro",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qptrxt1422407252.png",
+      "logo": null,
+      "country": "Denmark",
+      "tsdb_id": "134577",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|homeunited": {
+    "t": 1796181863.6448607,
+    "res": {
+      "name": "Lion City Sailors",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xzu6751583166979.png",
+      "logo": null,
+      "country": "Singapore",
+      "tsdb_id": "139394",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|horoya": {
+    "t": 1796181867.8706226,
+    "res": {
+      "name": "Horoya",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xlpyzk1732933791.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/igpp021589310958.png",
+      "country": "Guinea",
+      "tsdb_id": "139741",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|huachipato": {
+    "t": 1796181872.0862496,
+    "res": {
+      "name": "Huachipato",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uhzow91736214236.png",
+      "logo": null,
+      "country": "Chile",
+      "tsdb_id": "137730",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|hullcityafc": {
+    "t": 1796181876.296867,
+    "res": null
+  },
+  "team|Soccer|humblelions": {
+    "t": 1796181880.5141096,
+    "res": {
+      "name": "Humble Lions",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/0buhly1789230532.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/j39nws1624889075.png",
+      "country": "Jamaica",
+      "tsdb_id": "141866",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|hungary": {
+    "t": 1796182014.8050344,
+    "res": {
+      "name": "Hungary",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/czo4md1794972600.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/69eq5g1715945915.png",
+      "country": "Hungary",
+      "tsdb_id": "135987",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|ifbrommapojkarna": {
+    "t": 1796182019.0302305,
+    "res": {
+      "name": "Brommapojkarna",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/nwr81l1639779730.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/fvjy241717771401.png",
+      "country": "Sweden",
+      "tsdb_id": "134170",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|ifelfsborg": {
+    "t": 1796182023.2477107,
+    "res": {
+      "name": "Elfsborg",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/svqvqq1421957626.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/45l1m91717851463.png",
+      "country": "Sweden",
+      "tsdb_id": "133984",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|ifkgoteborg": {
+    "t": 1796182027.4656546,
+    "res": {
+      "name": "IFK Göteborg",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ywyxtp1429470529.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/8gprga1718389343.png",
+      "country": "Sweden",
+      "tsdb_id": "134161",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|ibri": {
+    "t": 1796182031.7010744,
+    "res": {
+      "name": "Ibri",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qlifms1723610017.png",
+      "logo": null,
+      "country": "Oman",
+      "tsdb_id": "149208",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|icasa": {
+    "t": 1796182035.9096549,
+    "res": {
+      "name": "Icasa",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dlmvuc1792639024.png",
+      "logo": null,
+      "country": "Brazil",
+      "tsdb_id": "134739",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|imigresen": {
+    "t": 1796182040.1233644,
+    "res": {
+      "name": "Star City",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dk1jzt1795448940.png",
+      "logo": null,
+      "country": "Malaysia",
+      "tsdb_id": "152476",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|independientemedellin": {
+    "t": 1796182044.3503473,
+    "res": {
+      "name": "Independiente Medellín",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/mzezh31783226830.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/4fovpc1576674794.png",
+      "country": "Colombia",
+      "tsdb_id": "137613",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|interclub": {
+    "t": 1796182048.5679953,
+    "res": null
+  },
+  "team|Soccer|interclubdescaldes": {
+    "t": 1796182052.8078485,
+    "res": {
+      "name": "Inter Club d'Escaldes",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tbxkcc1789008725.png",
+      "logo": null,
+      "country": "Andorra",
+      "tsdb_id": "137792",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|interlagos": {
+    "t": 1796182057.0382812,
+    "res": {
+      "name": "Inter Lagos",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xjfz2v1786690012.png",
+      "logo": null,
+      "country": "Nigeria",
+      "tsdb_id": "156644",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|interclube": {
+    "t": 1796182061.2515562,
+    "res": {
+      "name": "Interclube",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/t09ugj1653069731.png",
+      "logo": null,
+      "country": "Angola",
+      "tsdb_id": "143546",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|ipswichtownfc": {
+    "t": 1796182195.5937843,
+    "res": null
+  },
+  "team|Soccer|iskra": {
+    "t": 1796182199.8059738,
+    "res": null
+  },
+  "team|Soccer|ittihadkhemisset": {
+    "t": 1796182204.019271,
+    "res": {
+      "name": "Ittihad Khemisset",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/imop7n1609282614.png",
+      "logo": null,
+      "country": "Morocco",
+      "tsdb_id": "138845",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|ivorycoast": {
+    "t": 1796182208.2450476,
+    "res": {
+      "name": "Ivory Coast",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rwxuuu1455465643.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/nm5l8x1740105862.png",
+      "country": "Ivory Coast",
+      "tsdb_id": "134502",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|jskairouanaise": {
+    "t": 1796182212.4901652,
+    "res": null
+  },
+  "team|Soccer|jadranlp": {
+    "t": 1796182216.71779,
+    "res": null
+  },
+  "team|Soccer|jagiellonia": {
+    "t": 1796182220.9319432,
+    "res": null
+  },
+  "team|Soccer|jahnregensburg": {
+    "t": 1796182225.1317089,
+    "res": {
+      "name": "Jahn Regensburg",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dedrta1608236993.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "136026",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|jedinstvo": {
+    "t": 1796182229.3505569,
+    "res": {
+      "name": "Jedinstvo",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1380co1655569393.png",
+      "logo": null,
+      "country": "Montenegro",
+      "tsdb_id": "146386",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|jendoubasport": {
+    "t": 1796182233.5764058,
+    "res": null
+  },
+  "team|Soccer|jeunessesportiveomrane": {
+    "t": 1796182237.8218524,
+    "res": null
+  },
+  "team|Soccer|joinville": {
+    "t": 1796182242.0375776,
+    "res": {
+      "name": "Joinville",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wpxl1u1733807689.png",
+      "logo": null,
+      "country": "Brazil",
+      "tsdb_id": "134743",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|jordan": {
+    "t": 1796182376.3421357,
+    "res": null
+  },
+  "team|Soccer|juarezu21": {
+    "t": 1796182380.5415754,
+    "res": null
+  },
+  "team|Soccer|juventusfc": {
+    "t": 1796182384.7739587,
+    "res": {
+      "name": "Juventus",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uxf0gr1742983727.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/xvltgg1725303959.png",
+      "country": "Italy",
+      "tsdb_id": "133676",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|jwaayafc": {
+    "t": 1796182389.001035,
+    "res": null
+  },
+  "team|Soccer|kamaz": {
+    "t": 1796182393.2223234,
+    "res": {
+      "name": "KAMAZ Naberezhnye Chelny",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/l4sbk91624632459.png",
+      "logo": null,
+      "country": "Russia",
+      "tsdb_id": "141797",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|kcb": {
+    "t": 1796182397.452936,
+    "res": {
+      "name": "KCB",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/k0xfnp1787074811.png",
+      "logo": null,
+      "country": "Kenya",
+      "tsdb_id": "139250",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kabwewarriors": {
+    "t": 1796182401.6689746,
+    "res": {
+      "name": "Kabwe Warriors",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/o1fik61721322679.png",
+      "logo": null,
+      "country": "Zambia",
+      "tsdb_id": "143547",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kalmarff": {
+    "t": 1796182405.8931236,
+    "res": {
+      "name": "Kalmar",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3tnu4i1688449562.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/25bvq71718797903.png",
+      "country": "Sweden",
+      "tsdb_id": "134002",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|kamuzubarracks": {
+    "t": 1796182410.122236,
+    "res": null
+  },
+  "team|Soccer|kanopillars": {
+    "t": 1796182414.3470962,
+    "res": {
+      "name": "Kano Pillars",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bgleh01589375519.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/utw1e01589375509.png",
+      "country": "Nigeria",
+      "tsdb_id": "139751",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kansanshidynamos": {
+    "t": 1796182418.5739799,
+    "res": {
+      "name": "Kansanshi Dynamos",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/34e2f31753985380.png",
+      "logo": null,
+      "country": "Zambia",
+      "tsdb_id": "144733",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|karcagse": {
+    "t": 1796182552.8784456,
+    "res": null
+  },
+  "team|Soccer|karela": {
+    "t": 1796182557.0820754,
+    "res": null
+  },
+  "team|Soccer|kariobangisharks": {
+    "t": 1796182561.3413813,
+    "res": {
+      "name": "Kariobangi Sharks",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3byxk61583357154.png",
+      "logo": null,
+      "country": "Kenya",
+      "tsdb_id": "139241",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|karlovac1919": {
+    "t": 1796182565.5637057,
+    "res": null
+  },
+  "team|Soccer|karpaty": {
+    "t": 1796182569.7932673,
+    "res": null
+  },
+  "team|Soccer|karvina": {
+    "t": 1796182574.0194678,
+    "res": {
+      "name": "Karviná",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5w2blo1578836734.png",
+      "logo": null,
+      "country": "Czechia",
+      "tsdb_id": "136679",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kasserine": {
+    "t": 1796182578.2090795,
+    "res": null
+  },
+  "team|Soccer|katsinaunited": {
+    "t": 1796182582.4591367,
+    "res": {
+      "name": "Katsina United",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/oyajem1590185640.png",
+      "logo": null,
+      "country": "Nigeria",
+      "tsdb_id": "139915",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kawkabmarrakech": {
+    "t": 1796182586.6805725,
+    "res": {
+      "name": "Kawkab Marrakech",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/7qfuus1551898115.png",
+      "logo": null,
+      "country": "Morocco",
+      "tsdb_id": "136407",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kayanzaunited": {
+    "t": 1796182590.892169,
+    "res": {
+      "name": "Kayanza United",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qilbej1759446584.png",
+      "logo": null,
+      "country": "Burundi",
+      "tsdb_id": "145482",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kayserispor": {
+    "t": 1796182595.093271,
+    "res": {
+      "name": "Kayserispor",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bvskgi1601668985.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/qvpqww1448197446.png",
+      "country": "Turkey",
+      "tsdb_id": "133802",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kedusgiorgis": {
+    "t": 1796182599.3013144,
+    "res": {
+      "name": "Kidus Giorgis",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/r5orqa1615830067.png",
+      "logo": null,
+      "country": "Ethiopia",
+      "tsdb_id": "141030",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|kellermann": {
+    "t": 1796182733.5895133,
+    "res": null
+  },
+  "team|Soccer|keralablasters": {
+    "t": 1796182737.7982433,
+    "res": {
+      "name": "Kerala Blasters",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/95t4dn1583254742.png",
+      "logo": null,
+      "country": "India",
+      "tsdb_id": "139365",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|keciorengucu": {
+    "t": 1796182742.0136793,
+    "res": null
+  },
+  "team|Soccer|khaleejsart": {
+    "t": 1796182746.2330768,
+    "res": null
+  },
+  "team|Soccer|kiberablackstars": {
+    "t": 1796182750.4388895,
+    "res": null
+  },
+  "team|Soccer|kisumuallstars": {
+    "t": 1796182754.6421049,
+    "res": {
+      "name": "Kisumu All Stars",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3tqkpa1583765255.png",
+      "logo": null,
+      "country": "Kenya",
+      "tsdb_id": "139245",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kladno": {
+    "t": 1796182758.8688073,
+    "res": {
+      "name": "Kladno",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3c44951777568186.png",
+      "logo": null,
+      "country": "Czechia",
+      "tsdb_id": "155433",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kober": {
+    "t": 1796182763.0806274,
+    "res": {
+      "name": "Kober",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bfr29a1796008568.png",
+      "logo": null,
+      "country": "Sudan",
+      "tsdb_id": "145374",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kom": {
+    "t": 1796182767.559721,
+    "res": {
+      "name": "Kom",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/epwrv81579467139.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/l2cgx91579467139.png",
+      "country": "Montenegro",
+      "tsdb_id": "138077",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|konkolablades": {
+    "t": 1796182771.774091,
+    "res": {
+      "name": "Konkola Blades",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ox6og31753985453.png",
+      "logo": null,
+      "country": "Zambia",
+      "tsdb_id": "144732",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|koper": {
+    "t": 1796182775.966815,
+    "res": {
+      "name": "Koper",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/i9k3rx1596478499.png",
+      "logo": null,
+      "country": "Slovenia",
+      "tsdb_id": "134604",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|korba": {
+    "t": 1796182780.1916695,
+    "res": null
+  },
+  "team|Soccer|korhogo": {
+    "t": 1796182914.5346596,
+    "res": {
+      "name": "Korhogo",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/70f8o81790005478.png",
+      "logo": null,
+      "country": "Ivory Coast",
+      "tsdb_id": "145382",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kosovowomen": {
+    "t": 1796182918.7468734,
+    "res": {
+      "name": "Kosovo Women",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/isa2jv1789273170.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/og2avd1689195747.png",
+      "country": "Kosovo",
+      "tsdb_id": "146645",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|krake": {
+    "t": 1796182922.9623601,
+    "res": {
+      "name": "Kraké",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/mv2skt1727365117.png",
+      "logo": null,
+      "country": "Benin",
+      "tsdb_id": "149391",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|krasnodar": {
+    "t": 1796182927.2048492,
+    "res": {
+      "name": "Krasnodar",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/srxryu1473452272.png",
+      "logo": null,
+      "country": "Russia",
+      "tsdb_id": "134433",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kristiansundbk": {
+    "t": 1796182931.4123096,
+    "res": {
+      "name": "Kristiansund",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wzrjhc1690695847.png",
+      "logo": null,
+      "country": "Norway",
+      "tsdb_id": "134754",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|krylyasovetov": {
+    "t": 1796182935.642393,
+    "res": null
+  },
+  "team|Soccer|krylyasovetovu19": {
+    "t": 1796182939.859624,
+    "res": null
+  },
+  "team|Soccer|kualalumpurcity": {
+    "t": 1796182944.0854216,
+    "res": {
+      "name": "Kuala Lumpur City",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/14vxj71752771629.png",
+      "logo": null,
+      "country": "Malaysia",
+      "tsdb_id": "139324",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kunkhalifatfc": {
+    "t": 1796182948.3129914,
+    "res": null
+  },
+  "team|Soccer|kustosija": {
+    "t": 1796182952.5214255,
+    "res": {
+      "name": "Kustošija",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gxc6lu1781840539.png",
+      "logo": null,
+      "country": "Croatia",
+      "tsdb_id": "141081",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|kwaraunited": {
+    "t": 1796182956.7336018,
+    "res": {
+      "name": "Kwara United",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/p94hx51590183404.png",
+      "logo": null,
+      "country": "Nigeria",
+      "tsdb_id": "139921",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|lasklinz": {
+    "t": 1796182960.9378295,
+    "res": {
+      "name": "LASK",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/oox26l1683556395.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/7jp4nl1683556387.png",
+      "country": "Austria",
+      "tsdb_id": "137261",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|lmps": {
+    "t": 1796183095.1990585,
+    "res": {
+      "name": "Lesotho Mounted Police Service",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2h1nip1787334645.png",
+      "logo": null,
+      "country": "Lesotho",
+      "tsdb_id": "156801",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|lafiorita1967": {
+    "t": 1796183099.3940454,
+    "res": null
+  },
+  "team|Soccer|latamponnaisefc": {
+    "t": 1796183103.6123853,
+    "res": null
+  },
+  "team|Soccer|lehavreac": {
+    "t": 1796183107.8219712,
+    "res": {
+      "name": "Le Havre",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/aikowk1546475003.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/iygb7i1685904919.png",
+      "country": "France",
+      "tsdb_id": "133862",
+      "match": "alias"
+    }
+  },
+  "team|Soccer|lemansfc": {
+    "t": 1796183112.0277896,
+    "res": null
+  },
+  "team|Soccer|lemessagerngozi": {
+    "t": 1796183116.5102003,
+    "res": {
+      "name": "Le Messager Ngozi",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gzbp4x1759446149.png",
+      "logo": null,
+      "country": "Burundi",
+      "tsdb_id": "140644",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|lechpoznan": {
+    "t": 1796183120.7447011,
+    "res": {
+      "name": "Lech Poznań",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8zfxyx1685597440.png",
+      "logo": null,
+      "country": "Poland",
+      "tsdb_id": "134010",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|lechiagdansk": {
+    "t": 1796183124.9475024,
+    "res": {
+      "name": "Lechia Gdańsk",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/92qkyn1601412225.png",
+      "logo": null,
+      "country": "Poland",
+      "tsdb_id": "135299",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|leedsunitedfc": {
+    "t": 1796183129.165366,
+    "res": null
   }
 }
