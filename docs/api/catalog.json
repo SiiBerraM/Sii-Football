@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:24:54Z",
+  "updated_at": "2026-12-02T18:30:02Z",
   "sports_count": 8,
   "sports": [
     {
@@ -24,7 +24,7 @@
           "discipline": null,
           "matches": 385,
           "finished": 139,
-          "upcoming": 246
+          "upcoming": 245
         },
         {
           "id": "football:brasileirao-serie-a",
@@ -2278,9 +2278,18 @@
     {
       "id": "handball",
       "name": "Handball",
-      "competitions_count": 24,
-      "matches_count": 68,
+      "competitions_count": 34,
+      "matches_count": 99,
       "competitions": [
+        {
+          "id": "handball:world-african-championship-women",
+          "name": "African Championship Women",
+          "country": "World",
+          "discipline": null,
+          "matches": 8,
+          "finished": 5,
+          "upcoming": 0
+        },
         {
           "id": "handball:poland-i-liga",
           "name": "I Liga (Poland)",
@@ -2289,6 +2298,15 @@
           "matches": 6,
           "finished": 0,
           "upcoming": 6
+        },
+        {
+          "id": "handball:norway-rema-1000-ligaen",
+          "name": "REMA 1000-ligaen (Norway)",
+          "country": "Norway",
+          "discipline": null,
+          "matches": 6,
+          "finished": 0,
+          "upcoming": 4
         },
         {
           "id": "handball:europe-european-cup",
@@ -2309,13 +2327,13 @@
           "upcoming": 5
         },
         {
-          "id": "handball:norway-rema-1000-ligaen",
-          "name": "REMA 1000-ligaen (Norway)",
-          "country": "Norway",
+          "id": "handball:sweden-allsvenskan",
+          "name": "Allsvenskan (Sweden)",
+          "country": "Sweden",
           "discipline": null,
-          "matches": 4,
+          "matches": 5,
           "finished": 0,
-          "upcoming": 4
+          "upcoming": 5
         },
         {
           "id": "handball:world-superleague",
@@ -2354,15 +2372,6 @@
           "upcoming": 4
         },
         {
-          "id": "handball:sweden-allsvenskan",
-          "name": "Allsvenskan (Sweden)",
-          "country": "Sweden",
-          "discipline": null,
-          "matches": 4,
-          "finished": 0,
-          "upcoming": 4
-        },
-        {
           "id": "handball:denmark-1-division",
           "name": "1. Division (Denmark)",
           "country": "Denmark",
@@ -2370,6 +2379,15 @@
           "matches": 4,
           "finished": 0,
           "upcoming": 4
+        },
+        {
+          "id": "handball:europe-champions-league",
+          "name": "Champions League",
+          "country": "Europe",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 2
         },
         {
           "id": "handball:denmark-herre-handbold-ligaen",
@@ -2381,6 +2399,15 @@
           "upcoming": 3
         },
         {
+          "id": "handball:hungary-nb-i",
+          "name": "NB I (Hungary)",
+          "country": "Hungary",
+          "discipline": null,
+          "matches": 3,
+          "finished": 1,
+          "upcoming": 1
+        },
+        {
           "id": "handball:poland-superliga",
           "name": "Superliga (Poland)",
           "country": "Poland",
@@ -2388,6 +2415,15 @@
           "matches": 3,
           "finished": 0,
           "upcoming": 3
+        },
+        {
+          "id": "handball:sweden-allsvenskan-women",
+          "name": "Allsvenskan Women (Sweden)",
+          "country": "Sweden",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 2
         },
         {
           "id": "handball:belarus-division-1",
@@ -2399,18 +2435,18 @@
           "upcoming": 3
         },
         {
-          "id": "handball:france-starligue",
-          "name": "Starligue (France)",
-          "country": "France",
+          "id": "handball:poland-i-liga-women",
+          "name": "I Liga Women (Poland)",
+          "country": "Poland",
           "discipline": null,
           "matches": 2,
           "finished": 0,
           "upcoming": 2
         },
         {
-          "id": "handball:sweden-allsvenskan-women",
-          "name": "Allsvenskan Women (Sweden)",
-          "country": "Sweden",
+          "id": "handball:france-starligue",
+          "name": "Starligue (France)",
+          "country": "France",
           "discipline": null,
           "matches": 2,
           "finished": 0,
@@ -2435,27 +2471,45 @@
           "upcoming": 2
         },
         {
+          "id": "handball:world-premijer-liga",
+          "name": "Premijer Liga",
+          "country": "World",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "handball:austria-ohb-cup",
+          "name": "OHB Cup (Austria)",
+          "country": "Austria",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "handball:poland-central-league",
+          "name": "Central League (Poland)",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "handball:estonia-meistriliiga",
+          "name": "Meistriliiga (Estonia)",
+          "country": "Estonia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
           "id": "handball:spain-liga-asobal",
           "name": "Liga ASOBAL (Spain)",
           "country": "Spain",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
-          "id": "handball:hungary-nb-i",
-          "name": "NB I (Hungary)",
-          "country": "Hungary",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
-          "id": "handball:poland-i-liga-women",
-          "name": "I Liga Women (Poland)",
-          "country": "Poland",
           "discipline": null,
           "matches": 1,
           "finished": 0,
@@ -2492,6 +2546,42 @@
           "id": "handball:greece-a1",
           "name": "A1 (Greece)",
           "country": "Greece",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "handball:netherlands-eredivisie-women",
+          "name": "Eredivisie Women (Netherlands)",
+          "country": "Netherlands",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "handball:czech-republic-extraliga",
+          "name": "Extraliga (Czech Republic)",
+          "country": "Czech Republic",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "handball:hungary-hungarian-cup-women",
+          "name": "Hungarian Cup Women (Hungary)",
+          "country": "Hungary",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "handball:lithuania-lietuvos-lyga",
+          "name": "Lietuvos Lyga (Lithuania)",
+          "country": "Lithuania",
           "discipline": null,
           "matches": 1,
           "finished": 0,
@@ -2573,9 +2663,45 @@
     {
       "id": "volleyball",
       "name": "Volleyball",
-      "competitions_count": 69,
-      "matches_count": 162,
+      "competitions_count": 84,
+      "matches_count": 251,
       "competitions": [
+        {
+          "id": "volleyball:europe-challenge-cup-women",
+          "name": "Challenge Cup Women",
+          "country": "Europe",
+          "discipline": null,
+          "matches": 13,
+          "finished": 2,
+          "upcoming": 6
+        },
+        {
+          "id": "volleyball:italy-superlega",
+          "name": "SuperLega (Italy)",
+          "country": "Italy",
+          "discipline": null,
+          "matches": 11,
+          "finished": 0,
+          "upcoming": 11
+        },
+        {
+          "id": "volleyball:russia-superliga",
+          "name": "Superliga (Russia)",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 9,
+          "finished": 5,
+          "upcoming": 4
+        },
+        {
+          "id": "volleyball:iran-super-league",
+          "name": "Super League (Iran)",
+          "country": "Iran",
+          "discipline": null,
+          "matches": 8,
+          "finished": 8,
+          "upcoming": 0
+        },
         {
           "id": "volleyball:turkey-1-ligi",
           "name": "1. Ligi (Turkey)",
@@ -2584,6 +2710,15 @@
           "matches": 7,
           "finished": 0,
           "upcoming": 6
+        },
+        {
+          "id": "volleyball:peru-lnsv-women",
+          "name": "LNSV Women (Peru)",
+          "country": "Peru",
+          "discipline": null,
+          "matches": 6,
+          "finished": 1,
+          "upcoming": 5
         },
         {
           "id": "volleyball:portugal-1-divis-o-women",
@@ -2595,9 +2730,9 @@
           "upcoming": 6
         },
         {
-          "id": "volleyball:italy-superlega",
-          "name": "SuperLega (Italy)",
-          "country": "Italy",
+          "id": "volleyball:belgium-lotto-volley-league",
+          "name": "Lotto Volley League (Belgium)",
+          "country": "Belgium",
           "discipline": null,
           "matches": 6,
           "finished": 0,
@@ -2620,6 +2755,24 @@
           "matches": 6,
           "finished": 0,
           "upcoming": 6
+        },
+        {
+          "id": "volleyball:poland-1-liga",
+          "name": "1. Liga (Poland)",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 6,
+          "finished": 2,
+          "upcoming": 3
+        },
+        {
+          "id": "volleyball:russia-superliga-women",
+          "name": "Superliga Women (Russia)",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 6,
+          "finished": 6,
+          "upcoming": 0
         },
         {
           "id": "volleyball:argentina-lva",
@@ -2649,6 +2802,15 @@
           "upcoming": 5
         },
         {
+          "id": "volleyball:poland-plusliga",
+          "name": "PlusLiga (Poland)",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
           "id": "volleyball:russia-vysshaya-liga-a",
           "name": "Vysshaya Liga A (Russia)",
           "country": "Russia",
@@ -2656,15 +2818,6 @@
           "matches": 5,
           "finished": 0,
           "upcoming": 5
-        },
-        {
-          "id": "volleyball:peru-lnsv-women",
-          "name": "LNSV Women (Peru)",
-          "country": "Peru",
-          "discipline": null,
-          "matches": 4,
-          "finished": 1,
-          "upcoming": 3
         },
         {
           "id": "volleyball:austria-2-bundesliga",
@@ -2676,22 +2829,13 @@
           "upcoming": 4
         },
         {
-          "id": "volleyball:russia-superliga",
-          "name": "Superliga (Russia)",
-          "country": "Russia",
+          "id": "volleyball:germany-1-bundesliga",
+          "name": "1. Bundesliga (Germany)",
+          "country": "Germany",
           "discipline": null,
           "matches": 4,
           "finished": 0,
-          "upcoming": 4
-        },
-        {
-          "id": "volleyball:poland-1-liga",
-          "name": "1. Liga (Poland)",
-          "country": "Poland",
-          "discipline": null,
-          "matches": 4,
-          "finished": 1,
-          "upcoming": 3
+          "upcoming": 2
         },
         {
           "id": "volleyball:germany-2-bundesliga-north-women",
@@ -2730,6 +2874,33 @@
           "upcoming": 0
         },
         {
+          "id": "volleyball:brazil-superliga",
+          "name": "SuperLiga (Brazil)",
+          "country": "Brazil",
+          "discipline": null,
+          "matches": 4,
+          "finished": 1,
+          "upcoming": 3
+        },
+        {
+          "id": "volleyball:europe-champions-league-women",
+          "name": "Champions League Women",
+          "country": "Europe",
+          "discipline": null,
+          "matches": 4,
+          "finished": 1,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:belarus-division-a",
+          "name": "Division A (Belarus)",
+          "country": "Belarus",
+          "discipline": null,
+          "matches": 4,
+          "finished": 4,
+          "upcoming": 0
+        },
+        {
           "id": "volleyball:poland-tauron-liga-women",
           "name": "TAURON Liga Women (Poland)",
           "country": "Poland",
@@ -2757,13 +2928,13 @@
           "upcoming": 3
         },
         {
-          "id": "volleyball:poland-plusliga",
-          "name": "PlusLiga (Poland)",
-          "country": "Poland",
+          "id": "volleyball:finland-mestaruusliiga",
+          "name": "Mestaruusliiga (Finland)",
+          "country": "Finland",
           "discipline": null,
           "matches": 3,
-          "finished": 0,
-          "upcoming": 3
+          "finished": 1,
+          "upcoming": 2
         },
         {
           "id": "volleyball:ukraine-superleague",
@@ -2775,6 +2946,15 @@
           "upcoming": 3
         },
         {
+          "id": "volleyball:latvia-nacion-l-l-ga-women",
+          "name": "Nacionālā Līga Women (Latvia)",
+          "country": "Latvia",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
           "id": "volleyball:estonia-esiliiga",
           "name": "Esiliiga (Estonia)",
           "country": "Estonia",
@@ -2782,6 +2962,24 @@
           "matches": 3,
           "finished": 0,
           "upcoming": 3
+        },
+        {
+          "id": "volleyball:czech-republic-czech-cup",
+          "name": "Czech Cup (Czech Republic)",
+          "country": "Czech Republic",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:bulgaria-superliga",
+          "name": "SuperLiga (Bulgaria)",
+          "country": "Bulgaria",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 1
         },
         {
           "id": "volleyball:denmark-1-division-east",
@@ -2793,9 +2991,9 @@
           "upcoming": 2
         },
         {
-          "id": "volleyball:belgium-lotto-volley-league",
-          "name": "Lotto Volley League (Belgium)",
-          "country": "Belgium",
+          "id": "volleyball:spain-superliga",
+          "name": "Superliga (Spain)",
+          "country": "Spain",
           "discipline": null,
           "matches": 2,
           "finished": 0,
@@ -2847,15 +3045,6 @@
           "upcoming": 2
         },
         {
-          "id": "volleyball:finland-mestaruusliiga",
-          "name": "Mestaruusliiga (Finland)",
-          "country": "Finland",
-          "discipline": null,
-          "matches": 2,
-          "finished": 0,
-          "upcoming": 2
-        },
-        {
           "id": "volleyball:austria-avl-women",
           "name": "AVL Women (Austria)",
           "country": "Austria",
@@ -2874,6 +3063,24 @@
           "upcoming": 2
         },
         {
+          "id": "volleyball:austria-avl",
+          "name": "AVL (Austria)",
+          "country": "Austria",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:sweden-elitserien",
+          "name": "Elitserien (Sweden)",
+          "country": "Sweden",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
           "id": "volleyball:kazakhstan-national-league-women",
           "name": "National League Women (Kazakhstan)",
           "country": "Kazakhstan",
@@ -2883,13 +3090,13 @@
           "upcoming": 2
         },
         {
-          "id": "volleyball:latvia-nacion-l-l-ga-women",
-          "name": "Nacionālā Līga Women (Latvia)",
-          "country": "Latvia",
+          "id": "volleyball:croatia-prva-liga-women",
+          "name": "Prva Liga Women (Croatia)",
+          "country": "Croatia",
           "discipline": null,
           "matches": 2,
           "finished": 0,
-          "upcoming": 2
+          "upcoming": 1
         },
         {
           "id": "volleyball:spain-superliga-femenina",
@@ -2901,12 +3108,30 @@
           "upcoming": 2
         },
         {
+          "id": "volleyball:south-korea-volleyball-league-women",
+          "name": "Volleyball League Women (South Korea)",
+          "country": "South Korea",
+          "discipline": null,
+          "matches": 2,
+          "finished": 1,
+          "upcoming": 1
+        },
+        {
           "id": "volleyball:japan-sv-league",
           "name": "SV.League (Japan)",
           "country": "Japan",
           "discipline": null,
           "matches": 2,
           "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "volleyball:south-korea-volleyball-league",
+          "name": "Volleyball League (South Korea)",
+          "country": "South Korea",
+          "discipline": null,
+          "matches": 2,
+          "finished": 1,
           "upcoming": 0
         },
         {
@@ -2919,13 +3144,76 @@
           "upcoming": 1
         },
         {
-          "id": "volleyball:czech-republic-czech-cup",
-          "name": "Czech Cup (Czech Republic)",
-          "country": "Czech Republic",
+          "id": "volleyball:iceland-mizunodeild-women",
+          "name": "Mizunodeild Women (Iceland)",
+          "country": "Iceland",
           "discipline": null,
-          "matches": 1,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "volleyball:iceland-mizunodeild",
+          "name": "Mizunodeild (Iceland)",
+          "country": "Iceland",
+          "discipline": null,
+          "matches": 2,
           "finished": 0,
           "upcoming": 1
+        },
+        {
+          "id": "volleyball:serbia-serbia-cup",
+          "name": "Serbia Cup",
+          "country": "Serbia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 1,
+          "upcoming": 0
+        },
+        {
+          "id": "volleyball:qatar-volleyball-league",
+          "name": "Volleyball League (Qatar)",
+          "country": "Qatar",
+          "discipline": null,
+          "matches": 2,
+          "finished": 2,
+          "upcoming": 0
+        },
+        {
+          "id": "volleyball:belarus-championship-women",
+          "name": "Championship Women (Belarus)",
+          "country": "Belarus",
+          "discipline": null,
+          "matches": 2,
+          "finished": 2,
+          "upcoming": 0
+        },
+        {
+          "id": "volleyball:greece-league-cup",
+          "name": "League Cup (Greece)",
+          "country": "Greece",
+          "discipline": null,
+          "matches": 2,
+          "finished": 2,
+          "upcoming": 0
+        },
+        {
+          "id": "volleyball:romania-divizia-a1",
+          "name": "Divizia A1 (Romania)",
+          "country": "Romania",
+          "discipline": null,
+          "matches": 2,
+          "finished": 1,
+          "upcoming": 1
+        },
+        {
+          "id": "volleyball:china-cvl-women",
+          "name": "CVL Women (China)",
+          "country": "China",
+          "discipline": null,
+          "matches": 2,
+          "finished": 2,
+          "upcoming": 0
         },
         {
           "id": "volleyball:croatia-superliga",
@@ -2940,15 +3228,6 @@
           "id": "volleyball:portugal-campeonato-nacional",
           "name": "Campeonato Nacional (Portugal)",
           "country": "Portugal",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
-          "id": "volleyball:bulgaria-superliga",
-          "name": "SuperLiga (Bulgaria)",
-          "country": "Bulgaria",
           "discipline": null,
           "matches": 1,
           "finished": 0,
@@ -2973,27 +3252,9 @@
           "upcoming": 1
         },
         {
-          "id": "volleyball:spain-superliga",
-          "name": "Superliga (Spain)",
-          "country": "Spain",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
           "id": "volleyball:slovakia-extraliga",
           "name": "Extraliga (Slovakia)",
           "country": "Slovakia",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
-          "id": "volleyball:germany-1-bundesliga",
-          "name": "1. Bundesliga (Germany)",
-          "country": "Germany",
           "discipline": null,
           "matches": 1,
           "finished": 0,
@@ -3090,33 +3351,6 @@
           "upcoming": 1
         },
         {
-          "id": "volleyball:austria-avl",
-          "name": "AVL (Austria)",
-          "country": "Austria",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
-          "id": "volleyball:sweden-elitserien",
-          "name": "Elitserien (Sweden)",
-          "country": "Sweden",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
-          "id": "volleyball:croatia-prva-liga-women",
-          "name": "Prva Liga Women (Croatia)",
-          "country": "Croatia",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
           "id": "volleyball:sweden-elitserien-women",
           "name": "Elitserien Women (Sweden)",
           "country": "Sweden",
@@ -3162,33 +3396,6 @@
           "upcoming": 1
         },
         {
-          "id": "volleyball:south-korea-volleyball-league-women",
-          "name": "Volleyball League Women (South Korea)",
-          "country": "South Korea",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
-          "id": "volleyball:south-korea-volleyball-league",
-          "name": "Volleyball League (South Korea)",
-          "country": "South Korea",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 0
-        },
-        {
-          "id": "volleyball:brazil-superliga",
-          "name": "SuperLiga (Brazil)",
-          "country": "Brazil",
-          "discipline": null,
-          "matches": 1,
-          "finished": 1,
-          "upcoming": 0
-        },
-        {
           "id": "volleyball:brazil-superliga-women",
           "name": "Superliga Women (Brazil)",
           "country": "Brazil",
@@ -3196,6 +3403,24 @@
           "matches": 1,
           "finished": 0,
           "upcoming": 1
+        },
+        {
+          "id": "volleyball:czech-republic-1-liga-women",
+          "name": "1. liga Women (Czech Republic)",
+          "country": "Czech Republic",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "volleyball:poland-polish-cup-women",
+          "name": "Polish Cup Women (Poland)",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 0
         }
       ]
     },
