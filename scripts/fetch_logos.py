@@ -164,6 +164,7 @@ def main():
         r = find_team(name, "Soccer", cache)
         if r:
             out["teams"][f"soccer|{norm(name)}"] = r
+    _new[0] = 0  # leagues get their own request budget
     targets = list(DEFAULT_LEAGUES) + load(os.path.join(CONF, "logo_targets.json"), {}).get("leagues", [])
     comps = load(os.path.join(DATA, "api", "v1", "competitions.json"), {}).get("data", [])
     targets += [c["name"] for c in comps if c.get("name")]
