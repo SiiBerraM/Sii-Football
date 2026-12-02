@@ -160,6 +160,10 @@ def main():
             out["teams"][key] = r
         else:
             out["unmatched"]["teams"].append(t["name"])
+    for name in load(os.path.join(CONF, "extra_teams.json"), {}).get("teams", []):
+        r = find_team(name, "Soccer", cache)
+        if r:
+            out["teams"][f"soccer|{norm(name)}"] = r
     targets = list(DEFAULT_LEAGUES) + load(os.path.join(CONF, "logo_targets.json"), {}).get("leagues", [])
     comps = load(os.path.join(DATA, "api", "v1", "competitions.json"), {}).get("data", [])
     targets += [c["name"] for c in comps if c.get("name")]
