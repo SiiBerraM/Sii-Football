@@ -14634,5 +14634,2133 @@
   "team|Handball|gorenje": {
     "t": 1796200217.2885284,
     "res": null
+  },
+  "team|Soccer|usboujaad": {
+    "t": 1796214238.483212,
+    "res": {
+      "name": "US Boujaad",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/91hc891757179635.png",
+      "logo": null,
+      "country": "Morocco",
+      "tsdb_id": "153102",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|alias|koln": {
+    "t": 1796214242.6450078,
+    "res": {
+      "name": "Köln",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2j1sc91566049407.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/xtccun1578230474.png",
+      "country": "Germany",
+      "tsdb_id": "133654",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|alias|mainz05women": {
+    "t": 1796214246.7865186,
+    "res": {
+      "name": "Mainz 05 Women",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/r50v8i1696012905.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "147772",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|alias|nottinghamforestwfc": {
+    "t": 1796214250.9434402,
+    "res": {
+      "name": "Nottingham Forest WFC",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/r6if0x1786258061.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/hcp8z51795348575.png",
+      "country": "England",
+      "tsdb_id": "146445",
+      "match": "exact"
+    }
+  },
+  "team|Soccer|alias|saintmalo": {
+    "t": 1796214255.1071494,
+    "res": {
+      "name": "Saint-Malo",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vw7pnv1677555871.png",
+      "logo": null,
+      "country": "France",
+      "tsdb_id": "142587",
+      "match": "exact"
+    }
+  },
+  "team|Handball|grindsted": {
+    "t": 1796214259.2692182,
+    "res": null
+  },
+  "team|Handball|grosswallstadttv": {
+    "t": 1796214263.6545851,
+    "res": null
+  },
+  "team|Handball|gyor": {
+    "t": 1796214267.7889733,
+    "res": null
+  },
+  "team|Handball|hcduklapraha": {
+    "t": 1796214271.9258726,
+    "res": null
+  },
+  "team|Handball|hcmashekamogilev": {
+    "t": 1796214276.0778165,
+    "res": null
+  },
+  "team|Handball|hkmalmo": {
+    "t": 1796214280.2285438,
+    "res": {
+      "name": "HK Malmö",
+      "sport": "Handball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/getv001638046874.png",
+      "logo": null,
+      "country": "Sweden",
+      "tsdb_id": "144644",
+      "match": "exact"
+    }
+  },
+  "team|Handball|hkmelhus": {
+    "t": 1796214414.444689,
+    "res": null
+  },
+  "team|Handball|hkorsha": {
+    "t": 1796214418.595388,
+    "res": null
+  },
+  "team|Handball|hksandnes": {
+    "t": 1796214422.7351458,
+    "res": null
+  },
+  "team|Handball|hktorslanda": {
+    "t": 1796214426.8783116,
+    "res": null
+  },
+  "team|Handball|halden": {
+    "t": 1796214431.0273135,
+    "res": null
+  },
+  "team|Handball|hamburg": {
+    "t": 1796214435.186493,
+    "res": null
+  },
+  "team|Handball|hannoverburgdorf": {
+    "t": 1796214439.3334124,
+    "res": null
+  },
+  "team|Handball|haslumhk": {
+    "t": 1796214443.4853592,
+    "res": {
+      "name": "Haslum HK",
+      "sport": "Handball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ndl0wr1626401985.png",
+      "logo": null,
+      "country": "Norway",
+      "tsdb_id": "142806",
+      "match": "exact"
+    }
+  },
+  "team|Handball|helsingborghk": {
+    "t": 1796214447.6234155,
+    "res": null
+  },
+  "team|Handball|huddinge": {
+    "t": 1796214451.757069,
+    "res": null
+  },
+  "team|Handball|hungarywomen": {
+    "t": 1796214455.899745,
+    "res": null
+  },
+  "team|Handball|hungary": {
+    "t": 1796214460.0335217,
+    "res": null
+  },
+  "team|Handball|ifkkristianstad": {
+    "t": 1796214594.2813432,
+    "res": {
+      "name": "IFK Kristianstad",
+      "sport": "Handball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fcupx81626395428.png",
+      "logo": null,
+      "country": "Sweden",
+      "tsdb_id": "142783",
+      "match": "exact"
+    }
+  },
+  "team|Handball|ifkkungalv": {
+    "t": 1796214598.4172149,
+    "res": null
+  },
+  "team|Handball|ifkystads": {
+    "t": 1796214602.5649874,
+    "res": null
+  },
+  "team|Handball|iksavehof": {
+    "t": 1796214606.7218378,
+    "res": {
+      "name": "IK Sävehof",
+      "sport": "Handball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fdhipf1626394922.png",
+      "logo": null,
+      "country": "Sweden",
+      "tsdb_id": "142779",
+      "match": "exact"
+    }
+  },
+  "team|Handball|ionikos": {
+    "t": 1796214610.8836596,
+    "res": null
+  },
+  "team|Handball|krasvolendam": {
+    "t": 1796214615.028405,
+    "res": null
+  },
+  "team|Handball|kielce": {
+    "t": 1796214619.2390952,
+    "res": null
+  },
+  "team|Handball|koge": {
+    "t": 1796214623.3822188,
+    "res": null
+  },
+  "team|Handball|kolstad": {
+    "t": 1796214627.532159,
+    "res": null
+  },
+  "team|Handball|konin": {
+    "t": 1796214631.6854157,
+    "res": null
+  },
+  "team|Handball|kragerhk": {
+    "t": 1796214635.827659,
+    "res": null
+  },
+  "team|Handball|kronon": {
+    "t": 1796214639.9759216,
+    "res": null
+  },
+  "team|Handball|kroppskultur": {
+    "t": 1796214774.1724994,
+    "res": null
+  },
+  "team|Handball|kroppskulturdamwomen": {
+    "t": 1796214778.3117878,
+    "res": null
+  },
+  "team|Handball|kroppskulturdam": {
+    "t": 1796214782.45455,
+    "res": null
+  },
+  "team|Handball|kumanovohc": {
+    "t": 1796214786.605753,
+    "res": null
+  },
+  "team|Handball|lugihf": {
+    "t": 1796214790.764888,
+    "res": {
+      "name": "Lugi HF",
+      "sport": "Handball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zzmbux1638046868.png",
+      "logo": null,
+      "country": "Sweden",
+      "tsdb_id": "144643",
+      "match": "exact"
+    }
+  },
+  "team|Handball|lugihfwomen": {
+    "t": 1796214794.9108288,
+    "res": null
+  },
+  "team|Handball|legionowo": {
+    "t": 1796214799.0613892,
+    "res": null
+  },
+  "team|Handball|mrhc": {
+    "t": 1796214803.205909,
+    "res": null
+  },
+  "team|Handball|mtmelsungen": {
+    "t": 1796214807.3534555,
+    "res": {
+      "name": "MT Melsungen",
+      "sport": "Handball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qxfbmc1567030924.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/d1jhlg1703245534.png",
+      "country": "Germany",
+      "tsdb_id": "137209",
+      "match": "exact"
+    }
+  },
+  "team|Handball|meshkovbresthc": {
+    "t": 1796214811.65333,
+    "res": null
+  },
+  "team|Handball|mladost1977": {
+    "t": 1796214815.813399,
+    "res": null
+  },
+  "team|Handball|nlubbecke": {
+    "t": 1796214819.9722226,
+    "res": null
+  },
+  "team|Handball|neka": {
+    "t": 1796214954.20414,
+    "res": {
+      "name": "NEKA",
+      "sport": "Handball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fjy03k1627765232.png",
+      "logo": null,
+      "country": "Hungary",
+      "tsdb_id": "143473",
+      "match": "exact"
+    }
+  },
+  "team|Handball|naerbo": {
+    "t": 1796214958.511023,
+    "res": null
+  },
+  "team|Handball|norddjurs": {
+    "t": 1796214962.6657736,
+    "res": null
+  },
+  "team|Handball|nordstrand": {
+    "t": 1796214966.8286133,
+    "res": null
+  },
+  "team|Handball|nowasol": {
+    "t": 1796214970.9731147,
+    "res": null
+  },
+  "team|Handball|nowepiekuty": {
+    "t": 1796214975.1204672,
+    "res": null
+  },
+  "team|Handball|odder": {
+    "t": 1796214979.2732754,
+    "res": null
+  },
+  "team|Handball|olawa": {
+    "t": 1796214983.434851,
+    "res": null
+  },
+  "team|Handball|orlikbrzeg": {
+    "t": 1796214987.5904033,
+    "res": null
+  },
+  "team|Handball|psg": {
+    "t": 1796214991.7252297,
+    "res": null
+  },
+  "team|Handball|permskiemedvedi": {
+    "t": 1796214995.8722277,
+    "res": null
+  },
+  "team|Handball|pisekwomen": {
+    "t": 1796215000.0095327,
+    "res": null
+  },
+  "team|Handball|pisek": {
+    "t": 1796215134.2085419,
+    "res": null
+  },
+  "team|Handball|polvaserviti": {
+    "t": 1796215138.357115,
+    "res": {
+      "name": "Põlva Serviti",
+      "sport": "Handball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/n6chsn1626473972.png",
+      "logo": null,
+      "country": "Estonia",
+      "tsdb_id": "142878",
+      "match": "exact"
+    }
+  },
+  "team|Handball|potsdam": {
+    "t": 1796215142.5115252,
+    "res": null
+  },
+  "team|Handball|povazskabystrica": {
+    "t": 1796215146.656357,
+    "res": null
+  },
+  "team|Handball|prilep": {
+    "t": 1796215150.8786688,
+    "res": null
+  },
+  "team|Handball|rkvardar1961": {
+    "t": 1796215155.030519,
+    "res": null
+  },
+  "team|Handball|rkvojvodina": {
+    "t": 1796215159.1812372,
+    "res": {
+      "name": "RK Vojvodina",
+      "sport": "Handball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/sm2mc61626398776.png",
+      "logo": null,
+      "country": "Serbia",
+      "tsdb_id": "142799",
+      "match": "exact"
+    }
+  },
+  "team|Handball|raekkermolle": {
+    "t": 1796215163.3337402,
+    "res": null
+  },
+  "team|Handball|ruchchorzowiiwomen": {
+    "t": 1796215167.4835613,
+    "res": null
+  },
+  "team|Handball|ruchchorzowii": {
+    "t": 1796215171.6106498,
+    "res": null
+  },
+  "team|Handball|scmagdeburg": {
+    "t": 1796215175.7662106,
+    "res": {
+      "name": "SC Magdeburg",
+      "sport": "Handball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/7fk4f61643120710.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/llv5o31703420717.png",
+      "country": "Germany",
+      "tsdb_id": "137208",
+      "match": "exact"
+    }
+  },
+  "team|Handball|sambortczew": {
+    "t": 1796215179.92156,
+    "res": null
+  },
+  "team|Handball|sandefjordtif": {
+    "t": 1796215314.4256759,
+    "res": {
+      "name": "Sandefjord TIF",
+      "sport": "Handball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hpm2z21626477336.png",
+      "logo": null,
+      "country": "Norway",
+      "tsdb_id": "142892",
+      "match": "exact"
+    }
+  },
+  "team|Handball|saranloirethandball": {
+    "t": 1796215318.5746706,
+    "res": null
+  },
+  "team|Handball|silvantelblag": {
+    "t": 1796215322.7193706,
+    "res": null
+  },
+  "team|Handball|skanderborgagf": {
+    "t": 1796215326.865029,
+    "res": null
+  },
+  "team|Handball|skive": {
+    "t": 1796215331.0200665,
+    "res": null
+  },
+  "team|Handball|slaskwroclaw": {
+    "t": 1796215335.158721,
+    "res": null
+  },
+  "team|Handball|slovakiawomen": {
+    "t": 1796215339.2851992,
+    "res": null
+  },
+  "team|Handball|slovakia": {
+    "t": 1796215343.4230378,
+    "res": null
+  },
+  "team|Handball|stalmielec": {
+    "t": 1796215347.5718393,
+    "res": null
+  },
+  "team|Handball|steauabucuresti": {
+    "t": 1796215351.7251532,
+    "res": null
+  },
+  "team|Handball|stoholm": {
+    "t": 1796215355.8720906,
+    "res": null
+  },
+  "team|Handball|struga": {
+    "t": 1796215360.0243003,
+    "res": null
+  },
+  "team|Handball|strzalkowo": {
+    "t": 1796215494.2281284,
+    "res": null
+  },
+  "team|Handball|swiebodzicewomen": {
+    "t": 1796215498.3921502,
+    "res": null
+  },
+  "team|Handball|swiebodzice": {
+    "t": 1796215502.5491881,
+    "res": null
+  },
+  "team|Handball|sydhavsoerne": {
+    "t": 1796215506.6918888,
+    "res": null
+  },
+  "team|Handball|snderjyske": {
+    "t": 1796215510.8503008,
+    "res": null
+  },
+  "team|Handball|tvhuttenberg": {
+    "t": 1796215515.022038,
+    "res": {
+      "name": "TV Hüttenberg",
+      "sport": "Handball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tcd4zq1627150830.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "143289",
+      "match": "exact"
+    }
+  },
+  "team|Handball|tvstuttgart": {
+    "t": 1796215519.165047,
+    "res": null
+  },
+  "team|Handball|teutoniighimbav": {
+    "t": 1796215523.3091419,
+    "res": null
+  },
+  "team|Handball|thsveisenach": {
+    "t": 1796215527.4790688,
+    "res": {
+      "name": "ThSV Eisenach",
+      "sport": "Handball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/y0dzfu1694678887.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/7p3p6b1703623536.png",
+      "country": "Germany",
+      "tsdb_id": "143291",
+      "match": "exact"
+    }
+  },
+  "team|Handball|tikveshhc": {
+    "t": 1796215531.6300197,
+    "res": null
+  },
+  "team|Handball|tonder": {
+    "t": 1796215535.7730837,
+    "res": null
+  },
+  "team|Handball|tumba": {
+    "t": 1796215539.931569,
+    "res": null
+  },
+  "team|Handball|tumbawomen": {
+    "t": 1796215674.1780777,
+    "res": null
+  },
+  "team|Handball|tyresohandboll": {
+    "t": 1796215678.328053,
+    "res": {
+      "name": "Tyresö Handboll",
+      "sport": "Handball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/v3y9cu1646784294.png",
+      "logo": null,
+      "country": "Sweden",
+      "tsdb_id": "145797",
+      "match": "exact"
+    }
+  },
+  "team|Handball|uwwarszawa": {
+    "t": 1796215682.490362,
+    "res": null
+  },
+  "team|Handball|varhaug": {
+    "t": 1796215686.634771,
+    "res": null
+  },
+  "team|Handball|wisapock": {
+    "t": 1796215690.8066206,
+    "res": null
+  },
+  "team|Handball|wolsztyn": {
+    "t": 1796215694.9603755,
+    "res": null
+  },
+  "team|Handball|wybickikielce": {
+    "t": 1796215699.0934663,
+    "res": null
+  },
+  "team|Handball|ystadsifhf": {
+    "t": 1796215703.2431753,
+    "res": null
+  },
+  "team|Handball|zafeirakis": {
+    "t": 1796215707.3934865,
+    "res": null
+  },
+  "team|Handball|zawadzkie": {
+    "t": 1796215711.5248537,
+    "res": null
+  },
+  "team|Handball|zlinwomen": {
+    "t": 1796215715.6801066,
+    "res": null
+  },
+  "team|Handball|zlin": {
+    "t": 1796215719.8783429,
+    "res": null
+  },
+  "team|Ice Hockey|aalborg": {
+    "t": 1796215854.0769749,
+    "res": null
+  },
+  "team|Ice Hockey|abbotsfordcanucks": {
+    "t": 1796215858.2283487,
+    "res": {
+      "name": "Abbotsford Canucks",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dv6qs81630161032.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/d5hpr01636406723.png",
+      "country": "Canada",
+      "tsdb_id": "139135",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|adlermannheim": {
+    "t": 1796215862.379972,
+    "res": {
+      "name": "Adler Mannheim",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/nli06g1763450814.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "140935",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|ajoie": {
+    "t": 1796215866.509745,
+    "res": null
+  },
+  "team|Ice Hockey|almaz": {
+    "t": 1796215870.64808,
+    "res": null
+  },
+  "team|Ice Hockey|amiens": {
+    "t": 1796215874.7800546,
+    "res": null
+  },
+  "team|Ice Hockey|anaheimducks": {
+    "t": 1796215878.9767535,
+    "res": {
+      "name": "Anaheim Ducks",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1d465t1719573796.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/th3qet1719573786.png",
+      "country": "United States",
+      "tsdb_id": "134846",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|andorra": {
+    "t": 1796215884.1250713,
+    "res": null
+  },
+  "team|Ice Hockey|arosa": {
+    "t": 1796215888.2613168,
+    "res": null
+  },
+  "team|Ice Hockey|assuranciadethetford": {
+    "t": 1796215892.3943362,
+    "res": null
+  },
+  "team|Ice Hockey|atlantagladiators": {
+    "t": 1796215896.5304308,
+    "res": {
+      "name": "Atlanta Gladiators",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dhdpp51623192084.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "141422",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|augsburgerpanther": {
+    "t": 1796215900.682229,
+    "res": {
+      "name": "Augsburger Panther",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gnxeom1637465072.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "140830",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|badnauheim": {
+    "t": 1796216034.9172273,
+    "res": {
+      "name": "Bad Nauheim",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/c2ez1q1783337252.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/4xgao31783337242.png",
+      "country": "Germany",
+      "tsdb_id": "140992",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|bakersfieldcondors": {
+    "t": 1796216039.0579183,
+    "res": {
+      "name": "Bakersfield Condors",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/y8tvvc1704880651.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/su1vzg1582286055.png",
+      "country": "United States",
+      "tsdb_id": "139144",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|banskabystrica": {
+    "t": 1796216043.2190514,
+    "res": null
+  },
+  "team|Ice Hockey|barriecolts": {
+    "t": 1796216047.3808384,
+    "res": {
+      "name": "Barrie Colts",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/44aj7u1637782142.png",
+      "logo": null,
+      "country": "Canada",
+      "tsdb_id": "144346",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|barysastana": {
+    "t": 1796216051.5322425,
+    "res": null
+  },
+  "team|Ice Hockey|basel": {
+    "t": 1796216055.6618607,
+    "res": null
+  },
+  "team|Ice Hockey|batonrouge": {
+    "t": 1796216059.8185756,
+    "res": null
+  },
+  "team|Ice Hockey|belfast": {
+    "t": 1796216063.9667845,
+    "res": {
+      "name": "Belfast Giants",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/u75lgy1649620950.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/7irj0m1649620951.png",
+      "country": "Northern Ireland",
+      "tsdb_id": "134908",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|beliyemedvediw": {
+    "t": 1796216068.1143389,
+    "res": null
+  },
+  "team|Ice Hockey|beliyemedvedi": {
+    "t": 1796216072.2777348,
+    "res": null
+  },
+  "team|Ice Hockey|bemidjistatebeavers": {
+    "t": 1796216076.4147544,
+    "res": {
+      "name": "Bemidji State",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/k8rglh1720290448.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/39xjlh1720290979.png",
+      "country": "United States",
+      "tsdb_id": "148612",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|bentleyfalcons": {
+    "t": 1796216080.5943372,
+    "res": {
+      "name": "Bentley",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/b3ujj91720500920.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/wzq6i31720501204.png",
+      "country": "United States",
+      "tsdb_id": "148613",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|bietigheimsteelers": {
+    "t": 1796216214.7889795,
+    "res": {
+      "name": "Bietigheim Steelers",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/sq6qbs1647637794.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/5kq2dv1647637793.png",
+      "country": "Germany",
+      "tsdb_id": "140997",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|binghamtonblackbears": {
+    "t": 1796216218.9283402,
+    "res": {
+      "name": "Binghamton Black Bears",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kcxemx1784229583.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "141449",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|birminghambulls": {
+    "t": 1796216223.0685093,
+    "res": {
+      "name": "Birmingham Bulls",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lm8k8z1784128162.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "144415",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|blackwingslinz": {
+    "t": 1796216227.2133584,
+    "res": {
+      "name": "Black Wings Linz",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/isk1871622668453.png",
+      "logo": null,
+      "country": "Austria",
+      "tsdb_id": "141400",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|blainvilleboisbriandarmada": {
+    "t": 1796216231.3674314,
+    "res": null
+  },
+  "team|Ice Hockey|bloomingtonbison": {
+    "t": 1796216235.5147724,
+    "res": {
+      "name": "Bloomington Bison",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/99d5mq1745993325.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "151934",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|blueridgebobcats": {
+    "t": 1796216239.6505969,
+    "res": {
+      "name": "Blue Ridge Bobcats",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kbhoxl1784228385.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "156263",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|bolzano": {
+    "t": 1796216243.785342,
+    "res": {
+      "name": "Bolzano",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/a9fjac1687415384.png",
+      "logo": null,
+      "country": "Italy",
+      "tsdb_id": "140954",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|bordeaux": {
+    "t": 1796216247.939399,
+    "res": null
+  },
+  "team|Ice Hockey|bostonbruins": {
+    "t": 1796216252.0820718,
+    "res": {
+      "name": "Boston Bruins",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/b1r86e1720023232.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/pmffxt1768251795.png",
+      "country": "United States",
+      "tsdb_id": "134830",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|bostoncollegeeagles": {
+    "t": 1796216256.2219207,
+    "res": {
+      "name": "Boston College",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/f93dro1720214353.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/fip7d01720214684.png",
+      "country": "United States",
+      "tsdb_id": "148614",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|brandonwheatkings": {
+    "t": 1796216260.3718066,
+    "res": {
+      "name": "Brandon Wheat Kings",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/h7g64w1637782276.png",
+      "logo": null,
+      "country": "Canada",
+      "tsdb_id": "144367",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|brasov": {
+    "t": 1796216394.6028044,
+    "res": null
+  },
+  "team|Ice Hockey|bregenzerwald": {
+    "t": 1796216398.7527277,
+    "res": null
+  },
+  "team|Ice Hockey|bremerhaven": {
+    "t": 1796216402.9202511,
+    "res": null
+  },
+  "team|Ice Hockey|brest": {
+    "t": 1796216407.043836,
+    "res": null
+  },
+  "team|Ice Hockey|briancon": {
+    "t": 1796216411.2021248,
+    "res": null
+  },
+  "team|Ice Hockey|brynaswomen": {
+    "t": 1796216415.3559136,
+    "res": null
+  },
+  "team|Ice Hockey|brynas": {
+    "t": 1796216419.5182953,
+    "res": {
+      "name": "Brynäs IF",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/n7ngcn1700826181.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/27it2p1571134811.png",
+      "country": "Sweden",
+      "tsdb_id": "135138",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|buzadam": {
+    "t": 1796216423.665524,
+    "res": null
+  },
+  "team|Ice Hockey|bytom": {
+    "t": 1796216427.7953265,
+    "res": null
+  },
+  "team|Ice Hockey|calgaryflames": {
+    "t": 1796216431.9452224,
+    "res": {
+      "name": "Calgary Flames",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/v8vkk11619536610.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/tprrss1432322505.png",
+      "country": "Canada",
+      "tsdb_id": "134848",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|calgaryhitmen": {
+    "t": 1796216436.1080592,
+    "res": {
+      "name": "Calgary Hitmen",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2322vo1637782235.png",
+      "logo": null,
+      "country": "Canada",
+      "tsdb_id": "144361",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|calgarywranglers": {
+    "t": 1796216440.2636347,
+    "res": {
+      "name": "Calgary Wranglers",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j429qz1671297982.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/f243ak1671298034.png",
+      "country": "United States",
+      "tsdb_id": "147019",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|canisiusgoldengriffins": {
+    "t": 1796216574.4360113,
+    "res": {
+      "name": "Canisius",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/p825oh1722117863.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/jzk7og1722117690.png",
+      "country": "United States",
+      "tsdb_id": "148618",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|capebretoneagles": {
+    "t": 1796216578.6392841,
+    "res": {
+      "name": "Cape Breton Eagles",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/0bpgy71637782453.png",
+      "logo": null,
+      "country": "Canada",
+      "tsdb_id": "144396",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|cardiff": {
+    "t": 1796216582.8386617,
+    "res": null
+  },
+  "team|Ice Hockey|carolinahurricanes": {
+    "t": 1796216587.0199556,
+    "res": {
+      "name": "Carolina Hurricanes",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/v07m3x1547232585.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/e4hdm71545646306.png",
+      "country": "United States",
+      "tsdb_id": "134838",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|cedarrapids": {
+    "t": 1796216591.175414,
+    "res": null
+  },
+  "team|Ice Hockey|cergypontoise": {
+    "t": 1796216595.3123708,
+    "res": null
+  },
+  "team|Ice Hockey|chaika": {
+    "t": 1796216599.4477806,
+    "res": null
+  },
+  "team|Ice Hockey|chamonixmontblanc": {
+    "t": 1796216603.5894558,
+    "res": null
+  },
+  "team|Ice Hockey|charlottetownislanders": {
+    "t": 1796216607.73047,
+    "res": {
+      "name": "Charlottetown Islanders",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gzz1p61637782459.png",
+      "logo": null,
+      "country": "Canada",
+      "tsdb_id": "144397",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|chelmetchelyabinsk": {
+    "t": 1796216611.86557,
+    "res": {
+      "name": "Chelmet Chelyabinsk",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yxu4681630124500.png",
+      "logo": null,
+      "country": "Russia",
+      "tsdb_id": "141454",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|cherepovets": {
+    "t": 1796216616.0088131,
+    "res": null
+  },
+  "team|Ice Hockey|chicagoblackhawks": {
+    "t": 1796216620.1752243,
+    "res": {
+      "name": "Chicago Blackhawks",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tuwyvr1422041801.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/10dm2f1556275087.png",
+      "country": "United States",
+      "tsdb_id": "134854",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|chicagosteel": {
+    "t": 1796216624.2949831,
+    "res": {
+      "name": "Chicago Steel",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/97p8n91783326337.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "141435",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|chicagowolves": {
+    "t": 1796216628.442032,
+    "res": {
+      "name": "Chicago Wolves",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xszjsd1582218558.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/72c5vk1582641792.png",
+      "country": "United States",
+      "tsdb_id": "139136",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|chicoutimisagueneens": {
+    "t": 1796216632.5712605,
+    "res": {
+      "name": "Chicoutimi Saguenéens",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3lfk471637782414.png",
+      "logo": null,
+      "country": "Canada",
+      "tsdb_id": "144390",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|chur": {
+    "t": 1796216766.8128653,
+    "res": null
+  },
+  "team|Ice Hockey|cincinnaticyclones": {
+    "t": 1796216770.964451,
+    "res": {
+      "name": "Cincinnati Cyclones",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fghilx1623192143.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "141423",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|clarksongoldenknights": {
+    "t": 1796216775.1063612,
+    "res": {
+      "name": "Clarkson",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/eiyj341722116860.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/4mzl6n1721657344.png",
+      "country": "United States",
+      "tsdb_id": "148619",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|clevelandmonsters": {
+    "t": 1796216779.2548456,
+    "res": {
+      "name": "Cleveland Monsters",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/67iokv1704880660.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/rsldda1582898386.png",
+      "country": "United States",
+      "tsdb_id": "139130",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|coachellavalleyfirebirds": {
+    "t": 1796216783.3849947,
+    "res": {
+      "name": "Coachella Valley Firebirds",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gc8t1r1659063191.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/o7r5zg1722790862.png",
+      "country": "United States",
+      "tsdb_id": "146713",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|coloradoavalanche": {
+    "t": 1796216787.5402565,
+    "res": {
+      "name": "Colorado Avalanche",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wqutut1421173572.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/iithdw1768251501.png",
+      "country": "United States",
+      "tsdb_id": "134855",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|coventry": {
+    "t": 1796216791.690969,
+    "res": null
+  },
+  "team|Ice Hockey|crimmitschau": {
+    "t": 1796216795.8276324,
+    "res": null
+  },
+  "team|Ice Hockey|csikszereda": {
+    "t": 1796216799.984139,
+    "res": null
+  },
+  "team|Ice Hockey|dab": {
+    "t": 1796216804.135591,
+    "res": null
+  },
+  "team|Ice Hockey|deac": {
+    "t": 1796216938.3248909,
+    "res": null
+  },
+  "team|Ice Hockey|dvtk": {
+    "t": 1796216942.4678438,
+    "res": {
+      "name": "DVTK",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ix00p41630696489.png",
+      "logo": null,
+      "country": "Hungary",
+      "tsdb_id": "140963",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|dallasstars": {
+    "t": 1796216946.635639,
+    "res": {
+      "name": "Dallas Stars",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qrvywq1422042125.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ugrwu41768253248.png",
+      "country": "United States",
+      "tsdb_id": "134856",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|dartmouthbiggreen": {
+    "t": 1796216950.7725844,
+    "res": {
+      "name": "Dartmouth",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5nburs1721597359.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/iore0x1721597367.png",
+      "country": "United States",
+      "tsdb_id": "148623",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|davos": {
+    "t": 1796216954.9154315,
+    "res": {
+      "name": "Davos",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/c5co1n1647290459.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/z26orq1626134536.png",
+      "country": "Switzerland",
+      "tsdb_id": "140974",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|deggendorf": {
+    "t": 1796216959.0545986,
+    "res": null
+  },
+  "team|Ice Hockey|desmoinesbuccaneers": {
+    "t": 1796216963.2892597,
+    "res": {
+      "name": "Des Moines Buccaneers",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/loeqwf1783328222.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "140913",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|detroitredwings": {
+    "t": 1796216967.4183238,
+    "res": {
+      "name": "Detroit Red Wings",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1c24ow1546544080.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/s1j5ir1768247751.png",
+      "country": "United States",
+      "tsdb_id": "134832",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|djurgardenw": {
+    "t": 1796216971.5521038,
+    "res": null
+  },
+  "team|Ice Hockey|djurgarden": {
+    "t": 1796216975.7047837,
+    "res": null
+  },
+  "team|Ice Hockey|dresdnereislowen": {
+    "t": 1796216979.8604603,
+    "res": {
+      "name": "Dresdner Eislowen",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wgexu41757404040.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/v9ba641757404024.png",
+      "country": "Germany",
+      "tsdb_id": "140995",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|drummondvillevoltigeurs": {
+    "t": 1796217114.0510402,
+    "res": {
+      "name": "Drummondville Voltigeurs",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/cfb15z1637782380.png",
+      "logo": null,
+      "country": "Canada",
+      "tsdb_id": "144384",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|dubuquefightingsaints": {
+    "t": 1796217118.204097,
+    "res": {
+      "name": "Dubuque Fighting Saints",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zz2sqq1783328915.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "141436",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|duklatrencin": {
+    "t": 1796217122.3429794,
+    "res": {
+      "name": "Dukla Trencin",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hrvjch1736860939.png",
+      "logo": null,
+      "country": "Slovakia",
+      "tsdb_id": "140938",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|dusseldorf": {
+    "t": 1796217126.4991105,
+    "res": null
+  },
+  "team|Ice Hockey|echannover": {
+    "t": 1796217130.636416,
+    "res": null
+  },
+  "team|Ice Hockey|ercingolstadt": {
+    "t": 1796217134.7998202,
+    "res": {
+      "name": "ERC Ingolstadt",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/e5iu951637465271.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "140934",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|edmontonoilkings": {
+    "t": 1796217138.9886782,
+    "res": {
+      "name": "Edmonton Oil Kings",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/byw4a71637782242.png",
+      "logo": null,
+      "country": "Canada",
+      "tsdb_id": "144362",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|edmontonoilers": {
+    "t": 1796217143.136166,
+    "res": {
+      "name": "Edmonton Oilers",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uxxsyw1421618428.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/vz56sh1768249225.png",
+      "country": "Canada",
+      "tsdb_id": "134849",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|eisbarenberlin": {
+    "t": 1796217147.2786512,
+    "res": {
+      "name": "Eisbären Berlin",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/piwgoh1637465241.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "141401",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|erding": {
+    "t": 1796217151.4214396,
+    "res": null
+  },
+  "team|Ice Hockey|erfurt": {
+    "t": 1796217155.5755546,
+    "res": null
+  },
+  "team|Ice Hockey|esbjerg": {
+    "t": 1796217159.712207,
+    "res": null
+  },
+  "team|Ice Hockey|evansvillethunderbolts": {
+    "t": 1796217294.2571263,
+    "res": {
+      "name": "Evansville Thunderbolts",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/r5ujf41784128708.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "144416",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|everettsilvertips": {
+    "t": 1796217298.4200244,
+    "res": {
+      "name": "Everett Silvertips",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/cbj07k1637782347.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "144378",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|fps": {
+    "t": 1796217302.5775535,
+    "res": {
+      "name": "FPS",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fsayxf1622482767.png",
+      "logo": null,
+      "country": "Finland",
+      "tsdb_id": "140978",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|fargoforce": {
+    "t": 1796217306.709474,
+    "res": {
+      "name": "Fargo Force",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/t0vmia1783328856.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "140912",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|feha19": {
+    "t": 1796217310.8472273,
+    "res": null
+  },
+  "team|Ice Hockey|fehervarav19": {
+    "t": 1796217314.9959245,
+    "res": {
+      "name": "Fehervar AV19",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/a5jlny1621102863.png",
+      "logo": null,
+      "country": "Hungary",
+      "tsdb_id": "140961",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|fenestela": {
+    "t": 1796217319.1535,
+    "res": null
+  },
+  "team|Ice Hockey|ferencvaros": {
+    "t": 1796217323.3056524,
+    "res": null
+  },
+  "team|Ice Hockey|fife": {
+    "t": 1796217327.6056027,
+    "res": {
+      "name": "Fife Flyers",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/s027pl1522266911.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/bax1gy1553982838.png",
+      "country": "Scotland",
+      "tsdb_id": "134914",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|flintfirebirds": {
+    "t": 1796217331.762646,
+    "res": {
+      "name": "Flint Firebirds",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qagig11637782201.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "144356",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|fortwaynekomets": {
+    "t": 1796217335.9124925,
+    "res": {
+      "name": "Fort Wayne Komets",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lootn21623428097.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "140911",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|frankfurtlowen": {
+    "t": 1796217340.059861,
+    "res": null
+  },
+  "team|Ice Hockey|freiburg": {
+    "t": 1796217474.3023105,
+    "res": null
+  },
+  "team|Ice Hockey|frolundaw": {
+    "t": 1796217478.4286711,
+    "res": null
+  },
+  "team|Ice Hockey|frolunda": {
+    "t": 1796217482.5872464,
+    "res": {
+      "name": "Frölunda HC",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1zbgup1656774483.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/cw890m1656775010.png",
+      "country": "Sweden",
+      "tsdb_id": "135140",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|fuchseduisburg": {
+    "t": 1796217486.7328503,
+    "res": {
+      "name": "Füchse Duisburg",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uleawi1778870630.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "155607",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|farjestadwomen": {
+    "t": 1796217490.8906288,
+    "res": null
+  },
+  "team|Ice Hockey|farjestad": {
+    "t": 1796217495.0378027,
+    "res": null
+  },
+  "team|Ice Hockey|fussen": {
+    "t": 1796217499.1957593,
+    "res": null
+  },
+  "team|Ice Hockey|gcklions": {
+    "t": 1796217503.35273,
+    "res": {
+      "name": "GCK Lions",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bnyffs1637787369.png",
+      "logo": null,
+      "country": "Switzerland",
+      "tsdb_id": "144408",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|gap": {
+    "t": 1796217507.4988122,
+    "res": null
+  },
+  "team|Ice Hockey|gatineauolympiques": {
+    "t": 1796217511.6646495,
+    "res": {
+      "name": "Gatineau Olympiques",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/7injlh1637782385.png",
+      "logo": null,
+      "country": "Canada",
+      "tsdb_id": "144385",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|gornyak": {
+    "t": 1796217515.8135536,
+    "res": null
+  },
+  "team|Ice Hockey|graz99ers": {
+    "t": 1796217519.971528,
+    "res": null
+  },
+  "team|Ice Hockey|greenbaygamblers": {
+    "t": 1796217654.199536,
+    "res": {
+      "name": "Green Bay Gamblers",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yz6vns1630697098.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "141437",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|grenoble": {
+    "t": 1796217658.347766,
+    "res": null
+  },
+  "team|Ice Hockey|grizzlywolfsburg": {
+    "t": 1796217662.490562,
+    "res": {
+      "name": "Grizzlys Wolfsburg",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xemj5l1637465422.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "140916",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|guelphstorm": {
+    "t": 1796217666.6445694,
+    "res": {
+      "name": "Guelph Storm",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bqlb9k1637782177.png",
+      "logo": null,
+      "country": "Canada",
+      "tsdb_id": "144352",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|guildford": {
+    "t": 1796217670.8085854,
+    "res": null
+  },
+  "team|Ice Hockey|gyergyoi": {
+    "t": 1796217674.9720964,
+    "res": null
+  },
+  "team|Ice Hockey|hkolimpija": {
+    "t": 1796217679.1165638,
+    "res": {
+      "name": "HK Olimpija",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/omhled1745991260.png",
+      "logo": null,
+      "country": "Slovenia",
+      "tsdb_id": "141396",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|hlanyang": {
+    "t": 1796217683.2783675,
+    "res": null
+  },
+  "team|Ice Hockey|hv71women": {
+    "t": 1796217687.428255,
+    "res": {
+      "name": "HV71 Women",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3z6qzv1637776116.png",
+      "logo": null,
+      "country": "Sweden",
+      "tsdb_id": "144335",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|halifaxmooseheads": {
+    "t": 1796217691.5719233,
+    "res": {
+      "name": "Halifax Mooseheads",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ocizpt1637782466.png",
+      "logo": null,
+      "country": "Canada",
+      "tsdb_id": "144398",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|halle": {
+    "t": 1796217695.7293642,
+    "res": null
+  },
+  "team|Ice Hockey|hamiltonhammers": {
+    "t": 1796217699.8801956,
+    "res": {
+      "name": "Hamilton Hammers",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3rso9t1793281178.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ilsn8m1636407018.png",
+      "country": "Canada",
+      "tsdb_id": "139119",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|hammereisbaren": {
+    "t": 1796217834.1229587,
+    "res": null
+  },
+  "team|Ice Hockey|hannoverscorpions": {
+    "t": 1796217838.2776332,
+    "res": null
+  },
+  "team|Ice Hockey|harvardcrimson": {
+    "t": 1796217842.4138958,
+    "res": {
+      "name": "Harvard",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/q1ik7l1722311729.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/lzdzgz1721591379.png",
+      "country": "United States",
+      "tsdb_id": "148626",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|heilbronnerfalken": {
+    "t": 1796217846.5773082,
+    "res": {
+      "name": "Heilbronner Falken",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/to6lsv1622517539.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "140999",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|hendersonsilverknights": {
+    "t": 1796217850.7293673,
+    "res": {
+      "name": "Henderson Silver Knights",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5r7ywh1630161303.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/7vrrx31622398319.png",
+      "country": "United States",
+      "tsdb_id": "141379",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|herford": {
+    "t": 1796217854.8944457,
+    "res": null
+  },
+  "team|Ice Hockey|herlev": {
+    "t": 1796217859.0363472,
+    "res": null
+  },
+  "team|Ice Hockey|herner": {
+    "t": 1796217863.1749108,
+    "res": null
+  },
+  "team|Ice Hockey|hochstadtalligators": {
+    "t": 1796217867.335503,
+    "res": null
+  },
+  "team|Ice Hockey|hunters": {
+    "t": 1796217871.6707249,
+    "res": null
+  },
+  "team|Ice Hockey|indyfuel": {
+    "t": 1796217875.864089,
+    "res": {
+      "name": "Indy Fuel",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vi4b7y1783290387.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "140910",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|iserlohnroosters": {
+    "t": 1796217879.9900079,
+    "res": {
+      "name": "Iserlohn Roosters",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/t7qqad1637465450.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "140915",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|izhevsk": {
+    "t": 1796218014.1856859,
+    "res": null
+  },
+  "team|Ice Hockey|jaca": {
+    "t": 1796218018.3275676,
+    "res": null
+  },
+  "team|Ice Hockey|jacksonvilleicemen": {
+    "t": 1796218022.4736388,
+    "res": {
+      "name": "Jacksonville IceMen",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/avq88l1622512256.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "140908",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|jarvenpaa": {
+    "t": 1796218026.6146476,
+    "res": null
+  },
+  "team|Ice Hockey|jastrzebie": {
+    "t": 1796218030.76201,
+    "res": null
+  },
+  "team|Ice Hockey|jonquieremarquis": {
+    "t": 1796218034.9131835,
+    "res": null
+  },
+  "team|Ice Hockey|kalamazoowings": {
+    "t": 1796218039.0735903,
+    "res": {
+      "name": "Kalamazoo Wings",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/mgsb871623192272.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "141425",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|kamloopsblazers": {
+    "t": 1796218043.2365575,
+    "res": {
+      "name": "Kamloops Blazers",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/x2yyc81637782312.png",
+      "logo": null,
+      "country": "Canada",
+      "tsdb_id": "144373",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|kansascity": {
+    "t": 1796218047.388162,
+    "res": null
+  },
+  "team|Ice Hockey|karlovyvary": {
+    "t": 1796218051.5434408,
+    "res": {
+      "name": "Energie Karlovy Vary",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2jzxjl1630268930.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/j69gpf1615992046.png",
+      "country": "Czechia",
+      "tsdb_id": "140825",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|kassel": {
+    "t": 1796218055.7208474,
+    "res": null
+  },
+  "team|Ice Hockey|katowice": {
+    "t": 1796218059.8645043,
+    "res": null
+  },
+  "team|Ice Hockey|kaufbeuren": {
+    "t": 1796218194.0980752,
+    "res": {
+      "name": "ESV Kaufbeuren",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kjir1e1756398755.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "140998",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|kingstonfrontenacs": {
+    "t": 1796218198.3082056,
+    "res": {
+      "name": "Kingston Frontenacs",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vbdz7l1637782118.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/p1bmxa1717596627.png",
+      "country": "Canada",
+      "tsdb_id": "144342",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|kladno": {
+    "t": 1796218202.4665284,
+    "res": null
+  },
+  "team|Ice Hockey|klagenfurt": {
+    "t": 1796218206.6901498,
+    "res": {
+      "name": "Klagenfurt",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ov83x81694526965.png",
+      "logo": null,
+      "country": "Austria",
+      "tsdb_id": "140956",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|klagenfurtii": {
+    "t": 1796218210.8435123,
+    "res": null
+  },
+  "team|Ice Hockey|kobestars": {
+    "t": 1796218215.0065842,
+    "res": null
+  },
+  "team|Ice Hockey|kolner": {
+    "t": 1796218219.1714463,
+    "res": null
+  },
+  "team|Ice Hockey|kometabrno": {
+    "t": 1796218223.3475137,
+    "res": {
+      "name": "Kometa Brno",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4jwbob1630268900.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/76gm0q1615992341.png",
+      "country": "Czechia",
+      "tsdb_id": "140880",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|kosice": {
+    "t": 1796218227.5640159,
+    "res": null
+  },
+  "team|Ice Hockey|krakow": {
+    "t": 1796218231.727241,
+    "res": null
+  },
+  "team|Ice Hockey|krasnoyarskw": {
+    "t": 1796218235.9106653,
+    "res": null
+  },
+  "team|Ice Hockey|krasnoyarsk": {
+    "t": 1796218240.0556483,
+    "res": null
+  },
+  "team|Ice Hockey|krefeldpinguine": {
+    "t": 1796218374.2554722,
+    "res": {
+      "name": "Krefeld Pinguine",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/n1zems1637465507.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/5k980g1783335510.png",
+      "country": "Germany",
+      "tsdb_id": "141402",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|krylyasovetovmoskva": {
+    "t": 1796218378.3938804,
+    "res": null
+  },
+  "team|Ice Hockey|lachauxdefonds": {
+    "t": 1796218382.5376542,
+    "res": null
+  },
+  "team|Ice Hockey|landshut": {
+    "t": 1796218386.6759458,
+    "res": null
+  },
+  "team|Ice Hockey|lausitzerfuchse": {
+    "t": 1796218390.8203382,
+    "res": {
+      "name": "Lausitzer Füchse",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3omp4e1783336928.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "141000",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|lavalrocket": {
+    "t": 1796218394.98207,
+    "res": {
+      "name": "Laval Rocket",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5y42in1582218401.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/1pk87w1583185450.png",
+      "country": "Canada",
+      "tsdb_id": "139131",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|lehighvalleyphantoms": {
+    "t": 1796218399.1876712,
+    "res": {
+      "name": "Lehigh Valley Phantoms",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ir7q6q1582219212.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/j7roak1583444325.png",
+      "country": "United States",
+      "tsdb_id": "139123",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|leipzig": {
+    "t": 1796218403.3554263,
+    "res": null
+  },
+  "team|Ice Hockey|lethbridgehurricanes": {
+    "t": 1796218407.506488,
+    "res": {
+      "name": "Lethbridge Hurricanes",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8j0vj71637782247.png",
+      "logo": null,
+      "country": "Canada",
+      "tsdb_id": "144363",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|liberecbilitygri": {
+    "t": 1796218411.663621,
+    "res": null
+  },
+  "team|Ice Hockey|lida": {
+    "t": 1796218415.8181963,
+    "res": null
+  },
+  "team|Ice Hockey|liepaja": {
+    "t": 1796218419.975257,
+    "res": null
+  },
+  "team|Ice Hockey|lincolnstars": {
+    "t": 1796218554.2052221,
+    "res": {
+      "name": "Lincoln Stars",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/so05il1783328794.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "140814",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|lindau": {
+    "t": 1796218558.5105386,
+    "res": null
+  },
+  "team|Ice Hockey|liptovskymikulas": {
+    "t": 1796218562.6636138,
+    "res": {
+      "name": "Liptovsky Mikulas",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2817bz1736860912.png",
+      "logo": null,
+      "country": "Slovakia",
+      "tsdb_id": "140942",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|litvinov": {
+    "t": 1796218566.8302457,
+    "res": {
+      "name": "Litvinov",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ptf67p1630268389.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/2h58wg1616104178.png",
+      "country": "Czechia",
+      "tsdb_id": "140827",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|lokomotivyaroslavl": {
+    "t": 1796218570.968586,
+    "res": {
+      "name": "Lokomotiv Yaroslavl",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/u5l89y1615576119.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/54vtom1626050814.png",
+      "country": "Russia",
+      "tsdb_id": "140893",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|longislandsharks": {
+    "t": 1796218575.1193357,
+    "res": {
+      "name": "Long Island",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qz1tm81721579599.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/o0hnkh1721579981.png",
+      "country": "United States",
+      "tsdb_id": "148630",
+      "match": "alias"
+    }
+  },
+  "team|Ice Hockey|losangeleskings": {
+    "t": 1796218579.2749994,
+    "res": {
+      "name": "Los Angeles Kings",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/w408rg1719220748.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/q5parr1582136480.png",
+      "country": "United States",
+      "tsdb_id": "134852",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|lugano": {
+    "t": 1796218583.4356894,
+    "res": null
+  },
+  "team|Ice Hockey|mhcspartak": {
+    "t": 1796218587.5887542,
+    "res": null
+  },
+  "team|Ice Hockey|mmkspodhale": {
+    "t": 1796218591.7357225,
+    "res": null
+  },
+  "team|Ice Hockey|magnitkamagnitogorsk": {
+    "t": 1796218595.8865998,
+    "res": {
+      "name": "Magnitka Magnitogorsk",
+      "sport": "Ice Hockey",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gjxa3d1757311175.png",
+      "logo": null,
+      "country": "Russia",
+      "tsdb_id": "153096",
+      "match": "exact"
+    }
+  },
+  "team|Ice Hockey|manchester": {
+    "t": 1796218600.0231383,
+    "res": null
+  },
+  "team|Ice Hockey|marinersmanotick": {
+    "t": 1796218734.2250535,
+    "res": null
   }
 }

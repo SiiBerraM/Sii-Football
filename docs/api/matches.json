@@ -21097,7 +21097,7 @@
       "competition_id": "hockey:usa-echl",
       "competition_name": "ECHL (USA)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/lootn21623428097.png"
     },
     {
       "match_id": "hl-hockey-374786290",
@@ -21126,7 +21126,7 @@
       "competition_id": "hockey:usa-ncaa",
       "competition_name": "NCAA (USA)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/p825oh1722117863.png"
     },
     {
       "match_id": "hl-hockey-370144936",
@@ -21184,7 +21184,7 @@
       "competition_id": "hockey:usa-echl",
       "competition_name": "ECHL (USA)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/lootn21623428097.png"
     },
     {
       "match_id": "hl-hockey-381045395",
@@ -21212,8 +21212,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:canada-whl",
       "competition_name": "WHL (Canada)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/byw4a71637782242.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/8j0vj71637782247.png"
     },
     {
       "match_id": "hl-hockey-378717910",
@@ -21241,7 +21241,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-nhl",
       "competition_name": "NHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/b1r86e1720023232.png",
       "away_badge": null
     },
     {
@@ -21299,8 +21299,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-ncaa",
       "competition_name": "NCAA (USA)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/q1ik7l1722311729.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/f93dro1720214353.png"
     },
     {
       "match_id": "hl-hockey-374194845",
@@ -21358,7 +21358,7 @@
       "competition_id": "hockey:canada-qmjhl",
       "competition_name": "QMJHL (Canada)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/gzz1p61637782459.png"
     },
     {
       "match_id": "hl-hockey-370144085",
@@ -21386,7 +21386,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-ahl",
       "competition_name": "AHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/j429qz1671297982.png",
       "away_badge": null
     },
     {
@@ -21415,7 +21415,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-ahl",
       "competition_name": "AHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/xszjsd1582218558.png",
       "away_badge": null
     },
     {
@@ -21444,8 +21444,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-echl",
       "competition_name": "ECHL (USA)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/vi4b7y1783290387.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/99d5mq1745993325.png"
     },
     {
       "match_id": "hl-hockey-365634636",
@@ -21473,8 +21473,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-echl",
       "competition_name": "ECHL (USA)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/dhdpp51623192084.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/avq88l1622512256.png"
     },
     {
       "match_id": "hl-hockey-370140681",
@@ -21503,7 +21503,7 @@
       "competition_id": "hockey:usa-ahl",
       "competition_name": "AHL (USA)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/ir7q6q1582219212.png"
     },
     {
       "match_id": "hl-hockey-374782886",
@@ -21531,8 +21531,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-ncaa",
       "competition_name": "NCAA (USA)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/b3ujj91720500920.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/qz1tm81721579599.png"
     },
     {
       "match_id": "hl-hockey-374193143",
@@ -21561,7 +21561,7 @@
       "competition_id": "hockey:canada-qmjhl",
       "competition_name": "QMJHL (Canada)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/3lfk471637782414.png"
     },
     {
       "match_id": "hl-hockey-374192292",
@@ -21589,8 +21589,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:canada-qmjhl",
       "competition_name": "QMJHL (Canada)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/7injlh1637782385.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/cfb15z1637782380.png"
     },
     {
       "match_id": "hl-hockey-367694907",
@@ -21619,7 +21619,7 @@
       "competition_id": "hockey:canada-ohl",
       "competition_name": "OHL (Canada)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/vbdz7l1637782118.png"
     },
     {
       "match_id": "hl-hockey-365633785",
@@ -21676,8 +21676,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-echl",
       "competition_name": "ECHL (USA)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/mgsb871623192272.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/fghilx1623192143.png"
     },
     {
       "match_id": "hl-hockey-367694056",
@@ -21705,7 +21705,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:canada-ohl",
       "competition_name": "OHL (Canada)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/bqlb9k1637782177.png",
       "away_badge": null
     },
     {
@@ -21763,7 +21763,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-nhl",
       "competition_name": "NHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/tuwyvr1422041801.png",
       "away_badge": null
     },
     {
@@ -21792,7 +21792,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-ncaa",
       "competition_name": "NCAA (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/5nburs1721597359.png",
       "away_badge": null
     },
     {
@@ -21821,7 +21821,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:canada-qmjhl",
       "competition_name": "QMJHL (Canada)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/0bpgy71637782453.png",
       "away_badge": null
     },
     {
@@ -21879,7 +21879,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:canada-qmjhl",
       "competition_name": "QMJHL (Canada)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/ocizpt1637782466.png",
       "away_badge": null
     },
     {
@@ -21967,7 +21967,7 @@
       "competition_id": "hockey:germany-del",
       "competition_name": "DEL (Germany)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/xemj5l1637465422.png"
     },
     {
       "match_id": "hl-hockey-371164434",
@@ -22083,7 +22083,7 @@
       "competition_id": "hockey:austria-ice-hockey-league",
       "competition_name": "ICE Hockey League (Austria)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/a9fjac1687415384.png"
     },
     {
       "match_id": "hl-hockey-371654610",
@@ -22111,7 +22111,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:united-kingdom-elite-league",
       "competition_name": "Elite League (United Kingdom)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/s027pl1522266911.png",
       "away_badge": null
     },
     {
@@ -22141,7 +22141,7 @@
       "competition_id": "hockey:germany-oberliga-s-d",
       "competition_name": "Oberliga Süd (Germany)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/to6lsv1622517539.png"
     },
     {
       "match_id": "hl-hockey-371418883",
@@ -22170,7 +22170,7 @@
       "competition_id": "hockey:germany-oberliga-s-d",
       "competition_name": "Oberliga Süd (Germany)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/kjir1e1756398755.png"
     },
     {
       "match_id": "hl-hockey-371418032",
@@ -22372,7 +22372,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:czech-republic-extraliga",
       "competition_name": "Extraliga (Czech Republic)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/4jwbob1630268900.png",
       "away_badge": null
     },
     {
@@ -22402,7 +22402,7 @@
       "competition_id": "hockey:austria-ice-hockey-league",
       "competition_name": "ICE Hockey League (Austria)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/a5jlny1621102863.png"
     },
     {
       "match_id": "hl-hockey-380619895",
@@ -22489,7 +22489,7 @@
       "competition_id": "hockey:hungary-erste-liga",
       "competition_name": "Erste Liga (Hungary)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/ix00p41630696489.png"
     },
     {
       "match_id": "hl-hockey-377464387",
@@ -22604,7 +22604,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:germany-oberliga-nord",
       "competition_name": "Oberliga Nord (Germany)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/uleawi1778870630.png",
       "away_badge": null
     },
     {
@@ -22663,7 +22663,7 @@
       "competition_id": "hockey:slovakia-extraliga",
       "competition_name": "Extraliga (Slovakia)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/2817bz1736860912.png"
     },
     {
       "match_id": "hl-hockey-380619044",
@@ -22692,7 +22692,7 @@
       "competition_id": "hockey:austria-ice-hockey-league",
       "competition_name": "ICE Hockey League (Austria)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/omhled1745991260.png"
     },
     {
       "match_id": "hl-hockey-380618193",
@@ -22721,7 +22721,7 @@
       "competition_id": "hockey:austria-ice-hockey-league",
       "competition_name": "ICE Hockey League (Austria)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/isk1871622668453.png"
     },
     {
       "match_id": "hl-hockey-377463536",
@@ -22924,7 +22924,7 @@
       "competition_id": "hockey:united-kingdom-elite-league",
       "competition_name": "Elite League (United Kingdom)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/u75lgy1649620950.png"
     },
     {
       "match_id": "hl-hockey-371652908",
@@ -23069,7 +23069,7 @@
       "competition_id": "hockey:germany-del2",
       "competition_name": "DEL2 (Germany)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/wgexu41757404040.png"
     },
     {
       "match_id": "hl-hockey-369469242",
@@ -23097,7 +23097,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:germany-del2",
       "competition_name": "DEL2 (Germany)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/3omp4e1783336928.png",
       "away_badge": null
     },
     {
@@ -23156,7 +23156,7 @@
       "competition_id": "hockey:germany-del2",
       "competition_name": "DEL2 (Germany)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/sq6qbs1647637794.png"
     },
     {
       "match_id": "hl-hockey-369466689",
@@ -23300,8 +23300,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:germany-del",
       "competition_name": "DEL (Germany)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/n1zems1637465507.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/t7qqad1637465450.png"
     },
     {
       "match_id": "hl-hockey-369127991",
@@ -23591,7 +23591,7 @@
       "competition_id": "hockey:switzerland-swiss-league",
       "competition_name": "Swiss League (Switzerland)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/bnyffs1637787369.png"
     },
     {
       "match_id": "hl-hockey-365282322",
@@ -23619,7 +23619,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:finland-suomi-sarja",
       "competition_name": "Suomi-sarja (Finland)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/fsayxf1622482767.png",
       "away_badge": null
     },
     {
@@ -23707,7 +23707,7 @@
       "competition_id": "hockey:czech-republic-extraliga",
       "competition_name": "Extraliga (Czech Republic)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/ptf67p1630268389.png"
     },
     {
       "match_id": "hl-hockey-362881651",
@@ -23735,7 +23735,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:czech-republic-extraliga",
       "competition_name": "Extraliga (Czech Republic)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/2jzxjl1630268930.png",
       "away_badge": null
     },
     {
@@ -23793,7 +23793,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:switzerland-national-league",
       "competition_name": "National League (Switzerland)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/c5co1n1647290459.png",
       "away_badge": null
     },
     {
@@ -23822,7 +23822,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:slovakia-extraliga",
       "competition_name": "Extraliga (Slovakia)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/hrvjch1736860939.png",
       "away_badge": null
     },
     {
@@ -23910,7 +23910,7 @@
       "competition_id": "hockey:austria-ice-hockey-league",
       "competition_name": "ICE Hockey League (Austria)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/ov83x81694526965.png"
     },
     {
       "match_id": "hl-hockey-376701040",
@@ -24026,7 +24026,7 @@
       "competition_id": "hockey:germany-del2",
       "competition_name": "DEL2 (Germany)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/c2ez1q1783337252.png"
     },
     {
       "match_id": "hl-hockey-366998789",
@@ -24084,7 +24084,7 @@
       "competition_id": "hockey:russia-khl",
       "competition_name": "KHL (Russia)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/u5l89y1615576119.png"
     },
     {
       "match_id": "hl-hockey-365283173",
@@ -24258,7 +24258,7 @@
       "competition_id": "hockey:russia-vhl",
       "competition_name": "VHL (Russia)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/gjxa3d1757311175.png"
     },
     {
       "match_id": "hl-hockey-369126289",
@@ -24287,7 +24287,7 @@
       "competition_id": "hockey:germany-del",
       "competition_name": "DEL (Germany)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/e5iu951637465271.png"
     },
     {
       "match_id": "hl-hockey-369125438",
@@ -24315,7 +24315,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:germany-del",
       "competition_name": "DEL (Germany)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/piwgoh1637465241.png",
       "away_badge": null
     },
     {
@@ -24344,8 +24344,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:germany-del",
       "competition_name": "DEL (Germany)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/nli06g1763450814.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/gnxeom1637465072.png"
     },
     {
       "match_id": "hl-hockey-365016810",
@@ -24461,7 +24461,7 @@
       "competition_id": "hockey:russia-vhl",
       "competition_name": "VHL (Russia)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/yxu4681630124500.png"
     },
     {
       "match_id": "hl-hockey-376701891",
@@ -24518,7 +24518,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:sweden-sdhl-women",
       "competition_name": "SDHL Women (Sweden)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/n7ngcn1700826181.png",
       "away_badge": null
     },
     {
@@ -24547,7 +24547,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:sweden-sdhl-women",
       "competition_name": "SDHL Women (Sweden)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/3z6qzv1637776116.png",
       "away_badge": null
     },
     {
@@ -24692,7 +24692,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:sweden-sdhl-women",
       "competition_name": "SDHL Women (Sweden)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/1zbgup1656774483.png",
       "away_badge": null
     },
     {
@@ -24953,8 +24953,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-ahl",
       "competition_name": "AHL (USA)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/y8tvvc1704880651.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/dv6qs81630161032.png"
     },
     {
       "match_id": "hl-hockey-378716208",
@@ -24983,7 +24983,7 @@
       "competition_id": "hockey:usa-nhl",
       "competition_name": "NHL (USA)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/uxxsyw1421618428.png"
     },
     {
       "match_id": "hl-hockey-381043693",
@@ -25041,7 +25041,7 @@
       "competition_id": "hockey:canada-whl",
       "competition_name": "WHL (Canada)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/cbj07k1637782347.png"
     },
     {
       "match_id": "hl-hockey-378715357",
@@ -25069,8 +25069,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-nhl",
       "competition_name": "NHL (USA)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/w408rg1719220748.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/1d465t1719573796.png"
     },
     {
       "match_id": "hl-hockey-378714506",
@@ -25098,7 +25098,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-nhl",
       "competition_name": "NHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/wqutut1421173572.png",
       "away_badge": null
     },
     {
@@ -25156,8 +25156,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-ahl",
       "competition_name": "AHL (USA)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/gc8t1r1659063191.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/5r7ywh1630161303.png"
     },
     {
       "match_id": "hl-hockey-372715807",
@@ -25186,7 +25186,7 @@
       "competition_id": "hockey:usa-sphl",
       "competition_name": "SPHL (USA)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/lm8k8z1784128162.png"
     },
     {
       "match_id": "hl-hockey-368227633",
@@ -25214,7 +25214,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-ushl",
       "competition_name": "USHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/zz2sqq1783328915.png",
       "away_badge": null
     },
     {
@@ -25330,7 +25330,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:canada-whl",
       "competition_name": "WHL (Canada)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/x2yyc81637782312.png",
       "away_badge": null
     },
     {
@@ -25359,7 +25359,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-nhl",
       "competition_name": "NHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/qrvywq1422042125.png",
       "away_badge": null
     },
     {
@@ -25388,7 +25388,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-echl",
       "competition_name": "ECHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/lootn21623428097.png",
       "away_badge": null
     },
     {
@@ -25417,8 +25417,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-ushl",
       "competition_name": "USHL (USA)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/loeqwf1783328222.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/97p8n91783326337.png"
     },
     {
       "match_id": "hl-hockey-378712804",
@@ -25533,8 +25533,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:canada-ohl",
       "competition_name": "OHL (Canada)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/44aj7u1637782142.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/vbdz7l1637782118.png"
     },
     {
       "match_id": "hl-hockey-372714956",
@@ -25563,7 +25563,7 @@
       "competition_id": "hockey:usa-sphl",
       "competition_name": "SPHL (USA)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/r5ujf41784128708.png"
     },
     {
       "match_id": "hl-hockey-365626126",
@@ -25591,8 +25591,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-echl",
       "competition_name": "ECHL (USA)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/dhdpp51623192084.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/avq88l1622512256.png"
     },
     {
       "match_id": "hl-hockey-374778631",
@@ -25650,7 +25650,7 @@
       "competition_id": "hockey:usa-ushl",
       "competition_name": "USHL (USA)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/so05il1783328794.png"
     },
     {
       "match_id": "hl-hockey-368225080",
@@ -25678,7 +25678,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-ushl",
       "competition_name": "USHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/yz6vns1630697098.png",
       "away_badge": null
     },
     {
@@ -25707,7 +25707,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-ushl",
       "competition_name": "USHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/t0vmia1783328856.png",
       "away_badge": null
     },
     {
@@ -25823,7 +25823,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-fphl",
       "competition_name": "FPHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/kbhoxl1784228385.png",
       "away_badge": null
     },
     {
@@ -25852,7 +25852,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-fphl",
       "competition_name": "FPHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/kcxemx1784229583.png",
       "away_badge": null
     },
     {
@@ -25881,8 +25881,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:canada-whl",
       "competition_name": "WHL (Canada)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/byw4a71637782242.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/h7g64w1637782276.png"
     },
     {
       "match_id": "hl-hockey-381039438",
@@ -25911,7 +25911,7 @@
       "competition_id": "hockey:canada-whl",
       "competition_name": "WHL (Canada)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/2322vo1637782235.png"
     },
     {
       "match_id": "hl-hockey-381038587",
@@ -25968,7 +25968,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-nhl",
       "competition_name": "NHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/v07m3x1547232585.png",
       "away_badge": null
     },
     {
@@ -25997,7 +25997,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-nhl",
       "competition_name": "NHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/1c24ow1546544080.png",
       "away_badge": null
     },
     {
@@ -26027,7 +26027,7 @@
       "competition_id": "hockey:usa-nhl",
       "competition_name": "NHL (USA)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/v8vkk11619536610.png"
     },
     {
       "match_id": "hl-hockey-378709400",
@@ -26142,7 +26142,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-ncaa",
       "competition_name": "NCAA (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/eiyj341722116860.png",
       "away_badge": null
     },
     {
@@ -26172,7 +26172,7 @@
       "competition_id": "hockey:usa-ncaa",
       "competition_name": "NCAA (USA)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/k8rglh1720290448.png"
     },
     {
       "match_id": "hl-hockey-374776929",
@@ -26259,7 +26259,7 @@
       "competition_id": "hockey:usa-ncaa",
       "competition_name": "NCAA (USA)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/p825oh1722117863.png"
     },
     {
       "match_id": "hl-hockey-370769570",
@@ -26287,8 +26287,8 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-ahl",
       "competition_name": "AHL (USA)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/67iokv1704880660.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/3rso9t1793281178.png"
     },
     {
       "match_id": "hl-hockey-370134724",
@@ -26317,7 +26317,7 @@
       "competition_id": "hockey:usa-ahl",
       "competition_name": "AHL (USA)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/5y42in1582218401.png"
     },
     {
       "match_id": "hl-hockey-370133873",
@@ -26374,7 +26374,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-ahl",
       "competition_name": "AHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/j429qz1671297982.png",
       "away_badge": null
     },
     {
@@ -26432,7 +26432,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:canada-ohl",
       "competition_name": "OHL (Canada)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/qagig11637782201.png",
       "away_badge": null
     },
     {
@@ -26461,7 +26461,7 @@
       "sport_name": "Hockey",
       "competition_id": "hockey:usa-echl",
       "competition_name": "ECHL (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/mgsb871623192272.png",
       "away_badge": null
     },
     {
@@ -26664,7 +26664,7 @@
       "sport_name": "Handball",
       "competition_id": "handball:hungary-nb-i",
       "competition_name": "NB I (Hungary)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/fjy03k1627765232.png",
       "away_badge": null
     },
     {
@@ -26925,8 +26925,8 @@
       "sport_name": "Handball",
       "competition_id": "handball:germany-bundesliga",
       "competition_name": "Bundesliga (Germany)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/7fk4f61643120710.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/y0dzfu1694678887.png"
     },
     {
       "match_id": "hl-handball-165964506",
@@ -26954,7 +26954,7 @@
       "sport_name": "Handball",
       "competition_id": "handball:germany-bundesliga",
       "competition_name": "Bundesliga (Germany)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/qxfbmc1567030924.png",
       "away_badge": null
     },
     {
@@ -27041,7 +27041,7 @@
       "sport_name": "Handball",
       "competition_id": "handball:norway-1-division",
       "competition_name": "1. Division (Norway)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/ndl0wr1626401985.png",
       "away_badge": null
     },
     {
@@ -27071,7 +27071,7 @@
       "competition_id": "handball:norway-rema-1000-ligaen",
       "competition_name": "REMA 1000-ligaen (Norway)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/hpm2z21626477336.png"
     },
     {
       "match_id": "hl-handball-168071582",
@@ -27128,8 +27128,8 @@
       "sport_name": "Handball",
       "competition_id": "handball:sweden-handbollsligan",
       "competition_name": "Handbollsligan (Sweden)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/getv001638046874.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/fcupx81626395428.png"
     },
     {
       "match_id": "hl-handball-174698319",
@@ -27158,7 +27158,7 @@
       "competition_id": "handball:europe-european-cup",
       "competition_name": "European Cup",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/n6chsn1626473972.png"
     },
     {
       "match_id": "hl-handball-174692362",
@@ -27187,7 +27187,7 @@
       "competition_id": "handball:europe-european-cup",
       "competition_name": "European Cup",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/sm2mc61626398776.png"
     },
     {
       "match_id": "hl-handball-173453306",
@@ -27331,8 +27331,8 @@
       "sport_name": "Handball",
       "competition_id": "handball:sweden-handbollsligan",
       "competition_name": "Handbollsligan (Sweden)",
-      "home_badge": null,
-      "away_badge": null
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/zzmbux1638046868.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/fdhipf1626394922.png"
     },
     {
       "match_id": "hl-handball-166221508",
@@ -27361,7 +27361,7 @@
       "competition_id": "handball:germany-2-bundesliga",
       "competition_name": "2. Bundesliga (Germany)",
       "home_badge": null,
-      "away_badge": null
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/tcd4zq1627150830.png"
     },
     {
       "match_id": "hl-handball-166220657",
@@ -27824,7 +27824,7 @@
       "sport_name": "Handball",
       "competition_id": "handball:sweden-allsvenskan-women",
       "competition_name": "Allsvenskan Women (Sweden)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/zzmbux1638046868.png",
       "away_badge": null
     },
     {
@@ -33943,7 +33943,7 @@
       "sport_name": "Handball",
       "competition_id": "handball:sweden-allsvenskan",
       "competition_name": "Allsvenskan (Sweden)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/v3y9cu1646784294.png",
       "away_badge": null
     },
     {
