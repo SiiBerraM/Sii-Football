@@ -19,6 +19,9 @@ DEFAULT_LEAGUES = ["English Premier League", "English League Championship", "Spa
                    "Italian Serie A", "French Ligue 1", "Dutch Eredivisie", "Portuguese Primeira Liga",
                    "Brazilian Serie A", "UEFA Champions League", "UEFA Europa League", "FIFA World Cup",
                    "UEFA European Championship", "African Cup of Nations", "Scottish Premier League"]
+# Verified TheSportsDB league ids (name checked against lookupleague.php before adding)
+LEAGUE_IDS = {"uefachampionsleague": "4480", "uefaeuropaleague": "4481", "fifaworldcup": "4429",
+              "portugueseprimeiraliga": "4344", "brazilianseriea": "4351"}
 _last = [0.0]
 MAX_NEW = int(os.environ.get("TSDB_MAX_NEW", "120"))   # new lookups per run (resume next run)
 _new = [0]
@@ -126,6 +129,8 @@ def find_team(name, sport, cache):
 
 def find_league(name, all_leagues, cache):
     n = norm(name)
+    if n in LEAGUE_IDS:
+        all_leagues = list(all_leagues) + [{"idLeague": LEAGUE_IDS[n], "strLeague": name, "strLeagueAlternate": ""}]
     for L in all_leagues:
         if norm(L.get("strLeague")) == n or n in {norm(x) for x in (L.get("strLeagueAlternate") or "").split(",") if x.strip()}:
             def go(L=L):
