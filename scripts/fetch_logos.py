@@ -116,7 +116,19 @@ def variants(name):
         v = m
 
 
+SEARCH_ALIAS = {"nottinghamforestwomen": "Nottingham Forest WFC", "saintmalowomen": "Saint Malo",
+                "fckolnwomen": "Köln", "mainz05": "Mainz 05 Women"}   # verified against searchteams.php
+
+
 def find_team(name, sport, cache):
+    term = SEARCH_ALIAS.get(norm(name))
+    if term:
+        def go_alias(term=term):
+            d = fetch_json(BASE + "searchteams.php?t=" + urllib.parse.quote(term))
+            return pick_team(term, sport, (d or {}).get("teams"))
+        r = cached(cache, f"team|{sport}|alias|{norm(term)}", go_alias)
+        if r:
+            return dict(r, match="alias", note="verified alias")
     for i, v in enumerate(variants(name)):
         def go(v=v):
             d = fetch_json(BASE + "searchteams.php?t=" + urllib.parse.quote(v))
