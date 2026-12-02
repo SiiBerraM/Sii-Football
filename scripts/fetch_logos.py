@@ -13,7 +13,8 @@ ATTRIBUTION = "Logos and badges: TheSportsDB (thesportsdb.com). Trademarks belon
 CAT_SPORT = {"football": "Soccer", "world-football": "Soccer", "amputee-football": "Soccer", "blind-football": "Soccer",
              "cp-football": "Soccer", "deaf-football": "Soccer", "powerchair-football": "Soccer",
              "basketball": "Basketball", "volleyball": "Volleyball", "motorsport": "Motorsport",
-             "tennis": "Tennis", "para-athletics": "Athletics"}
+             "tennis": "Tennis", "para-athletics": "Athletics",
+             "hockey": "Ice Hockey", "handball": "Handball", "cricket": "Cricket", "rugby": "Rugby"}
 DEFAULT_LEAGUES = ["English Premier League", "English League Championship", "Spanish La Liga", "German Bundesliga",
                    "Italian Serie A", "French Ligue 1", "Dutch Eredivisie", "Portuguese Primeira Liga",
                    "Brazilian Serie A", "UEFA Champions League", "UEFA Europa League", "FIFA World Cup",
