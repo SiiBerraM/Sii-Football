@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T18:30:02Z",
+  "updated_at": "2026-12-03T19:49:12Z",
   "sports_count": 8,
   "sports": [
     {
@@ -23,8 +23,8 @@
           "country": "Spain",
           "discipline": null,
           "matches": 385,
-          "finished": 139,
-          "upcoming": 245
+          "finished": 141,
+          "upcoming": 244
         },
         {
           "id": "football:brasileirao-serie-a",
@@ -32,8 +32,8 @@
           "country": "Brazil",
           "discipline": null,
           "matches": 380,
-          "finished": 370,
-          "upcoming": 10
+          "finished": 380,
+          "upcoming": 0
         },
         {
           "id": "football:premier-league",
@@ -41,8 +41,8 @@
           "country": "England",
           "discipline": null,
           "matches": 380,
-          "finished": 121,
-          "upcoming": 259
+          "finished": 129,
+          "upcoming": 251
         },
         {
           "id": "football:serie-a",
