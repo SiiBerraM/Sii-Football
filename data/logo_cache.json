@@ -18738,5 +18738,1317 @@
   "team|Volleyball|aranmareakitashonaiwomen": {
     "t": 1796283793.083622,
     "res": null
+  },
+  "team|Volleyball|aranmareakitashonai": {
+    "t": 1796369805.8508494,
+    "res": null
+  },
+  "team|Volleyball|araskargowomen": {
+    "t": 1796369810.0663433,
+    "res": null
+  },
+  "team|Volleyball|araskargo": {
+    "t": 1796369814.2783773,
+    "res": null
+  },
+  "team|Volleyball|arkasspor": {
+    "t": 1796369818.4770596,
+    "res": null
+  },
+  "team|Volleyball|astemorivaleibarakiwomen": {
+    "t": 1796369822.703581,
+    "res": null
+  },
+  "team|Volleyball|astemorivaleibaraki": {
+    "t": 1796369826.926667,
+    "res": null
+  },
+  "team|Volleyball|asterixavowomen": {
+    "t": 1796369831.1419907,
+    "res": null
+  },
+  "team|Volleyball|asterixavo": {
+    "t": 1796369835.389686,
+    "res": null
+  },
+  "team|Volleyball|ateneawomen": {
+    "t": 1796369839.592507,
+    "res": null
+  },
+  "team|Volleyball|atenea": {
+    "t": 1796369843.7927616,
+    "res": null
+  },
+  "team|Volleyball|augsdaugava": {
+    "t": 1796369848.0113661,
+    "res": null
+  },
+  "team|Volleyball|avarcademenorcawomen": {
+    "t": 1796369852.2391365,
+    "res": null
+  },
+  "team|Volleyball|avarcademenorca": {
+    "t": 1796369856.4547732,
+    "res": null
+  },
+  "team|Volleyball|bksbostikbydgoszcz": {
+    "t": 1796369990.7623985,
+    "res": null
+  },
+  "team|Volleyball|bksbostikbydgoszczwomen": {
+    "t": 1796369994.9780416,
+    "res": null
+  },
+  "team|Volleyball|brvolleys": {
+    "t": 1796369999.180017,
+    "res": null
+  },
+  "team|Volleyball|badsodenwomen": {
+    "t": 1796370003.41193,
+    "res": null
+  },
+  "team|Volleyball|badsoden": {
+    "t": 1796370007.6547287,
+    "res": null
+  },
+  "team|Volleyball|barnaul": {
+    "t": 1796370011.8653674,
+    "res": null
+  },
+  "team|Volleyball|bedzin": {
+    "t": 1796370016.0677855,
+    "res": null
+  },
+  "team|Volleyball|beijing": {
+    "t": 1796370020.2790997,
+    "res": null
+  },
+  "team|Volleyball|beijingwomen": {
+    "t": 1796370024.4907963,
+    "res": null
+  },
+  "team|Volleyball|bekescsabaiwomen": {
+    "t": 1796370028.7096417,
+    "res": null
+  },
+  "team|Volleyball|bekescsabai": {
+    "t": 1796370032.9222996,
+    "res": null
+  },
+  "team|Volleyball|belchatow": {
+    "t": 1796370037.4124131,
+    "res": null
+  },
+  "team|Volleyball|belediyeplevne": {
+    "t": 1796370041.619961,
+    "res": null
+  },
+  "team|Volleyball|belgorod": {
+    "t": 1796370175.928215,
+    "res": null
+  },
+  "team|Volleyball|belluno": {
+    "t": 1796370180.125407,
+    "res": null
+  },
+  "team|Volleyball|benficawomen": {
+    "t": 1796370184.3256528,
+    "res": null
+  },
+  "team|Volleyball|benfica": {
+    "t": 1796370188.5221682,
+    "res": null
+  },
+  "team|Volleyball|bergamowomen": {
+    "t": 1796370192.7323463,
+    "res": null
+  },
+  "team|Volleyball|bergamo": {
+    "t": 1796370196.9565606,
+    "res": null
+  },
+  "team|Volleyball|berlinwomen": {
+    "t": 1796370201.1793404,
+    "res": null
+  },
+  "team|Volleyball|berlin": {
+    "t": 1796370205.4075751,
+    "res": null
+  },
+  "team|Volleyball|beroe": {
+    "t": 1796370209.5826592,
+    "res": null
+  },
+  "team|Volleyball|besiktaswomen": {
+    "t": 1796370213.7925682,
+    "res": null
+  },
+  "team|Volleyball|besiktas": {
+    "t": 1796370218.0385294,
+    "res": null
+  },
+  "team|Volleyball|beskydy": {
+    "t": 1796370222.2386122,
+    "res": null
+  },
+  "team|Volleyball|bielskobiala": {
+    "t": 1796370356.5156467,
+    "res": null
+  },
+  "team|Volleyball|bielskobialawomen": {
+    "t": 1796370360.7141285,
+    "res": null
+  },
+  "team|Volleyball|bisamberg": {
+    "t": 1796370364.9178507,
+    "res": null
+  },
+  "team|Volleyball|bisamberg2women": {
+    "t": 1796370369.1332722,
+    "res": null
+  },
+  "team|Volleyball|bisamberg2": {
+    "t": 1796370373.335315,
+    "res": null
+  },
+  "team|Volleyball|bisambergwomen": {
+    "t": 1796370377.5594928,
+    "res": null
+  },
+  "team|Volleyball|bishehchamestan": {
+    "t": 1796370381.7655687,
+    "res": null
+  },
+  "team|Volleyball|bonnwomen": {
+    "t": 1796370385.9767742,
+    "res": null
+  },
+  "team|Volleyball|bonn": {
+    "t": 1796370390.2063107,
+    "res": null
+  },
+  "team|Volleyball|borisovbgufk": {
+    "t": 1796370394.4596186,
+    "res": null
+  },
+  "team|Volleyball|braboantwerp": {
+    "t": 1796370398.6711128,
+    "res": {
+      "name": "Brabo Antwerp",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8a7qth1785739266.png",
+      "logo": null,
+      "country": "Belgium",
+      "tsdb_id": "156437",
+      "match": "exact"
+    }
+  },
+  "team|Volleyball|bragawomen": {
+    "t": 1796370532.9642265,
+    "res": null
+  },
+  "team|Volleyball|braga": {
+    "t": 1796370537.140496,
+    "res": null
+  },
+  "team|Volleyball|brescia": {
+    "t": 1796370541.3409522,
+    "res": null
+  },
+  "team|Volleyball|brusnowomen": {
+    "t": 1796370545.5512035,
+    "res": null
+  },
+  "team|Volleyball|brusno": {
+    "t": 1796370549.7655063,
+    "res": null
+  },
+  "team|Volleyball|burevestnikwomen": {
+    "t": 1796370553.9860039,
+    "res": null
+  },
+  "team|Volleyball|burevestnik": {
+    "t": 1796370558.1932647,
+    "res": null
+  },
+  "team|Volleyball|burevsnykchernihiv": {
+    "t": 1796370562.4034867,
+    "res": null
+  },
+  "team|Volleyball|busanok": {
+    "t": 1796370566.6283658,
+    "res": null
+  },
+  "team|Volleyball|chkschem": {
+    "t": 1796370570.8657517,
+    "res": {
+      "name": "ChKS Chełm",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ryilxo1785484602.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/avut4q1785485677.png",
+      "country": "Poland",
+      "tsdb_id": "156392",
+      "match": "exact"
+    }
+  },
+  "team|Volleyball|cskamoscow": {
+    "t": 1796370575.0616522,
+    "res": null
+  },
+  "team|Volleyball|castelomaiawomen": {
+    "t": 1796370579.266154,
+    "res": null
+  },
+  "team|Volleyball|castelomaia": {
+    "t": 1796370713.559568,
+    "res": null
+  },
+  "team|Volleyball|chadormalu": {
+    "t": 1796370717.7911072,
+    "res": null
+  },
+  "team|Volleyball|chelyabinsk": {
+    "t": 1796370722.0068638,
+    "res": null
+  },
+  "team|Volleyball|chemikpolicewomen": {
+    "t": 1796370726.2229497,
+    "res": null
+  },
+  "team|Volleyball|chemikpolice": {
+    "t": 1796370730.4334412,
+    "res": null
+  },
+  "team|Volleyball|chieri76volleyballwomen": {
+    "t": 1796370734.6555626,
+    "res": {
+      "name": "Chieri 76 Volleyball Women",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qna0uy1757189497.png",
+      "logo": null,
+      "country": "Italy",
+      "tsdb_id": "141609",
+      "match": "exact"
+    }
+  },
+  "team|Volleyball|circolowomen": {
+    "t": 1796370738.869037,
+    "res": null
+  },
+  "team|Volleyball|circolo": {
+    "t": 1796370743.084117,
+    "res": null
+  },
+  "team|Volleyball|cisterna": {
+    "t": 1796370747.2741995,
+    "res": null
+  },
+  "team|Volleyball|ciudadvoley": {
+    "t": 1796370751.4934115,
+    "res": null
+  },
+  "team|Volleyball|clubekairoswomen": {
+    "t": 1796370755.7035959,
+    "res": null
+  },
+  "team|Volleyball|clubekairos": {
+    "t": 1796370759.9064333,
+    "res": null
+  },
+  "team|Volleyball|consoliniwomen": {
+    "t": 1796370894.2057383,
+    "res": null
+  },
+  "team|Volleyball|consolini": {
+    "t": 1796370898.40114,
+    "res": null
+  },
+  "team|Volleyball|corecommwomen": {
+    "t": 1796370902.6205165,
+    "res": null
+  },
+  "team|Volleyball|corecomm": {
+    "t": 1796370906.8482985,
+    "res": null
+  },
+  "team|Volleyball|coronabrasovwomen": {
+    "t": 1796370911.0868616,
+    "res": null
+  },
+  "team|Volleyball|coronabrasov": {
+    "t": 1796370915.3089552,
+    "res": null
+  },
+  "team|Volleyball|crvenazvezda": {
+    "t": 1796370919.519292,
+    "res": null
+  },
+  "team|Volleyball|cucinelubecivitanova": {
+    "t": 1796370923.7270055,
+    "res": {
+      "name": "Cucine Lube Civitanova",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/de42t81623623387.png",
+      "logo": null,
+      "country": "Italy",
+      "tsdb_id": "136628",
+      "match": "exact"
+    }
+  },
+  "team|Volleyball|cuneovolley": {
+    "t": 1796370927.93881,
+    "res": {
+      "name": "Cuneo Volley",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pbiabt1785497278.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/6ir2jj1785497277.png",
+      "country": "Italy",
+      "tsdb_id": "156396",
+      "match": "exact"
+    }
+  },
+  "team|Volleyball|cuprumgorzow": {
+    "t": 1796370932.433101,
+    "res": null
+  },
+  "team|Volleyball|czarniradom": {
+    "t": 1796370936.631073,
+    "res": null
+  },
+  "team|Volleyball|dhvodense": {
+    "t": 1796370940.865208,
+    "res": null
+  },
+  "team|Volleyball|dhvodense2women": {
+    "t": 1796371075.1465347,
+    "res": null
+  },
+  "team|Volleyball|dhvodense2": {
+    "t": 1796371079.3740456,
+    "res": null
+  },
+  "team|Volleyball|dhvodensewomen": {
+    "t": 1796371083.5927784,
+    "res": null
+  },
+  "team|Volleyball|dsoternopil": {
+    "t": 1796371087.8042002,
+    "res": null
+  },
+  "team|Volleyball|dtu": {
+    "t": 1796371092.0251284,
+    "res": null
+  },
+  "team|Volleyball|dachau": {
+    "t": 1796371096.2359312,
+    "res": null
+  },
+  "team|Volleyball|daejeonjkjwomen": {
+    "t": 1796371100.4506354,
+    "res": null
+  },
+  "team|Volleyball|daejeonjkj": {
+    "t": 1796371104.685838,
+    "res": null
+  },
+  "team|Volleyball|daugavpilssswomen": {
+    "t": 1796371108.92521,
+    "res": null
+  },
+  "team|Volleyball|daugavpilsss": {
+    "t": 1796371113.1465034,
+    "res": null
+  },
+  "team|Volleyball|densoairybeeswomen": {
+    "t": 1796371117.3519797,
+    "res": null
+  },
+  "team|Volleyball|densoairybees": {
+    "t": 1796371121.5779858,
+    "res": null
+  },
+  "team|Volleyball|deportivosoanwomen": {
+    "t": 1796371255.8725126,
+    "res": null
+  },
+  "team|Volleyball|deportivosoan": {
+    "t": 1796371260.0948622,
+    "res": null
+  },
+  "team|Volleyball|deyavolley": {
+    "t": 1796371264.3371508,
+    "res": null
+  },
+  "team|Volleyball|dhbakuwomen": {
+    "t": 1796371268.5522225,
+    "res": null
+  },
+  "team|Volleyball|dhbaku": {
+    "t": 1796371272.763364,
+    "res": null
+  },
+  "team|Volleyball|dinmoscow": {
+    "t": 1796371276.9865823,
+    "res": null
+  },
+  "team|Volleyball|dinamozagreb": {
+    "t": 1796371281.173993,
+    "res": null
+  },
+  "team|Volleyball|dinamozagrebwomen": {
+    "t": 1796371285.4085867,
+    "res": null
+  },
+  "team|Volleyball|dinamolo": {
+    "t": 1796371289.6059835,
+    "res": null
+  },
+  "team|Volleyball|dobling": {
+    "t": 1796371293.8115778,
+    "res": null
+  },
+  "team|Volleyball|donboscowomen": {
+    "t": 1796371298.049841,
+    "res": null
+  },
+  "team|Volleyball|donbosco": {
+    "t": 1796371302.261974,
+    "res": null
+  },
+  "team|Volleyball|dresdnerscwomen": {
+    "t": 1796371436.5682886,
+    "res": {
+      "name": "Dresdner SC 1898 Women",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vnrlp61635589214.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "144043",
+      "match": "alias"
+    }
+  },
+  "team|Volleyball|dudingenwomen": {
+    "t": 1796371440.8020246,
+    "res": null
+  },
+  "team|Volleyball|dudingen": {
+    "t": 1796371445.05534,
+    "res": null
+  },
+  "team|Volleyball|duren": {
+    "t": 1796371449.2773702,
+    "res": null
+  },
+  "team|Volleyball|duzce": {
+    "t": 1796371453.4803028,
+    "res": null
+  },
+  "team|Volleyball|dynamoapeldoornwomen": {
+    "t": 1796371457.708132,
+    "res": null
+  },
+  "team|Volleyball|dynamoapeldoorn": {
+    "t": 1796371461.9322562,
+    "res": null
+  },
+  "team|Volleyball|dynamomoscowwomen": {
+    "t": 1796371466.1225398,
+    "res": null
+  },
+  "team|Volleyball|dynamomoscow": {
+    "t": 1796371470.3458989,
+    "res": null
+  },
+  "team|Volleyball|etvhamburgwomen": {
+    "t": 1796371474.562367,
+    "res": null
+  },
+  "team|Volleyball|etvhamburg": {
+    "t": 1796371478.7979605,
+    "res": null
+  },
+  "team|Volleyball|eczacbasdynavitwomen": {
+    "t": 1796371613.0905297,
+    "res": {
+      "name": "Eczacıbaşı Dynavit Women",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3lgdzm1755342875.png",
+      "logo": null,
+      "country": "Turkey",
+      "tsdb_id": "152893",
+      "match": "exact"
+    }
+  },
+  "team|Volleyball|eestimaaulikooli": {
+    "t": 1796371617.3092437,
+    "res": null
+  },
+  "team|Volleyball|energiagomel": {
+    "t": 1796371621.5333335,
+    "res": null
+  },
+  "team|Volleyball|energostroymoscow": {
+    "t": 1796371625.740096,
+    "res": null
+  },
+  "team|Volleyball|errecibustoarsiziow": {
+    "t": 1796371629.9739447,
+    "res": null
+  },
+  "team|Volleyball|errecibustoarsizio": {
+    "t": 1796371634.1862485,
+    "res": null
+  },
+  "team|Volleyball|essexblaze": {
+    "t": 1796371638.4093328,
+    "res": null
+  },
+  "team|Volleyball|esteghlalgonbad": {
+    "t": 1796371642.6449478,
+    "res": null
+  },
+  "team|Volleyball|expresswaycowomen": {
+    "t": 1796371646.8505518,
+    "res": null
+  },
+  "team|Volleyball|expresswayco": {
+    "t": 1796371651.0669923,
+    "res": null
+  },
+  "team|Volleyball|fcportowomen": {
+    "t": 1796371655.2857556,
+    "res": {
+      "name": "FC Porto Women",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kaz8tb1788328595.png",
+      "logo": null,
+      "country": "Portugal",
+      "tsdb_id": "157133",
+      "match": "exact"
+    }
+  },
+  "team|Volleyball|falkoping": {
+    "t": 1796371659.500107,
+    "res": null
+  },
+  "team|Volleyball|fasanowomen": {
+    "t": 1796371793.7780557,
+    "res": null
+  },
+  "team|Volleyball|fasano": {
+    "t": 1796371798.278267,
+    "res": null
+  },
+  "team|Volleyball|fenerbahce2": {
+    "t": 1796371802.5083873,
+    "res": null
+  },
+  "team|Volleyball|fenerbahcewomen": {
+    "t": 1796371806.7361696,
+    "res": null
+  },
+  "team|Volleyball|fenerbahce": {
+    "t": 1796371810.9176905,
+    "res": null
+  },
+  "team|Volleyball|ferrocarriloeste": {
+    "t": 1796371815.1258805,
+    "res": null
+  },
+  "team|Volleyball|fiaeswomen": {
+    "t": 1796371819.326955,
+    "res": null
+  },
+  "team|Volleyball|fiaes": {
+    "t": 1796371823.5592632,
+    "res": null
+  },
+  "team|Volleyball|firenzewomen": {
+    "t": 1796371827.7701442,
+    "res": null
+  },
+  "team|Volleyball|firenze": {
+    "t": 1796371831.977003,
+    "res": null
+  },
+  "team|Volleyball|floby": {
+    "t": 1796371836.1727543,
+    "res": null
+  },
+  "team|Volleyball|fluminensewomen": {
+    "t": 1796371840.3958895,
+    "res": null
+  },
+  "team|Volleyball|fluminense": {
+    "t": 1796371974.7166493,
+    "res": null
+  },
+  "team|Volleyball|fordewomen": {
+    "t": 1796371978.9262705,
+    "res": null
+  },
+  "team|Volleyball|forde": {
+    "t": 1796371983.1693716,
+    "res": null
+  },
+  "team|Volleyball|fortpoznan": {
+    "t": 1796371987.3977938,
+    "res": null
+  },
+  "team|Volleyball|fragoladkagoshima": {
+    "t": 1796371991.6124268,
+    "res": null
+  },
+  "team|Volleyball|freiburg": {
+    "t": 1796371995.8254762,
+    "res": null
+  },
+  "team|Volleyball|fujian": {
+    "t": 1796372000.0485106,
+    "res": null
+  },
+  "team|Volleyball|genivolleynovagoricawomen": {
+    "t": 1796372004.2533457,
+    "res": null
+  },
+  "team|Volleyball|genivolleynovagorica": {
+    "t": 1796372008.4658375,
+    "res": null
+  },
+  "team|Volleyball|gkskatowice": {
+    "t": 1796372012.6928155,
+    "res": null
+  },
+  "team|Volleyball|galatasaray2": {
+    "t": 1796372016.9219527,
+    "res": null
+  },
+  "team|Volleyball|galatasaraywomen": {
+    "t": 1796372021.1381142,
+    "res": null
+  },
+  "team|Volleyball|galatasaray": {
+    "t": 1796372155.3902006,
+    "res": null
+  },
+  "team|Volleyball|gdansk": {
+    "t": 1796372159.6141222,
+    "res": null
+  },
+  "team|Volleyball|geminiswomen": {
+    "t": 1796372163.804318,
+    "res": null
+  },
+  "team|Volleyball|geminis": {
+    "t": 1796372168.01582,
+    "res": null
+  },
+  "team|Volleyball|gent": {
+    "t": 1796372172.2327406,
+    "res": null
+  },
+  "team|Volleyball|giesen": {
+    "t": 1796372176.4602687,
+    "res": null
+  },
+  "team|Volleyball|giesenii": {
+    "t": 1796372180.6668937,
+    "res": null
+  },
+  "team|Volleyball|gorgan": {
+    "t": 1796372184.8821688,
+    "res": null
+  },
+  "team|Volleyball|goztepewomen": {
+    "t": 1796372189.0833635,
+    "res": null
+  },
+  "team|Volleyball|goztepe": {
+    "t": 1796372193.3132524,
+    "res": null
+  },
+  "team|Volleyball|graz": {
+    "t": 1796372197.5109491,
+    "res": null
+  },
+  "team|Volleyball|grobnican": {
+    "t": 1796372201.7210624,
+    "res": null
+  },
+  "team|Volleyball|grottazzolina": {
+    "t": 1796372336.0209332,
+    "res": null
+  },
+  "team|Volleyball|guangdong": {
+    "t": 1796372340.24679,
+    "res": null
+  },
+  "team|Volleyball|guibertin": {
+    "t": 1796372344.4634876,
+    "res": null
+  },
+  "team|Volleyball|gunmagreenwingswomen": {
+    "t": 1796372348.6770344,
+    "res": null
+  },
+  "team|Volleyball|gunmagreenwings": {
+    "t": 1796372352.9082077,
+    "res": null
+  },
+  "team|Volleyball|hkkopavogur": {
+    "t": 1796372357.1326997,
+    "res": null
+  },
+  "team|Volleyball|hkkopavogurwomen": {
+    "t": 1796372361.3543725,
+    "res": null
+  },
+  "team|Volleyball|haasrodeleuven": {
+    "t": 1796372365.5880933,
+    "res": null
+  },
+  "team|Volleyball|hachingmunchen": {
+    "t": 1796372369.82954,
+    "res": null
+  },
+  "team|Volleyball|hamar": {
+    "t": 1796372374.0550795,
+    "res": null
+  },
+  "team|Volleyball|haroriojavoleywomen": {
+    "t": 1796372378.2552652,
+    "res": null
+  },
+  "team|Volleyball|haroriojavoley": {
+    "t": 1796372512.531892,
+    "res": null
+  },
+  "team|Volleyball|hartbergwomen": {
+    "t": 1796372516.7405598,
+    "res": null
+  },
+  "team|Volleyball|hartberg": {
+    "t": 1796372520.9524355,
+    "res": null
+  },
+  "team|Volleyball|hausmannstatten": {
+    "t": 1796372525.1656013,
+    "res": null
+  },
+  "team|Volleyball|hausmannstattenwomen": {
+    "t": 1796372529.373344,
+    "res": null
+  },
+  "team|Volleyball|hebei": {
+    "t": 1796372533.5827048,
+    "res": null
+  },
+  "team|Volleyball|heidelbergwomen": {
+    "t": 1796372537.802943,
+    "res": null
+  },
+  "team|Volleyball|heidelberg": {
+    "t": 1796372542.0147102,
+    "res": null
+  },
+  "team|Volleyball|henanwomen": {
+    "t": 1796372546.2278502,
+    "res": null
+  },
+  "team|Volleyball|henan": {
+    "t": 1796372550.442425,
+    "res": null
+  },
+  "team|Volleyball|himejivictorinawomen": {
+    "t": 1796372554.6417468,
+    "res": null
+  },
+  "team|Volleyball|himejivictorina": {
+    "t": 1796372558.8580582,
+    "res": null
+  },
+  "team|Volleyball|hiroshimathunders": {
+    "t": 1796372693.1409066,
+    "res": null
+  },
+  "team|Volleyball|hochstwomen": {
+    "t": 1796372697.3483152,
+    "res": null
+  },
+  "team|Volleyball|hochst": {
+    "t": 1796372701.580135,
+    "res": null
+  },
+  "team|Volleyball|holtewomen": {
+    "t": 1796372705.7934797,
+    "res": null
+  },
+  "team|Volleyball|holte": {
+    "t": 1796372710.020358,
+    "res": null
+  },
+  "team|Volleyball|hordewomen": {
+    "t": 1796372714.2213304,
+    "res": null
+  },
+  "team|Volleyball|horde": {
+    "t": 1796372718.4493344,
+    "res": null
+  },
+  "team|Volleyball|huizen": {
+    "t": 1796372722.651256,
+    "res": null
+  },
+  "team|Volleyball|hurrikaani": {
+    "t": 1796372726.8951876,
+    "res": null
+  },
+  "team|Volleyball|hvidovrewomen": {
+    "t": 1796372731.1003952,
+    "res": null
+  },
+  "team|Volleyball|hvidovre": {
+    "t": 1796372735.3129408,
+    "res": null
+  },
+  "team|Volleyball|hyundaicapitalskywalkers": {
+    "t": 1796372739.5411184,
+    "res": null
+  },
+  "team|Volleyball|igorgorgonzolanovarawomen": {
+    "t": 1796372873.8069873,
+    "res": {
+      "name": "Igor Gorgonzola Novara Women",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ik4o9x1731743157.png",
+      "logo": null,
+      "country": "Italy",
+      "tsdb_id": "141614",
+      "match": "exact"
+    }
+  },
+  "team|Volleyball|ilbankwomen": {
+    "t": 1796372878.037251,
+    "res": null
+  },
+  "team|Volleyball|ilbank": {
+    "t": 1796372882.265722,
+    "res": null
+  },
+  "team|Volleyball|imocovolleyconeglianowomen": {
+    "t": 1796372886.4562454,
+    "res": {
+      "name": "Imoco Volley Conegliano Women",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hj3o9b1755623367.png",
+      "logo": null,
+      "country": "Italy",
+      "tsdb_id": "141610",
+      "match": "exact"
+    }
+  },
+  "team|Volleyball|imolawomen": {
+    "t": 1796372890.6750698,
+    "res": null
+  },
+  "team|Volleyball|imola": {
+    "t": 1796372894.8886607,
+    "res": null
+  },
+  "team|Volleyball|innsbruckwomen": {
+    "t": 1796372899.0988765,
+    "res": null
+  },
+  "team|Volleyball|innsbruck": {
+    "t": 1796372903.3030035,
+    "res": null
+  },
+  "team|Volleyball|irtyshpavlodarwomen": {
+    "t": 1796372907.5247085,
+    "res": null
+  },
+  "team|Volleyball|irtyshpavlodar": {
+    "t": 1796372911.7524042,
+    "res": null
+  },
+  "team|Volleyball|iskrawomen": {
+    "t": 1796372915.9649405,
+    "res": null
+  },
+  "team|Volleyball|iskra": {
+    "t": 1796372920.154761,
+    "res": null
+  },
+  "team|Volleyball|istanbulgsk": {
+    "t": 1796373054.4384117,
+    "res": {
+      "name": "İstanbul GSK",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/9xb39l1785529120.png",
+      "logo": null,
+      "country": "Turkey",
+      "tsdb_id": "151627",
+      "match": "exact"
+    }
+  },
+  "team|Volleyball|jaworzno": {
+    "t": 1796373058.6471372,
+    "res": null
+  },
+  "team|Volleyball|jekabpils": {
+    "t": 1796373062.8610682,
+    "res": null
+  },
+  "team|Volleyball|jiangsu": {
+    "t": 1796373067.0808392,
+    "res": null
+  },
+  "team|Volleyball|juniorbrnowomen": {
+    "t": 1796373071.3209715,
+    "res": null
+  },
+  "team|Volleyball|juniorbrno": {
+    "t": 1796373075.5915763,
+    "res": null
+  },
+  "team|Volleyball|juniorsfrankfurt": {
+    "t": 1796373079.8544266,
+    "res": null
+  },
+  "team|Volleyball|jurmalawomen": {
+    "t": 1796373084.062581,
+    "res": null
+  },
+  "team|Volleyball|jurmala": {
+    "t": 1796373088.2966843,
+    "res": null
+  },
+  "team|Volleyball|kaakureyriwomen": {
+    "t": 1796373092.5131373,
+    "res": null
+  },
+  "team|Volleyball|kaakureyri": {
+    "t": 1796373096.7195325,
+    "res": null
+  },
+  "team|Volleyball|knrcwomen": {
+    "t": 1796373100.9381542,
+    "res": null
+  },
+  "team|Volleyball|knrc": {
+    "t": 1796373235.211821,
+    "res": null
+  },
+  "team|Volleyball|kpbrnobwomen": {
+    "t": 1796373239.4663012,
+    "res": null
+  },
+  "team|Volleyball|kpbrnob": {
+    "t": 1796373243.692137,
+    "res": null
+  },
+  "team|Volleyball|ksgwarszawawomen": {
+    "t": 1796373247.9200857,
+    "res": null
+  },
+  "team|Volleyball|ksgwarszawa": {
+    "t": 1796373252.1341882,
+    "res": null
+  },
+  "team|Volleyball|ksv": {
+    "t": 1796373256.3545134,
+    "res": null
+  },
+  "team|Volleyball|kv61women": {
+    "t": 1796373260.5889056,
+    "res": null
+  },
+  "team|Volleyball|kv61": {
+    "t": 1796373264.835223,
+    "res": null
+  },
+  "team|Volleyball|kagitspor": {
+    "t": 1796373269.048979,
+    "res": null
+  },
+  "team|Volleyball|kaliningradlokomotivwomen": {
+    "t": 1796373273.2536056,
+    "res": null
+  },
+  "team|Volleyball|kaliningradlokomotiv": {
+    "t": 1796373277.4747715,
+    "res": null
+  },
+  "team|Volleyball|kama": {
+    "t": 1796373281.6868784,
+    "res": null
+  },
+  "team|Volleyball|kangasalawomen": {
+    "t": 1796373415.9802718,
+    "res": null
+  },
+  "team|Volleyball|kangasala": {
+    "t": 1796373420.2022755,
+    "res": null
+  },
+  "team|Volleyball|karapinaranadolu": {
+    "t": 1796373424.5270777,
+    "res": null
+  },
+  "team|Volleyball|karlsruheii": {
+    "t": 1796373428.831008,
+    "res": null
+  },
+  "team|Volleyball|kiili": {
+    "t": 1796373433.059245,
+    "res": null
+  },
+  "team|Volleyball|kilisgenclik": {
+    "t": 1796373437.2630708,
+    "res": null
+  },
+  "team|Volleyball|komarno": {
+    "t": 1796373441.5018075,
+    "res": null
+  },
+  "team|Volleyball|krasnodarwomen": {
+    "t": 1796373445.7119799,
+    "res": null
+  },
+  "team|Volleyball|krasnodar": {
+    "t": 1796373449.982847,
+    "res": null
+  },
+  "team|Volleyball|krasnoyarsk": {
+    "t": 1796373454.2199311,
+    "res": null
+  },
+  "team|Volleyball|kriftel": {
+    "t": 1796373458.606625,
+    "res": null
+  },
+  "team|Volleyball|kurobeaquafairieswomen": {
+    "t": 1796373592.8881018,
+    "res": null
+  },
+  "team|Volleyball|kurobeaquafairies": {
+    "t": 1796373597.1031969,
+    "res": null
+  },
+  "team|Volleyball|lalagunawomen": {
+    "t": 1796373601.3133907,
+    "res": null
+  },
+  "team|Volleyball|lalaguna": {
+    "t": 1796373605.525964,
+    "res": null
+  },
+  "team|Volleyball|ladiesinblackaachen": {
+    "t": 1796373609.735958,
+    "res": null
+  },
+  "team|Volleyball|lagonegro": {
+    "t": 1796373613.9466689,
+    "res": null
+  },
+  "team|Volleyball|leganes": {
+    "t": 1796373618.153923,
+    "res": null
+  },
+  "team|Volleyball|legionobuhovo": {
+    "t": 1796373622.3881218,
+    "res": null
+  },
+  "team|Volleyball|legionoviawomen": {
+    "t": 1796373626.6181054,
+    "res": null
+  },
+  "team|Volleyball|legionovia": {
+    "t": 1796373630.8459082,
+    "res": null
+  },
+  "team|Volleyball|leibnitz": {
+    "t": 1796373635.0845873,
+    "res": null
+  },
+  "team|Volleyball|leixoeswomen": {
+    "t": 1796373639.2801626,
+    "res": null
+  },
+  "team|Volleyball|leixoes": {
+    "t": 1796373773.588148,
+    "res": null
+  },
+  "team|Volleyball|leningradkawomen": {
+    "t": 1796373777.7971733,
+    "res": null
+  },
+  "team|Volleyball|leningradka": {
+    "t": 1796373782.021736,
+    "res": null
+  },
+  "team|Volleyball|leonessaaltamurawomen": {
+    "t": 1796373786.2565773,
+    "res": null
+  },
+  "team|Volleyball|leonessaaltamura": {
+    "t": 1796373790.470319,
+    "res": null
+  },
+  "team|Volleyball|leschedewomen": {
+    "t": 1796373794.705128,
+    "res": null
+  },
+  "team|Volleyball|leschede": {
+    "t": 1796373798.938513,
+    "res": null
+  },
+  "team|Volleyball|levskisofia": {
+    "t": 1796373803.153636,
+    "res": null
+  },
+  "team|Volleyball|levskisofiawomen": {
+    "t": 1796373807.3728673,
+    "res": null
+  },
+  "team|Volleyball|liepaja": {
+    "t": 1796373811.5806663,
+    "res": null
+  },
+  "team|Volleyball|liepajasuniversitatewomen": {
+    "t": 1796373815.7781048,
+    "res": null
+  },
+  "team|Volleyball|liepajasuniversitate": {
+    "t": 1796373819.969178,
+    "res": null
+  },
+  "team|Volleyball|liider": {
+    "t": 1796373954.2420037,
+    "res": null
+  },
+  "team|Volleyball|lindemansaalst": {
+    "t": 1796373958.4461381,
+    "res": {
+      "name": "Lindemans Aalst",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/a1mud71785739645.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/yup3b11785739644.png",
+      "country": "Belgium",
+      "tsdb_id": "152024",
+      "match": "exact"
+    }
+  },
+  "team|Volleyball|linkopingswomen": {
+    "t": 1796373962.665707,
+    "res": null
+  },
+  "team|Volleyball|linkopings": {
+    "t": 1796373966.8782985,
+    "res": null
+  },
+  "team|Volleyball|linzsteg2women": {
+    "t": 1796373971.106751,
+    "res": null
+  },
+  "team|Volleyball|linzsteg2": {
+    "t": 1796373975.3081036,
+    "res": null
+  },
+  "team|Volleyball|linzstegwomen": {
+    "t": 1796373979.542678,
+    "res": null
+  },
+  "team|Volleyball|linzsteg": {
+    "t": 1796373983.7648659,
+    "res": null
+  },
+  "team|Volleyball|loimu": {
+    "t": 1796373987.988041,
+    "res": null
+  },
+  "team|Volleyball|lokomotiv1945": {
+    "t": 1796373992.1982033,
+    "res": null
+  },
+  "team|Volleyball|lokomotivavia": {
+    "t": 1796373996.3920157,
+    "res": {
+      "name": "Lokomotiv Plovdiv VK",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jdg4n21785871976.png",
+      "logo": null,
+      "country": "Bulgaria",
+      "tsdb_id": "156443",
+      "match": "alias"
+    }
+  },
+  "team|Volleyball|lokomotivizumrud": {
+    "t": 1796374000.632781,
+    "res": null
+  },
+  "team|Volleyball|londongiants": {
+    "t": 1796374134.920044,
+    "res": null
+  },
+  "team|Volleyball|ludwigsburg": {
+    "t": 1796374139.1355305,
+    "res": null
+  },
+  "team|Volleyball|lysengwomen": {
+    "t": 1796374143.3553145,
+    "res": null
+  },
+  "team|Volleyball|lyseng": {
+    "t": 1796374147.6075625,
+    "res": null
+  },
+  "team|Volleyball|mavelorescwomen": {
+    "t": 1796374151.8195746,
+    "res": null
+  },
+  "team|Volleyball|maveloresc": {
+    "t": 1796374156.0298126,
+    "res": {
+      "name": "MÁV Előre SC",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/7of6891785872058.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ssuv5j1785872058.png",
+      "country": "Hungary",
+      "tsdb_id": "156454",
+      "match": "exact"
+    }
+  },
+  "team|Volleyball|maccabiashdodwomen": {
+    "t": 1796374160.2401168,
+    "res": null
+  },
+  "team|Volleyball|maccabiashdod": {
+    "t": 1796374164.4907575,
+    "res": null
+  },
+  "team|Volleyball|maceratawomen": {
+    "t": 1796374168.6983547,
+    "res": null
+  },
+  "team|Volleyball|macerata": {
+    "t": 1796374172.8940177,
+    "res": null
+  },
+  "team|Volleyball|makhachkala": {
+    "t": 1796374177.1107926,
+    "res": null
+  },
+  "team|Volleyball|mamedewomen": {
+    "t": 1796374181.3239179,
+    "res": null
+  },
+  "team|Volleyball|mamede": {
+    "t": 1796374315.628364,
+    "res": null
+  },
+  "team|Volleyball|manisabbwomen": {
+    "t": 1796374319.8388531,
+    "res": null
   }
 }
