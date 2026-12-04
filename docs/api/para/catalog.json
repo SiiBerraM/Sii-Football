@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:05:56Z",
+  "updated_at": "2026-12-04T19:20:46Z",
   "sports_count": 8,
   "sports": [
     {
@@ -60,7 +60,7 @@
           "discipline": null,
           "matches": 306,
           "finished": 126,
-          "upcoming": 180
+          "upcoming": 179
         },
         {
           "id": "football:primeira-liga",

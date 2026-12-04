@@ -1,7 +1,7 @@
 {
   "project": "Sii-Football",
   "consumer_app": "SiiMatchMind",
-  "updated_at": "2026-12-04T10:05:56Z",
+  "updated_at": "2026-12-04T19:20:46Z",
   "teams_count": 2663,
   "teams": [
     {
@@ -27541,9 +27541,9 @@
       "id": "tm-2504",
       "name": "Telstar 1963",
       "category": "football",
-      "matches_played": 14,
+      "matches_played": 15,
       "wins": 2,
-      "draws": 4,
+      "draws": 5,
       "losses": 8,
       "goals_for": 19,
       "goals_against": 29
@@ -27706,9 +27706,9 @@
       "id": "tm-2519",
       "name": "FC Groningen",
       "category": "football",
-      "matches_played": 14,
+      "matches_played": 15,
       "wins": 4,
-      "draws": 4,
+      "draws": 5,
       "losses": 6,
       "goals_for": 31,
       "goals_against": 32
