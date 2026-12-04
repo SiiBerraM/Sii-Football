@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T07:36:45Z",
+  "updated_at": "2026-12-04T20:26:21Z",
   "source": "TheSportsDB",
   "attribution": "Logos and badges: TheSportsDB (thesportsdb.com). Trademarks belong to their respective owners.",
   "teams": {
@@ -9475,6 +9475,97 @@
       "tsdb_id": "156454",
       "match": "variant",
       "note": "base club crest (women's team)"
+    },
+    "volleyball|modenavolley": {
+      "name": "Modena Volley",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/eponvo1570357698.png",
+      "logo": null,
+      "country": "Italy",
+      "tsdb_id": "136631",
+      "match": "exact"
+    },
+    "volleyball|niluferbelediyesporwomen": {
+      "name": "Nilüfer Belediyespor Women",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qimyf61788328121.png",
+      "logo": null,
+      "country": "Turkey",
+      "tsdb_id": "157131",
+      "match": "exact"
+    },
+    "volleyball|stalnysa": {
+      "name": "Stal Nysa",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6ircxk1785482313.png",
+      "logo": null,
+      "country": "Poland",
+      "tsdb_id": "152048",
+      "match": "exact"
+    },
+    "volleyball|trentinovolley": {
+      "name": "Trentino Volley",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wk02ya1573560499.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/crf3e31555616008.png",
+      "country": "Italy",
+      "tsdb_id": "136630",
+      "match": "exact"
+    },
+    "volleyball|uscmunsterwomen": {
+      "name": "USC Münster",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/f3wibl1633095951.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "143955",
+      "match": "variant",
+      "note": "base club crest (women's team)"
+    },
+    "volleyball|uvcgraz": {
+      "name": "UVC Graz",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/si7usi1785759864.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/1iyio41785759864.png",
+      "country": "Austria",
+      "tsdb_id": "156438",
+      "match": "exact"
+    },
+    "volleyball|vcmaaseik": {
+      "name": "Greenyard Maaseik",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/i8pa891746556239.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/e7dndm1746556245.png",
+      "country": "Belgium",
+      "tsdb_id": "152004",
+      "match": "alias"
+    },
+    "volleyball|vcoberlin": {
+      "name": "VC Olympia Berlin",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/y28jk11785402275.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/6ka83h1785402262.png",
+      "country": "Germany",
+      "tsdb_id": "156370",
+      "match": "alias"
+    },
+    "volleyball|vkjihostrojceskebudejovice": {
+      "name": "VK Jihostroj České Budějovice",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dopix41746533648.png",
+      "logo": null,
+      "country": "Czechia",
+      "tsdb_id": "151999",
+      "match": "exact"
+    },
+    "volleyball|vkkarlovarsko": {
+      "name": "VK Karlovarsko",
+      "sport": "Volleyball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/cjxsgd1785438457.png",
+      "logo": null,
+      "country": "Czechia",
+      "tsdb_id": "156383",
+      "match": "exact"
     }
   },
   "leagues": {
@@ -11060,7 +11151,6 @@
       "Minyor Pernik Women",
       "Mladost II Women",
       "Mladost Ribola Kastela II",
-      "Modena Volley",
       "Moghaddam Qazvin",
       "Momlingen",
       "Monte Carmelo",
@@ -11069,7 +11159,6 @@
       "Monza",
       "Murjani Women",
       "Newcastle Knights",
-      "Nilüfer Belediyespor Women",
       "Norde Volei",
       "Novokuybyshevsk",
       "Novosibirsk",
@@ -11170,7 +11259,6 @@
       "Sporting CP",
       "Sporting Women",
       "St. Petersburg Women",
-      "Stal Nysa",
       "Stiinta Bucuresti",
       "Stocke Women",
       "Stolychna",
@@ -11200,7 +11288,6 @@
       "Tianjin Bohai Bank Women",
       "Toray Arrows",
       "Tovuz Women",
-      "Trentino Volley",
       "Trentino Women",
       "Tulitsa Women",
       "Turan Women",
@@ -11208,8 +11295,6 @@
       "U. Cluj",
       "UCM Trnava Women",
       "UPCN",
-      "USC Münster Women",
-      "UVC Graz",
       "UYBA Busto Arsizio Women",
       "Ufa",
       "Ujpest Women",
@@ -11219,12 +11304,8 @@
       "VBK Klagenfurt",
       "VBK Klagenfurt 2",
       "VBK Klagenfurt W",
-      "VC Maaseik",
-      "VCO Berlin",
       "VCO Munster Women",
       "VK Jelgava",
-      "VK Jihostroj České Budějovice",
-      "VK Karlovarsko",
       "VK Kladno",
       "VK Maritza Plovdiv Women",
       "VK Rzeszów Resovia",
