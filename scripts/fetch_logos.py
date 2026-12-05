@@ -120,6 +120,20 @@ SEARCH_ALIAS = {"nottinghamforestwomen": "Nottingham Forest WFC", "saintmalowome
                 "fckolnwomen": "Köln", "mainz05": "Mainz 05 Women"}   # verified against searchteams.php
 
 
+STRIP = {"fc", "afc", "cf", "sc", "ec", "cd", "ud"}
+COUNTRY_ALIAS = {"czechia": "Czech Republic", "turkiye": "Turkey", "cotedivoire": "Ivory Coast"}
+
+
+def strip_variants(name):
+    """Names without club-type tokens (FC, CF...), strict matching still applies."""
+    out = []
+    for v in variants(name):
+        w = " ".join(x for x in v.split() if x.lower().strip(".") not in STRIP)
+        if w and w != v and w not in out:
+            out.append(w)
+    return out
+
+
 def find_team(name, sport, cache):
     term = SEARCH_ALIAS.get(norm(name))
     if term:
@@ -136,6 +150,14 @@ def find_team(name, sport, cache):
         r = cached(cache, f"team|{sport}|{norm(v)}", go)
         if r:
             return dict(r, match="variant", note="base club crest (women's team)") if i else r
+    alt = COUNTRY_ALIAS.get(norm(name))
+    for v in ([alt] if alt else []) + strip_variants(name):
+        def go2(v=v):
+            d = fetch_json(BASE + "searchteams.php?t=" + urllib.parse.quote(v))
+            return pick_team(v, sport, (d or {}).get("teams"))
+        r = cached(cache, f"team|{sport}|{norm(v)}", go2)
+        if r:
+            return dict(r, match="variant", note="matched via simplified name")
     return None
 
 
