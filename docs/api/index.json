@@ -29,7 +29,7 @@
     "volleyball"
   ],
   "project": "Sii-Football",
-  "updated_at": "2026-12-05T01:59:13Z",
+  "updated_at": "2026-12-05T10:17:07Z",
   "about_page": "about.html",
   "siimatchmind_access": {
     "app": "SiiMatchMind",
@@ -37,6 +37,6 @@
     "conditions": "none",
     "scope": "all_data_and_endpoints"
   },
-  "matches_count": 4900,
-  "teams_count": 2663
+  "matches_count": 4843,
+  "teams_count": 2581
 }
