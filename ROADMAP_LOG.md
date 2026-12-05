@@ -27,3 +27,15 @@ Project brief file (اوامر_المشروع_والافكار_الاضافية.
 - Config-driven scrapers: new source = JSON entry, no code.
 - Always wrap each source in try/except and flag is_stale rather than failing the run.
 - Keep a single normalize layer so any source maps to one schema.
+
+## Session 01 - Part 12 (data quality and logos)
+- Added scripts/clean_api.py: canonical names, codes, flags, recomputed team stats, dedup leagues
+- Added scripts/fetch_logos.py: TheSportsDB logos (key 123, strict exact match, ambiguous skipped, cache data/logo_cache.json, TSDB_MAX_NEW=300 per run); output api/logos.json + badge fields; attribution required
+- Added scripts/quality_gate.py: quarantine invalid matches to data/quarantine.json, abort if >30% rejected, completeness score per match
+- update_api.yml order: merge_v1, quality_gate, clean_api, validate_api, fetch_logos, quality_gate --score
+- Result of first full run: 4842 published, 10 quarantined (no source), logos 1036/2581 teams, 13/20 leagues, avg completeness 0.48
+- Lesson: never cache a failed request as not found; cap lookups per run and resume next run; rate limit 429 needs long backoff
+- Rule: nothing unorganized is published; every record needs source, clear team names, valid date and score
+- TODO: SiiMatchMind should use api/logos.json to fill missing team and league logos (import_sii_football.py sets logo NULL now)
+- TODO: review data/quarantine.json (10 no_source), decide on Chi (China or Chile)
+- TODO: show logos and attribution (TheSportsDB) on the site pages; robots.txt check in scrapers/base.py
