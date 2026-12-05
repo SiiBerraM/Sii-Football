@@ -2,8 +2,8 @@
  "source": "TheSportsDB",
  "url": "https://www.thesportsdb.com",
  "note": "Data from TheSportsDB (free test key). Subject to TheSportsDB terms; attribution required.",
- "updated_at": "2026-12-05T19:59:02Z",
- "count": 20,
+ "updated_at": "2026-12-05T20:04:43Z",
+ "count": 23,
  "matches": [
   {
    "match_id": "tsdb-2494138",
@@ -134,7 +134,7 @@
    "home_team": "Napoli",
    "away_team": "Lecce",
    "home_score": 0,
-   "away_score": 0,
+   "away_score": 1,
    "status": "played",
    "venue": "Stadio Diego Armando Maradona",
    "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/l8qyxv1742982541.png",
@@ -268,9 +268,9 @@
    "time": "20:00:00",
    "home_team": "Fortuna Sittard",
    "away_team": "PEC Zwolle",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled",
+   "home_score": 0,
+   "away_score": 0,
+   "status": "played",
    "venue": "Fortuna Sittard Stadion",
    "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/aqr7it1685596947.png",
    "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/qpvqwy1473534822.png"
@@ -304,6 +304,51 @@
    "venue": "Cegeka Arena",
    "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/ijp86h1788968480.png",
    "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/3ra01v1783527582.png"
+  },
+  {
+   "match_id": "tsdb-2494131",
+   "league_id": "tsdb-4328",
+   "season": "2026-2027",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "home_team": "Newcastle United",
+   "away_team": "Sunderland",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled",
+   "venue": "St James Park",
+   "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png",
+   "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
+  },
+  {
+   "match_id": "tsdb-2506316",
+   "league_id": "tsdb-4335",
+   "season": "2026-2027",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "home_team": "Osasuna",
+   "away_team": "Elche",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled",
+   "venue": "Estadio El Sadar",
+   "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/rvspvt1473502960.png",
+   "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/e4vaw51655594332.png"
+  },
+  {
+   "match_id": "tsdb-2489197",
+   "league_id": "tsdb-4337",
+   "season": "2026-2027",
+   "date": "2026-12-06",
+   "time": "11:15:00",
+   "home_team": "Heerenveen",
+   "away_team": "Cambuur",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled",
+   "venue": "Abe Lenstra Stadion",
+   "home_logo": "https://r2.thesportsdb.com/images/media/team/badge/hsa6pb1795957031.png",
+   "away_logo": "https://r2.thesportsdb.com/images/media/team/badge/b3rap31579463652.png"
   }
  ]
 }

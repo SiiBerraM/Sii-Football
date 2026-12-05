@@ -2,7 +2,7 @@
  "source": "TheSportsDB",
  "url": "https://www.thesportsdb.com",
  "note": "Data from TheSportsDB (free test key). Subject to TheSportsDB terms; attribution required.",
- "updated_at": "2026-12-05T19:59:02Z",
+ "updated_at": "2026-12-05T20:04:43Z",
  "endpoints": {
   "leagues": "/api/thesportsdb/leagues.json",
   "teams": "/api/thesportsdb/teams.json",
@@ -12,7 +12,7 @@
  "counts": {
   "leagues": 10,
   "teams": 24,
-  "matches": 20,
-  "standings": 45
+  "matches": 23,
+  "standings": 50
  }
 }

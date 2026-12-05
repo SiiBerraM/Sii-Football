@@ -9,7 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEY = os.environ.get("TSDB_KEY", "123")
 BASE = "https://www.thesportsdb.com/api/v1/json/%s/" % KEY
 OUT = [os.path.join(ROOT, "api", "thesportsdb"), os.path.join(ROOT, "docs", "api", "thesportsdb")]
-GAP = 2.2  # الحد المجاني نحو 30 طلباً في الدقيقة
+GAP = 4.5  # الحد المجاني أقل مما يُعلن؛ نبطئ الطلبات
 ATTR = {"source": "TheSportsDB", "url": "https://www.thesportsdb.com",
         "note": "Data from TheSportsDB (free test key). Subject to TheSportsDB terms; attribution required."}
 _last = [0.0]
@@ -26,7 +26,7 @@ def get(path):
             return json.loads(urllib.request.urlopen(req, timeout=30).read().decode("utf-8"))
         except Exception as exc:
             print("  تعذر %s (%s)" % (path, str(exc)[:60]))
-            time.sleep(5 * (attempt + 1))
+            time.sleep(65 if getattr(exc, "code", None) == 429 else 5 * (attempt + 1))
     return {}
 
 
@@ -40,6 +40,18 @@ def num(v):
         return int(v)
     except (TypeError, ValueError):
         return None
+
+
+def merge_old(name, new, key):
+    """يدمج مع ما جُلب سابقاً: الجديد يغلب القديم، وما فشل جلبه يبقى كما كان."""
+    try:
+        with open(os.path.join(OUT[0], name + ".json"), encoding="utf-8") as f:
+            old = json.load(f).get(name) or []
+    except Exception:
+        old = []
+    merged = {key(r): r for r in old}
+    merged.update({key(r): r for r in new})
+    return list(merged.values())
 
 
 def main():
@@ -82,7 +94,10 @@ def main():
                                   "goals_against": num(r.get("intGoalsAgainst")), "points": num(r.get("intPoints")),
                                   "form": r.get("strForm")})
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    docs = {"leagues": leagues, "teams": list(teams.values()), "matches": list(matches.values()), "standings": standings}
+    docs = {"leagues": merge_old("leagues", leagues, lambda r: r["id"]),
+            "teams": merge_old("teams", list(teams.values()), lambda r: r["id"]),
+            "matches": merge_old("matches", list(matches.values()), lambda r: r["match_id"]),
+            "standings": merge_old("standings", standings, lambda r: (r["league_id"], r["team_id"]))}
     for base in OUT:
         os.makedirs(base, exist_ok=True)
         for name, rows in docs.items():

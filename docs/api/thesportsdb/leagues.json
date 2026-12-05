@@ -2,7 +2,7 @@
  "source": "TheSportsDB",
  "url": "https://www.thesportsdb.com",
  "note": "Data from TheSportsDB (free test key). Subject to TheSportsDB terms; attribution required.",
- "updated_at": "2026-12-05T19:59:02Z",
+ "updated_at": "2026-12-05T20:04:43Z",
  "count": 10,
  "leagues": [
   {
@@ -74,13 +74,13 @@
    "id": "tsdb-4334",
    "tsdb_id": "4334",
    "name": "French Ligue 1",
-   "alt_name": null,
-   "country": null,
-   "gender": null,
-   "formed_year": null,
-   "season": null,
-   "badge": null,
-   "website": null,
+   "alt_name": "Ligue 1 Conforama France",
+   "country": "France",
+   "gender": "Male",
+   "formed_year": 1932,
+   "season": "2026-2027",
+   "badge": "https://r2.thesportsdb.com/images/media/league/badge/9f7z9d1742983155.png",
+   "website": "www.ligue1.com",
    "sport": "football"
   },
   {
