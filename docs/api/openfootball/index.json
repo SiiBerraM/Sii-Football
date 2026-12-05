@@ -1,0 +1,19 @@
+{
+ "source": "openfootball",
+ "url": "https://github.com/openfootball/football.json",
+ "license": "CC0 1.0 (public domain)",
+ "note": "Fixtures/results from openfootball; standings computed by Sii-Football.",
+ "updated_at": "2026-12-05T20:10:31Z",
+ "endpoints": {
+  "leagues": "/api/openfootball/leagues.json",
+  "teams": "/api/openfootball/teams.json",
+  "matches": "/api/openfootball/matches.json",
+  "standings": "/api/openfootball/standings.json"
+ },
+ "counts": {
+  "leagues": 9,
+  "teams": 176,
+  "matches": 3296,
+  "standings": 176
+ }
+}
