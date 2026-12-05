@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:20:46Z",
+  "updated_at": "2026-12-05T01:59:13Z",
   "sports_count": 8,
   "sports": [
     {
@@ -14,8 +14,8 @@
           "country": "England",
           "discipline": null,
           "matches": 552,
-          "finished": 216,
-          "upcoming": 336
+          "finished": 217,
+          "upcoming": 335
         },
         {
           "id": "football:la-liga",
@@ -23,8 +23,8 @@
           "country": "Spain",
           "discipline": null,
           "matches": 385,
-          "finished": 141,
-          "upcoming": 244
+          "finished": 142,
+          "upcoming": 243
         },
         {
           "id": "football:brasileirao-serie-a",
@@ -50,8 +50,8 @@
           "country": "Italy",
           "discipline": null,
           "matches": 380,
-          "finished": 130,
-          "upcoming": 250
+          "finished": 131,
+          "upcoming": 249
         },
         {
           "id": "football:eredivisie",
@@ -59,7 +59,7 @@
           "country": "Netherlands",
           "discipline": null,
           "matches": 306,
-          "finished": 126,
+          "finished": 127,
           "upcoming": 179
         },
         {
@@ -68,8 +68,8 @@
           "country": "Portugal",
           "discipline": null,
           "matches": 306,
-          "finished": 107,
-          "upcoming": 199
+          "finished": 108,
+          "upcoming": 198
         },
         {
           "id": "football:ligue-1",
@@ -77,8 +77,8 @@
           "country": "France",
           "discipline": null,
           "matches": 306,
-          "finished": 108,
-          "upcoming": 198
+          "finished": 109,
+          "upcoming": 197
         },
         {
           "id": "football:bundesliga",
@@ -86,8 +86,8 @@
           "country": "Germany",
           "discipline": null,
           "matches": 306,
-          "finished": 99,
-          "upcoming": 207
+          "finished": 100,
+          "upcoming": 206
         },
         {
           "id": "football:champions-league",
