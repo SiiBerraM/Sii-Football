@@ -2,9 +2,93 @@
   "project": "Sii-Football",
   "consumer_app": "SiiMatchMind",
   "license_note": "Structured para-football standings from public HTML and PDF sources with attribution.",
-  "updated_at": "2026-12-05T20:01:21Z",
-  "standings_count": 6,
+  "updated_at": "2026-12-06T06:10:49Z",
+  "standings_count": 12,
   "standings": [
+    {
+      "position": 1,
+      "team": "England",
+      "category": "blind-football",
+      "played": 5,
+      "won": 4,
+      "drawn": 1,
+      "lost": 0,
+      "points": 13,
+      "source_name": "IBSA Men's Blind Football Nations Cup",
+      "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
+      "fetched_at": "2026-12-06T06:08:53Z",
+      "logo": "https://flagcdn.com/w80/gb-eng.png"
+    },
+    {
+      "position": 2,
+      "team": "Iran",
+      "category": "blind-football",
+      "played": 5,
+      "won": 4,
+      "drawn": 1,
+      "lost": 0,
+      "points": 13,
+      "source_name": "IBSA Men's Blind Football Nations Cup",
+      "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
+      "fetched_at": "2026-12-06T06:08:53Z",
+      "logo": "https://flagcdn.com/w80/ir.png"
+    },
+    {
+      "position": 3,
+      "team": "Italy",
+      "category": "blind-football",
+      "played": 5,
+      "won": 3,
+      "drawn": 0,
+      "lost": 2,
+      "points": 9,
+      "source_name": "IBSA Men's Blind Football Nations Cup",
+      "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
+      "fetched_at": "2026-12-06T06:08:53Z",
+      "logo": "https://flagcdn.com/w80/it.png"
+    },
+    {
+      "position": 4,
+      "team": "India",
+      "category": "blind-football",
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "points": 6,
+      "source_name": "IBSA Men's Blind Football Nations Cup",
+      "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
+      "fetched_at": "2026-12-06T06:08:53Z",
+      "logo": "https://flagcdn.com/w80/in.png"
+    },
+    {
+      "position": 5,
+      "team": "South Korea",
+      "category": "blind-football",
+      "played": 5,
+      "won": 1,
+      "drawn": 0,
+      "lost": 4,
+      "points": 3,
+      "source_name": "IBSA Men's Blind Football Nations Cup",
+      "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
+      "fetched_at": "2026-12-06T06:08:53Z",
+      "logo": "https://flagcdn.com/w80/kr.png"
+    },
+    {
+      "position": 6,
+      "team": "Poland",
+      "category": "blind-football",
+      "played": 5,
+      "won": 0,
+      "drawn": 0,
+      "lost": 5,
+      "points": 0,
+      "source_name": "IBSA Men's Blind Football Nations Cup",
+      "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
+      "fetched_at": "2026-12-06T06:08:53Z",
+      "logo": "https://flagcdn.com/w80/pl.png"
+    },
     {
       "position": 1,
       "team": "Chile",
@@ -16,7 +100,7 @@
       "points": 1,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-05T19:57:07Z",
+      "fetched_at": "2026-12-06T06:08:53Z",
       "logo": null
     },
     {
@@ -30,7 +114,7 @@
       "points": 0,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-05T19:57:07Z",
+      "fetched_at": "2026-12-06T06:08:53Z",
       "logo": "https://flagcdn.com/w80/ca.png"
     },
     {
@@ -44,7 +128,7 @@
       "points": 0,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-05T19:57:07Z",
+      "fetched_at": "2026-12-06T06:08:53Z",
       "logo": "https://flagcdn.com/w80/jp.png"
     },
     {
@@ -58,7 +142,7 @@
       "points": 7,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-05T19:57:07Z",
+      "fetched_at": "2026-12-06T06:08:53Z",
       "logo": "https://flagcdn.com/w80/es.png"
     },
     {
@@ -72,7 +156,7 @@
       "points": 6,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-05T19:57:07Z",
+      "fetched_at": "2026-12-06T06:08:53Z",
       "logo": "https://flagcdn.com/w80/id.png"
     },
     {
@@ -86,7 +170,7 @@
       "points": 6,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-05T19:57:07Z",
+      "fetched_at": "2026-12-06T06:08:53Z",
       "logo": "https://flagcdn.com/w80/nl.png"
     }
   ]
