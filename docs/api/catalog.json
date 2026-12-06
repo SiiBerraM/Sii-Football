@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:28:12Z",
+  "updated_at": "2026-12-06T17:23:36Z",
   "sports_count": 7,
   "sports": [
     {
@@ -14,8 +14,8 @@
           "country": "England",
           "discipline": null,
           "matches": 552,
-          "finished": 227,
-          "upcoming": 325
+          "finished": 228,
+          "upcoming": 324
         },
         {
           "id": "football:la-liga",
@@ -23,8 +23,8 @@
           "country": "Spain",
           "discipline": null,
           "matches": 390,
-          "finished": 146,
-          "upcoming": 244
+          "finished": 148,
+          "upcoming": 242
         },
         {
           "id": "football:brasileirao-serie-a",
@@ -41,8 +41,8 @@
           "country": "England",
           "discipline": null,
           "matches": 380,
-          "finished": 137,
-          "upcoming": 243
+          "finished": 130,
+          "upcoming": 250
         },
         {
           "id": "football:serie-a",
@@ -50,8 +50,8 @@
           "country": "Italy",
           "discipline": null,
           "matches": 380,
-          "finished": 131,
-          "upcoming": 249
+          "finished": 136,
+          "upcoming": 243
         },
         {
           "id": "football:eredivisie",
@@ -59,8 +59,8 @@
           "country": "Netherlands",
           "discipline": null,
           "matches": 306,
-          "finished": 131,
-          "upcoming": 175
+          "finished": 134,
+          "upcoming": 171
         },
         {
           "id": "football:primeira-liga",
@@ -68,8 +68,8 @@
           "country": "Portugal",
           "discipline": null,
           "matches": 306,
-          "finished": 111,
-          "upcoming": 195
+          "finished": 108,
+          "upcoming": 198
         },
         {
           "id": "football:ligue-1",
@@ -77,8 +77,8 @@
           "country": "France",
           "discipline": null,
           "matches": 306,
-          "finished": 114,
-          "upcoming": 192
+          "finished": 109,
+          "upcoming": 197
         },
         {
           "id": "football:bundesliga",
@@ -86,8 +86,8 @@
           "country": "Germany",
           "discipline": null,
           "matches": 306,
-          "finished": 100,
-          "upcoming": 206
+          "finished": 107,
+          "upcoming": 198
         },
         {
           "id": "football:champions-league",

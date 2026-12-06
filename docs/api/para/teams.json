@@ -1,7 +1,7 @@
 {
   "project": "Sii-Football",
   "consumer_app": "SiiMatchMind",
-  "updated_at": "2026-12-06T08:28:12Z",
+  "updated_at": "2026-12-06T17:23:36Z",
   "teams_count": 2581,
   "teams": [
     {
@@ -26584,12 +26584,12 @@
       "id": "tm-2417",
       "name": "SC Cambuur-Leeuwarden",
       "category": "football",
-      "matches_played": 14,
+      "matches_played": 15,
       "wins": 5,
       "draws": 4,
-      "losses": 5,
-      "goals_for": 30,
-      "goals_against": 31
+      "losses": 6,
+      "goals_for": 31,
+      "goals_against": 33
     },
     {
       "id": "tm-2418",
@@ -26672,12 +26672,12 @@
       "id": "tm-2425",
       "name": "Go Ahead Eagles",
       "category": "football",
-      "matches_played": 14,
-      "wins": 4,
+      "matches_played": 15,
+      "wins": 5,
       "draws": 5,
       "losses": 5,
-      "goals_for": 24,
-      "goals_against": 32
+      "goals_for": 27,
+      "goals_against": 34
     },
     {
       "id": "tm-2426",
@@ -26705,12 +26705,12 @@
       "id": "tm-2428",
       "name": "FC Arouca",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 12,
       "wins": 6,
       "draws": 3,
-      "losses": 4,
-      "goals_for": 15,
-      "goals_against": 11
+      "losses": 3,
+      "goals_for": 13,
+      "goals_against": 8
     },
     {
       "id": "tm-2429",
@@ -26815,12 +26815,12 @@
       "id": "tm-2438",
       "name": "FC Utrecht",
       "category": "football",
-      "matches_played": 14,
+      "matches_played": 15,
       "wins": 4,
       "draws": 3,
-      "losses": 7,
+      "losses": 8,
       "goals_for": 27,
-      "goals_against": 40
+      "goals_against": 44
     },
     {
       "id": "tm-2439",
@@ -26837,45 +26837,45 @@
       "id": "tm-2440",
       "name": "AFC Ajax",
       "category": "football",
-      "matches_played": 14,
-      "wins": 8,
+      "matches_played": 15,
+      "wins": 9,
       "draws": 5,
       "losses": 1,
-      "goals_for": 36,
+      "goals_for": 40,
       "goals_against": 16
     },
     {
       "id": "tm-2441",
       "name": "SC Heerenveen",
       "category": "football",
-      "matches_played": 14,
-      "wins": 8,
+      "matches_played": 15,
+      "wins": 9,
       "draws": 3,
       "losses": 3,
-      "goals_for": 29,
-      "goals_against": 18
+      "goals_for": 31,
+      "goals_against": 19
     },
     {
       "id": "tm-2442",
       "name": "FC Twente '65",
       "category": "football",
-      "matches_played": 14,
+      "matches_played": 15,
       "wins": 9,
       "draws": 3,
-      "losses": 2,
-      "goals_for": 33,
-      "goals_against": 13
+      "losses": 3,
+      "goals_for": 35,
+      "goals_against": 16
     },
     {
       "id": "tm-2443",
       "name": "FC Porto",
       "category": "football",
-      "matches_played": 18,
+      "matches_played": 17,
       "wins": 14,
-      "draws": 1,
+      "draws": 0,
       "losses": 3,
-      "goals_for": 38,
-      "goals_against": 14
+      "goals_for": 36,
+      "goals_against": 12
     },
     {
       "id": "tm-2444",
@@ -26903,12 +26903,12 @@
       "id": "tm-2446",
       "name": "Sporting Clube de Braga",
       "category": "football",
-      "matches_played": 13,
-      "wins": 6,
+      "matches_played": 12,
+      "wins": 5,
       "draws": 3,
       "losses": 4,
-      "goals_for": 17,
-      "goals_against": 14
+      "goals_for": 14,
+      "goals_against": 12
     },
     {
       "id": "tm-2447",
@@ -26936,11 +26936,11 @@
       "id": "tm-2449",
       "name": "Sport Lisboa e Benfica",
       "category": "football",
-      "matches_played": 13,
-      "wins": 11,
+      "matches_played": 12,
+      "wins": 10,
       "draws": 1,
       "losses": 1,
-      "goals_for": 38,
+      "goals_for": 34,
       "goals_against": 10
     },
     {
@@ -26958,23 +26958,23 @@
       "id": "tm-2451",
       "name": "CD Santa Clara",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 12,
       "wins": 7,
-      "draws": 4,
+      "draws": 3,
       "losses": 2,
-      "goals_for": 20,
-      "goals_against": 10
+      "goals_for": 18,
+      "goals_against": 8
     },
     {
       "id": "tm-2452",
       "name": "CD Nacional",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 12,
       "wins": 4,
       "draws": 1,
-      "losses": 8,
+      "losses": 7,
       "goals_for": 13,
-      "goals_against": 24
+      "goals_against": 20
     },
     {
       "id": "tm-2453",
@@ -27013,12 +27013,12 @@
       "id": "tm-2456",
       "name": "Preston North End FC",
       "category": "football",
-      "matches_played": 18,
+      "matches_played": 19,
       "wins": 3,
-      "draws": 4,
+      "draws": 5,
       "losses": 11,
-      "goals_for": 19,
-      "goals_against": 32
+      "goals_for": 20,
+      "goals_against": 33
     },
     {
       "id": "tm-2457",
@@ -27266,12 +27266,12 @@
       "id": "tm-2479",
       "name": "Burnley FC",
       "category": "football",
-      "matches_played": 18,
+      "matches_played": 19,
       "wins": 2,
-      "draws": 8,
+      "draws": 9,
       "losses": 8,
-      "goals_for": 25,
-      "goals_against": 35
+      "goals_for": 26,
+      "goals_against": 36
     },
     {
       "id": "tm-2480",
@@ -27321,12 +27321,12 @@
       "id": "tm-2484",
       "name": "Elche CF",
       "category": "football",
-      "matches_played": 14,
+      "matches_played": 15,
       "wins": 2,
       "draws": 5,
-      "losses": 7,
+      "losses": 8,
       "goals_for": 17,
-      "goals_against": 24
+      "goals_against": 26
     },
     {
       "id": "tm-2485",
@@ -27387,12 +27387,12 @@
       "id": "tm-2490",
       "name": "RC Strasbourg Alsace",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 12,
       "wins": 4,
       "draws": 1,
-      "losses": 8,
+      "losses": 7,
       "goals_for": 21,
-      "goals_against": 26
+      "goals_against": 24
     },
     {
       "id": "tm-2491",
@@ -27409,12 +27409,12 @@
       "id": "tm-2492",
       "name": "Coventry City FC",
       "category": "football",
-      "matches_played": 14,
+      "matches_played": 13,
       "wins": 5,
       "draws": 0,
-      "losses": 9,
-      "goals_for": 16,
-      "goals_against": 27
+      "losses": 8,
+      "goals_for": 15,
+      "goals_against": 24
     },
     {
       "id": "tm-2493",
@@ -27442,34 +27442,34 @@
       "id": "tm-2495",
       "name": "Hull City AFC",
       "category": "football",
-      "matches_played": 14,
-      "wins": 5,
+      "matches_played": 13,
+      "wins": 4,
       "draws": 6,
       "losses": 3,
-      "goals_for": 19,
+      "goals_for": 17,
       "goals_against": 14
     },
     {
       "id": "tm-2496",
       "name": "Manchester United FC",
       "category": "football",
-      "matches_played": 19,
-      "wins": 4,
+      "matches_played": 18,
+      "wins": 3,
       "draws": 6,
       "losses": 9,
-      "goals_for": 28,
-      "goals_against": 40
+      "goals_for": 25,
+      "goals_against": 39
     },
     {
       "id": "tm-2497",
       "name": "Ipswich Town FC",
       "category": "football",
-      "matches_played": 14,
+      "matches_played": 13,
       "wins": 3,
       "draws": 3,
-      "losses": 8,
-      "goals_for": 18,
-      "goals_against": 28
+      "losses": 7,
+      "goals_for": 17,
+      "goals_against": 26
     },
     {
       "id": "tm-2498",
@@ -27486,9 +27486,9 @@
       "id": "tm-2499",
       "name": "Nottingham Forest FC",
       "category": "football",
-      "matches_played": 14,
+      "matches_played": 13,
       "wins": 3,
-      "draws": 5,
+      "draws": 4,
       "losses": 6,
       "goals_for": 13,
       "goals_against": 18
@@ -27497,12 +27497,12 @@
       "id": "tm-2500",
       "name": "Leeds United FC",
       "category": "football",
-      "matches_played": 14,
-      "wins": 6,
+      "matches_played": 13,
+      "wins": 5,
       "draws": 5,
       "losses": 3,
-      "goals_for": 19,
-      "goals_against": 12
+      "goals_for": 17,
+      "goals_against": 11
     },
     {
       "id": "tm-2501",
@@ -27519,56 +27519,56 @@
       "id": "tm-2502",
       "name": "Crystal Palace FC",
       "category": "football",
-      "matches_played": 14,
+      "matches_played": 13,
       "wins": 2,
-      "draws": 2,
+      "draws": 1,
       "losses": 10,
-      "goals_for": 18,
-      "goals_against": 35
+      "goals_for": 15,
+      "goals_against": 32
     },
     {
       "id": "tm-2503",
       "name": "Athletic Club",
       "category": "football",
-      "matches_played": 14,
+      "matches_played": 15,
       "wins": 5,
-      "draws": 5,
+      "draws": 6,
       "losses": 4,
-      "goals_for": 19,
-      "goals_against": 15
+      "goals_for": 20,
+      "goals_against": 16
     },
     {
       "id": "tm-2504",
       "name": "Racing Club de Lens",
       "category": "football",
-      "matches_played": 18,
+      "matches_played": 17,
       "wins": 6,
       "draws": 2,
-      "losses": 10,
+      "losses": 9,
       "goals_for": 28,
-      "goals_against": 38
+      "goals_against": 37
     },
     {
       "id": "tm-2505",
       "name": "AJ Auxerre",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 12,
       "wins": 3,
-      "draws": 3,
+      "draws": 2,
       "losses": 7,
-      "goals_for": 15,
-      "goals_against": 28
+      "goals_for": 14,
+      "goals_against": 27
     },
     {
       "id": "tm-2506",
       "name": "Brentford FC",
       "category": "football",
-      "matches_played": 14,
+      "matches_played": 13,
       "wins": 5,
-      "draws": 7,
+      "draws": 6,
       "losses": 2,
-      "goals_for": 26,
-      "goals_against": 13
+      "goals_for": 25,
+      "goals_against": 12
     },
     {
       "id": "tm-2507",
@@ -27585,9 +27585,9 @@
       "id": "tm-2508",
       "name": "Udinese Calcio",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 14,
       "wins": 2,
-      "draws": 3,
+      "draws": 4,
       "losses": 8,
       "goals_for": 14,
       "goals_against": 26
@@ -27596,33 +27596,33 @@
       "id": "tm-2509",
       "name": "Como 1907",
       "category": "football",
-      "matches_played": 18,
+      "matches_played": 19,
       "wins": 13,
       "draws": 2,
-      "losses": 3,
+      "losses": 4,
       "goals_for": 43,
-      "goals_against": 16
+      "goals_against": 18
     },
     {
       "id": "tm-2510",
       "name": "FC Internazionale Milano",
       "category": "football",
-      "matches_played": 18,
+      "matches_played": 19,
       "wins": 13,
-      "draws": 2,
+      "draws": 3,
       "losses": 3,
-      "goals_for": 46,
-      "goals_against": 23
+      "goals_for": 50,
+      "goals_against": 27
     },
     {
       "id": "tm-2511",
       "name": "AC Monza",
       "category": "football",
-      "matches_played": 13,
-      "wins": 3,
+      "matches_played": 14,
+      "wins": 4,
       "draws": 1,
       "losses": 9,
-      "goals_for": 20,
+      "goals_for": 22,
       "goals_against": 29
     },
     {
@@ -27651,23 +27651,23 @@
       "id": "tm-2514",
       "name": "Genoa CFC",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 14,
       "wins": 5,
-      "draws": 1,
+      "draws": 2,
       "losses": 7,
-      "goals_for": 13,
-      "goals_against": 20
+      "goals_for": 15,
+      "goals_against": 22
     },
     {
       "id": "tm-2515",
       "name": "SSC Napoli",
       "category": "football",
-      "matches_played": 18,
+      "matches_played": 19,
       "wins": 6,
       "draws": 5,
-      "losses": 7,
+      "losses": 8,
       "goals_for": 27,
-      "goals_against": 27
+      "goals_against": 28
     },
     {
       "id": "tm-2516",
@@ -27695,9 +27695,9 @@
       "id": "tm-2518",
       "name": "Le Mans FC",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 12,
       "wins": 3,
-      "draws": 6,
+      "draws": 5,
       "losses": 4,
       "goals_for": 17,
       "goals_against": 22
@@ -27728,9 +27728,9 @@
       "id": "tm-2521",
       "name": "Paris FC",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 12,
       "wins": 7,
-      "draws": 3,
+      "draws": 2,
       "losses": 3,
       "goals_for": 21,
       "goals_against": 11
@@ -27750,11 +27750,11 @@
       "id": "tm-2523",
       "name": "FC Lorient",
       "category": "football",
-      "matches_played": 13,
-      "wins": 5,
+      "matches_played": 12,
+      "wins": 4,
       "draws": 4,
       "losses": 4,
-      "goals_for": 12,
+      "goals_for": 10,
       "goals_against": 11
     },
     {
@@ -27783,42 +27783,42 @@
       "id": "tm-2526",
       "name": "Real Madrid CF",
       "category": "football",
-      "matches_played": 20,
+      "matches_played": 21,
       "wins": 17,
-      "draws": 0,
+      "draws": 1,
       "losses": 3,
-      "goals_for": 56,
-      "goals_against": 21
+      "goals_for": 57,
+      "goals_against": 22
     },
     {
       "id": "tm-2527",
       "name": "Manchester City FC",
       "category": "football",
-      "matches_played": 19,
+      "matches_played": 18,
       "wins": 11,
-      "draws": 4,
+      "draws": 3,
       "losses": 4,
-      "goals_for": 41,
-      "goals_against": 26
+      "goals_for": 40,
+      "goals_against": 25
     },
     {
       "id": "tm-2528",
       "name": "AFC Bournemouth",
       "category": "football",
-      "matches_played": 14,
+      "matches_played": 13,
       "wins": 6,
       "draws": 4,
-      "losses": 4,
+      "losses": 3,
       "goals_for": 20,
-      "goals_against": 17
+      "goals_against": 15
     },
     {
       "id": "tm-2529",
       "name": "Brighton & Hove Albion FC",
       "category": "football",
-      "matches_played": 14,
+      "matches_played": 13,
       "wins": 7,
-      "draws": 3,
+      "draws": 2,
       "losses": 4,
       "goals_for": 26,
       "goals_against": 10
@@ -27827,56 +27827,56 @@
       "id": "tm-2530",
       "name": "Aston Villa FC",
       "category": "football",
-      "matches_played": 19,
+      "matches_played": 18,
       "wins": 7,
-      "draws": 7,
+      "draws": 6,
       "losses": 5,
-      "goals_for": 33,
-      "goals_against": 30
+      "goals_for": 30,
+      "goals_against": 27
     },
     {
       "id": "tm-2531",
       "name": "Angers SCO",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 12,
       "wins": 2,
       "draws": 2,
-      "losses": 9,
-      "goals_for": 12,
-      "goals_against": 30
+      "losses": 8,
+      "goals_for": 11,
+      "goals_against": 28
     },
     {
       "id": "tm-2532",
       "name": "Lille OSC",
       "category": "football",
-      "matches_played": 18,
+      "matches_played": 17,
       "wins": 7,
-      "draws": 5,
+      "draws": 4,
       "losses": 6,
-      "goals_for": 22,
-      "goals_against": 22
+      "goals_for": 21,
+      "goals_against": 21
     },
     {
       "id": "tm-2533",
       "name": "Le Havre AC",
       "category": "football",
-      "matches_played": 13,
-      "wins": 1,
+      "matches_played": 12,
+      "wins": 0,
       "draws": 2,
       "losses": 10,
-      "goals_for": 12,
+      "goals_for": 11,
       "goals_against": 28
     },
     {
       "id": "tm-2534",
       "name": "AS Monaco FC",
       "category": "football",
-      "matches_played": 13,
-      "wins": 6,
+      "matches_played": 12,
+      "wins": 5,
       "draws": 5,
       "losses": 2,
-      "goals_for": 19,
-      "goals_against": 14
+      "goals_for": 17,
+      "goals_against": 13
     },
     {
       "id": "tm-2535",
@@ -27893,31 +27893,31 @@
       "id": "tm-2536",
       "name": "Liverpool FC",
       "category": "football",
-      "matches_played": 19,
+      "matches_played": 18,
       "wins": 11,
       "draws": 4,
-      "losses": 4,
+      "losses": 3,
       "goals_for": 38,
-      "goals_against": 25
+      "goals_against": 22
     },
     {
       "id": "tm-2537",
       "name": "Frosinone Calcio",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 14,
       "wins": 7,
-      "draws": 2,
+      "draws": 3,
       "losses": 4,
-      "goals_for": 28,
-      "goals_against": 20
+      "goals_for": 32,
+      "goals_against": 24
     },
     {
       "id": "tm-2538",
       "name": "Juventus FC",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 14,
       "wins": 6,
-      "draws": 3,
+      "draws": 4,
       "losses": 4,
       "goals_for": 19,
       "goals_against": 15
@@ -27937,23 +27937,23 @@
       "id": "tm-2540",
       "name": "US Lecce",
       "category": "football",
-      "matches_played": 13,
-      "wins": 3,
+      "matches_played": 14,
+      "wins": 4,
       "draws": 1,
       "losses": 9,
-      "goals_for": 13,
+      "goals_for": 14,
       "goals_against": 27
     },
     {
       "id": "tm-2541",
       "name": "Atalanta BC",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 14,
       "wins": 5,
-      "draws": 3,
+      "draws": 4,
       "losses": 5,
-      "goals_for": 23,
-      "goals_against": 25
+      "goals_for": 25,
+      "goals_against": 27
     },
     {
       "id": "tm-2542",
@@ -27970,12 +27970,12 @@
       "id": "tm-2543",
       "name": "Torino FC",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 14,
       "wins": 4,
-      "draws": 2,
+      "draws": 3,
       "losses": 7,
-      "goals_for": 16,
-      "goals_against": 20
+      "goals_for": 18,
+      "goals_against": 22
     },
     {
       "id": "tm-2544",
@@ -28036,22 +28036,22 @@
       "id": "tm-2549",
       "name": "SS Lazio",
       "category": "football",
-      "matches_played": 13,
+      "matches_played": 14,
       "wins": 11,
-      "draws": 2,
+      "draws": 3,
       "losses": 0,
-      "goals_for": 30,
-      "goals_against": 10
+      "goals_for": 32,
+      "goals_against": 12
     },
     {
       "id": "tm-2550",
       "name": "CA Osasuna",
       "category": "football",
-      "matches_played": 14,
-      "wins": 4,
+      "matches_played": 15,
+      "wins": 5,
       "draws": 4,
       "losses": 6,
-      "goals_for": 14,
+      "goals_for": 16,
       "goals_against": 24
     },
     {
@@ -28091,11 +28091,11 @@
       "id": "tm-2554",
       "name": "Chelsea FC",
       "category": "football",
-      "matches_played": 14,
-      "wins": 7,
+      "matches_played": 13,
+      "wins": 6,
       "draws": 1,
       "losses": 6,
-      "goals_for": 27,
+      "goals_for": 24,
       "goals_against": 24
     },
     {
@@ -28113,45 +28113,45 @@
       "id": "tm-2556",
       "name": "VfB Stuttgart",
       "category": "football",
-      "matches_played": 16,
+      "matches_played": 17,
       "wins": 6,
       "draws": 3,
-      "losses": 7,
+      "losses": 8,
       "goals_for": 24,
-      "goals_against": 23
+      "goals_against": 26
     },
     {
       "id": "tm-2557",
       "name": "RB Leipzig",
       "category": "football",
-      "matches_played": 16,
+      "matches_played": 17,
       "wins": 9,
       "draws": 1,
-      "losses": 6,
-      "goals_for": 42,
-      "goals_against": 28
+      "losses": 7,
+      "goals_for": 43,
+      "goals_against": 31
     },
     {
       "id": "tm-2558",
       "name": "Borussia Mönchengladbach",
       "category": "football",
-      "matches_played": 11,
+      "matches_played": 12,
       "wins": 1,
       "draws": 2,
-      "losses": 8,
-      "goals_for": 15,
-      "goals_against": 29
+      "losses": 9,
+      "goals_for": 16,
+      "goals_against": 32
     },
     {
       "id": "tm-2559",
       "name": "1. FSV Mainz 05",
       "category": "football",
-      "matches_played": 11,
-      "wins": 4,
+      "matches_played": 12,
+      "wins": 5,
       "draws": 1,
       "losses": 6,
-      "goals_for": 21,
-      "goals_against": 23
+      "goals_for": 24,
+      "goals_against": 24
     },
     {
       "id": "tm-2560",
@@ -28168,133 +28168,133 @@
       "id": "tm-2561",
       "name": "1. FC Union Berlin",
       "category": "football",
-      "matches_played": 11,
+      "matches_played": 12,
       "wins": 1,
       "draws": 4,
-      "losses": 6,
-      "goals_for": 9,
-      "goals_against": 28
+      "losses": 7,
+      "goals_for": 10,
+      "goals_against": 30
     },
     {
       "id": "tm-2562",
       "name": "Eintracht Frankfurt",
       "category": "football",
-      "matches_played": 11,
-      "wins": 4,
+      "matches_played": 12,
+      "wins": 5,
       "draws": 4,
       "losses": 3,
-      "goals_for": 18,
-      "goals_against": 22
+      "goals_for": 20,
+      "goals_against": 23
     },
     {
       "id": "tm-2563",
       "name": "SV 07 Elversberg",
       "category": "football",
-      "matches_played": 11,
-      "wins": 4,
+      "matches_played": 12,
+      "wins": 5,
       "draws": 1,
       "losses": 6,
-      "goals_for": 17,
+      "goals_for": 20,
       "goals_against": 24
     },
     {
       "id": "tm-2564",
       "name": "Bayer 04 Leverkusen",
       "category": "football",
-      "matches_played": 11,
-      "wins": 7,
+      "matches_played": 12,
+      "wins": 8,
       "draws": 1,
       "losses": 3,
-      "goals_for": 26,
-      "goals_against": 18
+      "goals_for": 29,
+      "goals_against": 19
     },
     {
       "id": "tm-2565",
       "name": "1. FC Köln",
       "category": "football",
-      "matches_played": 11,
+      "matches_played": 12,
       "wins": 3,
       "draws": 4,
-      "losses": 4,
+      "losses": 5,
       "goals_for": 16,
-      "goals_against": 15
+      "goals_against": 17
     },
     {
       "id": "tm-2566",
       "name": "TSG 1899 Hoffenheim",
       "category": "football",
-      "matches_played": 11,
+      "matches_played": 12,
       "wins": 4,
-      "draws": 0,
+      "draws": 1,
       "losses": 7,
-      "goals_for": 16,
-      "goals_against": 22
+      "goals_for": 17,
+      "goals_against": 23
     },
     {
       "id": "tm-2567",
       "name": "Borussia Dortmund",
       "category": "football",
-      "matches_played": 16,
-      "wins": 10,
+      "matches_played": 17,
+      "wins": 11,
       "draws": 4,
       "losses": 2,
-      "goals_for": 26,
+      "goals_for": 27,
       "goals_against": 15
     },
     {
       "id": "tm-2568",
       "name": "Hamburger SV",
       "category": "football",
-      "matches_played": 11,
-      "wins": 4,
+      "matches_played": 12,
+      "wins": 5,
       "draws": 1,
       "losses": 6,
-      "goals_for": 10,
-      "goals_against": 24
+      "goals_for": 12,
+      "goals_against": 25
     },
     {
       "id": "tm-2569",
       "name": "SC Freiburg",
       "category": "football",
-      "matches_played": 11,
+      "matches_played": 12,
       "wins": 7,
-      "draws": 2,
+      "draws": 3,
       "losses": 2,
-      "goals_for": 23,
-      "goals_against": 12
+      "goals_for": 24,
+      "goals_against": 13
     },
     {
       "id": "tm-2570",
       "name": "SV Werder Bremen",
       "category": "football",
-      "matches_played": 11,
+      "matches_played": 12,
       "wins": 5,
       "draws": 4,
-      "losses": 2,
-      "goals_for": 24,
-      "goals_against": 18
+      "losses": 3,
+      "goals_for": 25,
+      "goals_against": 20
     },
     {
       "id": "tm-2571",
       "name": "FC Augsburg",
       "category": "football",
-      "matches_played": 11,
-      "wins": 4,
+      "matches_played": 12,
+      "wins": 5,
       "draws": 3,
       "losses": 4,
-      "goals_for": 27,
+      "goals_for": 29,
       "goals_against": 21
     },
     {
       "id": "tm-2572",
       "name": "FC Schalke 04",
       "category": "football",
-      "matches_played": 11,
+      "matches_played": 12,
       "wins": 1,
       "draws": 4,
-      "losses": 6,
+      "losses": 7,
       "goals_for": 6,
-      "goals_against": 19
+      "goals_against": 20
     },
     {
       "id": "tm-2573",
