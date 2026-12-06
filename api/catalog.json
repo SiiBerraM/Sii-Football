@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:44:32Z",
+  "updated_at": "2026-12-06T08:28:12Z",
   "sports_count": 7,
   "sports": [
     {
@@ -50,8 +50,8 @@
           "country": "Italy",
           "discipline": null,
           "matches": 380,
-          "finished": 134,
-          "upcoming": 246
+          "finished": 131,
+          "upcoming": 249
         },
         {
           "id": "football:eredivisie",
@@ -86,8 +86,8 @@
           "country": "Germany",
           "discipline": null,
           "matches": 306,
-          "finished": 106,
-          "upcoming": 200
+          "finished": 100,
+          "upcoming": 206
         },
         {
           "id": "football:champions-league",
