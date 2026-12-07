@@ -2,7 +2,7 @@
   "project": "Sii-Football",
   "consumer_app": "SiiMatchMind",
   "license_note": "Structured para-football standings from public HTML and PDF sources with attribution.",
-  "updated_at": "2026-12-06T19:58:35Z",
+  "updated_at": "2026-12-07T06:40:06Z",
   "standings_count": 12,
   "standings": [
     {
@@ -16,7 +16,7 @@
       "points": 13,
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-06T19:56:44Z",
+      "fetched_at": "2026-12-07T06:38:27Z",
       "logo": "https://flagcdn.com/w80/gb-eng.png"
     },
     {
@@ -30,7 +30,7 @@
       "points": 13,
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-06T19:56:44Z",
+      "fetched_at": "2026-12-07T06:38:27Z",
       "logo": "https://flagcdn.com/w80/ir.png"
     },
     {
@@ -44,7 +44,7 @@
       "points": 9,
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-06T19:56:44Z",
+      "fetched_at": "2026-12-07T06:38:27Z",
       "logo": "https://flagcdn.com/w80/it.png"
     },
     {
@@ -58,7 +58,7 @@
       "points": 6,
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-06T19:56:44Z",
+      "fetched_at": "2026-12-07T06:38:27Z",
       "logo": "https://flagcdn.com/w80/in.png"
     },
     {
@@ -72,7 +72,7 @@
       "points": 3,
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-06T19:56:44Z",
+      "fetched_at": "2026-12-07T06:38:27Z",
       "logo": "https://flagcdn.com/w80/kr.png"
     },
     {
@@ -86,7 +86,7 @@
       "points": 0,
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-06T19:56:44Z",
+      "fetched_at": "2026-12-07T06:38:27Z",
       "logo": "https://flagcdn.com/w80/pl.png"
     },
     {
@@ -100,7 +100,7 @@
       "points": 1,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-06T19:56:44Z",
+      "fetched_at": "2026-12-07T06:38:27Z",
       "logo": null
     },
     {
@@ -114,7 +114,7 @@
       "points": 0,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-06T19:56:44Z",
+      "fetched_at": "2026-12-07T06:38:27Z",
       "logo": "https://flagcdn.com/w80/ca.png"
     },
     {
@@ -128,7 +128,7 @@
       "points": 0,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-06T19:56:44Z",
+      "fetched_at": "2026-12-07T06:38:27Z",
       "logo": "https://flagcdn.com/w80/jp.png"
     },
     {
@@ -142,7 +142,7 @@
       "points": 7,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-06T19:56:44Z",
+      "fetched_at": "2026-12-07T06:38:27Z",
       "logo": "https://flagcdn.com/w80/es.png"
     },
     {
@@ -156,7 +156,7 @@
       "points": 6,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-06T19:56:44Z",
+      "fetched_at": "2026-12-07T06:38:27Z",
       "logo": "https://flagcdn.com/w80/id.png"
     },
     {
@@ -170,7 +170,7 @@
       "points": 6,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-06T19:56:44Z",
+      "fetched_at": "2026-12-07T06:38:27Z",
       "logo": "https://flagcdn.com/w80/nl.png"
     }
   ]
