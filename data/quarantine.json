@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:27:31Z",
+  "updated_at": "2026-12-08T17:48:10Z",
   "count": 11,
   "by_reason": {
     "scheduled_with_score": 1,
@@ -27,8 +27,8 @@
         "venue": null,
         "source_name": "football-data.org",
         "source_url": "https://api.football-data.org/v4/competitions/PD/matches",
-        "fetched_at": "2026-12-07T16:00:43Z",
-        "source_updated_at": "2026-12-07T16:00:43Z",
+        "fetched_at": "2026-12-08T16:59:20Z",
+        "source_updated_at": "2026-12-08T16:59:20Z",
         "is_stale": false,
         "sport_id": "football",
         "sport_name": "Football",
