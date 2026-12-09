@@ -2,7 +2,7 @@
   "project": "Sii-Football",
   "consumer_app": "SiiMatchMind",
   "license_note": "Structured para-football leagues and match records from public HTML and PDF sources with attribution.",
-  "updated_at": "2026-12-09T02:10:10Z",
+  "updated_at": "2026-12-09T13:42:28Z",
   "by_category": {
     "amputee-football": {
       "competitions": 2,
@@ -17,27 +17,27 @@
       "matches": 9
     },
     "world-football": {
-      "competitions": 1,
-      "matches": 0
-    },
-    "basketball": {
-      "competitions": 1,
-      "matches": 0
-    },
-    "motorsport": {
       "competitions": 2,
       "matches": 0
     },
+    "basketball": {
+      "competitions": 2,
+      "matches": 0
+    },
+    "motorsport": {
+      "competitions": 4,
+      "matches": 0
+    },
     "tennis": {
-      "competitions": 1,
+      "competitions": 2,
       "matches": 0
     },
     "multi-sport": {
-      "competitions": 1,
+      "competitions": 2,
       "matches": 0
     }
   },
-  "competitions_count": 29,
+  "competitions_count": 35,
   "competitions": [
     {
       "id": 1,
@@ -47,7 +47,7 @@
       "source_url": "https://amputeefootball.org/world-cup-2026/",
       "discovered_pdfs": [],
       "char_length": 8322,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
       "id": 2,
@@ -57,7 +57,7 @@
       "source_url": "https://amputeefootball.org/Worldcup-test/",
       "discovered_pdfs": [],
       "char_length": 4163,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
       "id": 3,
@@ -75,8 +75,8 @@
         "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Jerez-Spain-2000-results_20250724081855198.pdf",
         "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Campinhas-1998_20250724081901236.pdf"
       ],
-      "char_length": 2175,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "char_length": 2224,
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
       "id": 4,
@@ -86,7 +86,7 @@
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/2023-IBSA-Men%C2%B4s-Blind-Football-World-Championship_20250723072115212.pdf",
       "discovered_pdfs": [],
       "char_length": 2864,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
       "id": 11,
@@ -98,7 +98,7 @@
         "https://ibsablindeuro2026.com/wp-content/uploads/2026/05/SDD_CharteOrga_Cecifoot_Signee.pdf"
       ],
       "char_length": 4527,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
       "id": 12,
@@ -111,7 +111,7 @@
         "https://www.blindfootball.in/storage/pdf/NationsCup_Schedule.pdf"
       ],
       "char_length": 4908,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
       "id": 13,
@@ -121,7 +121,7 @@
       "source_url": "https://www.blindfootball.in/pdf/GRASSROOTS_DEVELOPMENT_PLAN.pdf",
       "discovered_pdfs": [],
       "char_length": 8008,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
       "id": 14,
@@ -140,7 +140,7 @@
         "https://www.ifcpf.com/static/upload/raw/71cbe2b1-a44d-47f0-a371-6837cb604ee6/IFCPF+-+2019++Clean+Sports+Report.pdf"
       ],
       "char_length": 2061,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
       "id": 15,
@@ -150,7 +150,7 @@
       "source_url": "https://www.ifcpf.com/static/upload/raw/f17c1cb9-92eb-4a5d-b46d-fbb532a7ec87/IFCPF+-+Competition+Rules+-+2022.pdf",
       "discovered_pdfs": [],
       "char_length": 26916,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
       "id": 22,
@@ -169,7 +169,7 @@
         "https://www.ifcpf.com/static/upload/raw/71cbe2b1-a44d-47f0-a371-6837cb604ee6/IFCPF+-+2019++Clean+Sports+Report.pdf"
       ],
       "char_length": 1118,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
       "id": 23,
@@ -188,67 +188,127 @@
         "https://www.ifcpf.com/static/upload/raw/71cbe2b1-a44d-47f0-a371-6837cb604ee6/IFCPF+-+2019++Clean+Sports+Report.pdf"
       ],
       "char_length": 4445,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
       "id": 24,
+      "name": "ESPN Soccer News RSS",
+      "category": "world-football",
+      "source_type": "rss",
+      "source_url": "https://www.espn.com/espn/rss/soccer/news",
+      "discovered_pdfs": [],
+      "char_length": 2797,
+      "fetched_at": "2026-12-09T13:42:28Z"
+    },
+    {
+      "id": 25,
       "name": "BBC Sport Football RSS",
       "category": "world-football",
       "source_type": "rss",
       "source_url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
       "discovered_pdfs": [],
-      "char_length": 15423,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "char_length": 16805,
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
-      "id": 25,
+      "id": 26,
+      "name": "ESPN NBA News RSS",
+      "category": "basketball",
+      "source_type": "rss",
+      "source_url": "https://www.espn.com/espn/rss/nba/news",
+      "discovered_pdfs": [],
+      "char_length": 1993,
+      "fetched_at": "2026-12-09T13:42:28Z"
+    },
+    {
+      "id": 27,
       "name": "BBC Sport Basketball RSS",
       "category": "basketball",
       "source_type": "rss",
       "source_url": "https://feeds.bbci.co.uk/sport/basketball/rss.xml",
       "discovered_pdfs": [],
       "char_length": 4390,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
-      "id": 26,
+      "id": 28,
+      "name": "ESPN F1 News RSS",
+      "category": "motorsport",
+      "source_type": "rss",
+      "source_url": "https://www.espn.com/espn/rss/f1/news",
+      "discovered_pdfs": [],
+      "char_length": 4585,
+      "fetched_at": "2026-12-09T13:42:28Z"
+    },
+    {
+      "id": 29,
       "name": "BBC Sport Formula 1 RSS",
       "category": "motorsport",
       "source_type": "rss",
       "source_url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "discovered_pdfs": [],
-      "char_length": 11833,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "char_length": 12475,
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
-      "id": 27,
+      "id": 30,
+      "name": "ESPN Tennis News RSS",
+      "category": "tennis",
+      "source_type": "rss",
+      "source_url": "https://www.espn.com/espn/rss/tennis/news",
+      "discovered_pdfs": [],
+      "char_length": 2677,
+      "fetched_at": "2026-12-09T13:42:28Z"
+    },
+    {
+      "id": 31,
       "name": "BBC Sport Tennis RSS",
       "category": "tennis",
       "source_type": "rss",
       "source_url": "https://feeds.bbci.co.uk/sport/tennis/rss.xml",
       "discovered_pdfs": [],
-      "char_length": 12823,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "char_length": 13627,
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
-      "id": 28,
+      "id": 32,
+      "name": "ESPN General Sports RSS",
+      "category": "multi-sport",
+      "source_type": "rss",
+      "source_url": "https://www.espn.com/espn/rss/news",
+      "discovered_pdfs": [],
+      "char_length": 5411,
+      "fetched_at": "2026-12-09T13:42:28Z"
+    },
+    {
+      "id": 33,
       "name": "BBC Sport All Sports RSS",
       "category": "multi-sport",
       "source_type": "rss",
       "source_url": "https://feeds.bbci.co.uk/sport/rss.xml",
       "discovered_pdfs": [],
-      "char_length": 14741,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "char_length": 17859,
+      "fetched_at": "2026-12-09T13:42:28Z"
     },
     {
-      "id": 29,
+      "id": 34,
       "name": "BBC Sport Motorsport RSS",
       "category": "motorsport",
       "source_type": "rss",
       "source_url": "https://feeds.bbci.co.uk/sport/motorsport/rss.xml",
       "discovered_pdfs": [],
       "char_length": 4869,
-      "fetched_at": "2026-12-09T02:10:10Z"
+      "fetched_at": "2026-12-09T13:42:28Z"
+    },
+    {
+      "id": 35,
+      "name": "ESPN Formula 1 RSS",
+      "category": "motorsport",
+      "source_type": "rss",
+      "source_url": "https://www.espn.com/espn/rss/rpm/news",
+      "discovered_pdfs": [],
+      "char_length": 3133,
+      "fetched_at": "2026-12-09T13:42:28Z"
     }
   ],
   "matches_count": 43,
@@ -263,13 +323,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-2",
@@ -281,13 +341,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-3",
@@ -299,13 +359,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-4",
@@ -317,13 +377,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-5",
@@ -335,13 +395,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-6",
@@ -353,13 +413,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-7",
@@ -371,13 +431,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-8",
@@ -389,13 +449,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-9",
@@ -407,13 +467,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-10",
@@ -425,13 +485,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-11",
@@ -443,13 +503,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-12",
@@ -461,13 +521,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-13",
@@ -479,13 +539,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-14",
@@ -497,13 +557,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-15",
@@ -515,13 +575,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-16",
@@ -533,13 +593,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-17",
@@ -551,13 +611,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-18",
@@ -569,13 +629,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-19",
@@ -587,13 +647,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-20",
@@ -605,13 +665,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-21",
@@ -623,13 +683,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-22",
@@ -641,13 +701,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-23",
@@ -659,13 +719,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-24",
@@ -677,13 +737,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-25",
@@ -695,13 +755,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-26",
@@ -713,13 +773,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-27",
@@ -731,13 +791,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-28",
@@ -749,13 +809,13 @@
       "status": "finished",
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Football Historical Results (PDF)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-29",
@@ -767,13 +827,13 @@
       "status": "finished",
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Men's Blind Football Nations Cup",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-30",
@@ -785,13 +845,13 @@
       "status": "finished",
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Men's Blind Football Nations Cup",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-31",
@@ -803,13 +863,13 @@
       "status": "finished",
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Men's Blind Football Nations Cup",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-32",
@@ -821,13 +881,13 @@
       "status": "finished",
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Men's Blind Football Nations Cup",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-33",
@@ -839,13 +899,13 @@
       "status": "finished",
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Men's Blind Football Nations Cup",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "bli-34",
@@ -857,13 +917,13 @@
       "status": "finished",
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IBSA Men's Blind Football Nations Cup",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "cpf-1",
@@ -875,13 +935,13 @@
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IFCPF Tournament Standings & Matches (View 121)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "cpf-2",
@@ -893,13 +953,13 @@
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IFCPF Tournament Standings & Matches (View 121)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "cpf-3",
@@ -911,13 +971,13 @@
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IFCPF Tournament Standings & Matches (View 121)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "cpf-4",
@@ -929,13 +989,13 @@
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IFCPF Tournament Standings & Matches (View 121)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "cpf-5",
@@ -947,13 +1007,13 @@
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IFCPF Tournament Standings & Matches (View 121)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "cpf-6",
@@ -965,13 +1025,13 @@
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IFCPF Tournament Standings & Matches (View 121)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "cpf-7",
@@ -983,13 +1043,13 @@
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IFCPF Tournament Standings & Matches (View 121)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "cpf-8",
@@ -1001,13 +1061,13 @@
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IFCPF Tournament Standings & Matches (View 121)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     },
     {
       "match_id": "cpf-9",
@@ -1019,13 +1079,13 @@
       "status": "finished",
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T02:08:25Z",
+      "fetched_at": "2026-12-09T13:40:42Z",
       "sport": "football",
       "competition": "IFCPF Tournament Standings & Matches (View 121)",
       "date_utc": null,
       "venue": null,
       "is_stale": false,
-      "source_updated_at": "2026-12-09T02:08:25Z"
+      "source_updated_at": "2026-12-09T13:40:42Z"
     }
   ]
 }

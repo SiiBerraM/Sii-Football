@@ -138498,9 +138498,14 @@
       "referee": "Scott Henry",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/875",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "USA",
+      "home_logo": "https://flagcdn.com/w80/us.png",
+      "away_code": "CAN",
+      "away_logo": "https://flagcdn.com/w80/ca.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-880",
@@ -138519,9 +138524,14 @@
       "referee": "Daniel Wong",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/880",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "NED",
+      "home_logo": "https://flagcdn.com/w80/nl.png",
+      "away_code": "SCO",
+      "away_logo": "https://flagcdn.com/w80/gb-sct.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-885",
@@ -138540,9 +138550,14 @@
       "referee": "Omar Oporto",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/885",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "USA",
+      "home_logo": "https://flagcdn.com/w80/us.png",
+      "away_code": "SCO",
+      "away_logo": "https://flagcdn.com/w80/gb-sct.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-886",
@@ -138561,9 +138576,14 @@
       "referee": "Pouya Ghadirian",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/886",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "NED",
+      "home_logo": "https://flagcdn.com/w80/nl.png",
+      "away_code": "CAN",
+      "away_logo": "https://flagcdn.com/w80/ca.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-891",
@@ -138582,9 +138602,14 @@
       "referee": "Daniel",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/891",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "CAN",
+      "home_logo": "https://flagcdn.com/w80/ca.png",
+      "away_code": "SCO",
+      "away_logo": "https://flagcdn.com/w80/gb-sct.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-892",
@@ -138603,9 +138628,14 @@
       "referee": "Akmal",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/892",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "USA",
+      "home_logo": "https://flagcdn.com/w80/us.png",
+      "away_code": "NED",
+      "away_logo": "https://flagcdn.com/w80/nl.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-878",
@@ -138624,9 +138654,14 @@
       "referee": "Keith Stroud",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/878",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "BRA",
+      "home_logo": "https://flagcdn.com/w80/br.png",
+      "away_code": "AUS",
+      "away_logo": "https://flagcdn.com/w80/au.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-879",
@@ -138645,9 +138680,14 @@
       "referee": "Dario Rojas",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/879",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "ESP",
+      "home_logo": "https://flagcdn.com/w80/es.png",
+      "away_code": null,
+      "away_logo": null,
+      "completeness": 0.67
     },
     {
       "match_id": "ifcpf-883",
@@ -138666,9 +138706,14 @@
       "referee": "Scott Henry",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/883",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "BRA",
+      "home_logo": "https://flagcdn.com/w80/br.png",
+      "away_code": null,
+      "away_logo": null,
+      "completeness": 0.67
     },
     {
       "match_id": "ifcpf-884",
@@ -138687,9 +138732,14 @@
       "referee": "Keith Stroud",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/884",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "ESP",
+      "home_logo": "https://flagcdn.com/w80/es.png",
+      "away_code": "AUS",
+      "away_logo": "https://flagcdn.com/w80/au.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-889",
@@ -138708,9 +138758,14 @@
       "referee": "Dario Rojas",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/889",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "AUS",
+      "home_logo": "https://flagcdn.com/w80/au.png",
+      "away_code": null,
+      "away_logo": null,
+      "completeness": 0.67
     },
     {
       "match_id": "ifcpf-890",
@@ -138729,9 +138784,14 @@
       "referee": "Karen",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/890",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "BRA",
+      "home_logo": "https://flagcdn.com/w80/br.png",
+      "away_code": "ESP",
+      "away_logo": "https://flagcdn.com/w80/es.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-876",
@@ -138750,9 +138810,14 @@
       "referee": "Omar Oporto",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/876",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "ENG",
+      "home_logo": "https://flagcdn.com/w80/gb-eng.png",
+      "away_code": "JPN",
+      "away_logo": "https://flagcdn.com/w80/jp.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-877",
@@ -138771,9 +138836,14 @@
       "referee": "Pouya Ghadirian",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/877",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "IRL",
+      "home_logo": "https://flagcdn.com/w80/ie.png",
+      "away_code": "IDN",
+      "away_logo": "https://flagcdn.com/w80/id.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-881",
@@ -138792,9 +138862,14 @@
       "referee": "Dario Rojas",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/881",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "ENG",
+      "home_logo": "https://flagcdn.com/w80/gb-eng.png",
+      "away_code": "IDN",
+      "away_logo": "https://flagcdn.com/w80/id.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-882",
@@ -138813,9 +138888,14 @@
       "referee": "Akmal Rahimov",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/882",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "IRL",
+      "home_logo": "https://flagcdn.com/w80/ie.png",
+      "away_code": "JPN",
+      "away_logo": "https://flagcdn.com/w80/jp.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-887",
@@ -138834,9 +138914,14 @@
       "referee": "K.Holton",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/887",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "JPN",
+      "home_logo": "https://flagcdn.com/w80/jp.png",
+      "away_code": "IDN",
+      "away_logo": "https://flagcdn.com/w80/id.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-888",
@@ -138855,9 +138940,14 @@
       "referee": "Omar Oporto",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/888",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "ENG",
+      "home_logo": "https://flagcdn.com/w80/gb-eng.png",
+      "away_code": "IRL",
+      "away_logo": "https://flagcdn.com/w80/ie.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-895",
@@ -138876,9 +138966,14 @@
       "referee": "Akmal Rahimov",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/895",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "BRA",
+      "home_logo": "https://flagcdn.com/w80/br.png",
+      "away_code": "SCO",
+      "away_logo": "https://flagcdn.com/w80/gb-sct.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-896",
@@ -138897,9 +138992,14 @@
       "referee": "Karen Abt",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/896",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "ENG",
+      "home_logo": "https://flagcdn.com/w80/gb-eng.png",
+      "away_code": "NED",
+      "away_logo": "https://flagcdn.com/w80/nl.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-897",
@@ -138918,9 +139018,14 @@
       "referee": "Keith Stroud",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/897",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "USA",
+      "home_logo": "https://flagcdn.com/w80/us.png",
+      "away_code": "IRL",
+      "away_logo": "https://flagcdn.com/w80/ie.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-898",
@@ -138939,9 +139044,14 @@
       "referee": "Scott Henry",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/898",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "ESP",
+      "home_logo": "https://flagcdn.com/w80/es.png",
+      "away_code": "IDN",
+      "away_logo": "https://flagcdn.com/w80/id.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-893",
@@ -138960,9 +139070,14 @@
       "referee": "Daniel Wong",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/893",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "AUS",
+      "home_logo": "https://flagcdn.com/w80/au.png",
+      "away_code": "CAN",
+      "away_logo": "https://flagcdn.com/w80/ca.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-894",
@@ -138981,9 +139096,14 @@
       "referee": "Pouya Ghadirian",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/894",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": null,
+      "home_logo": null,
+      "away_code": "JPN",
+      "away_logo": "https://flagcdn.com/w80/jp.png",
+      "completeness": 0.67
     },
     {
       "match_id": "ifcpf-901",
@@ -139002,9 +139122,14 @@
       "referee": "Pouya",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/901",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "SCO",
+      "home_logo": "https://flagcdn.com/w80/gb-sct.png",
+      "away_code": "IDN",
+      "away_logo": "https://flagcdn.com/w80/id.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-902",
@@ -139023,9 +139148,14 @@
       "referee": "Dario Rojas",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/902",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "BRA",
+      "home_logo": "https://flagcdn.com/w80/br.png",
+      "away_code": "ENG",
+      "away_logo": "https://flagcdn.com/w80/gb-eng.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-903",
@@ -139044,9 +139174,14 @@
       "referee": "Akmal",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/903",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "NED",
+      "home_logo": "https://flagcdn.com/w80/nl.png",
+      "away_code": "IRL",
+      "away_logo": "https://flagcdn.com/w80/ie.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-904",
@@ -139065,9 +139200,14 @@
       "referee": "Keith Stroud",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/904",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "USA",
+      "home_logo": "https://flagcdn.com/w80/us.png",
+      "away_code": "ESP",
+      "away_logo": "https://flagcdn.com/w80/es.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-899",
@@ -139086,9 +139226,14 @@
       "referee": "Omar Oporto",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/899",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "AUS",
+      "home_logo": "https://flagcdn.com/w80/au.png",
+      "away_code": "JPN",
+      "away_logo": "https://flagcdn.com/w80/jp.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-900",
@@ -139107,9 +139252,14 @@
       "referee": "Adrian Santa",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/900",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": null,
+      "home_logo": null,
+      "away_code": "CAN",
+      "away_logo": "https://flagcdn.com/w80/ca.png",
+      "completeness": 0.67
     },
     {
       "match_id": "ifcpf-907",
@@ -139128,9 +139278,14 @@
       "referee": "Scott Henry",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/907",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "IDN",
+      "home_logo": "https://flagcdn.com/w80/id.png",
+      "away_code": "IRL",
+      "away_logo": "https://flagcdn.com/w80/ie.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-908",
@@ -139149,9 +139304,14 @@
       "referee": "Karen Abt",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/908",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "SCO",
+      "home_logo": "https://flagcdn.com/w80/gb-sct.png",
+      "away_code": "NED",
+      "away_logo": "https://flagcdn.com/w80/nl.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-909",
@@ -139170,9 +139330,14 @@
       "referee": "Keith Stroud",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/909",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "BRA",
+      "home_logo": "https://flagcdn.com/w80/br.png",
+      "away_code": "ESP",
+      "away_logo": "https://flagcdn.com/w80/es.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-910",
@@ -139191,9 +139356,14 @@
       "referee": "Omar Oporto",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/910",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "ENG",
+      "home_logo": "https://flagcdn.com/w80/gb-eng.png",
+      "away_code": "USA",
+      "away_logo": "https://flagcdn.com/w80/us.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-905",
@@ -139212,9 +139382,14 @@
       "referee": "Daniel Wong",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/905",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "JPN",
+      "home_logo": "https://flagcdn.com/w80/jp.png",
+      "away_code": "CAN",
+      "away_logo": "https://flagcdn.com/w80/ca.png",
+      "completeness": 1.0
     },
     {
       "match_id": "ifcpf-906",
@@ -139233,9 +139408,14 @@
       "referee": "Akmal Rahimov",
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/match/906",
-      "fetched_at": "2026-12-09T13:36:49Z",
+      "fetched_at": "2026-12-09T13:42:30Z",
       "is_stale": false,
-      "source_updated_at": "2026-12-09T13:36:49Z"
+      "source_updated_at": "2026-12-09T13:42:30Z",
+      "home_code": "AUS",
+      "home_logo": "https://flagcdn.com/w80/au.png",
+      "away_code": null,
+      "away_logo": null,
+      "completeness": 0.67
     }
   ]
 }

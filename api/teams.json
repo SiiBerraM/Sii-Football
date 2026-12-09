@@ -2,7 +2,7 @@
   "project": "Sii-Football",
   "consumer_app": "SiiMatchMind",
   "updated_at": "2026-12-09T02:23:11Z",
-  "teams_count": 2592,
+  "teams_count": 2604,
   "teams": [
     {
       "id": "amputee-football-angola",
@@ -1952,8 +1952,7 @@
       "draws": 0,
       "losses": 0,
       "goals_for": 0,
-      "goals_against": 0,
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ouorh81796402493.png"
+      "goals_against": 0
     },
     {
       "id": "tm-895",
@@ -2005,8 +2004,7 @@
       "draws": 0,
       "losses": 0,
       "goals_for": 0,
-      "goals_against": 0,
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/io92k71796404511.png"
+      "goals_against": 0
     },
     {
       "id": "tm-749",
@@ -2110,8 +2108,7 @@
       "draws": 0,
       "losses": 0,
       "goals_for": 0,
-      "goals_against": 0,
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/knnl061796402886.png"
+      "goals_against": 0
     },
     {
       "id": "tm-1161",
@@ -2358,8 +2355,7 @@
       "draws": 0,
       "losses": 0,
       "goals_for": 0,
-      "goals_against": 0,
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8gzd0f1796404614.png"
+      "goals_against": 0
     },
     {
       "id": "tm-976",
@@ -7781,6 +7777,162 @@
       "losses": 2,
       "goals_for": 13,
       "goals_against": 6
+    },
+    {
+      "id": "cp-football-australia",
+      "name": "Australia",
+      "category": "cp-football",
+      "code": "AUS",
+      "logo": "https://flagcdn.com/w80/au.png",
+      "matches_played": 6,
+      "wins": 1,
+      "draws": 1,
+      "losses": 4,
+      "goals_for": 9,
+      "goals_against": 11
+    },
+    {
+      "id": "cp-football-brazil",
+      "name": "Brazil",
+      "category": "cp-football",
+      "code": "BRA",
+      "logo": "https://flagcdn.com/w80/br.png",
+      "matches_played": 6,
+      "wins": 4,
+      "draws": 1,
+      "losses": 1,
+      "goals_for": 15,
+      "goals_against": 5
+    },
+    {
+      "id": "cp-football-canada",
+      "name": "Canada",
+      "category": "cp-football",
+      "code": "CAN",
+      "logo": "https://flagcdn.com/w80/ca.png",
+      "matches_played": 6,
+      "wins": 3,
+      "draws": 0,
+      "losses": 3,
+      "goals_for": 19,
+      "goals_against": 16
+    },
+    {
+      "id": "cp-football-chile",
+      "name": "Chile",
+      "category": "cp-football",
+      "code": null,
+      "logo": null,
+      "matches_played": 6,
+      "wins": 2,
+      "draws": 1,
+      "losses": 3,
+      "goals_for": 11,
+      "goals_against": 19
+    },
+    {
+      "id": "cp-football-england",
+      "name": "England",
+      "category": "cp-football",
+      "code": "ENG",
+      "logo": "https://flagcdn.com/w80/gb-eng.png",
+      "matches_played": 6,
+      "wins": 6,
+      "draws": 0,
+      "losses": 0,
+      "goals_for": 20,
+      "goals_against": 2
+    },
+    {
+      "id": "cp-football-indonesia",
+      "name": "Indonesia",
+      "category": "cp-football",
+      "code": "IDN",
+      "logo": "https://flagcdn.com/w80/id.png",
+      "matches_played": 6,
+      "wins": 2,
+      "draws": 0,
+      "losses": 4,
+      "goals_for": 16,
+      "goals_against": 21
+    },
+    {
+      "id": "cp-football-ireland",
+      "name": "Ireland",
+      "category": "cp-football",
+      "code": "IRL",
+      "logo": "https://flagcdn.com/w80/ie.png",
+      "matches_played": 6,
+      "wins": 2,
+      "draws": 0,
+      "losses": 4,
+      "goals_for": 13,
+      "goals_against": 27
+    },
+    {
+      "id": "cp-football-japan",
+      "name": "Japan",
+      "category": "cp-football",
+      "code": "JPN",
+      "logo": "https://flagcdn.com/w80/jp.png",
+      "matches_played": 6,
+      "wins": 0,
+      "draws": 0,
+      "losses": 6,
+      "goals_for": 3,
+      "goals_against": 22
+    },
+    {
+      "id": "cp-football-netherlands",
+      "name": "Netherlands",
+      "category": "cp-football",
+      "code": "NED",
+      "logo": "https://flagcdn.com/w80/nl.png",
+      "matches_played": 6,
+      "wins": 4,
+      "draws": 0,
+      "losses": 2,
+      "goals_for": 29,
+      "goals_against": 12
+    },
+    {
+      "id": "cp-football-scotland",
+      "name": "Scotland",
+      "category": "cp-football",
+      "code": "SCO",
+      "logo": "https://flagcdn.com/w80/gb-sct.png",
+      "matches_played": 6,
+      "wins": 2,
+      "draws": 0,
+      "losses": 4,
+      "goals_for": 14,
+      "goals_against": 31
+    },
+    {
+      "id": "cp-football-spain",
+      "name": "Spain",
+      "category": "cp-football",
+      "code": "ESP",
+      "logo": "https://flagcdn.com/w80/es.png",
+      "matches_played": 6,
+      "wins": 3,
+      "draws": 1,
+      "losses": 2,
+      "goals_for": 8,
+      "goals_against": 9
+    },
+    {
+      "id": "cp-football-usa",
+      "name": "USA",
+      "category": "cp-football",
+      "code": "USA",
+      "logo": "https://flagcdn.com/w80/us.png",
+      "matches_played": 6,
+      "wins": 5,
+      "draws": 0,
+      "losses": 1,
+      "goals_for": 21,
+      "goals_against": 3
     },
     {
       "id": "tm-2565",
