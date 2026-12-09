@@ -48,8 +48,8 @@ def main():
             played = isinstance(ft, list) and len(ft) == 2
             unverified = isinstance(sc, list)  # صيغة غير موثوقة: لا نحسبها في الترتيب
             hid, aid = "%s-%s" % (lid, slug(h)), "%s-%s" % (lid, slug(a))
-            teams.setdefault(hid, {"id": hid, "name": h, "league_id": lid, "country": COUNTRY.get(code.split(".")[0]), "logo": None})
-            teams.setdefault(aid, {"id": aid, "name": a, "league_id": lid, "country": COUNTRY.get(code.split(".")[0]), "logo": None})
+            teams.setdefault(hid, {"id": hid, "name": h, "league_id": lid, "country": COUNTRY.get(code.split(".")[0]), "logo": None, "logo_source": None})
+            teams.setdefault(aid, {"id": aid, "name": a, "league_id": lid, "country": COUNTRY.get(code.split(".")[0]), "logo": None, "logo_source": None})
             matches.append({"match_id": "%s-%s-%d" % (lid, season, i), "league_id": lid, "season": season, "round": m.get("round"),
                             "date": m.get("date"), "time": m.get("time"), "home_team": h, "away_team": a,
                             "home_team_id": hid, "away_team_id": aid, "home_score": ft[0] if played else None,

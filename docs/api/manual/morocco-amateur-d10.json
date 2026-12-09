@@ -21,13 +21,15 @@
       "id": "najm-ifriquia-04",
       "name": "AC Ifriquia 04",
       "name_ar": "نادي AC Ifriquia 04",
-      "logo": "https://siiberram.github.io/Sii-Football/assets/logos/morocco-amateur-d10/ac-ifriquia-04.webp"
+      "logo": "https://siiberram.github.io/Sii-Football/assets/logos/morocco-amateur-d10/ac-ifriquia-04.webp",
+      "logo_source": "owner-permission"
     },
     {
       "id": "nadi-al-raab",
       "name": "نادي الرعب",
       "name_ar": "نادي الرعب",
-      "logo": "https://siiberram.github.io/Sii-Football/assets/logos/morocco-amateur-d10/nadi-al-raab.webp"
+      "logo": "https://siiberram.github.io/Sii-Football/assets/logos/morocco-amateur-d10/nadi-al-raab.webp",
+      "logo_source": "owner-permission"
     }
   ],
   "matches": [

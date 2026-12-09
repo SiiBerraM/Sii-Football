@@ -118,8 +118,8 @@ def main():
         teams, table, matches = {}, {}, []
         for i, m in enumerate(ms, start=1):
             hid, aid = "%s-%s" % (lid, slug(m["home_team"])), "%s-%s" % (lid, slug(m["away_team"]))
-            teams.setdefault(hid, {"id": hid, "name": m["home_team"], "league_id": lid, "logo": None})
-            teams.setdefault(aid, {"id": aid, "name": m["away_team"], "league_id": lid, "logo": None})
+            teams.setdefault(hid, {"id": hid, "name": m["home_team"], "league_id": lid, "logo": None, "logo_source": None})
+            teams.setdefault(aid, {"id": aid, "name": m["away_team"], "league_id": lid, "logo": None, "logo_source": None})
             played = m["hs"] is not None
             matches.append({"match_id": "%s-%d" % (lid, i), "league_id": lid, "season": season, "round": m["round"], "date": m["date"],
                             "time": m["time"], "home_team": m["home_team"], "away_team": m["away_team"], "home_team_id": hid,

@@ -120,7 +120,7 @@ def main():
         tid = a.id or slug(a.name)
         if any(t["id"] == tid for t in d["teams"]):
             sys.exit("الفريق موجود: " + tid)
-        t = {"id": tid, "name": a.name, "name_ar": a.name, "logo": asset(a.logo, LOGO_DIR, tid) if a.logo else None}
+        t = {"id": tid, "name": a.name, "name_ar": a.name, "logo": asset(a.logo, LOGO_DIR, tid) if a.logo else None, "logo_source": "owner-permission" if a.logo else None}
         d["teams"].append(t); msg = "manual D10: add team " + tid
     elif a.cmd == "team-edit":
         t = find_team(d, a.team)

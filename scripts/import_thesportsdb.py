@@ -74,7 +74,7 @@ def main():
             teams[tid] = {"id": "tsdb-" + tid, "tsdb_id": tid, "name": t.get("strTeam"), "short": t.get("strTeamShort"),
                           "alt_name": t.get("strTeamAlternate"), "league_id": "tsdb-" + lid, "country": t.get("strCountry"),
                           "formed_year": num(t.get("intFormedYear")), "stadium": t.get("strStadium"),
-                          "stadium_capacity": num(t.get("intStadiumCapacity")), "logo": t.get("strBadge") or t.get("strTeamBadge"),
+                          "stadium_capacity": num(t.get("intStadiumCapacity")), "logo": t.get("strBadge") or t.get("strTeamBadge"), "logo_source": "thesportsdb",
                           "website": t.get("strWebsite")}
         for ep in ("eventspastleague.php?id=", "eventsnextleague.php?id="):
             for e in lst(get(ep + lid), "events"):
