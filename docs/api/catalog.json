@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T02:23:12Z",
-  "sports_count": 7,
+  "updated_at": "2026-12-09T15:14:06Z",
+  "sports_count": 8,
   "sports": [
     {
       "id": "football",
@@ -24,7 +24,7 @@
           "discipline": null,
           "matches": 390,
           "finished": 151,
-          "upcoming": 239
+          "upcoming": 238
         },
         {
           "id": "football:brasileirao-serie-a",
@@ -1345,8 +1345,8 @@
     {
       "id": "para-football",
       "name": "Para Football",
-      "competitions_count": 1,
-      "matches_count": 44,
+      "competitions_count": 15,
+      "matches_count": 265,
       "competitions": [
         {
           "id": "para-football:ibsa-world-championships",
@@ -1356,32 +1356,158 @@
           "matches": 44,
           "finished": 44,
           "upcoming": 0
+        },
+        {
+          "id": "para-football:2024-ifcpf-men-s-world-cup",
+          "name": "2024 IFCPF Men's World Cup",
+          "country": null,
+          "discipline": "CP Football (IFCPF)",
+          "matches": 43,
+          "finished": 43,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:2026-ifcpf-men-s-world-cup",
+          "name": "2026 IFCPF Men's World Cup",
+          "country": null,
+          "discipline": "CP Football (IFCPF)",
+          "matches": 36,
+          "finished": 36,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:2025-ifcpf-men-s-euros",
+          "name": "2025 IFCPF Men's Euros",
+          "country": null,
+          "discipline": "CP Football (IFCPF)",
+          "matches": 19,
+          "finished": 19,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:2026-ifcpf-women-s-world-cup",
+          "name": "2026 IFCPF Women's World Cup",
+          "country": null,
+          "discipline": "CP Football (IFCPF)",
+          "matches": 16,
+          "finished": 16,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:2025-ifcpf-men-s-asia-oceania-cup",
+          "name": "2025 IFCPF Men's Asia-Oceania Cup",
+          "country": null,
+          "discipline": "CP Football (IFCPF)",
+          "matches": 16,
+          "finished": 16,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:2025-ifcpf-men-s-copa-america",
+          "name": "2025 IFCPF Men's Copa America",
+          "country": null,
+          "discipline": "CP Football (IFCPF)",
+          "matches": 16,
+          "finished": 16,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:juegos-parapanamericanos-juveniles-santiago-2025",
+          "name": "Juegos Parapanamericanos Juveniles Santiago  2025",
+          "country": null,
+          "discipline": "CP Football (IFCPF)",
+          "matches": 12,
+          "finished": 12,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:2025-ifcpf-women-s-intercontinental-cup",
+          "name": "2025 IFCPF Women's Intercontinental Cup",
+          "country": null,
+          "discipline": "CP Football (IFCPF)",
+          "matches": 12,
+          "finished": 12,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:2024-ifcpf-women-s-world-cup",
+          "name": "2024 IFCPF Women's World Cup",
+          "country": null,
+          "discipline": "CP Football (IFCPF)",
+          "matches": 12,
+          "finished": 12,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:2024-ifcpf-men-s-world-championships",
+          "name": "2024 IFCPF Men's World Championships",
+          "country": null,
+          "discipline": "CP Football (IFCPF)",
+          "matches": 12,
+          "finished": 12,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:waff-world-cup",
+          "name": "WAFF World Cup",
+          "country": null,
+          "discipline": "Amputee Football (WAFF)",
+          "matches": 10,
+          "finished": 10,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:2026-ifcpf-world-championships",
+          "name": "2026 IFCPF World Championships",
+          "country": null,
+          "discipline": "CP Football (IFCPF)",
+          "matches": 10,
+          "finished": 10,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:2024-ifcpf-club-world-cup",
+          "name": "2024 IFCPF Club World Cup",
+          "country": null,
+          "discipline": "CP Football (IFCPF)",
+          "matches": 5,
+          "finished": 5,
+          "upcoming": 0
+        },
+        {
+          "id": "para-football:2025-asean-para-games",
+          "name": "2025 ASEAN Para Games",
+          "country": null,
+          "discipline": "CP Football (IFCPF)",
+          "matches": 2,
+          "finished": 2,
+          "upcoming": 0
         }
       ]
     },
     {
       "id": "basketball",
       "name": "Basketball",
-      "competitions_count": 57,
-      "matches_count": 288,
+      "competitions_count": 76,
+      "matches_count": 388,
       "competitions": [
         {
           "id": "basketball:usa-ncaa-women",
           "name": "NCAA Women (USA)",
           "country": "USA",
           "discipline": null,
-          "matches": 74,
+          "matches": 93,
           "finished": 9,
-          "upcoming": 65
+          "upcoming": 83
         },
         {
           "id": "basketball:usa-ncaa",
           "name": "NCAA (USA)",
           "country": "USA",
           "discipline": null,
-          "matches": 60,
+          "matches": 71,
           "finished": 12,
-          "upcoming": 48
+          "upcoming": 59
         },
         {
           "id": "basketball:world-world-cup",
@@ -1411,6 +1537,78 @@
           "upcoming": 8
         },
         {
+          "id": "basketball:spain-liga-femenina-women",
+          "name": "Liga Femenina Women (Spain)",
+          "country": "Spain",
+          "discipline": null,
+          "matches": 10,
+          "finished": 0,
+          "upcoming": 10
+        },
+        {
+          "id": "basketball:italy-serie-a1-women",
+          "name": "Serie A1 Women (Italy)",
+          "country": "Italy",
+          "discipline": null,
+          "matches": 9,
+          "finished": 0,
+          "upcoming": 9
+        },
+        {
+          "id": "basketball:spain-leb-plata",
+          "name": "LEB Plata (Spain)",
+          "country": "Spain",
+          "discipline": null,
+          "matches": 9,
+          "finished": 0,
+          "upcoming": 9
+        },
+        {
+          "id": "basketball:france-french-league-women",
+          "name": "French League Women (France)",
+          "country": "France",
+          "discipline": null,
+          "matches": 8,
+          "finished": 0,
+          "upcoming": 8
+        },
+        {
+          "id": "basketball:poland-energa-basket-liga-women",
+          "name": "Energa Basket Liga Women (Poland)",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 7,
+          "finished": 0,
+          "upcoming": 7
+        },
+        {
+          "id": "basketball:europe-eurocup-basketball",
+          "name": "EuroCup Basketball",
+          "country": "Europe",
+          "discipline": null,
+          "matches": 7,
+          "finished": 0,
+          "upcoming": 7
+        },
+        {
+          "id": "basketball:europe-fiba-europe-cup",
+          "name": "FIBA Europe Cup",
+          "country": "Europe",
+          "discipline": null,
+          "matches": 7,
+          "finished": 0,
+          "upcoming": 7
+        },
+        {
+          "id": "basketball:france-ligue-2-women",
+          "name": "Ligue 2 Women (France)",
+          "country": "France",
+          "discipline": null,
+          "matches": 7,
+          "finished": 0,
+          "upcoming": 7
+        },
+        {
           "id": "basketball:italy-serie-a2",
           "name": "Serie A2 (Italy)",
           "country": "Italy",
@@ -1420,27 +1618,18 @@
           "upcoming": 6
         },
         {
-          "id": "basketball:spain-leb-plata",
-          "name": "LEB Plata (Spain)",
-          "country": "Spain",
-          "discipline": null,
-          "matches": 6,
-          "finished": 0,
-          "upcoming": 6
-        },
-        {
-          "id": "basketball:italy-serie-a1-women",
-          "name": "Serie A1 Women (Italy)",
-          "country": "Italy",
+          "id": "basketball:greece-a1-women",
+          "name": "A1 Women (Greece)",
+          "country": "Greece",
           "discipline": null,
           "matches": 5,
           "finished": 0,
           "upcoming": 5
         },
         {
-          "id": "basketball:greece-a1-women",
-          "name": "A1 Women (Greece)",
-          "country": "Greece",
+          "id": "basketball:sweden-basketettan-women",
+          "name": "Basketettan Women (Sweden)",
+          "country": "Sweden",
           "discipline": null,
           "matches": 5,
           "finished": 0,
@@ -1465,17 +1654,17 @@
           "upcoming": 4
         },
         {
-          "id": "basketball:sweden-basketligan-women",
-          "name": "Basketligan Women (Sweden)",
-          "country": "Sweden",
+          "id": "basketball:czech-republic-zbl-women",
+          "name": "ZBL Women (Czech Republic)",
+          "country": "Czech Republic",
           "discipline": null,
           "matches": 4,
           "finished": 0,
           "upcoming": 4
         },
         {
-          "id": "basketball:sweden-basketettan-women",
-          "name": "Basketettan Women (Sweden)",
+          "id": "basketball:sweden-basketligan-women",
+          "name": "Basketligan Women (Sweden)",
           "country": "Sweden",
           "discipline": null,
           "matches": 4,
@@ -1492,27 +1681,18 @@
           "upcoming": 3
         },
         {
+          "id": "basketball:brazil-nbb",
+          "name": "NBB (Brazil)",
+          "country": "Brazil",
+          "discipline": null,
+          "matches": 3,
+          "finished": 1,
+          "upcoming": 2
+        },
+        {
           "id": "basketball:croatia-premijer-liga-women",
           "name": "Premijer Liga Women (Croatia)",
           "country": "Croatia",
-          "discipline": null,
-          "matches": 3,
-          "finished": 0,
-          "upcoming": 3
-        },
-        {
-          "id": "basketball:poland-energa-basket-liga-women",
-          "name": "Energa Basket Liga Women (Poland)",
-          "country": "Poland",
-          "discipline": null,
-          "matches": 3,
-          "finished": 0,
-          "upcoming": 3
-        },
-        {
-          "id": "basketball:czech-republic-zbl-women",
-          "name": "ZBL Women (Czech Republic)",
-          "country": "Czech Republic",
           "discipline": null,
           "matches": 3,
           "finished": 0,
@@ -1537,15 +1717,6 @@
           "upcoming": 3
         },
         {
-          "id": "basketball:france-french-league-women",
-          "name": "French League Women (France)",
-          "country": "France",
-          "discipline": null,
-          "matches": 3,
-          "finished": 0,
-          "upcoming": 3
-        },
-        {
           "id": "basketball:portugal-lfb-women",
           "name": "LFB Women (Portugal)",
           "country": "Portugal",
@@ -1558,6 +1729,15 @@
           "id": "basketball:finland-i-divisioona-women",
           "name": "I Divisioona Women (Finland)",
           "country": "Finland",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "basketball:denmark-danish-cup-women",
+          "name": "Danish Cup Women (Denmark)",
+          "country": "Denmark",
           "discipline": null,
           "matches": 3,
           "finished": 0,
@@ -1580,6 +1760,15 @@
           "matches": 3,
           "finished": 3,
           "upcoming": 0
+        },
+        {
+          "id": "basketball:europe-champions-league",
+          "name": "Champions League",
+          "country": "Europe",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
         },
         {
           "id": "basketball:portugal-proliga",
@@ -1636,15 +1825,6 @@
           "upcoming": 2
         },
         {
-          "id": "basketball:denmark-danish-cup-women",
-          "name": "Danish Cup Women (Denmark)",
-          "country": "Denmark",
-          "discipline": null,
-          "matches": 2,
-          "finished": 0,
-          "upcoming": 2
-        },
-        {
           "id": "basketball:lithuania-moteru-lyga-women",
           "name": "Moteru Lyga Women (Lithuania)",
           "country": "Lithuania",
@@ -1657,15 +1837,6 @@
           "id": "basketball:ukraine-superleague-women",
           "name": "SuperLeague Women (Ukraine)",
           "country": "Ukraine",
-          "discipline": null,
-          "matches": 2,
-          "finished": 0,
-          "upcoming": 2
-        },
-        {
-          "id": "basketball:spain-liga-femenina-women",
-          "name": "Liga Femenina Women (Spain)",
-          "country": "Spain",
           "discipline": null,
           "matches": 2,
           "finished": 0,
@@ -1690,6 +1861,24 @@
           "upcoming": 0
         },
         {
+          "id": "basketball:czech-republic-czech-cup",
+          "name": "Czech Cup (Czech Republic)",
+          "country": "Czech Republic",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "basketball:hungary-nb-i-a-women",
+          "name": "NB I/A Women (Hungary)",
+          "country": "Hungary",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
           "id": "basketball:world-bosnia-and-herzegovina-championship-women",
           "name": "Bosnia and Herzegovina Championship Women",
           "country": "World",
@@ -1697,15 +1886,6 @@
           "matches": 1,
           "finished": 0,
           "upcoming": 1
-        },
-        {
-          "id": "basketball:brazil-nbb",
-          "name": "NBB (Brazil)",
-          "country": "Brazil",
-          "discipline": null,
-          "matches": 1,
-          "finished": 1,
-          "upcoming": 0
         },
         {
           "id": "basketball:poland-1-liga",
@@ -1877,22 +2057,139 @@
           "matches": 1,
           "finished": 1,
           "upcoming": 0
+        },
+        {
+          "id": "basketball:chile-lnb",
+          "name": "LNB (Chile)",
+          "country": "Chile",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:lebanon-division-1",
+          "name": "Division 1 (Lebanon)",
+          "country": "Lebanon",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:croatia-croatian-cup",
+          "name": "Croatian Cup",
+          "country": "Croatia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:austria-austrian-cup",
+          "name": "Austrian Cup",
+          "country": "Austria",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:belgium-belgian-cup",
+          "name": "Belgian Cup (Belgium)",
+          "country": "Belgium",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:spain-acb",
+          "name": "ACB (Spain)",
+          "country": "Spain",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:europe-aba-league-2",
+          "name": "ABA League 2",
+          "country": "Europe",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:denmark-basketligaen",
+          "name": "Basketligaen (Denmark)",
+          "country": "Denmark",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:germany-pro-a",
+          "name": "Pro A (Germany)",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:europe-enbl",
+          "name": "ENBL",
+          "country": "Europe",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:france-lnb-espoirs-u21",
+          "name": "LNB Espoirs U21 (France)",
+          "country": "France",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:slovenia-liga-nova-kbm",
+          "name": "Liga Nova KBM (Slovenia)",
+          "country": "Slovenia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "basketball:norway-blno",
+          "name": "BLNO (Norway)",
+          "country": "Norway",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
         }
       ]
     },
     {
       "id": "hockey",
       "name": "Hockey",
-      "competitions_count": 40,
-      "matches_count": 183,
+      "competitions_count": 50,
+      "matches_count": 255,
       "competitions": [
         {
           "id": "hockey:usa-nhl",
           "name": "NHL (USA)",
           "country": "USA",
           "discipline": null,
-          "matches": 14,
-          "finished": 10,
+          "matches": 24,
+          "finished": 20,
           "upcoming": 3
         },
         {
@@ -1900,53 +2197,80 @@
           "name": "NCAA (USA)",
           "country": "USA",
           "discipline": null,
-          "matches": 10,
-          "finished": 5,
+          "matches": 12,
+          "finished": 7,
           "upcoming": 5
-        },
-        {
-          "id": "hockey:usa-echl",
-          "name": "ECHL (USA)",
-          "country": "USA",
-          "discipline": null,
-          "matches": 9,
-          "finished": 3,
-          "upcoming": 6
         },
         {
           "id": "hockey:usa-ahl",
           "name": "AHL (USA)",
           "country": "USA",
           "discipline": null,
-          "matches": 9,
-          "finished": 4,
-          "upcoming": 4
-        },
-        {
-          "id": "hockey:canada-ohl",
-          "name": "OHL (Canada)",
-          "country": "Canada",
-          "discipline": null,
-          "matches": 9,
-          "finished": 5,
-          "upcoming": 4
+          "matches": 12,
+          "finished": 6,
+          "upcoming": 5
         },
         {
           "id": "hockey:canada-whl",
           "name": "WHL (Canada)",
           "country": "Canada",
           "discipline": null,
-          "matches": 8,
-          "finished": 7,
+          "matches": 12,
+          "finished": 11,
           "upcoming": 1
+        },
+        {
+          "id": "hockey:canada-ohl",
+          "name": "OHL (Canada)",
+          "country": "Canada",
+          "discipline": null,
+          "matches": 11,
+          "finished": 6,
+          "upcoming": 5
+        },
+        {
+          "id": "hockey:russia-mhl",
+          "name": "MHL (Russia)",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 11,
+          "finished": 0,
+          "upcoming": 10
+        },
+        {
+          "id": "hockey:usa-echl",
+          "name": "ECHL (USA)",
+          "country": "USA",
+          "discipline": null,
+          "matches": 10,
+          "finished": 4,
+          "upcoming": 6
         },
         {
           "id": "hockey:germany-del",
           "name": "DEL (Germany)",
           "country": "Germany",
           "discipline": null,
-          "matches": 7,
+          "matches": 10,
           "finished": 0,
+          "upcoming": 10
+        },
+        {
+          "id": "hockey:russia-vhl",
+          "name": "VHL (Russia)",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 10,
+          "finished": 0,
+          "upcoming": 10
+        },
+        {
+          "id": "hockey:canada-qmjhl",
+          "name": "QMJHL (Canada)",
+          "country": "Canada",
+          "discipline": null,
+          "matches": 8,
+          "finished": 1,
           "upcoming": 7
         },
         {
@@ -1954,23 +2278,23 @@
           "name": "DEL2 (Germany)",
           "country": "Germany",
           "discipline": null,
-          "matches": 7,
+          "matches": 8,
           "finished": 0,
-          "upcoming": 7
-        },
-        {
-          "id": "hockey:austria-ice-hockey-league",
-          "name": "ICE Hockey League (Austria)",
-          "country": "Austria",
-          "discipline": null,
-          "matches": 7,
-          "finished": 0,
-          "upcoming": 7
+          "upcoming": 8
         },
         {
           "id": "hockey:germany-oberliga-s-d",
           "name": "Oberliga Süd (Germany)",
           "country": "Germany",
+          "discipline": null,
+          "matches": 8,
+          "finished": 0,
+          "upcoming": 8
+        },
+        {
+          "id": "hockey:austria-ice-hockey-league",
+          "name": "ICE Hockey League (Austria)",
+          "country": "Austria",
           "discipline": null,
           "matches": 7,
           "finished": 0,
@@ -1986,13 +2310,13 @@
           "upcoming": 7
         },
         {
-          "id": "hockey:canada-qmjhl",
-          "name": "QMJHL (Canada)",
-          "country": "Canada",
+          "id": "hockey:finland-liiga",
+          "name": "Liiga (Finland)",
+          "country": "Finland",
           "discipline": null,
-          "matches": 6,
+          "matches": 7,
           "finished": 0,
-          "upcoming": 6
+          "upcoming": 7
         },
         {
           "id": "hockey:germany-oberliga-nord",
@@ -2016,6 +2340,15 @@
           "id": "hockey:france-ligue-magnus",
           "name": "Ligue Magnus (France)",
           "country": "France",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "hockey:united-kingdom-elite-league",
+          "name": "Elite League (United Kingdom)",
+          "country": "United Kingdom",
           "discipline": null,
           "matches": 5,
           "finished": 0,
@@ -2049,22 +2382,22 @@
           "upcoming": 5
         },
         {
-          "id": "hockey:russia-mhl",
-          "name": "MHL (Russia)",
-          "country": "Russia",
+          "id": "hockey:sweden-hockey-allsvenskan",
+          "name": "Hockey Allsvenskan (Sweden)",
+          "country": "Sweden",
           "discipline": null,
           "matches": 5,
           "finished": 0,
           "upcoming": 5
         },
         {
-          "id": "hockey:united-kingdom-elite-league",
-          "name": "Elite League (United Kingdom)",
-          "country": "United Kingdom",
+          "id": "hockey:usa-fphl",
+          "name": "FPHL (USA)",
+          "country": "USA",
           "discipline": null,
-          "matches": 4,
-          "finished": 0,
-          "upcoming": 4
+          "matches": 5,
+          "finished": 4,
+          "upcoming": 1
         },
         {
           "id": "hockey:hungary-erste-liga",
@@ -2079,15 +2412,6 @@
           "id": "hockey:finland-suomi-sarja",
           "name": "Suomi-sarja (Finland)",
           "country": "Finland",
-          "discipline": null,
-          "matches": 4,
-          "finished": 0,
-          "upcoming": 4
-        },
-        {
-          "id": "hockey:russia-vhl",
-          "name": "VHL (Russia)",
-          "country": "Russia",
           "discipline": null,
           "matches": 4,
           "finished": 0,
@@ -2121,13 +2445,40 @@
           "upcoming": 3
         },
         {
-          "id": "hockey:usa-fphl",
-          "name": "FPHL (USA)",
-          "country": "USA",
+          "id": "hockey:russia-whl-women",
+          "name": "WHL Women (Russia)",
+          "country": "Russia",
           "discipline": null,
           "matches": 3,
-          "finished": 3,
-          "upcoming": 0
+          "finished": 2,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:czech-republic-ullh",
+          "name": "ULLH (Czech Republic)",
+          "country": "Czech Republic",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "hockey:world-wch-u20-ia",
+          "name": "WCH U20 IA",
+          "country": "World",
+          "discipline": null,
+          "matches": 3,
+          "finished": 1,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:world-friendly-international",
+          "name": "Friendly International",
+          "country": "World",
+          "discipline": null,
+          "matches": 3,
+          "finished": 1,
+          "upcoming": 1
         },
         {
           "id": "hockey:belarus-extraliga",
@@ -2184,24 +2535,6 @@
           "upcoming": 1
         },
         {
-          "id": "hockey:sweden-hockey-allsvenskan",
-          "name": "Hockey Allsvenskan (Sweden)",
-          "country": "Sweden",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
-          "id": "hockey:finland-liiga",
-          "name": "Liiga (Finland)",
-          "country": "Finland",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
           "id": "hockey:spain-lnhh",
           "name": "LNHH (Spain)",
           "country": "Spain",
@@ -2238,22 +2571,85 @@
           "upcoming": 1
         },
         {
-          "id": "hockey:russia-whl-women",
-          "name": "WHL Women (Russia)",
-          "country": "Russia",
+          "id": "hockey:united-kingdom-challenge-cup",
+          "name": "Challenge Cup (United Kingdom)",
+          "country": "United Kingdom",
           "discipline": null,
           "matches": 1,
           "finished": 0,
           "upcoming": 1
+        },
+        {
+          "id": "hockey:switzerland-mysports-league",
+          "name": "MySports League (Switzerland)",
+          "country": "Switzerland",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:france-d1",
+          "name": "D1 (France)",
+          "country": "France",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:norway-1-divisjon",
+          "name": "1. divisjon (Norway)",
+          "country": "Norway",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:slovakia-1-liga",
+          "name": "1. Liga (Slovakia)",
+          "country": "Slovakia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:finland-u20-sm-sarja",
+          "name": "U20 SM-sarja (Finland)",
+          "country": "Finland",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "hockey:usa-pwhl-women",
+          "name": "PWHL Women (USA)",
+          "country": "USA",
+          "discipline": null,
+          "matches": 1,
+          "finished": 1,
+          "upcoming": 0
         }
       ]
     },
     {
       "id": "handball",
       "name": "Handball",
-      "competitions_count": 34,
-      "matches_count": 99,
+      "competitions_count": 46,
+      "matches_count": 148,
       "competitions": [
+        {
+          "id": "handball:norway-rema-1000-ligaen",
+          "name": "REMA 1000-ligaen (Norway)",
+          "country": "Norway",
+          "discipline": null,
+          "matches": 9,
+          "finished": 0,
+          "upcoming": 7
+        },
         {
           "id": "handball:world-african-championship-women",
           "name": "African Championship Women",
@@ -2268,14 +2664,32 @@
           "name": "I Liga (Poland)",
           "country": "Poland",
           "discipline": null,
+          "matches": 7,
+          "finished": 0,
+          "upcoming": 7
+        },
+        {
+          "id": "handball:norway-1-division",
+          "name": "1. Division (Norway)",
+          "country": "Norway",
+          "discipline": null,
           "matches": 6,
           "finished": 0,
           "upcoming": 6
         },
         {
-          "id": "handball:norway-rema-1000-ligaen",
-          "name": "REMA 1000-ligaen (Norway)",
-          "country": "Norway",
+          "id": "handball:greece-a1",
+          "name": "A1 (Greece)",
+          "country": "Greece",
+          "discipline": null,
+          "matches": 6,
+          "finished": 0,
+          "upcoming": 6
+        },
+        {
+          "id": "handball:europe-champions-league",
+          "name": "Champions League",
+          "country": "Europe",
           "discipline": null,
           "matches": 6,
           "finished": 0,
@@ -2291,18 +2705,27 @@
           "upcoming": 5
         },
         {
-          "id": "handball:norway-1-division",
-          "name": "1. Division (Norway)",
-          "country": "Norway",
+          "id": "handball:sweden-allsvenskan",
+          "name": "Allsvenskan (Sweden)",
+          "country": "Sweden",
           "discipline": null,
           "matches": 5,
           "finished": 0,
           "upcoming": 5
         },
         {
-          "id": "handball:sweden-allsvenskan",
-          "name": "Allsvenskan (Sweden)",
-          "country": "Sweden",
+          "id": "handball:switzerland-nla",
+          "name": "NLA (Switzerland)",
+          "country": "Switzerland",
+          "discipline": null,
+          "matches": 5,
+          "finished": 0,
+          "upcoming": 5
+        },
+        {
+          "id": "handball:slovakia-extraliga",
+          "name": "Extraliga (Slovakia)",
+          "country": "Slovakia",
           "discipline": null,
           "matches": 5,
           "finished": 0,
@@ -2336,6 +2759,15 @@
           "upcoming": 4
         },
         {
+          "id": "handball:poland-superliga",
+          "name": "Superliga (Poland)",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 4
+        },
+        {
           "id": "handball:germany-2-bundesliga",
           "name": "2. Bundesliga (Germany)",
           "country": "Germany",
@@ -2354,13 +2786,13 @@
           "upcoming": 4
         },
         {
-          "id": "handball:europe-champions-league",
-          "name": "Champions League",
-          "country": "Europe",
+          "id": "handball:world-premijer-liga",
+          "name": "Premijer Liga",
+          "country": "World",
           "discipline": null,
           "matches": 4,
           "finished": 0,
-          "upcoming": 2
+          "upcoming": 4
         },
         {
           "id": "handball:denmark-herre-handbold-ligaen",
@@ -2381,8 +2813,8 @@
           "upcoming": 1
         },
         {
-          "id": "handball:poland-superliga",
-          "name": "Superliga (Poland)",
+          "id": "handball:poland-i-liga-women",
+          "name": "I Liga Women (Poland)",
           "country": "Poland",
           "discipline": null,
           "matches": 3,
@@ -2408,13 +2840,40 @@
           "upcoming": 3
         },
         {
-          "id": "handball:poland-i-liga-women",
-          "name": "I Liga Women (Poland)",
-          "country": "Poland",
+          "id": "handball:austria-ohb-cup",
+          "name": "OHB Cup (Austria)",
+          "country": "Austria",
           "discipline": null,
-          "matches": 2,
+          "matches": 3,
           "finished": 0,
-          "upcoming": 2
+          "upcoming": 3
+        },
+        {
+          "id": "handball:world-south-and-central-american-championship-women",
+          "name": "South and Central American Championship Women",
+          "country": "World",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "handball:iceland-olis-deildin",
+          "name": "Olis Deildin (Iceland)",
+          "country": "Iceland",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
+        },
+        {
+          "id": "handball:czech-republic-czech-cup",
+          "name": "Czech Cup (Czech Republic)",
+          "country": "Czech Republic",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 3
         },
         {
           "id": "handball:france-starligue",
@@ -2444,18 +2903,9 @@
           "upcoming": 2
         },
         {
-          "id": "handball:world-premijer-liga",
-          "name": "Premijer Liga",
-          "country": "World",
-          "discipline": null,
-          "matches": 2,
-          "finished": 0,
-          "upcoming": 2
-        },
-        {
-          "id": "handball:austria-ohb-cup",
-          "name": "OHB Cup (Austria)",
-          "country": "Austria",
+          "id": "handball:netherlands-eredivisie-women",
+          "name": "Eredivisie Women (Netherlands)",
+          "country": "Netherlands",
           "discipline": null,
           "matches": 2,
           "finished": 0,
@@ -2471,6 +2921,15 @@
           "upcoming": 2
         },
         {
+          "id": "handball:czech-republic-extraliga",
+          "name": "Extraliga (Czech Republic)",
+          "country": "Czech Republic",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
           "id": "handball:estonia-meistriliiga",
           "name": "Meistriliiga (Estonia)",
           "country": "Estonia",
@@ -2478,6 +2937,42 @@
           "matches": 2,
           "finished": 0,
           "upcoming": 2
+        },
+        {
+          "id": "handball:europe-european-championship-women",
+          "name": "European Championship Women",
+          "country": "Europe",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "handball:luxembourg-axa-league",
+          "name": "AXA League (Luxembourg)",
+          "country": "Luxembourg",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "handball:poland-polish-cup",
+          "name": "Polish Cup (Poland)",
+          "country": "Poland",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "handball:russia-super-league-women",
+          "name": "Super League Women (Russia)",
+          "country": "Russia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 1
         },
         {
           "id": "handball:spain-liga-asobal",
@@ -2516,33 +3011,6 @@
           "upcoming": 1
         },
         {
-          "id": "handball:greece-a1",
-          "name": "A1 (Greece)",
-          "country": "Greece",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
-          "id": "handball:netherlands-eredivisie-women",
-          "name": "Eredivisie Women (Netherlands)",
-          "country": "Netherlands",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
-          "id": "handball:czech-republic-extraliga",
-          "name": "Extraliga (Czech Republic)",
-          "country": "Czech Republic",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 0
-        },
-        {
           "id": "handball:hungary-hungarian-cup-women",
           "name": "Hungarian Cup Women (Hungary)",
           "country": "Hungary",
@@ -2559,6 +3027,33 @@
           "matches": 1,
           "finished": 0,
           "upcoming": 1
+        },
+        {
+          "id": "handball:croatia-premijer-liga",
+          "name": "Premijer liga (Croatia)",
+          "country": "Croatia",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "handball:italy-serie-a-women",
+          "name": "Serie A Women (Italy)",
+          "country": "Italy",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "handball:turkey-superlig",
+          "name": "Superlig (Turkey)",
+          "country": "Turkey",
+          "discipline": null,
+          "matches": 1,
+          "finished": 1,
+          "upcoming": 0
         }
       ]
     },
@@ -3390,6 +3885,140 @@
           "id": "volleyball:poland-polish-cup-women",
           "name": "Polish Cup Women (Poland)",
           "country": "Poland",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 0
+        }
+      ]
+    },
+    {
+      "id": "cricket",
+      "name": "Cricket",
+      "competitions_count": 14,
+      "matches_count": 28,
+      "competitions": [
+        {
+          "id": "cricket:pakistan-quaid-e-azam-trophy-silver-league",
+          "name": "Quaid-e-Azam Trophy Silver League (Pakistan)",
+          "country": "Pakistan",
+          "discipline": null,
+          "matches": 4,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:new-zealand-nzc-women-s-one-day-competition",
+          "name": "NZC Women's One Day Competition (New Zealand)",
+          "country": "New Zealand",
+          "discipline": null,
+          "matches": 3,
+          "finished": 3,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:new-zealand-plunket-shield",
+          "name": "Plunket Shield (New Zealand)",
+          "country": "New Zealand",
+          "discipline": null,
+          "matches": 3,
+          "finished": 1,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:pakistan-quaid-e-azam-trophy-gold",
+          "name": "Quaid-e-Azam Trophy Gold (Pakistan)",
+          "country": "Pakistan",
+          "discipline": null,
+          "matches": 3,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:nepal-u19-men-s-national-cricket-tournament",
+          "name": "U19 Men's National Cricket Tournament (Nepal)",
+          "country": "Nepal",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:united-arab-emirates-international-league-t20",
+          "name": "International League T20 (United Arab Emirates)",
+          "country": "United Arab Emirates",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "cricket:south-africa-csa-women-pro20-series",
+          "name": "CSA Women Pro20 Series (South Africa)",
+          "country": "South Africa",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 2
+        },
+        {
+          "id": "cricket:australia-women-s-big-bash-league",
+          "name": "Women's Big Bash League (Australia)",
+          "country": "Australia",
+          "discipline": null,
+          "matches": 2,
+          "finished": 1,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:south-africa-csa-4-day-series-division-1",
+          "name": "CSA 4-Day Series Division 1 (South Africa)",
+          "country": "South Africa",
+          "discipline": null,
+          "matches": 2,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:pakistan-asia-cup-rising-stars",
+          "name": "Asia Cup Rising Stars (Pakistan)",
+          "country": "Pakistan",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "cricket:hong-kong-hkpl-one-day-tournament",
+          "name": "HKPL One-Day Tournament (Hong Kong)",
+          "country": "Hong Kong",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 0
+        },
+        {
+          "id": "cricket:south-africa-csa-provincial-one-day-challenge-division-two",
+          "name": "CSA Provincial One-Day Challenge Division Two (South Africa)",
+          "country": "South Africa",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "cricket:world-england-in-australia",
+          "name": "England in Australia",
+          "country": "World",
+          "discipline": null,
+          "matches": 1,
+          "finished": 0,
+          "upcoming": 1
+        },
+        {
+          "id": "cricket:world-india-in-new-zealand",
+          "name": "India in New Zealand",
+          "country": "World",
           "discipline": null,
           "matches": 1,
           "finished": 0,
