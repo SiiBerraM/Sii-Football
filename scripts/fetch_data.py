@@ -60,7 +60,7 @@ def is_allowed_by_robots(url: str) -> bool:
         return True
 
 
-def fetch_bytes(url: str, timeout: int = 25) -> bytes:
+def fetch_bytes(url: str, timeout: int = 12) -> bytes:
     req = Request(url, headers={"User-Agent": USER_AGENT})
     with urlopen(req, timeout=timeout) as resp:
         return resp.read()

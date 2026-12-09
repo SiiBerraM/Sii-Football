@@ -23,7 +23,7 @@ for r in json.load(open(V1, encoding="utf-8"))["data"]:
         "away_score": r["away_team"].get("score"),
         "venue": r.get("venue"),
         "source_name": "Manual verification (WAFF 2026)" if manual else r["competition"],
-        "source_url": None if manual else r["source_url"],
+        "source_url": "https://amputeefootball.org/world-cup-2026/" if manual else r["source_url"],
         "fetched_at": r.get("source_updated_at"),
         "is_stale": r.get("is_stale", False),
         "source_updated_at": r.get("source_updated_at"),

@@ -29,7 +29,7 @@ jobs:
 
       - name: Fetch and parse para-football data
         run: |
-          python scripts/fetch_data.py
+          timeout 420 python scripts/fetch_data.py || echo "::warning::fetch_data timed out"
           python scripts/parse_leagues.py
           python scripts/parse_standings.py
           python scripts/sanitize_news.py
@@ -37,7 +37,7 @@ jobs:
           python scripts/quality_gate.py
           python scripts/clean_api.py
           python scripts/validate_api.py
-          TSDB_MAX_NEW=300 python scripts/fetch_logos.py || echo "::warning::logo import failed"
+          TSDB_MAX_NEW=40 timeout 240 python scripts/fetch_logos.py || echo "::warning::logo import failed"
           python scripts/quality_gate.py --score
           python - << 'PY'
           import json, os, subprocess, sys
