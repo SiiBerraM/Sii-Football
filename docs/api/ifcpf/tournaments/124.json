@@ -1,0 +1,41 @@
+{
+ "id": 124,
+ "name": "2025 ASEAN Para Games",
+ "country": "Thailand",
+ "matches": [
+  {
+   "match_id": "ifcpf-864",
+   "round": "Round 1",
+   "date_utc": "2026-01-19T15:00:00Z",
+   "kickoff_local": "15:00",
+   "status": "finished",
+   "home_team": "Indonesia",
+   "away_team": "Malaysia",
+   "home_score": 3,
+   "away_score": 0,
+   "venue": "Nakhon Ratchasima",
+   "referee": null,
+   "source_url": "https://www.ifcpf.com/tournaments/match/864"
+  },
+  {
+   "match_id": "ifcpf-873",
+   "round": "Round 2",
+   "date_utc": "2026-01-25T15:00:00Z",
+   "kickoff_local": "15:00",
+   "status": "finished",
+   "home_team": "Indonesia",
+   "away_team": "Malaysia",
+   "home_score": 7,
+   "away_score": 0,
+   "venue": "Nakhon Ratchasima",
+   "referee": null,
+   "source_url": "https://www.ifcpf.com/tournaments/match/873"
+  }
+ ],
+ "standings": [],
+ "start": "2026-01-19",
+ "end": "2026-01-25",
+ "source_name": "IFCPF",
+ "source_url": "https://www.ifcpf.com/tournaments/view/124",
+ "updated_at": "2026-12-09T23:02:58Z"
+}

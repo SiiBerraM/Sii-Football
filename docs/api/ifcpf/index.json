@@ -1,0 +1,139 @@
+{
+ "name": "IFCPF Para Football (CP Football)",
+ "source": "https://www.ifcpf.com",
+ "updated_at": "2026-12-09T23:02:58Z",
+ "count": 13,
+ "matches": 211,
+ "tournaments": [
+  {
+   "id": 122,
+   "name": "2026 IFCPF Women's World Cup",
+   "country": "United States",
+   "start": "2026-10-15",
+   "end": "2026-10-23",
+   "matches": 16,
+   "standings": 7,
+   "file": "/api/ifcpf/tournaments/122.json"
+  },
+  {
+   "id": 121,
+   "name": "2026 IFCPF Men's World Cup",
+   "country": "United States",
+   "start": "2026-10-14",
+   "end": "2026-10-24",
+   "matches": 36,
+   "standings": 12,
+   "file": "/api/ifcpf/tournaments/121.json"
+  },
+  {
+   "id": 123,
+   "name": "2026 IFCPF World Championships",
+   "country": "England",
+   "start": "2026-08-18",
+   "end": "2026-08-23",
+   "matches": 10,
+   "standings": 4,
+   "file": "/api/ifcpf/tournaments/123.json"
+  },
+  {
+   "id": 124,
+   "name": "2025 ASEAN Para Games",
+   "country": "Thailand",
+   "start": "2026-01-19",
+   "end": "2026-01-25",
+   "matches": 2,
+   "standings": 0,
+   "file": "/api/ifcpf/tournaments/124.json"
+  },
+  {
+   "id": 114,
+   "name": "2025 IFCPF Men's Asia-Oceania Cup",
+   "country": "Indonesia",
+   "start": "2025-11-16",
+   "end": "2025-11-22",
+   "matches": 16,
+   "standings": 7,
+   "file": "/api/ifcpf/tournaments/114.json"
+  },
+  {
+   "id": 118,
+   "name": "Juegos Parapanamericanos Juveniles Santiago  2025",
+   "country": "Chile",
+   "start": "2025-11-04",
+   "end": "2025-11-09",
+   "matches": 12,
+   "standings": 5,
+   "file": "/api/ifcpf/tournaments/118.json"
+  },
+  {
+   "id": 117,
+   "name": "2025 IFCPF Men's Copa America",
+   "country": "Uruguay",
+   "start": "2025-10-11",
+   "end": "2025-10-18",
+   "matches": 16,
+   "standings": 7,
+   "file": "/api/ifcpf/tournaments/117.json"
+  },
+  {
+   "id": 113,
+   "name": "2025 IFCPF Women's Intercontinental Cup",
+   "country": "England",
+   "start": "2025-08-18",
+   "end": "2025-08-23",
+   "matches": 12,
+   "standings": 5,
+   "file": "/api/ifcpf/tournaments/113.json"
+  },
+  {
+   "id": 112,
+   "name": "2025 IFCPF Men's Euros",
+   "country": "England",
+   "start": "2025-08-15",
+   "end": "2025-08-23",
+   "matches": 19,
+   "standings": 8,
+   "file": "/api/ifcpf/tournaments/112.json"
+  },
+  {
+   "id": 108,
+   "name": "2024 IFCPF Women's World Cup",
+   "country": "Spain",
+   "start": "2024-11-14",
+   "end": "2024-11-19",
+   "matches": 12,
+   "standings": 5,
+   "file": "/api/ifcpf/tournaments/108.json"
+  },
+  {
+   "id": 107,
+   "name": "2024 IFCPF Men's World Cup",
+   "country": "Spain",
+   "start": "2024-11-09",
+   "end": "2024-11-22",
+   "matches": 43,
+   "standings": 15,
+   "file": "/api/ifcpf/tournaments/107.json"
+  },
+  {
+   "id": 111,
+   "name": "2024 IFCPF Club World Cup",
+   "country": "Spain",
+   "start": "2024-07-03",
+   "end": "2024-07-07",
+   "matches": 5,
+   "standings": 3,
+   "file": "/api/ifcpf/tournaments/111.json"
+  },
+  {
+   "id": 109,
+   "name": "2024 IFCPF Men's World Championships",
+   "country": "Spain",
+   "start": "2024-04-11",
+   "end": "2024-04-18",
+   "matches": 12,
+   "standings": 5,
+   "file": "/api/ifcpf/tournaments/109.json"
+  }
+ ]
+}

@@ -26,6 +26,7 @@ def main():
     ofb = load("openfootball/index.json")
     ofw = load("openfootball-world/leagues.json")
     tsd = load("thesportsdb/index.json")
+    ifc = load("ifcpf/index.json")
     stale = sum(1 for l in ofw.get("leagues", []) if l.get("stale"))
     datasets = [
         {"id": "core", "name": "Sii-Football Core", "name_ar": "البيانات الأساسية",
@@ -58,6 +59,13 @@ def main():
          "counts": {"leagues": ofw.get("count"), "matches": sum(l.get("matches", 0) for l in ofw.get("leagues", [])), "stale_leagues": stale},
          "endpoints": {"index": "/api/openfootball-world/index.json", "leagues": "/api/openfootball-world/leagues.json",
                        "league": "/api/openfootball-world/leagues/{id}.json"}},
+        {"id": "ifcpf", "name": "IFCPF - CP Football tournaments", "name_ar": "IFCPF - بطولات كرة القدم للشلل الدماغي",
+         "description": "Matches, results and group standings of IFCPF CP Football tournaments since 2024, one file per tournament.",
+         "description_ar": "مباريات ونتائج وترتيب مجموعات بطولات IFCPF لكرة القدم للشلل الدماغي منذ 2024، لكل بطولة ملفها.",
+         "license": "Public facts from ifcpf.com, source credited", "attribution": "Required: IFCPF (ifcpf.com)", "update": "every 6 hours", "status": "live",
+         "updated_at": ifc.get("updated_at"),
+         "counts": {"tournaments": ifc.get("count"), "matches": ifc.get("matches")},
+         "endpoints": {"index": "/api/ifcpf/index.json", "tournament": "/api/ifcpf/tournaments/{id}.json", "page": "/ifcpf.html"}},
         {"id": "thesportsdb", "name": "TheSportsDB (sample)", "name_ar": "TheSportsDB (عينة)",
          "description": "Small sample from TheSportsDB free test key: 10 football leagues, teams of one league, a few matches and standings with badges.",
          "description_ar": "عينة صغيرة من المفتاح التجريبي المجاني لـ TheSportsDB: 10 دوريات وفرق دوري واحد وبعض المباريات والترتيب مع الشعارات.",

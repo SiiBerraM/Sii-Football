@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-09T21:27:40Z",
+ "updated_at": "2026-12-09T23:02:58Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -97,6 +97,27 @@
     "index": "/api/openfootball-world/index.json",
     "leagues": "/api/openfootball-world/leagues.json",
     "league": "/api/openfootball-world/leagues/{id}.json"
+   }
+  },
+  {
+   "id": "ifcpf",
+   "name": "IFCPF - CP Football tournaments",
+   "name_ar": "IFCPF - بطولات كرة القدم للشلل الدماغي",
+   "description": "Matches, results and group standings of IFCPF CP Football tournaments since 2024, one file per tournament.",
+   "description_ar": "مباريات ونتائج وترتيب مجموعات بطولات IFCPF لكرة القدم للشلل الدماغي منذ 2024، لكل بطولة ملفها.",
+   "license": "Public facts from ifcpf.com, source credited",
+   "attribution": "Required: IFCPF (ifcpf.com)",
+   "update": "every 6 hours",
+   "status": "live",
+   "updated_at": "2026-12-09T23:02:58Z",
+   "counts": {
+    "tournaments": 13,
+    "matches": 211
+   },
+   "endpoints": {
+    "index": "/api/ifcpf/index.json",
+    "tournament": "/api/ifcpf/tournaments/{id}.json",
+    "page": "/ifcpf.html"
    }
   },
   {

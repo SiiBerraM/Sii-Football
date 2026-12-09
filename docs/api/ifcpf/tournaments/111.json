@@ -1,0 +1,114 @@
+{
+ "id": 111,
+ "name": "2024 IFCPF Club World Cup",
+ "country": "Spain",
+ "matches": [
+  {
+   "match_id": "ifcpf-697",
+   "round": "Men's Friendlies",
+   "date_utc": "2024-07-03T18:30:00Z",
+   "kickoff_local": "18:30",
+   "status": "finished",
+   "home_team": "FC Storebælt",
+   "away_team": "SJK",
+   "home_score": 3,
+   "away_score": 3,
+   "venue": "Agapito Fernandez",
+   "referee": "Yevay",
+   "source_url": "https://www.ifcpf.com/tournaments/match/697"
+  },
+  {
+   "match_id": "ifcpf-703",
+   "round": "Club World Cup matches",
+   "date_utc": "2024-07-04T19:00:00Z",
+   "kickoff_local": "19:00",
+   "status": "finished",
+   "home_team": "FC Storebælt",
+   "away_team": "FECPC",
+   "home_score": 2,
+   "away_score": 11,
+   "venue": "Agapito Fernandez",
+   "referee": "Nina Torralbo Lopez",
+   "source_url": "https://www.ifcpf.com/tournaments/match/703"
+  },
+  {
+   "match_id": "ifcpf-704",
+   "round": "Club World Cup matches",
+   "date_utc": "2024-07-05T19:00:00Z",
+   "kickoff_local": "19:00",
+   "status": "finished",
+   "home_team": "SJK",
+   "away_team": "FECPC",
+   "home_score": 1,
+   "away_score": 6,
+   "venue": "Agapito Fernandez",
+   "referee": "Jordi Cerda Belda",
+   "source_url": "https://www.ifcpf.com/tournaments/match/704"
+  },
+  {
+   "match_id": "ifcpf-701",
+   "round": "Women's Friendlies",
+   "date_utc": "2024-07-06T11:00:00Z",
+   "kickoff_local": "11:00",
+   "status": "finished",
+   "home_team": "Catalonia",
+   "away_team": "Denmark",
+   "home_score": 2,
+   "away_score": 5,
+   "venue": "Agapito Fernandez",
+   "referee": "Lucia Alvarez Pardo",
+   "source_url": "https://www.ifcpf.com/tournaments/match/701"
+  },
+  {
+   "match_id": "ifcpf-705",
+   "round": "Club World Cup matches",
+   "date_utc": "2024-07-07T09:30:00Z",
+   "kickoff_local": "09:30",
+   "status": "finished",
+   "home_team": "FC Storebælt",
+   "away_team": "SJK",
+   "home_score": 1,
+   "away_score": 2,
+   "venue": "Agapito Fernandez",
+   "referee": "Nabil Ghofal Azami",
+   "source_url": "https://www.ifcpf.com/tournaments/match/705"
+  }
+ ],
+ "standings": [
+  {
+   "group": "Group A",
+   "position": 1,
+   "team": "FECPC",
+   "played": 2,
+   "won": 2,
+   "drawn": 0,
+   "lost": 0,
+   "points": 6
+  },
+  {
+   "group": "Group A",
+   "position": 2,
+   "team": "SJK",
+   "played": 2,
+   "won": 1,
+   "drawn": 0,
+   "lost": 1,
+   "points": 3
+  },
+  {
+   "group": "Group A",
+   "position": 3,
+   "team": "FC Storebælt",
+   "played": 2,
+   "won": 0,
+   "drawn": 0,
+   "lost": 2,
+   "points": 0
+  }
+ ],
+ "start": "2024-07-03",
+ "end": "2024-07-07",
+ "source_name": "IFCPF",
+ "source_url": "https://www.ifcpf.com/tournaments/view/111",
+ "updated_at": "2026-12-09T23:02:58Z"
+}
