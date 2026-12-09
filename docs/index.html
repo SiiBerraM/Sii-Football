@@ -1,295 +1,213 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Sii-API — موسوعة البيانات الرياضية المفتوحة</title>
-  <meta name="description" content="واجهة API مفتوحة ومجانية لبيانات كرة القدم للمعاقين والرياضات الأخرى: بطولات وفرق ومباريات وترتيب وأخبار. من تطوير بيرة، ويستخدمها تطبيق SiiMatchMind." />
-  <link rel="canonical" href="https://siiberram.github.io/Sii-Football/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Sii-API — موسوعة البيانات الرياضية المفتوحة" />
-  <meta property="og:description" content="واجهة API مفتوحة ومجانية لبيانات كرة القدم للمعاقين والرياضات الأخرى: بطولات وفرق ومباريات وترتيب وأخبار. من تطوير بيرة، ويستخدمها تطبيق SiiMatchMind." />
-  <meta property="og:url" content="https://siiberram.github.io/Sii-Football/" />
-  <meta name="twitter:card" content="summary" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Sii-Football", "url": "https://siiberram.github.io/Sii-Football/", "inLanguage": "ar", "description": "واجهة API مفتوحة ومجانية لبيانات كرة القدم للمعاقين والرياضات الأخرى: بطولات وفرق ومباريات وترتيب وأخبار. من تطوير بيرة، ويستخدمها تطبيق SiiMatchMind.", "publisher": {"@type": "Organization", "name": "Sii-Football", "url": "https://siiberram.github.io/Sii-Football/"}}</script>
-  <style>
-    :root {
-      --bg: #071226;
-      --card: #0e1e3a;
-      --card-2: #13284d;
-      --gold: #f5b727;
-      --text: #f8fafc;
-      --muted: #cbd5e1;
-      --border: rgba(245, 183, 39, 0.25);
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top, #122952, var(--bg) 65%);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    .wrap {
-      max-width: 920px;
-      margin: 0 auto;
-      padding: 28px 18px 56px;
-    }
-    .top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-bottom: 24px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-    .brand img {
-      width: 64px;
-      height: 64px;
-      border-radius: 14px;
-      border: 1.5px solid var(--gold);
-      object-fit: cover;
-      background: #09172e;
-    }
-    .brand h1 {
-      margin: 0;
-      font-size: 1.45rem;
-      color: var(--gold);
-    }
-    .brand p {
-      margin: 2px 0 0;
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-    .langs {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .langs button {
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 6px 12px;
-      border-radius: 8px;
-      cursor: pointer;
-      font-weight: 700;
-    }
-    .langs button.active {
-      background: var(--gold);
-      color: #071226;
-      border-color: var(--gold);
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 20px;
-      margin-bottom: 18px;
-    }
-    .support-card {
-      background: linear-gradient(135deg, rgba(245, 183, 39, 0.14), rgba(19, 40, 77, 0.95));
-      border: 1.5px solid var(--gold);
-    }
-    h2 {
-      margin: 0 0 10px;
-      font-size: 1.15rem;
-      color: var(--gold);
-    }
-    p { margin: 0 0 12px; color: var(--muted); }
-    p:last-child { margin-bottom: 0; }
-    .actions {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-top: 14px;
-    }
-    .paypal-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: #ffc439;
-      color: #0b1936;
-      text-decoration: none;
-      font-weight: 800;
-      padding: 10px 18px;
-      border-radius: 10px;
-      border: none;
-      cursor: pointer;
-    }
-    .link-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--card-2);
-      color: var(--text);
-      text-decoration: none;
-      font-weight: 700;
-      padding: 10px 16px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 10px;
-      margin-top: 10px;
-    }
-    .ep {
-      display: block;
-      background: var(--card-2);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 10px;
-      padding: 10px 12px;
-      color: var(--text);
-      text-decoration: none;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.85rem;
-    }
-    .ep:hover { border-color: var(--gold); }
-  </style>
-  <link rel="icon" type="image/jpeg" href="./assets/sii-api-logo.jpg" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sii-Football — بيانات كرة القدم المفتوحة والمجانية</title>
+<meta name="description" content="Sii-Football: واجهة API ومكتبة بيانات مفتوحة ومجانية لكرة القدم: دوريات وفرق ومباريات وترتيب من أفريقيا وآسيا والأمريكتين وأوروبا، للمطورين والمستخدمين." />
+<link rel="canonical" href="https://siiberram.github.io/Sii-Football/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Sii-Football — بيانات كرة القدم المفتوحة والمجانية" />
+<meta property="og:description" content="API ومكتبة بيانات كرة قدم مفتوحة ومجانية للمطورين والمستخدمين." />
+<meta property="og:url" content="https://siiberram.github.io/Sii-Football/" />
+<meta name="twitter:card" content="summary" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Sii-Football","url":"https://siiberram.github.io/Sii-Football/","inLanguage":["ar","en","fr","es"],"description":"Free and open football data API and data library."}</script>
+<link rel="icon" type="image/jpeg" href="./assets/sii-api-logo.jpg" />
+<style>
+:root{--bg:#071226;--bg2:#0b1b36;--card:#0e1e3a;--card2:#13284d;--gold:#f5b727;--gold2:#ffd36b;--text:#f8fafc;--muted:#b8c4d6;--line:rgba(245,183,39,.22);--ok:#34d399}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Roboto,sans-serif;background:radial-gradient(1200px 600px at 50% -10%,#16346a,var(--bg) 60%);background-color:var(--bg);color:var(--text);line-height:1.7}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+header.site{position:sticky;top:0;z-index:10;background:rgba(7,18,38,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--gold);object-fit:cover}
+.brand b{font-size:1.15rem;color:var(--gold);letter-spacing:.3px}
+nav.menu{display:flex;gap:4px;flex-wrap:wrap}
+nav.menu a{text-decoration:none;color:var(--muted);padding:8px 12px;border-radius:8px;font-size:.92rem}
+nav.menu a:hover{color:var(--gold);background:rgba(245,183,39,.08)}
+.langs{display:flex;gap:6px}
+.langs button{background:var(--card);color:var(--text);border:1px solid var(--line);padding:6px 11px;border-radius:8px;cursor:pointer;font:inherit;font-size:.85rem;font-weight:700;min-height:36px}
+.langs button.active{background:var(--gold);color:#071226;border-color:var(--gold)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.hero{padding:56px 0 34px;text-align:center}
+.hero .tag{display:inline-block;border:1px solid var(--line);color:var(--gold2);padding:4px 14px;border-radius:999px;font-size:.85rem;background:rgba(245,183,39,.07)}
+.hero h1{margin:16px 0 12px;font-size:clamp(1.8rem,5vw,3rem);line-height:1.25}
+.hero h1 span{background:linear-gradient(90deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:720px;margin:0 auto 24px;color:var(--muted);font-size:1.05rem}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;padding:12px 22px;border-radius:12px;border:1px solid var(--line);background:var(--card2);min-height:46px}
+.btn.primary{background:linear-gradient(135deg,var(--gold),#e39b0b);color:#101a30;border-color:transparent}
+.btn:hover{transform:translateY(-1px)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:10px 0 8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.stat b{display:block;font-size:1.7rem;color:var(--gold);line-height:1.2}
+.stat span{color:var(--muted);font-size:.88rem}
+section.blk{padding:38px 0 6px}
+.sec-h{display:flex;align-items:center;gap:12px;margin:0 0 6px}
+.sec-h:before{content:"";width:5px;height:26px;border-radius:3px;background:var(--gold)}
+.sec-h h2{margin:0;font-size:1.45rem}
+.sec-p{color:var(--muted);margin:0 0 18px;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card .ic{font-size:1.6rem}
+.card h3{margin:8px 0 6px;font-size:1.05rem;color:var(--gold2)}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.card .more{display:inline-block;margin-top:12px;color:var(--gold);font-weight:700;text-decoration:none;font-size:.92rem}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}
+@media(max-width:760px){.about{grid-template-columns:1fr}nav.menu{display:none}}
+.about ul{margin:0;padding-inline-start:20px;color:var(--muted)}
+.about li{margin:6px 0}
+.support{background:linear-gradient(135deg,rgba(245,183,39,.16),rgba(19,40,77,.96));border:1.5px solid var(--gold);border-radius:20px;padding:26px}
+.support h3{margin:0 0 8px;color:var(--gold2)}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
+.way{background:rgba(7,18,38,.55);border:1px solid var(--line);border-radius:12px;padding:14px}
+.way b{display:block;color:var(--gold2);margin-bottom:2px}
+.way span{color:var(--muted);font-size:.92rem}
+.paypal{background:#ffc439;color:#0b1936;border:none}
+details.ds{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+details.ds summary{cursor:pointer;padding:14px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:10px;min-height:48px;align-items:center}
+details.ds summary::-webkit-details-marker{display:none}
+details.ds summary small{color:var(--muted);font-weight:500}
+details.ds[open] summary{border-bottom:1px solid var(--line);color:var(--gold)}
+.eps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px;padding:14px}
+.ep{display:block;background:var(--card2);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:9px 12px;text-decoration:none;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.82rem;direction:ltr;text-align:left;word-break:break-all}
+.ep:hover{border-color:var(--gold)}
+footer.site{margin-top:56px;background:#050e1e;border-top:1px solid var(--line)}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px;padding:38px 0 22px}
+@media(max-width:820px){.fgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.fgrid{grid-template-columns:1fr}}
+.fgrid h4{margin:0 0 10px;color:var(--gold);font-size:.98rem}
+.fgrid p{margin:8px 0 0;color:var(--muted);font-size:.9rem}
+.fgrid ul{list-style:none;margin:0;padding:0}
+.fgrid li{margin:2px 0}
+.fgrid li a{display:inline-block;padding:5px 0;color:var(--muted);text-decoration:none;font-size:.93rem}
+.fgrid li a:hover{color:var(--gold)}
+.copy{border-top:1px solid rgba(255,255,255,.08);padding:16px 0 26px;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+</style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="top">
-      <div class="brand">
-        <img src="./assets/sii-api-logo.jpg" alt="Sii-API Icon" />
-        <div>
-          <h1 id="title">Sii-API — موسوعة البيانات الرياضية المفتوحة</h1>
-          <p id="subtitle">بيانات وموسوعة رياضية مجانية ومفتوحة لتطبيقاتك وللمطورين حول العالم</p>
-        </div>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="./"><img src="./assets/sii-api-logo.jpg" alt="Sii-Football" /><b>Sii-Football</b></a>
+  <nav class="menu" aria-label="main">
+    <a href="#services" data-i="nav_services">الخدمات</a><a href="#about" data-i="nav_about">من نحن</a><a href="#support" data-i="nav_support">ادعمنا</a><a href="#api" data-i="nav_api">الواجهات</a><a href="datasets.html" data-i="nav_lib">المكتبة</a>
+  </nav>
+  <div class="langs"><button type="button" data-lang="ar" class="active">العربية</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="fr">FR</button><button type="button" data-lang="es">ES</button></div>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="tag" data-i="tag">مفتوح · مجاني · بلا مفاتيح</span>
+    <h1><span data-i="h1">بيانات كرة القدم للجميع</span></h1>
+    <p data-i="lead">واجهة API ومكتبة بيانات مفتوحة ومجانية: دوريات وفرق ومباريات وترتيب من أفريقيا وآسيا والأمريكتين وأوروبا، منظّمة وموثّقة وجاهزة للاستخدام في تطبيقاتك ومشاريعك.</p>
+    <div class="cta">
+      <a class="btn primary" href="datasets.html" data-i="cta1">📚 تصفّح مكتبة البيانات</a>
+      <a class="btn" href="#api" data-i="cta2">الواجهات والروابط</a>
+      <a class="btn" href="#support" data-i="cta3">♥ ادعم الخدمة</a>
+    </div>
+  </section>
+
+  <div class="stats" id="stats" aria-live="polite"></div>
+
+  <section class="blk" id="services">
+    <div class="sec-h"><h2 data-i="s_title">خدماتنا المجانية</h2></div>
+    <p class="sec-p" data-i="s_sub">كل ما نقدّمه متاح دون تسجيل أو رسوم أو حدود طلبات من جهتنا.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">🌍</div><h3 data-i="c1t">دوريات العالم</h3><p data-i="c1p">أكثر من 100 دوري وكأس من أفريقيا وآسيا والأمريكتين وأوروبا، لكل دوري ملف مستقل.</p><a class="more" href="datasets.html" data-i="more">اعرف المزيد ←</a></div>
+      <div class="card"><div class="ic">📊</div><h3 data-i="c2t">ترتيب ونتائج</h3><p data-i="c2p">مباريات ونتائج الدوريات الكبرى مع جداول ترتيب محسوبة وتُحدَّث تلقائياً كل يوم.</p><a class="more" href="datasets.html" data-i="more">اعرف المزيد ←</a></div>
+      <div class="card"><div class="ic">🏆</div><h3 data-i="c3t">بطولات الهواة</h3><p data-i="c3p">نوفّر بيانات دوريات الهواة التي لا تغطيها المصادر الكبرى، بدءاً بالدوري المغربي للهواة.</p><a class="more" href="api/manual/index.json" data-i="more">اعرف المزيد ←</a></div>
+      <div class="card"><div class="ic">🧩</div><h3 data-i="c4t">API بسيط ومفتوح</h3><p data-i="c4p">ملفات JSON بصيغة UTF-8 تعمل مباشرة من المتصفح (CORS مفتوح) دون مفتاح أو تسجيل.</p><a class="more" href="api/datasets.json" data-i="more">اعرف المزيد ←</a></div>
+      <div class="card"><div class="ic">📚</div><h3 data-i="c5t">مكتبة منظّمة</h3><p data-i="c5p">كل مجموعة بيانات موثّقة: مصدرها، ترخيصها، تاريخ تحديثها، وأعدادها الحقيقية.</p><a class="more" href="datasets.html" data-i="more">اعرف المزيد ←</a></div>
+      <div class="card"><div class="ic">⚖️</div><h3 data-i="c6t">شفافية وترخيص</h3><p data-i="c6p">ننشر فقط ما يسمح الترخيص بنشره، ونذكر مصدر كل شعار وكل مجموعة بيانات.</p><a class="more" href="api/disclaimer.json" data-i="more">اعرف المزيد ←</a></div>
+    </div>
+  </section>
+
+  <section class="blk" id="about">
+    <div class="sec-h"><h2 data-i="a_title">من نحن وما هدفنا</h2></div>
+    <div class="about">
+      <div class="card"><p data-i="a_p1">Sii-Football مشروع مستقل يجمع بيانات كرة القدم في مكان واحد منظّم ويقدّمها مجاناً للمطورين والمستخدمين، حتى لا يضطر أحد لبناء قاعدة بيانات من الصفر.</p><p style="margin-top:12px" data-i="a_p2">نؤمن أن البيانات الرياضية الدقيقة يجب أن تكون في متناول الجميع، وخاصة الدوريات الصغيرة والمحلية التي تُهمَل غالباً.</p></div>
+      <div class="card"><h3 style="margin-top:0" data-i="a_goals">أهدافنا</h3><ul>
+        <li data-i="g1">تغطية أكبر عدد ممكن من الدوريات حول العالم.</li>
+        <li data-i="g2">بيانات صحيحة وموثّقة المصدر والترخيص.</li>
+        <li data-i="g3">واجهة مجانية ومستقرة وسهلة الاستخدام.</li>
+        <li data-i="g4">إبراز بطولات الهواة والدوريات المحلية.</li></ul></div>
+    </div>
+  </section>
+
+  <section class="blk" id="support">
+    <div class="support">
+      <h3 style="font-size:1.35rem" data-i="sp_title">لماذا نحتاج دعمكم؟</h3>
+      <p style="color:var(--muted);margin:0" data-i="sp_p">الخدمة مجانية بالكامل وستبقى كذلك. دعمكم الاختياري يساعدنا على تغطية التكاليف وتطوير المنصة: إضافة دوريات جديدة، تحسين جودة البيانات، توسيع اللغات والتوثيق.</p>
+      <div class="ways">
+        <div class="way"><b data-i="w1t">♥ تبرّع اختياري</b><span data-i="w1p">أي مبلغ يساهم في استمرار الخدمة مجانية.</span></div>
+        <div class="way"><b data-i="w2t">🛠 استخدمها وأخبرنا</b><span data-i="w2p">جرّب الواجهات وأبلغنا عن أي خطأ أو نقص عبر GitHub.</span></div>
+        <div class="way"><b data-i="w3t">📣 انشر الخبر</b><span data-i="w3p">شارك المشروع مع المطورين وأصدقائك.</span></div>
+        <div class="way"><b data-i="w4t">🤝 ساهم بالبيانات</b><span data-i="w4p">لديك دوري محلي أو شعارات بإذن أصحابها؟ راسلنا عبر GitHub لإضافتها.</span></div>
       </div>
-      <div class="langs">
-        <button type="button" data-lang="ar" class="active">العربية</button>
-        <button type="button" data-lang="en">English</button>
-        <button type="button" data-lang="fr">Français</button>
-        <button type="button" data-lang="es">Español</button>
+      <div class="cta" style="justify-content:flex-start">
+        <a class="btn paypal" href="https://www.paypal.com/ncp/payment/EY5BNZ6VKRBD4" target="_blank" rel="noopener noreferrer">PayPal — <span data-i="pp">ادعم استمرار المنصة</span></a>
+        <a class="btn" href="https://github.com/SiiBerraM/Sii-Football/issues" target="_blank" rel="noopener noreferrer" data-i="gh">GitHub — اقتراحات وأخطاء</a>
       </div>
     </div>
+  </section>
 
-    <section class="card support-card">
-      <h2 id="supportTitle">لماذا يوجد زر الدعم عبر PayPal؟</h2>
-      <p id="supportBody">
-        هذه المنصة وموسوعة البيانات الرياضية مفتوحة ومجانية بالكامل للجميع — للمستخدمين والمطورين في كل مكان دون أي رسوم أو قيود. مساهمتك الاختيارية عبر PayPal تساعدنا على تطوير الأدوات وتوسيع الرياضات واللغات والبيانات لتبقى الخدمة مجانية ومتاحة للجميع.
-      </p>
-      <div class="actions">
-        <!-- ضع رابط PayPal الخاص بك مكان # أدناه عند التجهيز -->
-        <a id="paypalBtn" class="paypal-btn" href="https://www.paypal.com/ncp/payment/EY5BNZ6VKRBD4" target="_blank" rel="noopener noreferrer">
-          PayPal — <span id="paypalLabel">ادعم استمرار المنصة</span>
-        </a>
-        <a class="link-btn" href="api/index.json" target="_blank" rel="noopener">/api/index.json</a>
-        <a class="link-btn" href="api/encyclopedia.json" target="_blank" rel="noopener">/api/encyclopedia.json</a>
-      </div>
-    </section>
+  <section class="blk" id="api">
+    <div class="sec-h"><h2 data-i="e_title">الواجهات المتاحة (Open JSON)</h2></div>
+    <p class="sec-p" data-i="e_sub">الفهرس الكامل: <a href="api/datasets.json" style="color:var(--gold)">/api/datasets.json</a></p>
+    <details class="ds" open><summary>Core <small data-i="d_core">البيانات الأساسية</small></summary><div class="eps">
+      <a class="ep" href="api/index.json">/api/index.json</a><a class="ep" href="api/encyclopedia.json">/api/encyclopedia.json</a><a class="ep" href="api/support.json">/api/support.json</a>
+      <a class="ep" href="api/leagues.json">/api/leagues.json</a><a class="ep" href="api/teams.json">/api/teams.json</a><a class="ep" href="api/matches.json">/api/matches.json</a>
+      <a class="ep" href="api/sports/football.json">/api/sports/football.json</a><a class="ep" href="api/sports/basketball.json">/api/sports/basketball.json</a><a class="ep" href="api/sports/tennis.json">/api/sports/tennis.json</a>
+      <a class="ep" href="api/sports/handball.json">/api/sports/handball.json</a><a class="ep" href="api/sports/volleyball.json">/api/sports/volleyball.json</a><a class="ep" href="api/sports/formula-1.json">/api/sports/formula-1.json</a>
+      <a class="ep" href="api/sports/combat-sports.json">/api/sports/combat-sports.json</a><a class="ep" href="api/sports/athletics.json">/api/sports/athletics.json</a></div></details>
+    <details class="ds"><summary>Manual <small data-i="d_man">دوريات الهواة</small></summary><div class="eps">
+      <a class="ep" href="api/manual/index.json">/api/manual/index.json</a><a class="ep" href="api/manual/morocco-amateur-d10.json">/api/manual/morocco-amateur-d10.json</a></div></details>
+    <details class="ds"><summary>openfootball <small data-i="d_of">الدوريات الكبرى · CC0</small></summary><div class="eps">
+      <a class="ep" href="api/openfootball/index.json">/api/openfootball/index.json</a><a class="ep" href="api/openfootball/leagues.json">/api/openfootball/leagues.json</a><a class="ep" href="api/openfootball/teams.json">/api/openfootball/teams.json</a>
+      <a class="ep" href="api/openfootball/matches.json">/api/openfootball/matches.json</a><a class="ep" href="api/openfootball/standings.json">/api/openfootball/standings.json</a></div></details>
+    <details class="ds"><summary>openfootball-world <small data-i="d_ofw">دوريات العالم · CC0</small></summary><div class="eps">
+      <a class="ep" href="api/openfootball-world/index.json">/api/openfootball-world/index.json</a><a class="ep" href="api/openfootball-world/leagues.json">/api/openfootball-world/leagues.json</a><a class="ep" href="api/openfootball-world/leagues/ofbw-africa-morocco-ma1.json">/api/openfootball-world/leagues/{id}.json</a></div></details>
+    <details class="ds"><summary>TheSportsDB <small data-i="d_tsd">عيّنة</small></summary><div class="eps">
+      <a class="ep" href="api/thesportsdb/index.json">/api/thesportsdb/index.json</a><a class="ep" href="api/thesportsdb/leagues.json">/api/thesportsdb/leagues.json</a><a class="ep" href="api/thesportsdb/teams.json">/api/thesportsdb/teams.json</a>
+      <a class="ep" href="api/thesportsdb/matches.json">/api/thesportsdb/matches.json</a><a class="ep" href="api/thesportsdb/standings.json">/api/thesportsdb/standings.json</a></div></details>
+  </section>
+</main>
 
-    <section class="card">
-      <h2 id="endpointsTitle">نقاط النهاية المتاحة (Open JSON Endpoints)</h2>
-      <div class="grid">
-        <a class="ep" href="api/index.json">GET /api/index.json</a>
-        <a class="ep" href="api/encyclopedia.json">GET /api/encyclopedia.json</a>
-        <a class="ep" href="api/support.json">GET /api/support.json</a>
-        <a class="ep" href="api/sports/football.json">GET /api/sports/football.json</a>
-        <a class="ep" href="api/sports/basketball.json">GET /api/sports/basketball.json</a>
-        <a class="ep" href="api/sports/tennis.json">GET /api/sports/tennis.json</a>
-        <a class="ep" href="api/sports/handball.json">GET /api/sports/handball.json</a>
-        <a class="ep" href="api/sports/volleyball.json">GET /api/sports/volleyball.json</a>
-        <a class="ep" href="api/sports/formula-1.json">GET /api/sports/formula-1.json</a>
-        <a class="ep" href="api/sports/combat-sports.json">GET /api/sports/combat-sports.json</a>
-        <a class="ep" href="api/sports/athletics.json">GET /api/sports/athletics.json</a>
-        <a class="ep" href="api/manual/index.json">GET /api/manual/index.json</a>
-        <a class="ep" href="api/manual/morocco-amateur-d10.json">GET /api/manual/morocco-amateur-d10.json</a>
-        <a class="ep" href="api/openfootball/index.json">GET /api/openfootball/index.json</a>
-        <a class="ep" href="api/openfootball/leagues.json">GET /api/openfootball/leagues.json</a>
-        <a class="ep" href="api/openfootball/teams.json">GET /api/openfootball/teams.json</a>
-        <a class="ep" href="api/openfootball/matches.json">GET /api/openfootball/matches.json</a>
-        <a class="ep" href="api/openfootball/standings.json">GET /api/openfootball/standings.json</a>
-        <a class="ep" href="api/thesportsdb/index.json">GET /api/thesportsdb/index.json</a>
-        <a class="ep" href="api/thesportsdb/leagues.json">GET /api/thesportsdb/leagues.json</a>
-        <a class="ep" href="api/thesportsdb/teams.json">GET /api/thesportsdb/teams.json</a>
-        <a class="ep" href="api/thesportsdb/matches.json">GET /api/thesportsdb/matches.json</a>
-        <a class="ep" href="api/thesportsdb/standings.json">GET /api/thesportsdb/standings.json</a>
-        <a class="ep" href="api/openfootball-world/index.json">GET /api/openfootball-world/index.json</a>
-        <a class="ep" href="api/openfootball-world/leagues.json">GET /api/openfootball-world/leagues.json</a>
-        <a class="ep" href="api/openfootball-world/leagues/ofbw-africa-morocco-ma1.json">GET /api/openfootball-world/leagues/{id}.json</a>
-        <a class="ep" href="api/datasets.json">GET /api/datasets.json</a>
-        <a class="ep" href="datasets.html">📚 مكتبة البيانات (datasets.html)</a>
-      </div>
-    </section>
+<footer class="site"><div class="wrap">
+  <div class="fgrid">
+    <div><a class="brand" href="./"><img src="./assets/sii-api-logo.jpg" alt="" /><b>Sii-Football</b></a><p data-i="f_about">بيانات كرة القدم المفتوحة والمجانية للمطورين والمستخدمين.</p></div>
+    <div><h4 data-i="f1">الموقع</h4><ul><li><a href="./" data-i="f_home">الرئيسية</a></li><li><a href="#services" data-i="nav_services">الخدمات</a></li><li><a href="#about" data-i="nav_about">من نحن</a></li><li><a href="#support" data-i="nav_support">ادعمنا</a></li></ul></div>
+    <div><h4 data-i="f2">للمطورين</h4><ul><li><a href="datasets.html" data-i="nav_lib">المكتبة</a></li><li><a href="api/datasets.json">datasets.json</a></li><li><a href="api/index.json">index.json</a></li><li><a href="https://github.com/SiiBerraM/Sii-Football" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div>
+    <div><h4 data-i="f3">مشاريعنا</h4><ul><li><a href="https://siiberram.github.io/Sii-Football/">Sii-Football</a></li><li><a href="https://siiberram.github.io/siimatchmind-ai/" target="_blank" rel="noopener noreferrer">SiiMatchMind</a></li></ul></div>
   </div>
+  <div class="copy"><span>© 2026 Sii-Football</span><span data-i="f_lic">البيانات المنشورة بحسب ترخيص كل مجموعة (انظر المكتبة)</span></div>
+</div></footer>
 
-  <script>
-    (function () {
-      var i18n = {
-        ar: {
-          dir: "rtl", lang: "ar",
-          title: "Sii-API — موسوعة البيانات الرياضية المفتوحة",
-          subtitle: "بيانات وموسوعة رياضية مجانية ومفتوحة لتطبيقاتك وللمطورين حول العالم",
-          supportTitle: "لماذا يوجد زر الدعم عبر PayPal؟",
-          supportBody: "هذه المنصة وموسوعة البيانات الرياضية مفتوحة ومجانية بالكامل للجميع — للمستخدمين والمطورين في كل مكان دون أي رسوم أو قيود. مساهمتك الاختيارية عبر PayPal تساعدنا على تطوير الأدوات وتوسيع الرياضات واللغات والبيانات لتبقى الخدمة مجانية ومتاحة للجميع.",
-          paypalLabel: "ادعم استمرار المنصة",
-          endpointsTitle: "نقاط النهاية المتاحة (Open JSON Endpoints)"
-        },
-        en: {
-          dir: "ltr", lang: "en",
-          title: "Sii-API — Open Multi-Sport Encyclopedia",
-          subtitle: "Free and open sports data & encyclopedia for your apps and developers worldwide",
-          supportTitle: "Why is there a PayPal support button?",
-          supportBody: "This platform and multi-sport encyclopedia are 100% free and open to users and developers worldwide with zero paywalls or restrictions. Your voluntary PayPal contribution helps us expand sports, datasets, languages, and tooling while keeping open access free for everyone.",
-          paypalLabel: "Support the Platform",
-          endpointsTitle: "Available Open JSON Endpoints"
-        },
-        fr: {
-          dir: "ltr", lang: "fr",
-          title: "Sii-API — Encyclopédie Sportive Ouverte",
-          subtitle: "Données et encyclopédie sportives gratuites et ouvertes pour vos apps et développeurs",
-          supportTitle: "Pourquoi ce bouton de soutien PayPal ?",
-          supportBody: "Cette plateforme et cette encyclopédie multi-sports sont 100 % gratuites et ouvertes aux utilisateurs et développeurs du monde entier, sans abonnement ni restriction. Votre soutien volontaire via PayPal nous aide à enrichir les données, ajouter de nouveaux sports et langues, et garder l'accès libre pour tous.",
-          paypalLabel: "Soutenir la plateforme",
-          endpointsTitle: "Points d'accès JSON ouverts"
-        },
-        es: {
-          dir: "ltr", lang: "es",
-          title: "Sii-API — Enciclopedia Deportiva Abierta",
-          subtitle: "Datos y enciclopedia multideporte gratuitos y abiertos para tus apps y desarrolladores",
-          supportTitle: "¿Por qué existe el botón de apoyo por PayPal?",
-          supportBody: "Esta plataforma y enciclopedia multideporte son 100 % gratuitas y abiertas para usuarios y desarrolladores de todo el mundo, sin pagos ni restricciones. Tu aporte voluntario por PayPal ayuda a ampliar deportes, datos, idiomas y herramientas manteniendo el acceso libre para todos.",
-          paypalLabel: "Apoyar la plataforma",
-          endpointsTitle: "Endpoints JSON abiertos disponibles"
-        }
-      };
-
-      document.querySelectorAll(".langs button").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var code = btn.getAttribute("data-lang");
-          var cfg = i18n[code];
-          if (!cfg) return;
-          document.documentElement.lang = cfg.lang;
-          document.documentElement.dir = cfg.dir;
-          document.querySelectorAll(".langs button").forEach(function (b) {
-            b.classList.toggle("active", b === btn);
-          });
-          Object.keys(cfg).forEach(function (k) {
-            var el = document.getElementById(k);
-            if (el && k !== "dir" && k !== "lang") el.textContent = cfg[k];
-          });
-        });
-      });
-    })();
-  </script>
-<footer id="sii-clean-footer" style="margin:20px 0;padding:14px;border-top:1px solid rgba(128,128,128,0.25);font-size:0.92rem;line-height:1.7;">
-  <div id="about" style="font-weight:700;">À propos de nous · علينا</div>
-  <div>تجميع المواقع الاحترافية</div>
-  <div style="margin-top:6px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;">
-    <a href="https://siiberram.github.io/siimatchmind-ai/" style="padding:6px 12px;border-radius:8px;text-decoration:none;font-weight:600;border:1px solid currentColor;">SiiMatchMind</a>
-    <span style="padding:6px 12px;border-radius:8px;font-weight:600;border:1px solid currentColor;">Sii-Football Data API</span>
-  </div>
-  <div style="margin-top:8px;opacity:0.85;">2026 ®</div>
-</footer>
+<script>
+(function(){
+var T={
+ar:{dir:"rtl",nav_services:"الخدمات",nav_about:"من نحن",nav_support:"ادعمنا",nav_api:"الواجهات",nav_lib:"المكتبة",tag:"مفتوح · مجاني · بلا مفاتيح",h1:"بيانات كرة القدم للجميع",lead:"واجهة API ومكتبة بيانات مفتوحة ومجانية: دوريات وفرق ومباريات وترتيب من أفريقيا وآسيا والأمريكتين وأوروبا، منظّمة وموثّقة وجاهزة للاستخدام في تطبيقاتك ومشاريعك.",cta1:"📚 تصفّح مكتبة البيانات",cta2:"الواجهات والروابط",cta3:"♥ ادعم الخدمة",s_title:"خدماتنا المجانية",s_sub:"كل ما نقدّمه متاح دون تسجيل أو رسوم أو حدود طلبات من جهتنا.",c1t:"دوريات العالم",c1p:"أكثر من 100 دوري وكأس من أفريقيا وآسيا والأمريكتين وأوروبا، لكل دوري ملف مستقل.",c2t:"ترتيب ونتائج",c2p:"مباريات ونتائج الدوريات الكبرى مع جداول ترتيب محسوبة وتُحدَّث تلقائياً كل يوم.",c3t:"بطولات الهواة",c3p:"نوفّر بيانات دوريات الهواة التي لا تغطيها المصادر الكبرى، بدءاً بالدوري المغربي للهواة.",c4t:"API بسيط ومفتوح",c4p:"ملفات JSON بصيغة UTF-8 تعمل مباشرة من المتصفح (CORS مفتوح) دون مفتاح أو تسجيل.",c5t:"مكتبة منظّمة",c5p:"كل مجموعة بيانات موثّقة: مصدرها، ترخيصها، تاريخ تحديثها، وأعدادها الحقيقية.",c6t:"شفافية وترخيص",c6p:"ننشر فقط ما يسمح الترخيص بنشره، ونذكر مصدر كل شعار وكل مجموعة بيانات.",more:"اعرف المزيد ←",a_title:"من نحن وما هدفنا",a_p1:"Sii-Football مشروع مستقل يجمع بيانات كرة القدم في مكان واحد منظّم ويقدّمها مجاناً للمطورين والمستخدمين، حتى لا يضطر أحد لبناء قاعدة بيانات من الصفر.",a_p2:"نؤمن أن البيانات الرياضية الدقيقة يجب أن تكون في متناول الجميع، وخاصة الدوريات الصغيرة والمحلية التي تُهمَل غالباً.",a_goals:"أهدافنا",g1:"تغطية أكبر عدد ممكن من الدوريات حول العالم.",g2:"بيانات صحيحة وموثّقة المصدر والترخيص.",g3:"واجهة مجانية ومستقرة وسهلة الاستخدام.",g4:"إبراز بطولات الهواة والدوريات المحلية.",sp_title:"لماذا نحتاج دعمكم؟",sp_p:"الخدمة مجانية بالكامل وستبقى كذلك. دعمكم الاختياري يساعدنا على تغطية التكاليف وتطوير المنصة: إضافة دوريات جديدة، تحسين جودة البيانات، توسيع اللغات والتوثيق.",w1t:"♥ تبرّع اختياري",w1p:"أي مبلغ يساهم في استمرار الخدمة مجانية.",w2t:"🛠 استخدمها وأخبرنا",w2p:"جرّب الواجهات وأبلغنا عن أي خطأ أو نقص عبر GitHub.",w3t:"📣 انشر الخبر",w3p:"شارك المشروع مع المطورين وأصدقائك.",w4t:"🤝 ساهم بالبيانات",w4p:"لديك دوري محلي أو شعارات بإذن أصحابها؟ راسلنا عبر GitHub لإضافتها.",pp:"ادعم استمرار المنصة",gh:"GitHub — اقتراحات وأخطاء",e_title:"الواجهات المتاحة (Open JSON)",d_core:"البيانات الأساسية",d_man:"دوريات الهواة",d_of:"الدوريات الكبرى · CC0",d_ofw:"دوريات العالم · CC0",d_tsd:"عيّنة",f_about:"بيانات كرة القدم المفتوحة والمجانية للمطورين والمستخدمين.",f1:"الموقع",f_home:"الرئيسية",f2:"للمطورين",f3:"مشاريعنا",f_lic:"البيانات المنشورة بحسب ترخيص كل مجموعة (انظر المكتبة)",st_leagues:"دوري وكأس",st_matches:"مباراة",st_teams:"فريق",st_sets:"مجموعات بيانات"},
+en:{dir:"ltr",nav_services:"Services",nav_about:"About",nav_support:"Support",nav_api:"API",nav_lib:"Library",tag:"Open · Free · No keys",h1:"Football data for everyone",lead:"A free, open API and data library: leagues, teams, matches and standings from Africa, Asia, the Americas and Europe — organized, documented and ready for your apps.",cta1:"📚 Browse the data library",cta2:"Endpoints",cta3:"♥ Support us",s_title:"Our free services",s_sub:"Everything is available with no sign-up, no fees and no request limits from our side.",c1t:"World leagues",c1p:"100+ leagues and cups from Africa, Asia, the Americas and Europe, one file per league.",c2t:"Standings & results",c2p:"Fixtures and results of top leagues with computed standings, refreshed automatically every day.",c3t:"Amateur competitions",c3p:"Data for amateur leagues the big sources don't cover, starting with the Moroccan amateur league.",c4t:"Simple open API",c4p:"UTF-8 JSON files that work straight from the browser (open CORS), no key or registration.",c5t:"Organized library",c5p:"Every dataset is documented: source, license, update date and real counts.",c6t:"Transparency & licensing",c6p:"We publish only what the license allows and state the source of each dataset and logo.",more:"Learn more →",a_title:"Who we are & our goals",a_p1:"Sii-Football is an independent project that gathers football data in one organized place and offers it free to developers and users, so nobody has to build a database from scratch.",a_p2:"We believe accurate sports data should be within everyone's reach — especially small, local leagues that are often neglected.",a_goals:"Our goals",g1:"Cover as many leagues worldwide as possible.",g2:"Accurate data with documented source and license.",g3:"A free, stable and easy-to-use API.",g4:"Highlight amateur and local competitions.",sp_title:"Why we need your support",sp_p:"The service is completely free and will stay free. Optional support helps cover costs and grow the platform: new leagues, better data quality, more languages and documentation.",w1t:"♥ Optional donation",w1p:"Any amount helps keep the service free.",w2t:"🛠 Use it & tell us",w2p:"Try the endpoints and report any error or gap on GitHub.",w3t:"📣 Spread the word",w3p:"Share the project with developers and friends.",w4t:"🤝 Contribute data",w4p:"Have a local league or logos with owners' permission? Reach us on GitHub.",pp:"Support the platform",gh:"GitHub — ideas & issues",e_title:"Available endpoints (Open JSON)",d_core:"Core data",d_man:"Amateur leagues",d_of:"Top leagues · CC0",d_ofw:"World leagues · CC0",d_tsd:"Sample",f_about:"Free and open football data for developers and users.",f1:"Site",f_home:"Home",f2:"Developers",f3:"Our projects",f_lic:"Data is published under each dataset's license (see the library)",st_leagues:"leagues & cups",st_matches:"matches",st_teams:"teams",st_sets:"datasets"},
+fr:{dir:"ltr",nav_services:"Services",nav_about:"À propos",nav_support:"Soutien",nav_api:"API",nav_lib:"Bibliothèque",tag:"Ouvert · Gratuit · Sans clé",h1:"Les données du football pour tous",lead:"Une API et une bibliothèque de données gratuites et ouvertes : ligues, équipes, matchs et classements d'Afrique, d'Asie, des Amériques et d'Europe — organisés, documentés et prêts pour vos applications.",cta1:"📚 Parcourir la bibliothèque",cta2:"Points d'accès",cta3:"♥ Nous soutenir",s_title:"Nos services gratuits",s_sub:"Tout est accessible sans inscription, sans frais et sans limite de requêtes de notre part.",c1t:"Ligues du monde",c1p:"Plus de 100 ligues et coupes d'Afrique, d'Asie, des Amériques et d'Europe, un fichier par ligue.",c2t:"Classements et résultats",c2p:"Calendriers et résultats des grandes ligues avec classements calculés, mis à jour chaque jour.",c3t:"Compétitions amateurs",c3p:"Des données de ligues amateurs que les grandes sources ignorent, à commencer par la ligue amateur marocaine.",c4t:"API simple et ouverte",c4p:"Fichiers JSON UTF-8 utilisables directement depuis le navigateur (CORS ouvert), sans clé ni inscription.",c5t:"Bibliothèque organisée",c5p:"Chaque jeu de données est documenté : source, licence, date de mise à jour et volumes réels.",c6t:"Transparence et licences",c6p:"Nous ne publions que ce que la licence permet et indiquons la source de chaque jeu de données et logo.",more:"En savoir plus →",a_title:"Qui sommes-nous et nos objectifs",a_p1:"Sii-Football est un projet indépendant qui rassemble les données du football en un seul endroit organisé et les offre gratuitement aux développeurs et aux utilisateurs.",a_p2:"Nous croyons que des données sportives fiables doivent être accessibles à tous, surtout les petites ligues locales souvent négligées.",a_goals:"Nos objectifs",g1:"Couvrir le plus grand nombre de ligues possible.",g2:"Des données fiables, avec source et licence documentées.",g3:"Une API gratuite, stable et facile à utiliser.",g4:"Mettre en avant les compétitions amateurs et locales.",sp_title:"Pourquoi nous avons besoin de vous",sp_p:"Le service est entièrement gratuit et le restera. Votre soutien facultatif aide à couvrir les coûts et à faire grandir la plateforme : nouvelles ligues, meilleure qualité, plus de langues et de documentation.",w1t:"♥ Don facultatif",w1p:"Chaque montant aide à garder le service gratuit.",w2t:"🛠 Utilisez-la et dites-nous",w2p:"Testez les points d'accès et signalez erreurs ou manques sur GitHub.",w3t:"📣 Faites passer le mot",w3p:"Partagez le projet avec développeurs et amis.",w4t:"🤝 Contribuez aux données",w4p:"Une ligue locale ou des logos avec l'accord des propriétaires ? Contactez-nous sur GitHub.",pp:"Soutenir la plateforme",gh:"GitHub — idées et bugs",e_title:"Points d'accès disponibles (JSON ouvert)",d_core:"Données de base",d_man:"Ligues amateurs",d_of:"Grandes ligues · CC0",d_ofw:"Ligues du monde · CC0",d_tsd:"Échantillon",f_about:"Données de football gratuites et ouvertes pour développeurs et utilisateurs.",f1:"Site",f_home:"Accueil",f2:"Développeurs",f3:"Nos projets",f_lic:"Données publiées selon la licence de chaque jeu (voir la bibliothèque)",st_leagues:"ligues et coupes",st_matches:"matchs",st_teams:"équipes",st_sets:"jeux de données"},
+es:{dir:"ltr",nav_services:"Servicios",nav_about:"Nosotros",nav_support:"Apoyo",nav_api:"API",nav_lib:"Biblioteca",tag:"Abierto · Gratis · Sin claves",h1:"Datos de fútbol para todos",lead:"Una API y biblioteca de datos gratuitas y abiertas: ligas, equipos, partidos y clasificaciones de África, Asia, América y Europa — organizadas, documentadas y listas para tus apps.",cta1:"📚 Explorar la biblioteca",cta2:"Endpoints",cta3:"♥ Apóyanos",s_title:"Nuestros servicios gratuitos",s_sub:"Todo está disponible sin registro, sin costo y sin límites de peticiones de nuestra parte.",c1t:"Ligas del mundo",c1p:"Más de 100 ligas y copas de África, Asia, América y Europa, un archivo por liga.",c2t:"Clasificaciones y resultados",c2p:"Calendarios y resultados de las grandes ligas con tablas calculadas, actualizadas cada día.",c3t:"Competiciones amateur",c3p:"Datos de ligas amateur que las grandes fuentes no cubren, empezando por la liga amateur marroquí.",c4t:"API simple y abierta",c4p:"Archivos JSON UTF-8 que funcionan directo desde el navegador (CORS abierto), sin clave ni registro.",c5t:"Biblioteca organizada",c5p:"Cada conjunto de datos está documentado: fuente, licencia, fecha de actualización y cifras reales.",c6t:"Transparencia y licencias",c6p:"Solo publicamos lo que la licencia permite e indicamos la fuente de cada conjunto de datos y logo.",more:"Saber más →",a_title:"Quiénes somos y nuestros objetivos",a_p1:"Sii-Football es un proyecto independiente que reúne datos de fútbol en un lugar organizado y los ofrece gratis a desarrolladores y usuarios.",a_p2:"Creemos que los datos deportivos fiables deben estar al alcance de todos, sobre todo las ligas pequeñas y locales que suelen olvidarse.",a_goals:"Nuestros objetivos",g1:"Cubrir el mayor número posible de ligas del mundo.",g2:"Datos fiables con fuente y licencia documentadas.",g3:"Una API gratuita, estable y fácil de usar.",g4:"Dar visibilidad a las competiciones amateur y locales.",sp_title:"Por qué necesitamos tu apoyo",sp_p:"El servicio es totalmente gratuito y seguirá siéndolo. Tu apoyo voluntario ayuda a cubrir costes y hacer crecer la plataforma: nuevas ligas, mejor calidad, más idiomas y documentación.",w1t:"♥ Donación voluntaria",w1p:"Cualquier importe ayuda a mantener el servicio gratis.",w2t:"🛠 Úsala y cuéntanos",w2p:"Prueba los endpoints y reporta errores o carencias en GitHub.",w3t:"📣 Corre la voz",w3p:"Comparte el proyecto con desarrolladores y amigos.",w4t:"🤝 Aporta datos",w4p:"¿Tienes una liga local o logos con permiso de sus dueños? Escríbenos en GitHub.",pp:"Apoyar la plataforma",gh:"GitHub — ideas y errores",e_title:"Endpoints disponibles (JSON abierto)",d_core:"Datos base",d_man:"Ligas amateur",d_of:"Grandes ligas · CC0",d_ofw:"Ligas del mundo · CC0",d_tsd:"Muestra",f_about:"Datos de fútbol gratuitos y abiertos para desarrolladores y usuarios.",f1:"Sitio",f_home:"Inicio",f2:"Desarrolladores",f3:"Nuestros proyectos",f_lic:"Datos publicados según la licencia de cada conjunto (ver biblioteca)",st_leagues:"ligas y copas",st_matches:"partidos",st_teams:"equipos",st_sets:"conjuntos de datos"}};
+var cur="ar",stats=null;
+function num(n){try{return Number(n).toLocaleString(cur==="ar"?"ar-EG-u-nu-latn":cur)}catch(e){return String(n)}}
+function drawStats(){
+ var box=document.getElementById("stats"); box.textContent=""; if(!stats)return; var L=T[cur];
+ [[stats.leagues,L.st_leagues],[stats.matches,L.st_matches],[stats.teams,L.st_teams],[stats.sets,L.st_sets]].forEach(function(p){
+  if(p[0]==null)return; var d=document.createElement("div");d.className="stat";var b=document.createElement("b");b.textContent=num(p[0]);var s=document.createElement("span");s.textContent=p[1];d.appendChild(b);d.appendChild(s);box.appendChild(d)})}
+function setLang(c){var L=T[c];if(!L)return;cur=c;document.documentElement.lang=c;document.documentElement.dir=L.dir;
+ document.querySelectorAll("[data-i]").forEach(function(e){var k=e.getAttribute("data-i");if(L[k]!=null)e.textContent=L[k]});
+ document.querySelectorAll(".langs button").forEach(function(b){b.classList.toggle("active",b.getAttribute("data-lang")===c)});
+ try{localStorage.setItem("sii_lang",c)}catch(e){} drawStats()}
+document.querySelectorAll(".langs button").forEach(function(b){b.addEventListener("click",function(){setLang(b.getAttribute("data-lang"))})});
+fetch("api/datasets.json").then(function(r){return r.json()}).then(function(d){
+ var ds=d.datasets||[],g=function(id){return ds.filter(function(x){return x.id===id})[0]||{counts:{}}};
+ var w=g("openfootball-world").counts,o=g("openfootball").counts,c=g("core").counts,m=g("manual").counts;
+ stats={leagues:(w.leagues||0)+(o.leagues||0)+(m.leagues||1),matches:(c.matches||0)+(o.matches||0)+(w.matches||0)+(m.matches||0),teams:(c.teams||0)+(o.teams||0)+(m.teams||0),sets:ds.length};drawStats()}).catch(function(){});
+var saved=null;try{saved=localStorage.getItem("sii_lang")}catch(e){} if(saved&&T[saved]&&saved!=="ar")setLang(saved);
+})();
+</script>
 </body>
 </html>
