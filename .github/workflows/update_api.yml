@@ -34,6 +34,7 @@ jobs:
           python scripts/parse_standings.py
           python scripts/sanitize_news.py
           python scripts/merge_v1.py
+          timeout 120 python scripts/parse_ifcpf.py --write || echo "::warning::ifcpf import failed"
           python scripts/quality_gate.py
           python scripts/clean_api.py
           python scripts/validate_api.py
