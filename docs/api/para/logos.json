@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:48:10Z",
+  "updated_at": "2026-12-09T02:10:11Z",
   "source": "TheSportsDB",
   "attribution": "Logos and badges: TheSportsDB (thesportsdb.com). Trademarks belong to their respective owners.",
   "teams": {
@@ -840,6 +840,24 @@
       "tsdb_id": "146988",
       "match": "alias"
     },
+    "basketball|easttennesseestatebuccaneerswomen": {
+      "name": "East Tennessee State Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ouorh81796402493.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "157855",
+      "match": "alias"
+    },
+    "basketball|easternwashingtoneagleswomen": {
+      "name": "Eastern Washington Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/io92k71796404511.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "157826",
+      "match": "alias"
+    },
     "basketball|elonwomen": {
       "name": "Elon Women",
       "sport": "Basketball",
@@ -878,14 +896,13 @@
       "match": "exact"
     },
     "basketball|fairleighdickinsonwomen": {
-      "name": "Fairleigh Dickinson",
+      "name": "Fairleigh Dickinson Women",
       "sport": "Basketball",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/klgulp1679819851.png",
-      "logo": "https://r2.thesportsdb.com/images/media/team/logo/4ou8ak1581953549.png",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/knnl061796402886.png",
+      "logo": null,
       "country": "United States",
-      "tsdb_id": "138645",
-      "match": "variant",
-      "note": "base club crest (women's team)"
+      "tsdb_id": "157885",
+      "match": "exact"
     },
     "basketball|floridagulfcoast": {
       "name": "Florida Gulf Coast",
@@ -931,6 +948,15 @@
       "logo": "https://r2.thesportsdb.com/images/media/team/logo/nqk6661760009829.png",
       "country": "Croatia",
       "tsdb_id": "153500",
+      "match": "exact"
+    },
+    "basketball|georgiasouthernwomen": {
+      "name": "Georgia Southern Women",
+      "sport": "Basketball",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8gzd0f1796404614.png",
+      "logo": null,
+      "country": "United States",
+      "tsdb_id": "157827",
       "match": "exact"
     },
     "basketball|goverla": {
@@ -10578,11 +10604,9 @@
       "Duquesne Dukes Women",
       "ESB Villeneuve Women",
       "East Tennessee State Buccaneers",
-      "East Tennessee State Buccaneers Women",
       "Eastern Kentucky Colonels Women",
       "Eastern Michigan Eagles Women",
       "Eastern Washington Eagles",
-      "Eastern Washington Eagles Women",
       "El Talar Women",
       "Enisey Krasnoyarsk Women",
       "Estepona Women",
@@ -10599,7 +10623,6 @@
       "GDESSA Barreiro Women",
       "Georgia Bulldogs",
       "Georgia Southern",
-      "Georgia Southern Women",
       "Georgia State Panthers Women",
       "Giannina Women",
       "Gonzaga Bulldogs Women",

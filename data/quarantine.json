@@ -1,6 +1,229 @@
 {
-  "updated_at": "2026-12-09T03:22:47Z",
-  "count": 0,
-  "by_reason": {},
-  "items": []
+  "updated_at": "2026-12-09T02:10:10Z",
+  "count": 10,
+  "by_reason": {
+    "no_source": 10
+  },
+  "items": [
+    {
+      "match_id": "0bedb79b30d248d8",
+      "reason": "no_source",
+      "match": {
+        "match_id": "0bedb79b30d248d8",
+        "category": "amputee-football",
+        "sport": "football",
+        "competition": "waff-world-cup",
+        "date_utc": "2026-11-22T18:00:00Z",
+        "status": "finished",
+        "home_team": "Ghana",
+        "away_team": "Morocco",
+        "home_score": 1,
+        "away_score": 0,
+        "venue": "San Juan de los Lagos, Mexico",
+        "source_name": "Manual verification (WAFF 2026)",
+        "source_url": null,
+        "fetched_at": "2026-11-27T02:07:50Z",
+        "is_stale": false,
+        "source_updated_at": "2026-11-27T02:07:50Z"
+      }
+    },
+    {
+      "match_id": "ff345a87d272b0ae",
+      "reason": "no_source",
+      "match": {
+        "match_id": "ff345a87d272b0ae",
+        "category": "amputee-football",
+        "sport": "football",
+        "competition": "waff-world-cup",
+        "date_utc": "2026-11-20T18:00:00Z",
+        "status": "finished",
+        "home_team": "Morocco",
+        "away_team": "Brazil",
+        "home_score": 2,
+        "away_score": 1,
+        "venue": "San Juan de los Lagos, Mexico",
+        "source_name": "Manual verification (WAFF 2026)",
+        "source_url": null,
+        "fetched_at": "2026-11-27T02:07:50Z",
+        "is_stale": false,
+        "source_updated_at": "2026-11-27T02:07:50Z"
+      }
+    },
+    {
+      "match_id": "267d3be17daf65fc",
+      "reason": "no_source",
+      "match": {
+        "match_id": "267d3be17daf65fc",
+        "category": "amputee-football",
+        "sport": "football",
+        "competition": "waff-world-cup",
+        "date_utc": "2026-11-20T18:00:00Z",
+        "status": "finished",
+        "home_team": "Ghana",
+        "away_team": "Turkiye",
+        "home_score": 1,
+        "away_score": 1,
+        "venue": "San Juan de los Lagos, Mexico",
+        "source_name": "Manual verification (WAFF 2026)",
+        "source_url": null,
+        "fetched_at": "2026-11-27T02:07:50Z",
+        "is_stale": false,
+        "source_updated_at": "2026-11-27T02:07:50Z"
+      }
+    },
+    {
+      "match_id": "cb5c6eb41487528b",
+      "reason": "no_source",
+      "match": {
+        "match_id": "cb5c6eb41487528b",
+        "category": "amputee-football",
+        "sport": "football",
+        "competition": "waff-world-cup",
+        "date_utc": "2026-11-19T18:00:00Z",
+        "status": "finished",
+        "home_team": "Ghana",
+        "away_team": "Egypt",
+        "home_score": 2,
+        "away_score": 0,
+        "venue": "San Juan de los Lagos, Mexico",
+        "source_name": "Manual verification (WAFF 2026)",
+        "source_url": null,
+        "fetched_at": "2026-11-27T02:07:50Z",
+        "is_stale": false,
+        "source_updated_at": "2026-11-27T02:07:50Z"
+      }
+    },
+    {
+      "match_id": "29f45642c0e8febc",
+      "reason": "no_source",
+      "match": {
+        "match_id": "29f45642c0e8febc",
+        "category": "amputee-football",
+        "sport": "football",
+        "competition": "waff-world-cup",
+        "date_utc": "2026-11-19T18:00:00Z",
+        "status": "finished",
+        "home_team": "Morocco",
+        "away_team": "Angola",
+        "home_score": 4,
+        "away_score": 1,
+        "venue": "San Juan de los Lagos, Mexico",
+        "source_name": "Manual verification (WAFF 2026)",
+        "source_url": null,
+        "fetched_at": "2026-11-27T02:07:50Z",
+        "is_stale": false,
+        "source_updated_at": "2026-11-27T02:07:50Z"
+      }
+    },
+    {
+      "match_id": "2133e1b5ac29fdb9",
+      "reason": "no_source",
+      "match": {
+        "match_id": "2133e1b5ac29fdb9",
+        "category": "amputee-football",
+        "sport": "football",
+        "competition": "waff-world-cup",
+        "date_utc": "2026-11-18T18:00:00Z",
+        "status": "finished",
+        "home_team": "Morocco",
+        "away_team": "Italy",
+        "home_score": 4,
+        "away_score": 1,
+        "venue": "San Juan de los Lagos, Mexico",
+        "source_name": "Manual verification (WAFF 2026)",
+        "source_url": null,
+        "fetched_at": "2026-11-27T02:07:50Z",
+        "is_stale": false,
+        "source_updated_at": "2026-11-27T02:07:50Z"
+      }
+    },
+    {
+      "match_id": "fe0c6281b4448446",
+      "reason": "no_source",
+      "match": {
+        "match_id": "fe0c6281b4448446",
+        "category": "amputee-football",
+        "sport": "football",
+        "competition": "waff-world-cup",
+        "date_utc": "2026-11-18T18:00:00Z",
+        "status": "finished",
+        "home_team": "Ghana",
+        "away_team": "USA",
+        "home_score": 3,
+        "away_score": 1,
+        "venue": "San Juan de los Lagos, Mexico",
+        "source_name": "Manual verification (WAFF 2026)",
+        "source_url": null,
+        "fetched_at": "2026-11-27T02:07:50Z",
+        "is_stale": false,
+        "source_updated_at": "2026-11-27T02:07:50Z"
+      }
+    },
+    {
+      "match_id": "f8511c6399e47003",
+      "reason": "no_source",
+      "match": {
+        "match_id": "f8511c6399e47003",
+        "category": "amputee-football",
+        "sport": "football",
+        "competition": "waff-world-cup",
+        "date_utc": "2026-11-18T18:00:00Z",
+        "status": "finished",
+        "home_team": "Angola",
+        "away_team": "Poland",
+        "home_score": 2,
+        "away_score": 1,
+        "venue": "San Juan de los Lagos, Mexico",
+        "source_name": "Manual verification (WAFF 2026)",
+        "source_url": null,
+        "fetched_at": "2026-11-27T02:07:50Z",
+        "is_stale": false,
+        "source_updated_at": "2026-11-27T02:07:50Z"
+      }
+    },
+    {
+      "match_id": "ccab753d55ba6c96",
+      "reason": "no_source",
+      "match": {
+        "match_id": "ccab753d55ba6c96",
+        "category": "amputee-football",
+        "sport": "football",
+        "competition": "waff-world-cup",
+        "date_utc": "2026-11-18T18:00:00Z",
+        "status": "finished",
+        "home_team": "Egypt",
+        "away_team": "England",
+        "home_score": 2,
+        "away_score": 1,
+        "venue": "San Juan de los Lagos, Mexico",
+        "source_name": "Manual verification (WAFF 2026)",
+        "source_url": null,
+        "fetched_at": "2026-11-27T02:07:50Z",
+        "is_stale": false,
+        "source_updated_at": "2026-11-27T02:07:50Z"
+      }
+    },
+    {
+      "match_id": "ab33e3b1ae047740",
+      "reason": "no_source",
+      "match": {
+        "match_id": "ab33e3b1ae047740",
+        "category": "amputee-football",
+        "sport": "football",
+        "competition": "waff-world-cup",
+        "date_utc": "2026-11-16T18:00:00Z",
+        "status": "finished",
+        "home_team": "Ghana",
+        "away_team": "Iraq",
+        "home_score": 6,
+        "away_score": 0,
+        "venue": "San Juan de los Lagos, Mexico",
+        "source_name": "Manual verification (WAFF 2026)",
+        "source_url": null,
+        "fetched_at": "2026-11-27T02:07:50Z",
+        "is_stale": false,
+        "source_updated_at": "2026-11-27T02:07:50Z"
+      }
+    }
+  ]
 }

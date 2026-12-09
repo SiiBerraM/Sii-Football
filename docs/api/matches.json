@@ -12825,9 +12825,9 @@
       "sport_name": "Basketball",
       "competition_id": "basketball:usa-ncaa-women",
       "competition_name": "NCAA Women (USA)",
-      "home_badge": null,
+      "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/io92k71796404511.png",
       "away_badge": null,
-      "completeness": 0.33
+      "completeness": 0.5
     },
     {
       "match_id": "hl-basketball-451466496",
@@ -15766,8 +15766,8 @@
       "competition_id": "basketball:usa-ncaa-women",
       "competition_name": "NCAA Women (USA)",
       "home_badge": null,
-      "away_badge": null,
-      "completeness": 0.33
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/8gzd0f1796404614.png",
+      "completeness": 0.5
     },
     {
       "match_id": "hl-basketball-451464794",
@@ -16006,7 +16006,7 @@
       "competition_id": "basketball:usa-ncaa-women",
       "competition_name": "NCAA Women (USA)",
       "home_badge": "https://r2.thesportsdb.com/images/media/team/badge/gr5b311787475249.png",
-      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/klgulp1679819851.png",
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/knnl061796402886.png",
       "completeness": 0.67
     },
     {
@@ -16396,8 +16396,8 @@
       "competition_id": "basketball:usa-ncaa-women",
       "competition_name": "NCAA Women (USA)",
       "home_badge": null,
-      "away_badge": null,
-      "completeness": 0.33
+      "away_badge": "https://r2.thesportsdb.com/images/media/team/badge/ouorh81796402493.png",
+      "completeness": 0.5
     },
     {
       "match_id": "hl-basketball-451447774",
