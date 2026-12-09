@@ -1,40 +1,6 @@
 {
-  "updated_at": "2026-12-09T02:39:27Z",
-  "count": 1,
-  "by_reason": {
-    "scheduled_with_score": 1
-  },
-  "items": [
-    {
-      "match_id": "fd-2a755463ca3f93f7",
-      "reason": "scheduled_with_score",
-      "match": {
-        "match_id": "fd-2a755463ca3f93f7",
-        "category": "football",
-        "sport": "football",
-        "competition": "la-liga",
-        "date_utc": "2026-12-09T19:00:00Z",
-        "status": "scheduled",
-        "home_team": "Rayo Vallecano de Madrid",
-        "away_team": "Athletic Club",
-        "home_code": "RAY",
-        "away_code": "ATH",
-        "home_score": 0,
-        "away_score": 0,
-        "home_logo": null,
-        "away_logo": null,
-        "venue": null,
-        "source_name": "football-data.org",
-        "source_url": "https://api.football-data.org/v4/competitions/PD/matches",
-        "fetched_at": "2026-12-09T02:21:43Z",
-        "source_updated_at": "2026-12-09T02:21:43Z",
-        "is_stale": false,
-        "sport_id": "football",
-        "sport_name": "Football",
-        "competition_id": "football:la-liga",
-        "competition_name": "La Liga",
-        "country": "Spain"
-      }
-    }
-  ]
+  "updated_at": "2026-12-09T03:22:47Z",
+  "count": 0,
+  "by_reason": {},
+  "items": []
 }
