@@ -15,7 +15,9 @@
    "away_score": 2,
    "venue": "Futbol Salou - Field 13",
    "referee": "Shu Ting Yang",
-   "source_url": "https://www.ifcpf.com/tournaments/match/754"
+   "source_url": "https://www.ifcpf.com/tournaments/match/754",
+   "home_flag": "https://flagcdn.com/w80/ie.png",
+   "away_flag": "https://flagcdn.com/w80/dk.png"
   },
   {
    "match_id": "ifcpf-755",
@@ -29,7 +31,9 @@
    "away_score": 6,
    "venue": "Futbol Salou - Field 13",
    "referee": "Margaret Domka",
-   "source_url": "https://www.ifcpf.com/tournaments/match/755"
+   "source_url": "https://www.ifcpf.com/tournaments/match/755",
+   "home_flag": "https://flagcdn.com/w80/jp.png",
+   "away_flag": "https://flagcdn.com/w80/au.png"
   },
   {
    "match_id": "ifcpf-756",
@@ -43,7 +47,9 @@
    "away_score": 5,
    "venue": "Futbol Salou - Field 13",
    "referee": "Paige Bell (USA)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/756"
+   "source_url": "https://www.ifcpf.com/tournaments/match/756",
+   "home_flag": "https://flagcdn.com/w80/dk.png",
+   "away_flag": "https://flagcdn.com/w80/jp.png"
   },
   {
    "match_id": "ifcpf-757",
@@ -57,7 +63,9 @@
    "away_score": 9,
    "venue": "Futbol Salou - Field 13",
    "referee": "Shu Ting Yang",
-   "source_url": "https://www.ifcpf.com/tournaments/match/757"
+   "source_url": "https://www.ifcpf.com/tournaments/match/757",
+   "home_flag": "https://flagcdn.com/w80/ie.png",
+   "away_flag": "https://flagcdn.com/w80/us.png"
   },
   {
    "match_id": "ifcpf-758",
@@ -71,7 +79,9 @@
    "away_score": 2,
    "venue": "Futbol Salou - Field 13",
    "referee": "Daniel Wong",
-   "source_url": "https://www.ifcpf.com/tournaments/match/758"
+   "source_url": "https://www.ifcpf.com/tournaments/match/758",
+   "home_flag": "https://flagcdn.com/w80/ie.png",
+   "away_flag": "https://flagcdn.com/w80/jp.png"
   },
   {
    "match_id": "ifcpf-759",
@@ -85,7 +95,9 @@
    "away_score": 1,
    "venue": "Futbol Salou - Field 13",
    "referee": "Shu Ting Yang",
-   "source_url": "https://www.ifcpf.com/tournaments/match/759"
+   "source_url": "https://www.ifcpf.com/tournaments/match/759",
+   "home_flag": "https://flagcdn.com/w80/au.png",
+   "away_flag": "https://flagcdn.com/w80/us.png"
   },
   {
    "match_id": "ifcpf-760",
@@ -99,7 +111,9 @@
    "away_score": 0,
    "venue": "Futbol Salou - Field 13",
    "referee": "Adrian Santa",
-   "source_url": "https://www.ifcpf.com/tournaments/match/760"
+   "source_url": "https://www.ifcpf.com/tournaments/match/760",
+   "home_flag": "https://flagcdn.com/w80/us.png",
+   "away_flag": "https://flagcdn.com/w80/dk.png"
   },
   {
    "match_id": "ifcpf-761",
@@ -113,7 +127,9 @@
    "away_score": 2,
    "venue": "Futbol Salou - Field 13",
    "referee": "Margaret Domka",
-   "source_url": "https://www.ifcpf.com/tournaments/match/761"
+   "source_url": "https://www.ifcpf.com/tournaments/match/761",
+   "home_flag": "https://flagcdn.com/w80/au.png",
+   "away_flag": "https://flagcdn.com/w80/ie.png"
   },
   {
    "match_id": "ifcpf-762",
@@ -127,7 +143,9 @@
    "away_score": 12,
    "venue": "Futbol Salou - Field 13",
    "referee": "Dario Rojas",
-   "source_url": "https://www.ifcpf.com/tournaments/match/762"
+   "source_url": "https://www.ifcpf.com/tournaments/match/762",
+   "home_flag": "https://flagcdn.com/w80/jp.png",
+   "away_flag": "https://flagcdn.com/w80/us.png"
   },
   {
    "match_id": "ifcpf-763",
@@ -141,7 +159,9 @@
    "away_score": 0,
    "venue": "Futbol Salou - Field 13",
    "referee": "Margaret Domka",
-   "source_url": "https://www.ifcpf.com/tournaments/match/763"
+   "source_url": "https://www.ifcpf.com/tournaments/match/763",
+   "home_flag": "https://flagcdn.com/w80/au.png",
+   "away_flag": "https://flagcdn.com/w80/dk.png"
   },
   {
    "match_id": "ifcpf-764",
@@ -155,7 +175,9 @@
    "away_score": 1,
    "venue": "Futbol Salou - Field 13",
    "referee": "Margaret Domka",
-   "source_url": "https://www.ifcpf.com/tournaments/match/764"
+   "source_url": "https://www.ifcpf.com/tournaments/match/764",
+   "home_flag": "https://flagcdn.com/w80/ie.png",
+   "away_flag": "https://flagcdn.com/w80/jp.png"
   },
   {
    "match_id": "ifcpf-765",
@@ -169,7 +191,9 @@
    "away_score": 2,
    "venue": "Futbol Salou - Field 13",
    "referee": "Shu Ting Yang",
-   "source_url": "https://www.ifcpf.com/tournaments/match/765"
+   "source_url": "https://www.ifcpf.com/tournaments/match/765",
+   "home_flag": "https://flagcdn.com/w80/au.png",
+   "away_flag": "https://flagcdn.com/w80/us.png"
   }
  ],
  "standings": [
@@ -181,7 +205,8 @@
    "won": 4,
    "drawn": 0,
    "lost": 0,
-   "points": 12
+   "points": 12,
+   "flag": "https://flagcdn.com/w80/au.png"
   },
   {
    "group": "Group A",
@@ -191,7 +216,8 @@
    "won": 3,
    "drawn": 0,
    "lost": 1,
-   "points": 9
+   "points": 9,
+   "flag": "https://flagcdn.com/w80/us.png"
   },
   {
    "group": "Group A",
@@ -201,7 +227,8 @@
    "won": 2,
    "drawn": 0,
    "lost": 2,
-   "points": 6
+   "points": 6,
+   "flag": "https://flagcdn.com/w80/ie.png"
   },
   {
    "group": "Group A",
@@ -211,7 +238,8 @@
    "won": 1,
    "drawn": 0,
    "lost": 3,
-   "points": 3
+   "points": 3,
+   "flag": "https://flagcdn.com/w80/jp.png"
   },
   {
    "group": "Group A",
@@ -221,12 +249,13 @@
    "won": 0,
    "drawn": 0,
    "lost": 4,
-   "points": 0
+   "points": 0,
+   "flag": "https://flagcdn.com/w80/dk.png"
   }
  ],
  "start": "2024-11-14",
  "end": "2024-11-19",
  "source_name": "IFCPF",
  "source_url": "https://www.ifcpf.com/tournaments/view/108",
- "updated_at": "2026-12-09T23:02:58Z"
+ "updated_at": "2026-12-09T23:08:43Z"
 }

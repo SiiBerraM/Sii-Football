@@ -12,6 +12,17 @@ def load(rel):
         return json.load(f)
 
 
+FLAGS = {"Argentina": "ar", "Australia": "au", "Brazil": "br", "Canada": "ca", "Catalonia": "es-ct", "Chile": "cl", "Colombia": "co",
+         "Denmark": "dk", "England": "gb-eng", "Finland": "fi", "Germany": "de", "Indonesia": "id", "Iran": "ir", "Ireland": "ie", "Italy": "it",
+         "Japan": "jp", "Kazakhstan": "kz", "Malaysia": "my", "Mexico": "mx", "Nepal": "np", "Netherlands": "nl", "Northern Ireland": "gb-nir",
+         "Scotland": "gb-sct", "South Korea": "kr", "Spain": "es", "Thailand": "th", "USA": "us", "Ukraine": "ua", "Uruguay": "uy", "Venezuela": "ve"}
+
+
+def flag(team):
+    c = FLAGS.get(team)
+    return f"https://flagcdn.com/w80/{c}.png" if c else None
+
+
 def clean(v):
     return html.unescape(v) if isinstance(v, str) else v
 
@@ -26,10 +37,12 @@ def main():
                                                   "matches": [], "standings": []})
         t["matches"].append({k: clean(m.get(k)) for k in ("match_id", "round", "date_utc", "kickoff_local", "status", "home_team", "away_team",
                                                            "home_score", "away_score", "venue", "referee", "source_url")})
+        t["matches"][-1]["home_flag"] = flag(m["home_team"]); t["matches"][-1]["away_flag"] = flag(m["away_team"])
     for s in st:
         t = tours.get(s["tournament_id"])
         if t:
             t["standings"].append({k: clean(s.get(k)) for k in ("group", "position", "team", "played", "won", "drawn", "lost", "points")})
+            t["standings"][-1]["flag"] = flag(s["team"])
     os.makedirs(os.path.join(OUT, "tournaments"), exist_ok=True)
     index = []
     for tid, t in sorted(tours.items(), key=lambda kv: min(m["date_utc"] for m in kv[1]["matches"]), reverse=True):
@@ -41,7 +54,7 @@ def main():
         index.append({"id": tid, "name": t["name"], "country": t["country"], "start": t["start"], "end": t["end"],
                       "matches": len(t["matches"]), "standings": len(t["standings"]), "file": f"/api/ifcpf/tournaments/{tid}.json"})
     doc = {"name": "IFCPF Para Football (CP Football)", "source": "https://www.ifcpf.com", "updated_at": now,
-           "count": len(index), "matches": sum(i["matches"] for i in index), "tournaments": index}
+           "count": len(index), "flags": "flagcdn.com (national flags)", "matches": sum(i["matches"] for i in index), "tournaments": index}
     with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
     print("IFCPF:", len(index), "tournaments,", doc["matches"], "matches")

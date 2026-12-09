@@ -15,7 +15,9 @@
    "away_score": 0,
    "venue": "LU Hollywell 4",
    "referee": "Keith Stroud",
-   "source_url": "https://www.ifcpf.com/tournaments/match/766"
+   "source_url": "https://www.ifcpf.com/tournaments/match/766",
+   "home_flag": "https://flagcdn.com/w80/gb-eng.png",
+   "away_flag": "https://flagcdn.com/w80/gb-nir.png"
   },
   {
    "match_id": "ifcpf-767",
@@ -29,7 +31,9 @@
    "away_score": 2,
    "venue": "LU Hollywell 4",
    "referee": "Keith Stroud",
-   "source_url": "https://www.ifcpf.com/tournaments/match/767"
+   "source_url": "https://www.ifcpf.com/tournaments/match/767",
+   "home_flag": "https://flagcdn.com/w80/ie.png",
+   "away_flag": "https://flagcdn.com/w80/gb-sct.png"
   },
   {
    "match_id": "ifcpf-768",
@@ -43,7 +47,9 @@
    "away_score": 0,
    "venue": "LU Hollywell 4",
    "referee": "Dario Rojas",
-   "source_url": "https://www.ifcpf.com/tournaments/match/768"
+   "source_url": "https://www.ifcpf.com/tournaments/match/768",
+   "home_flag": "https://flagcdn.com/w80/nl.png",
+   "away_flag": "https://flagcdn.com/w80/de.png"
   },
   {
    "match_id": "ifcpf-769",
@@ -57,7 +63,9 @@
    "away_score": 0,
    "venue": "LU Hollywell 4",
    "referee": "Scott Henry",
-   "source_url": "https://www.ifcpf.com/tournaments/match/769"
+   "source_url": "https://www.ifcpf.com/tournaments/match/769",
+   "home_flag": "https://flagcdn.com/w80/ua.png",
+   "away_flag": "https://flagcdn.com/w80/es.png"
   },
   {
    "match_id": "ifcpf-770",
@@ -71,7 +79,9 @@
    "away_score": 2,
    "venue": "LU Hollywell 4",
    "referee": "Scott Henry",
-   "source_url": "https://www.ifcpf.com/tournaments/match/770"
+   "source_url": "https://www.ifcpf.com/tournaments/match/770",
+   "home_flag": "https://flagcdn.com/w80/de.png",
+   "away_flag": "https://flagcdn.com/w80/gb-sct.png"
   },
   {
    "match_id": "ifcpf-771",
@@ -85,7 +95,9 @@
    "away_score": 0,
    "venue": "LU Hollywell 4",
    "referee": "Keith Stroud",
-   "source_url": "https://www.ifcpf.com/tournaments/match/771"
+   "source_url": "https://www.ifcpf.com/tournaments/match/771",
+   "home_flag": "https://flagcdn.com/w80/es.png",
+   "away_flag": "https://flagcdn.com/w80/gb-nir.png"
   },
   {
    "match_id": "ifcpf-772",
@@ -99,7 +111,9 @@
    "away_score": 0,
    "venue": "LU Hollywell 4",
    "referee": "Scott Henry",
-   "source_url": "https://www.ifcpf.com/tournaments/match/772"
+   "source_url": "https://www.ifcpf.com/tournaments/match/772",
+   "home_flag": "https://flagcdn.com/w80/nl.png",
+   "away_flag": "https://flagcdn.com/w80/ie.png"
   },
   {
    "match_id": "ifcpf-773",
@@ -113,7 +127,9 @@
    "away_score": 0,
    "venue": "LU Hollywell 4",
    "referee": "Dario Rojas",
-   "source_url": "https://www.ifcpf.com/tournaments/match/773"
+   "source_url": "https://www.ifcpf.com/tournaments/match/773",
+   "home_flag": "https://flagcdn.com/w80/ua.png",
+   "away_flag": "https://flagcdn.com/w80/gb-eng.png"
   },
   {
    "match_id": "ifcpf-774",
@@ -127,7 +143,9 @@
    "away_score": 2,
    "venue": "LU Hollywell 4",
    "referee": "Scott Henry",
-   "source_url": "https://www.ifcpf.com/tournaments/match/774"
+   "source_url": "https://www.ifcpf.com/tournaments/match/774",
+   "home_flag": "https://flagcdn.com/w80/ie.png",
+   "away_flag": "https://flagcdn.com/w80/de.png"
   },
   {
    "match_id": "ifcpf-775",
@@ -141,7 +159,9 @@
    "away_score": 8,
    "venue": "LU Hollywell 4",
    "referee": "Karen Coulson",
-   "source_url": "https://www.ifcpf.com/tournaments/match/775"
+   "source_url": "https://www.ifcpf.com/tournaments/match/775",
+   "home_flag": "https://flagcdn.com/w80/gb-nir.png",
+   "away_flag": "https://flagcdn.com/w80/ua.png"
   },
   {
    "match_id": "ifcpf-776",
@@ -155,7 +175,9 @@
    "away_score": 1,
    "venue": "LU Hollywell 4",
    "referee": "Keith Stroud",
-   "source_url": "https://www.ifcpf.com/tournaments/match/776"
+   "source_url": "https://www.ifcpf.com/tournaments/match/776",
+   "home_flag": "https://flagcdn.com/w80/gb-sct.png",
+   "away_flag": "https://flagcdn.com/w80/nl.png"
   },
   {
    "match_id": "ifcpf-777",
@@ -169,7 +191,9 @@
    "away_score": 1,
    "venue": "LU Hollywell 4",
    "referee": "Dario Rojas",
-   "source_url": "https://www.ifcpf.com/tournaments/match/777"
+   "source_url": "https://www.ifcpf.com/tournaments/match/777",
+   "home_flag": "https://flagcdn.com/w80/gb-eng.png",
+   "away_flag": "https://flagcdn.com/w80/es.png"
   },
   {
    "match_id": "ifcpf-778",
@@ -183,7 +207,9 @@
    "away_score": 0,
    "venue": "LU Hollywell 4",
    "referee": "Scott Henry",
-   "source_url": "https://www.ifcpf.com/tournaments/match/778"
+   "source_url": "https://www.ifcpf.com/tournaments/match/778",
+   "home_flag": "https://flagcdn.com/w80/es.png",
+   "away_flag": "https://flagcdn.com/w80/gb-sct.png"
   },
   {
    "match_id": "ifcpf-779",
@@ -197,7 +223,9 @@
    "away_score": 1,
    "venue": "LU Hollywell 4",
    "referee": "James Astley",
-   "source_url": "https://www.ifcpf.com/tournaments/match/779"
+   "source_url": "https://www.ifcpf.com/tournaments/match/779",
+   "home_flag": "https://flagcdn.com/w80/ie.png",
+   "away_flag": "https://flagcdn.com/w80/gb-nir.png"
   },
   {
    "match_id": "ifcpf-780",
@@ -211,7 +239,9 @@
    "away_score": 2,
    "venue": "LU Hollywell 4",
    "referee": "Keith Stroud",
-   "source_url": "https://www.ifcpf.com/tournaments/match/780"
+   "source_url": "https://www.ifcpf.com/tournaments/match/780",
+   "home_flag": "https://flagcdn.com/w80/ua.png",
+   "away_flag": "https://flagcdn.com/w80/de.png"
   },
   {
    "match_id": "ifcpf-781",
@@ -225,7 +255,9 @@
    "away_score": 3,
    "venue": "LU Hollywell 4",
    "referee": "Karen Coulson",
-   "source_url": "https://www.ifcpf.com/tournaments/match/781"
+   "source_url": "https://www.ifcpf.com/tournaments/match/781",
+   "home_flag": "https://flagcdn.com/w80/nl.png",
+   "away_flag": "https://flagcdn.com/w80/gb-eng.png"
   },
   {
    "match_id": "ifcpf-782",
@@ -239,7 +271,9 @@
    "away_score": 2,
    "venue": "LU Hollywell 4",
    "referee": "Scott Henry",
-   "source_url": "https://www.ifcpf.com/tournaments/match/782"
+   "source_url": "https://www.ifcpf.com/tournaments/match/782",
+   "home_flag": "https://flagcdn.com/w80/es.png",
+   "away_flag": "https://flagcdn.com/w80/ie.png"
   },
   {
    "match_id": "ifcpf-784",
@@ -253,7 +287,9 @@
    "away_score": 3,
    "venue": "LU Hollywell 4",
    "referee": "Karen Coulson",
-   "source_url": "https://www.ifcpf.com/tournaments/match/784"
+   "source_url": "https://www.ifcpf.com/tournaments/match/784",
+   "home_flag": "https://flagcdn.com/w80/de.png",
+   "away_flag": "https://flagcdn.com/w80/nl.png"
   },
   {
    "match_id": "ifcpf-785",
@@ -267,7 +303,9 @@
    "away_score": 1,
    "venue": "LU Hollywell 4",
    "referee": "Dario Rojas",
-   "source_url": "https://www.ifcpf.com/tournaments/match/785"
+   "source_url": "https://www.ifcpf.com/tournaments/match/785",
+   "home_flag": "https://flagcdn.com/w80/ua.png",
+   "away_flag": "https://flagcdn.com/w80/gb-eng.png"
   }
  ],
  "standings": [
@@ -279,7 +317,8 @@
    "won": 2,
    "drawn": 1,
    "lost": 0,
-   "points": 7
+   "points": 7,
+   "flag": "https://flagcdn.com/w80/ua.png"
   },
   {
    "group": "Group A",
@@ -289,7 +328,8 @@
    "won": 2,
    "drawn": 0,
    "lost": 1,
-   "points": 6
+   "points": 6,
+   "flag": "https://flagcdn.com/w80/gb-eng.png"
   },
   {
    "group": "Group A",
@@ -299,7 +339,8 @@
    "won": 1,
    "drawn": 1,
    "lost": 1,
-   "points": 4
+   "points": 4,
+   "flag": "https://flagcdn.com/w80/es.png"
   },
   {
    "group": "Group A",
@@ -309,7 +350,8 @@
    "won": 0,
    "drawn": 0,
    "lost": 3,
-   "points": 0
+   "points": 0,
+   "flag": "https://flagcdn.com/w80/gb-nir.png"
   },
   {
    "group": "Group B",
@@ -319,7 +361,8 @@
    "won": 3,
    "drawn": 0,
    "lost": 0,
-   "points": 9
+   "points": 9,
+   "flag": "https://flagcdn.com/w80/nl.png"
   },
   {
    "group": "Group B",
@@ -329,7 +372,8 @@
    "won": 1,
    "drawn": 1,
    "lost": 1,
-   "points": 4
+   "points": 4,
+   "flag": "https://flagcdn.com/w80/de.png"
   },
   {
    "group": "Group B",
@@ -339,7 +383,8 @@
    "won": 0,
    "drawn": 2,
    "lost": 1,
-   "points": 2
+   "points": 2,
+   "flag": "https://flagcdn.com/w80/ie.png"
   },
   {
    "group": "Group B",
@@ -349,12 +394,13 @@
    "won": 0,
    "drawn": 1,
    "lost": 2,
-   "points": 1
+   "points": 1,
+   "flag": "https://flagcdn.com/w80/gb-sct.png"
   }
  ],
  "start": "2025-08-15",
  "end": "2025-08-23",
  "source_name": "IFCPF",
  "source_url": "https://www.ifcpf.com/tournaments/view/112",
- "updated_at": "2026-12-09T23:02:58Z"
+ "updated_at": "2026-12-09T23:08:43Z"
 }

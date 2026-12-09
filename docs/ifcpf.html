@@ -72,6 +72,8 @@ footer a{color:var(--muted)}
 (function(){
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 var sel=document.getElementById("sel"),out=document.getElementById("out"),meta=document.getElementById("meta");
+function flagimg(u){if(!u)return null;var i=document.createElement("img");i.src=u;i.alt="";i.width=22;i.height=15;i.loading="lazy";i.style.cssText="vertical-align:middle;margin-inline:6px;border-radius:2px";return i}
+function teamcell(c,name,u,first){var f=flagimg(u);if(first&&f)c.appendChild(f);c.appendChild(document.createTextNode(name));if(!first&&f)c.appendChild(f)}
 function fail(){out.textContent="";out.appendChild(el("p","empty","تعذّر تحميل البيانات."))}
 function show(t){
   out.textContent="";meta.textContent="";
@@ -83,7 +85,7 @@ function show(t){
     Object.keys(by).forEach(function(k){
       var b=el("div","box");b.appendChild(el("h3",null,k));var tb=el("table"),hr=el("tr");
       ["#","الفريق","لعب","فاز","تعادل","خسر","نقاط"].forEach(function(h,i){hr.appendChild(el("th",i===1?"t":null,h))});tb.appendChild(hr);
-      by[k].forEach(function(s){var r=el("tr");[s.position,s.team,s.played,s.won,s.drawn,s.lost,s.points].forEach(function(v,i){r.appendChild(el("td",i===1?"t":(i===6?"p":null),v))});tb.appendChild(r)});
+      by[k].forEach(function(s){var r=el("tr");[s.position,s.team,s.played,s.won,s.drawn,s.lost,s.points].forEach(function(v,i){var td=el("td",i===1?"t":(i===6?"p":null),i===1?null:v);if(i===1)teamcell(td,v,s.flag,true);r.appendChild(td)});tb.appendChild(r)});
       b.appendChild(tb);g.appendChild(b)});
     out.appendChild(g)}
   out.appendChild(el("h2",null,"المباريات"));
@@ -91,9 +93,9 @@ function show(t){
   rounds.forEach(function(r){
     var d=el("div","round");d.appendChild(el("h3",null,r));
     seen[r].forEach(function(m){
-      var row=el("div","m");row.appendChild(el("div","h",m.home_team));
+      var row=el("div","m"),hh=el("div","h");teamcell(hh,m.home_team,m.home_flag,false);row.appendChild(hh);
       row.appendChild(el("div","s",m.status==="finished"?m.home_score+" - "+m.away_score:(m.kickoff_local||"—")));
-      row.appendChild(el("div","a",m.away_team));
+      var aa=el("div","a");teamcell(aa,m.away_team,m.away_flag,true);row.appendChild(aa);
       row.appendChild(el("div","i",[m.date_utc.slice(0,10),m.venue].filter(Boolean).join(" · ")));d.appendChild(row)});
     out.appendChild(d)})}
 function load(id){fetch("api/ifcpf/tournaments/"+id+".json").then(function(r){return r.json()}).then(show).catch(fail)}

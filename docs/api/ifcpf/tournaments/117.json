@@ -15,7 +15,9 @@
    "away_score": 15,
    "venue": "Punta del Este",
    "referee": "Saori Jaime",
-   "source_url": "https://www.ifcpf.com/tournaments/match/802"
+   "source_url": "https://www.ifcpf.com/tournaments/match/802",
+   "home_flag": "https://flagcdn.com/w80/uy.png",
+   "away_flag": "https://flagcdn.com/w80/us.png"
   },
   {
    "match_id": "ifcpf-804",
@@ -29,7 +31,9 @@
    "away_score": 7,
    "venue": "Punta del Este",
    "referee": "Dario Rojas",
-   "source_url": "https://www.ifcpf.com/tournaments/match/804"
+   "source_url": "https://www.ifcpf.com/tournaments/match/804",
+   "home_flag": null,
+   "away_flag": "https://flagcdn.com/w80/cl.png"
   },
   {
    "match_id": "ifcpf-805",
@@ -43,7 +47,9 @@
    "away_score": 0,
    "venue": "Punta del Este",
    "referee": "Omar Oporto",
-   "source_url": "https://www.ifcpf.com/tournaments/match/805"
+   "source_url": "https://www.ifcpf.com/tournaments/match/805",
+   "home_flag": "https://flagcdn.com/w80/br.png",
+   "away_flag": "https://flagcdn.com/w80/ca.png"
   },
   {
    "match_id": "ifcpf-807",
@@ -57,7 +63,9 @@
    "away_score": 0,
    "venue": "Punta del Este",
    "referee": "Omar Oporto",
-   "source_url": "https://www.ifcpf.com/tournaments/match/807"
+   "source_url": "https://www.ifcpf.com/tournaments/match/807",
+   "home_flag": "https://flagcdn.com/w80/ar.png",
+   "away_flag": "https://flagcdn.com/w80/uy.png"
   },
   {
    "match_id": "ifcpf-808",
@@ -71,7 +79,9 @@
    "away_score": 0,
    "venue": "Punta del Este",
    "referee": "Willie Alvarez",
-   "source_url": "https://www.ifcpf.com/tournaments/match/808"
+   "source_url": "https://www.ifcpf.com/tournaments/match/808",
+   "home_flag": "https://flagcdn.com/w80/br.png",
+   "away_flag": null
   },
   {
    "match_id": "ifcpf-809",
@@ -85,7 +95,9 @@
    "away_score": 2,
    "venue": "Punta del Este",
    "referee": "Marcos Vargas",
-   "source_url": "https://www.ifcpf.com/tournaments/match/809"
+   "source_url": "https://www.ifcpf.com/tournaments/match/809",
+   "home_flag": "https://flagcdn.com/w80/ca.png",
+   "away_flag": "https://flagcdn.com/w80/cl.png"
   },
   {
    "match_id": "ifcpf-810",
@@ -99,7 +111,9 @@
    "away_score": 1,
    "venue": "Punta del Este",
    "referee": "Saori Jaime",
-   "source_url": "https://www.ifcpf.com/tournaments/match/810"
+   "source_url": "https://www.ifcpf.com/tournaments/match/810",
+   "home_flag": "https://flagcdn.com/w80/us.png",
+   "away_flag": "https://flagcdn.com/w80/ar.png"
   },
   {
    "match_id": "ifcpf-812",
@@ -113,7 +127,9 @@
    "away_score": 2,
    "venue": "Punta del Este",
    "referee": "Omar Oporto",
-   "source_url": "https://www.ifcpf.com/tournaments/match/812"
+   "source_url": "https://www.ifcpf.com/tournaments/match/812",
+   "home_flag": null,
+   "away_flag": "https://flagcdn.com/w80/ca.png"
   },
   {
    "match_id": "ifcpf-813",
@@ -127,7 +143,9 @@
    "away_score": 8,
    "venue": "Punta del Este",
    "referee": "Dario Rojas",
-   "source_url": "https://www.ifcpf.com/tournaments/match/813"
+   "source_url": "https://www.ifcpf.com/tournaments/match/813",
+   "home_flag": "https://flagcdn.com/w80/cl.png",
+   "away_flag": "https://flagcdn.com/w80/br.png"
   },
   {
    "match_id": "ifcpf-818",
@@ -141,7 +159,9 @@
    "away_score": 7,
    "venue": "Punta del Este",
    "referee": "Saori Jaimes",
-   "source_url": "https://www.ifcpf.com/tournaments/match/818"
+   "source_url": "https://www.ifcpf.com/tournaments/match/818",
+   "home_flag": "https://flagcdn.com/w80/uy.png",
+   "away_flag": null
   },
   {
    "match_id": "ifcpf-816",
@@ -155,7 +175,9 @@
    "away_score": 0,
    "venue": "Punta del Este",
    "referee": "Dario Rojas",
-   "source_url": "https://www.ifcpf.com/tournaments/match/816"
+   "source_url": "https://www.ifcpf.com/tournaments/match/816",
+   "home_flag": "https://flagcdn.com/w80/us.png",
+   "away_flag": "https://flagcdn.com/w80/ca.png"
   },
   {
    "match_id": "ifcpf-815",
@@ -169,7 +191,9 @@
    "away_score": 2,
    "venue": "Punta del Este",
    "referee": "Omar Oporto",
-   "source_url": "https://www.ifcpf.com/tournaments/match/815"
+   "source_url": "https://www.ifcpf.com/tournaments/match/815",
+   "home_flag": "https://flagcdn.com/w80/br.png",
+   "away_flag": "https://flagcdn.com/w80/ar.png"
   },
   {
    "match_id": "ifcpf-819",
@@ -183,7 +207,9 @@
    "away_score": 0,
    "venue": "Punta del Este",
    "referee": "Marcelo Altez",
-   "source_url": "https://www.ifcpf.com/tournaments/match/819"
+   "source_url": "https://www.ifcpf.com/tournaments/match/819",
+   "home_flag": "https://flagcdn.com/w80/cl.png",
+   "away_flag": null
   },
   {
    "match_id": "ifcpf-820",
@@ -197,7 +223,9 @@
    "away_score": 20,
    "venue": "Punta del Este",
    "referee": "Dario Rojas",
-   "source_url": "https://www.ifcpf.com/tournaments/match/820"
+   "source_url": "https://www.ifcpf.com/tournaments/match/820",
+   "home_flag": "https://flagcdn.com/w80/uy.png",
+   "away_flag": "https://flagcdn.com/w80/cl.png"
   },
   {
    "match_id": "ifcpf-822",
@@ -211,7 +239,9 @@
    "away_score": 9,
    "venue": "Punta del Este",
    "referee": "Omar Oporto",
-   "source_url": "https://www.ifcpf.com/tournaments/match/822"
+   "source_url": "https://www.ifcpf.com/tournaments/match/822",
+   "home_flag": "https://flagcdn.com/w80/ca.png",
+   "away_flag": "https://flagcdn.com/w80/br.png"
   },
   {
    "match_id": "ifcpf-823",
@@ -225,7 +255,9 @@
    "away_score": 1,
    "venue": "Punta del Este",
    "referee": "Saori Jaimes",
-   "source_url": "https://www.ifcpf.com/tournaments/match/823"
+   "source_url": "https://www.ifcpf.com/tournaments/match/823",
+   "home_flag": "https://flagcdn.com/w80/us.png",
+   "away_flag": "https://flagcdn.com/w80/ar.png"
   }
  ],
  "standings": [
@@ -237,7 +269,8 @@
    "won": 1,
    "drawn": 1,
    "lost": 0,
-   "points": 4
+   "points": 4,
+   "flag": "https://flagcdn.com/w80/us.png"
   },
   {
    "group": "Group A",
@@ -247,7 +280,8 @@
    "won": 1,
    "drawn": 1,
    "lost": 0,
-   "points": 4
+   "points": 4,
+   "flag": "https://flagcdn.com/w80/ar.png"
   },
   {
    "group": "Group A",
@@ -257,7 +291,8 @@
    "won": 0,
    "drawn": 0,
    "lost": 2,
-   "points": 0
+   "points": 0,
+   "flag": "https://flagcdn.com/w80/uy.png"
   },
   {
    "group": "Group B",
@@ -267,7 +302,8 @@
    "won": 3,
    "drawn": 0,
    "lost": 0,
-   "points": 9
+   "points": 9,
+   "flag": "https://flagcdn.com/w80/br.png"
   },
   {
    "group": "Group B",
@@ -277,7 +313,8 @@
    "won": 2,
    "drawn": 0,
    "lost": 1,
-   "points": 6
+   "points": 6,
+   "flag": "https://flagcdn.com/w80/ca.png"
   },
   {
    "group": "Group B",
@@ -287,7 +324,8 @@
    "won": 1,
    "drawn": 0,
    "lost": 2,
-   "points": 3
+   "points": 3,
+   "flag": "https://flagcdn.com/w80/cl.png"
   },
   {
    "group": "Group B",
@@ -297,12 +335,13 @@
    "won": 0,
    "drawn": 0,
    "lost": 3,
-   "points": 0
+   "points": 0,
+   "flag": null
   }
  ],
  "start": "2025-10-11",
  "end": "2025-10-18",
  "source_name": "IFCPF",
  "source_url": "https://www.ifcpf.com/tournaments/view/117",
- "updated_at": "2026-12-09T23:02:58Z"
+ "updated_at": "2026-12-09T23:08:43Z"
 }

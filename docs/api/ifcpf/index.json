@@ -1,8 +1,9 @@
 {
  "name": "IFCPF Para Football (CP Football)",
  "source": "https://www.ifcpf.com",
- "updated_at": "2026-12-09T23:02:58Z",
+ "updated_at": "2026-12-09T23:08:43Z",
  "count": 13,
+ "flags": "flagcdn.com (national flags)",
  "matches": 211,
  "tournaments": [
   {

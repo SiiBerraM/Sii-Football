@@ -15,7 +15,9 @@
    "away_score": 2,
    "venue": "Futbol Salou",
    "referee": "Ross Haswell",
-   "source_url": "https://www.ifcpf.com/tournaments/match/685"
+   "source_url": "https://www.ifcpf.com/tournaments/match/685",
+   "home_flag": "https://flagcdn.com/w80/cl.png",
+   "away_flag": "https://flagcdn.com/w80/it.png"
   },
   {
    "match_id": "ifcpf-686",
@@ -29,7 +31,9 @@
    "away_score": 3,
    "venue": "Futbol Salou",
    "referee": "Carlos Dias",
-   "source_url": "https://www.ifcpf.com/tournaments/match/686"
+   "source_url": "https://www.ifcpf.com/tournaments/match/686",
+   "home_flag": "https://flagcdn.com/w80/gb-nir.png",
+   "away_flag": "https://flagcdn.com/w80/gb-sct.png"
   },
   {
    "match_id": "ifcpf-687",
@@ -43,7 +47,9 @@
    "away_score": 1,
    "venue": "Futbol Salou",
    "referee": "Hritiuc Adrian P",
-   "source_url": "https://www.ifcpf.com/tournaments/match/687"
+   "source_url": "https://www.ifcpf.com/tournaments/match/687",
+   "home_flag": "https://flagcdn.com/w80/it.png",
+   "away_flag": "https://flagcdn.com/w80/gb-nir.png"
   },
   {
    "match_id": "ifcpf-688",
@@ -57,7 +63,9 @@
    "away_score": 2,
    "venue": "Futbol Salou",
    "referee": "Jareño Gil Jose",
-   "source_url": "https://www.ifcpf.com/tournaments/match/688"
+   "source_url": "https://www.ifcpf.com/tournaments/match/688",
+   "home_flag": "https://flagcdn.com/w80/gb-sct.png",
+   "away_flag": "https://flagcdn.com/w80/kr.png"
   },
   {
    "match_id": "ifcpf-689",
@@ -71,7 +79,9 @@
    "away_score": 4,
    "venue": "Futbol Salou",
    "referee": "Carlos Dias",
-   "source_url": "https://www.ifcpf.com/tournaments/match/689"
+   "source_url": "https://www.ifcpf.com/tournaments/match/689",
+   "home_flag": "https://flagcdn.com/w80/cl.png",
+   "away_flag": "https://flagcdn.com/w80/gb-sct.png"
   },
   {
    "match_id": "ifcpf-690",
@@ -85,7 +95,9 @@
    "away_score": 1,
    "venue": "Futbol Salou",
    "referee": "Ross Haswell",
-   "source_url": "https://www.ifcpf.com/tournaments/match/690"
+   "source_url": "https://www.ifcpf.com/tournaments/match/690",
+   "home_flag": "https://flagcdn.com/w80/gb-nir.png",
+   "away_flag": "https://flagcdn.com/w80/kr.png"
   },
   {
    "match_id": "ifcpf-691",
@@ -99,7 +111,9 @@
    "away_score": 0,
    "venue": "Futbol Salou",
    "referee": "Alfageme Aporta Raul",
-   "source_url": "https://www.ifcpf.com/tournaments/match/691"
+   "source_url": "https://www.ifcpf.com/tournaments/match/691",
+   "home_flag": "https://flagcdn.com/w80/cl.png",
+   "away_flag": "https://flagcdn.com/w80/kr.png"
   },
   {
    "match_id": "ifcpf-692",
@@ -113,7 +127,9 @@
    "away_score": 0,
    "venue": "Futbol Salou",
    "referee": "Crespo Diaz Javier",
-   "source_url": "https://www.ifcpf.com/tournaments/match/692"
+   "source_url": "https://www.ifcpf.com/tournaments/match/692",
+   "home_flag": "https://flagcdn.com/w80/it.png",
+   "away_flag": "https://flagcdn.com/w80/gb-sct.png"
   },
   {
    "match_id": "ifcpf-693",
@@ -127,7 +143,9 @@
    "away_score": 1,
    "venue": "Futbol Salou",
    "referee": "Carlos Dias",
-   "source_url": "https://www.ifcpf.com/tournaments/match/693"
+   "source_url": "https://www.ifcpf.com/tournaments/match/693",
+   "home_flag": "https://flagcdn.com/w80/gb-nir.png",
+   "away_flag": "https://flagcdn.com/w80/cl.png"
   },
   {
    "match_id": "ifcpf-694",
@@ -141,7 +159,9 @@
    "away_score": 0,
    "venue": "Futbol Salou",
    "referee": "Ross Haswell",
-   "source_url": "https://www.ifcpf.com/tournaments/match/694"
+   "source_url": "https://www.ifcpf.com/tournaments/match/694",
+   "home_flag": "https://flagcdn.com/w80/kr.png",
+   "away_flag": "https://flagcdn.com/w80/it.png"
   },
   {
    "match_id": "ifcpf-695",
@@ -155,7 +175,9 @@
    "away_score": 4,
    "venue": "Futbol Salou",
    "referee": "Alfageme Aporta Raul",
-   "source_url": "https://www.ifcpf.com/tournaments/match/695"
+   "source_url": "https://www.ifcpf.com/tournaments/match/695",
+   "home_flag": "https://flagcdn.com/w80/cl.png",
+   "away_flag": "https://flagcdn.com/w80/it.png"
   },
   {
    "match_id": "ifcpf-696",
@@ -169,7 +191,9 @@
    "away_score": 0,
    "venue": "Futbol Salou",
    "referee": "Carlos Dias",
-   "source_url": "https://www.ifcpf.com/tournaments/match/696"
+   "source_url": "https://www.ifcpf.com/tournaments/match/696",
+   "home_flag": "https://flagcdn.com/w80/gb-sct.png",
+   "away_flag": "https://flagcdn.com/w80/gb-nir.png"
   }
  ],
  "standings": [
@@ -181,7 +205,8 @@
    "won": 3,
    "drawn": 0,
    "lost": 1,
-   "points": 9
+   "points": 9,
+   "flag": "https://flagcdn.com/w80/gb-sct.png"
   },
   {
    "group": "Group A",
@@ -191,7 +216,8 @@
    "won": 3,
    "drawn": 0,
    "lost": 1,
-   "points": 9
+   "points": 9,
+   "flag": "https://flagcdn.com/w80/gb-nir.png"
   },
   {
    "group": "Group A",
@@ -201,7 +227,8 @@
    "won": 1,
    "drawn": 1,
    "lost": 2,
-   "points": 4
+   "points": 4,
+   "flag": "https://flagcdn.com/w80/cl.png"
   },
   {
    "group": "Group A",
@@ -211,7 +238,8 @@
    "won": 1,
    "drawn": 1,
    "lost": 2,
-   "points": 4
+   "points": 4,
+   "flag": "https://flagcdn.com/w80/it.png"
   },
   {
    "group": "Group A",
@@ -221,12 +249,13 @@
    "won": 1,
    "drawn": 0,
    "lost": 3,
-   "points": 3
+   "points": 3,
+   "flag": "https://flagcdn.com/w80/kr.png"
   }
  ],
  "start": "2024-04-11",
  "end": "2024-04-18",
  "source_name": "IFCPF",
  "source_url": "https://www.ifcpf.com/tournaments/view/109",
- "updated_at": "2026-12-09T23:02:58Z"
+ "updated_at": "2026-12-09T23:08:43Z"
 }

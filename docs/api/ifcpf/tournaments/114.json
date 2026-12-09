@@ -15,7 +15,9 @@
    "away_score": 1,
    "venue": "Sriwedari Stadium",
    "referee": "Daniel Wong (SGP)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/840"
+   "source_url": "https://www.ifcpf.com/tournaments/match/840",
+   "home_flag": "https://flagcdn.com/w80/id.png",
+   "away_flag": "https://flagcdn.com/w80/au.png"
   },
   {
    "match_id": "ifcpf-842",
@@ -29,7 +31,9 @@
    "away_score": 6,
    "venue": "Sriwedari Stadium",
    "referee": "Akmal Rahimov (UZB)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/842"
+   "source_url": "https://www.ifcpf.com/tournaments/match/842",
+   "home_flag": "https://flagcdn.com/w80/my.png",
+   "away_flag": "https://flagcdn.com/w80/ir.png"
   },
   {
    "match_id": "ifcpf-843",
@@ -43,7 +47,9 @@
    "away_score": 0,
    "venue": "Sriwedari Stadium",
    "referee": "Hee Chun Keet (MAS)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/843"
+   "source_url": "https://www.ifcpf.com/tournaments/match/843",
+   "home_flag": "https://flagcdn.com/w80/th.png",
+   "away_flag": "https://flagcdn.com/w80/kr.png"
   },
   {
    "match_id": "ifcpf-844",
@@ -57,7 +63,9 @@
    "away_score": 1,
    "venue": "UNS Stadium",
    "referee": "Akmal Rahimov (UZB)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/844"
+   "source_url": "https://www.ifcpf.com/tournaments/match/844",
+   "home_flag": "https://flagcdn.com/w80/jp.png",
+   "away_flag": "https://flagcdn.com/w80/id.png"
   },
   {
    "match_id": "ifcpf-846",
@@ -71,7 +79,9 @@
    "away_score": 0,
    "venue": "UNS Stadium",
    "referee": "Daniel Wong (SGP)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/846"
+   "source_url": "https://www.ifcpf.com/tournaments/match/846",
+   "home_flag": "https://flagcdn.com/w80/th.png",
+   "away_flag": "https://flagcdn.com/w80/my.png"
   },
   {
    "match_id": "ifcpf-847",
@@ -85,7 +95,9 @@
    "away_score": 0,
    "venue": "Sriwedari Stadium",
    "referee": "Hee Chun Keet (MAS)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/847"
+   "source_url": "https://www.ifcpf.com/tournaments/match/847",
+   "home_flag": "https://flagcdn.com/w80/ir.png",
+   "away_flag": "https://flagcdn.com/w80/kr.png"
   },
   {
    "match_id": "ifcpf-848",
@@ -99,7 +111,9 @@
    "away_score": 1,
    "venue": "UNS Stadium",
    "referee": "Akmal Rahimov (UZB)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/848"
+   "source_url": "https://www.ifcpf.com/tournaments/match/848",
+   "home_flag": "https://flagcdn.com/w80/au.png",
+   "away_flag": "https://flagcdn.com/w80/jp.png"
   },
   {
    "match_id": "ifcpf-850",
@@ -113,7 +127,9 @@
    "away_score": 1,
    "venue": "Sriwedari Stadium",
    "referee": "Daniel Wong (SGP)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/850"
+   "source_url": "https://www.ifcpf.com/tournaments/match/850",
+   "home_flag": "https://flagcdn.com/w80/ir.png",
+   "away_flag": "https://flagcdn.com/w80/th.png"
   },
   {
    "match_id": "ifcpf-851",
@@ -127,7 +143,9 @@
    "away_score": 1,
    "venue": "Sriwedari Stadium",
    "referee": "Umar",
-   "source_url": "https://www.ifcpf.com/tournaments/match/851"
+   "source_url": "https://www.ifcpf.com/tournaments/match/851",
+   "home_flag": "https://flagcdn.com/w80/my.png",
+   "away_flag": "https://flagcdn.com/w80/kr.png"
   },
   {
    "match_id": "ifcpf-852",
@@ -141,7 +159,9 @@
    "away_score": 0,
    "venue": "UNS Stadium",
    "referee": "Hee Chun Keet (MAS)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/852"
+   "source_url": "https://www.ifcpf.com/tournaments/match/852",
+   "home_flag": "https://flagcdn.com/w80/jp.png",
+   "away_flag": "https://flagcdn.com/w80/kr.png"
   },
   {
    "match_id": "ifcpf-853",
@@ -155,7 +175,9 @@
    "away_score": 1,
    "venue": "Sriwedari Stadium",
    "referee": "Akmal Rahimov (UZB)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/853"
+   "source_url": "https://www.ifcpf.com/tournaments/match/853",
+   "home_flag": "https://flagcdn.com/w80/id.png",
+   "away_flag": "https://flagcdn.com/w80/th.png"
   },
   {
    "match_id": "ifcpf-854",
@@ -169,7 +191,9 @@
    "away_score": 0,
    "venue": "Sriwedari Stadium",
    "referee": "Daniel Wong (SGP)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/854"
+   "source_url": "https://www.ifcpf.com/tournaments/match/854",
+   "home_flag": "https://flagcdn.com/w80/ir.png",
+   "away_flag": "https://flagcdn.com/w80/au.png"
   },
   {
    "match_id": "ifcpf-855",
@@ -183,7 +207,9 @@
    "away_score": 1,
    "venue": "UNS Stadium",
    "referee": "Daniel Wong (SGP)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/855"
+   "source_url": "https://www.ifcpf.com/tournaments/match/855",
+   "home_flag": "https://flagcdn.com/w80/my.png",
+   "away_flag": "https://flagcdn.com/w80/kr.png"
   },
   {
    "match_id": "ifcpf-856",
@@ -197,7 +223,9 @@
    "away_score": 0,
    "venue": "UNS Stadium",
    "referee": "Arif Nur Wahyudi (IDN)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/856"
+   "source_url": "https://www.ifcpf.com/tournaments/match/856",
+   "home_flag": "https://flagcdn.com/w80/jp.png",
+   "away_flag": "https://flagcdn.com/w80/my.png"
   },
   {
    "match_id": "ifcpf-857",
@@ -211,7 +239,9 @@
    "away_score": 2,
    "venue": "Sriwedari Stadium",
    "referee": "Daniel Wong (SGP)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/857"
+   "source_url": "https://www.ifcpf.com/tournaments/match/857",
+   "home_flag": "https://flagcdn.com/w80/th.png",
+   "away_flag": "https://flagcdn.com/w80/au.png"
   },
   {
    "match_id": "ifcpf-858",
@@ -225,7 +255,9 @@
    "away_score": 2,
    "venue": "Sriwedari Stadium",
    "referee": "Akmal Rahimov (UZB)",
-   "source_url": "https://www.ifcpf.com/tournaments/match/858"
+   "source_url": "https://www.ifcpf.com/tournaments/match/858",
+   "home_flag": "https://flagcdn.com/w80/id.png",
+   "away_flag": "https://flagcdn.com/w80/ir.png"
   }
  ],
  "standings": [
@@ -237,7 +269,8 @@
    "won": 2,
    "drawn": 0,
    "lost": 0,
-   "points": 6
+   "points": 6,
+   "flag": "https://flagcdn.com/w80/id.png"
   },
   {
    "group": "Group A",
@@ -247,7 +280,8 @@
    "won": 0,
    "drawn": 1,
    "lost": 1,
-   "points": 1
+   "points": 1,
+   "flag": "https://flagcdn.com/w80/au.png"
   },
   {
    "group": "Group A",
@@ -257,7 +291,8 @@
    "won": 0,
    "drawn": 1,
    "lost": 1,
-   "points": 1
+   "points": 1,
+   "flag": "https://flagcdn.com/w80/jp.png"
   },
   {
    "group": "Group B",
@@ -267,7 +302,8 @@
    "won": 3,
    "drawn": 0,
    "lost": 0,
-   "points": 9
+   "points": 9,
+   "flag": "https://flagcdn.com/w80/ir.png"
   },
   {
    "group": "Group B",
@@ -277,7 +313,8 @@
    "won": 2,
    "drawn": 0,
    "lost": 1,
-   "points": 6
+   "points": 6,
+   "flag": "https://flagcdn.com/w80/th.png"
   },
   {
    "group": "Group B",
@@ -287,7 +324,8 @@
    "won": 1,
    "drawn": 0,
    "lost": 2,
-   "points": 3
+   "points": 3,
+   "flag": "https://flagcdn.com/w80/my.png"
   },
   {
    "group": "Group B",
@@ -297,12 +335,13 @@
    "won": 0,
    "drawn": 0,
    "lost": 3,
-   "points": 0
+   "points": 0,
+   "flag": "https://flagcdn.com/w80/kr.png"
   }
  ],
  "start": "2025-11-16",
  "end": "2025-11-22",
  "source_name": "IFCPF",
  "source_url": "https://www.ifcpf.com/tournaments/view/114",
- "updated_at": "2026-12-09T23:02:58Z"
+ "updated_at": "2026-12-09T23:08:43Z"
 }

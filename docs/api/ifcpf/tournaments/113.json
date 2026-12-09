@@ -15,7 +15,9 @@
    "away_score": 5,
    "venue": "LU NFL Field",
    "referee": "Stephanie Heck & Karen Coulson",
-   "source_url": "https://www.ifcpf.com/tournaments/match/789"
+   "source_url": "https://www.ifcpf.com/tournaments/match/789",
+   "home_flag": "https://flagcdn.com/w80/dk.png",
+   "away_flag": "https://flagcdn.com/w80/au.png"
   },
   {
    "match_id": "ifcpf-790",
@@ -29,7 +31,9 @@
    "away_score": 8,
    "venue": "LU NFL Field",
    "referee": "Charlotte & Stephanie",
-   "source_url": "https://www.ifcpf.com/tournaments/match/790"
+   "source_url": "https://www.ifcpf.com/tournaments/match/790",
+   "home_flag": "https://flagcdn.com/w80/np.png",
+   "away_flag": "https://flagcdn.com/w80/nl.png"
   },
   {
    "match_id": "ifcpf-791",
@@ -43,7 +47,9 @@
    "away_score": 6,
    "venue": "LU NFL Field",
    "referee": "Dario Rojas & Charlotte",
-   "source_url": "https://www.ifcpf.com/tournaments/match/791"
+   "source_url": "https://www.ifcpf.com/tournaments/match/791",
+   "home_flag": "https://flagcdn.com/w80/nl.png",
+   "away_flag": "https://flagcdn.com/w80/au.png"
   },
   {
    "match_id": "ifcpf-792",
@@ -57,7 +63,9 @@
    "away_score": 1,
    "venue": "LU NFL Field",
    "referee": "Charlotte",
-   "source_url": "https://www.ifcpf.com/tournaments/match/792"
+   "source_url": "https://www.ifcpf.com/tournaments/match/792",
+   "home_flag": "https://flagcdn.com/w80/us.png",
+   "away_flag": "https://flagcdn.com/w80/np.png"
   },
   {
    "match_id": "ifcpf-793",
@@ -71,7 +79,9 @@
    "away_score": 5,
    "venue": "LU NFL Field",
    "referee": "Charlotte & Scott",
-   "source_url": "https://www.ifcpf.com/tournaments/match/793"
+   "source_url": "https://www.ifcpf.com/tournaments/match/793",
+   "home_flag": "https://flagcdn.com/w80/np.png",
+   "away_flag": "https://flagcdn.com/w80/au.png"
   },
   {
    "match_id": "ifcpf-794",
@@ -85,7 +95,9 @@
    "away_score": 9,
    "venue": "LU NFL Field",
    "referee": "Dario Rojas & Keith Stroud",
-   "source_url": "https://www.ifcpf.com/tournaments/match/794"
+   "source_url": "https://www.ifcpf.com/tournaments/match/794",
+   "home_flag": "https://flagcdn.com/w80/dk.png",
+   "away_flag": "https://flagcdn.com/w80/us.png"
   },
   {
    "match_id": "ifcpf-795",
@@ -99,7 +111,9 @@
    "away_score": 0,
    "venue": "LU NFL Field",
    "referee": "Stephanie Heck & Karen Couslon",
-   "source_url": "https://www.ifcpf.com/tournaments/match/795"
+   "source_url": "https://www.ifcpf.com/tournaments/match/795",
+   "home_flag": "https://flagcdn.com/w80/us.png",
+   "away_flag": "https://flagcdn.com/w80/nl.png"
   },
   {
    "match_id": "ifcpf-796",
@@ -113,7 +127,9 @@
    "away_score": 6,
    "venue": "LU NFL Field",
    "referee": "Julia & Dario Rojas",
-   "source_url": "https://www.ifcpf.com/tournaments/match/796"
+   "source_url": "https://www.ifcpf.com/tournaments/match/796",
+   "home_flag": "https://flagcdn.com/w80/np.png",
+   "away_flag": "https://flagcdn.com/w80/dk.png"
   },
   {
    "match_id": "ifcpf-797",
@@ -127,7 +143,9 @@
    "away_score": 5,
    "venue": "LU NFL Field",
    "referee": "Julia KIngs & Stephanie Heck",
-   "source_url": "https://www.ifcpf.com/tournaments/match/797"
+   "source_url": "https://www.ifcpf.com/tournaments/match/797",
+   "home_flag": "https://flagcdn.com/w80/au.png",
+   "away_flag": "https://flagcdn.com/w80/us.png"
   },
   {
    "match_id": "ifcpf-798",
@@ -141,7 +159,9 @@
    "away_score": 3,
    "venue": "LU NFL Field",
    "referee": "Stephanie Heck & Julia",
-   "source_url": "https://www.ifcpf.com/tournaments/match/798"
+   "source_url": "https://www.ifcpf.com/tournaments/match/798",
+   "home_flag": "https://flagcdn.com/w80/nl.png",
+   "away_flag": "https://flagcdn.com/w80/dk.png"
   },
   {
    "match_id": "ifcpf-800",
@@ -155,7 +175,9 @@
    "away_score": 4,
    "venue": "LU NFL Field",
    "referee": "Sophie & Scott Henry",
-   "source_url": "https://www.ifcpf.com/tournaments/match/800"
+   "source_url": "https://www.ifcpf.com/tournaments/match/800",
+   "home_flag": "https://flagcdn.com/w80/nl.png",
+   "away_flag": "https://flagcdn.com/w80/dk.png"
   },
   {
    "match_id": "ifcpf-801",
@@ -169,7 +191,9 @@
    "away_score": 1,
    "venue": "LU NFL Field",
    "referee": "Keith Stroud & Sophie",
-   "source_url": "https://www.ifcpf.com/tournaments/match/801"
+   "source_url": "https://www.ifcpf.com/tournaments/match/801",
+   "home_flag": "https://flagcdn.com/w80/us.png",
+   "away_flag": "https://flagcdn.com/w80/au.png"
   }
  ],
  "standings": [
@@ -181,7 +205,8 @@
    "won": 4,
    "drawn": 0,
    "lost": 0,
-   "points": 12
+   "points": 12,
+   "flag": "https://flagcdn.com/w80/us.png"
   },
   {
    "group": "Group A",
@@ -191,7 +216,8 @@
    "won": 3,
    "drawn": 0,
    "lost": 1,
-   "points": 9
+   "points": 9,
+   "flag": "https://flagcdn.com/w80/au.png"
   },
   {
    "group": "Group A",
@@ -201,7 +227,8 @@
    "won": 2,
    "drawn": 0,
    "lost": 2,
-   "points": 6
+   "points": 6,
+   "flag": "https://flagcdn.com/w80/nl.png"
   },
   {
    "group": "Group A",
@@ -211,7 +238,8 @@
    "won": 1,
    "drawn": 0,
    "lost": 3,
-   "points": 3
+   "points": 3,
+   "flag": "https://flagcdn.com/w80/dk.png"
   },
   {
    "group": "Group A",
@@ -221,12 +249,13 @@
    "won": 0,
    "drawn": 0,
    "lost": 4,
-   "points": 0
+   "points": 0,
+   "flag": "https://flagcdn.com/w80/np.png"
   }
  ],
  "start": "2025-08-18",
  "end": "2025-08-23",
  "source_name": "IFCPF",
  "source_url": "https://www.ifcpf.com/tournaments/view/113",
- "updated_at": "2026-12-09T23:02:58Z"
+ "updated_at": "2026-12-09T23:08:43Z"
 }

@@ -15,7 +15,9 @@
    "away_score": 0,
    "venue": "Estadio Joaquin M. García",
    "referee": "Sergio Funes",
-   "source_url": "https://www.ifcpf.com/tournaments/match/824"
+   "source_url": "https://www.ifcpf.com/tournaments/match/824",
+   "home_flag": "https://flagcdn.com/w80/cl.png",
+   "away_flag": "https://flagcdn.com/w80/mx.png"
   },
   {
    "match_id": "ifcpf-825",
@@ -29,7 +31,9 @@
    "away_score": 1,
    "venue": "Estadio Joaquin M. García",
    "referee": "Omar Oporto",
-   "source_url": "https://www.ifcpf.com/tournaments/match/825"
+   "source_url": "https://www.ifcpf.com/tournaments/match/825",
+   "home_flag": "https://flagcdn.com/w80/ar.png",
+   "away_flag": "https://flagcdn.com/w80/co.png"
   },
   {
    "match_id": "ifcpf-826",
@@ -43,7 +47,9 @@
    "away_score": 5,
    "venue": "Estadio Joaquin M. García",
    "referee": "Adrian Santa",
-   "source_url": "https://www.ifcpf.com/tournaments/match/826"
+   "source_url": "https://www.ifcpf.com/tournaments/match/826",
+   "home_flag": "https://flagcdn.com/w80/cl.png",
+   "away_flag": "https://flagcdn.com/w80/ar.png"
   },
   {
    "match_id": "ifcpf-827",
@@ -57,7 +63,9 @@
    "away_score": 1,
    "venue": "Estadio Joaquin M. García",
    "referee": "Fransisco Moyano",
-   "source_url": "https://www.ifcpf.com/tournaments/match/827"
+   "source_url": "https://www.ifcpf.com/tournaments/match/827",
+   "home_flag": "https://flagcdn.com/w80/br.png",
+   "away_flag": "https://flagcdn.com/w80/mx.png"
   },
   {
    "match_id": "ifcpf-828",
@@ -71,7 +79,9 @@
    "away_score": 2,
    "venue": "Estadio Joaquin M. García",
    "referee": "Omar Oporto",
-   "source_url": "https://www.ifcpf.com/tournaments/match/828"
+   "source_url": "https://www.ifcpf.com/tournaments/match/828",
+   "home_flag": "https://flagcdn.com/w80/br.png",
+   "away_flag": "https://flagcdn.com/w80/co.png"
   },
   {
    "match_id": "ifcpf-829",
@@ -85,7 +95,9 @@
    "away_score": 12,
    "venue": "Estadio Joaquin M. García",
    "referee": "Igor Monteiro",
-   "source_url": "https://www.ifcpf.com/tournaments/match/829"
+   "source_url": "https://www.ifcpf.com/tournaments/match/829",
+   "home_flag": "https://flagcdn.com/w80/mx.png",
+   "away_flag": "https://flagcdn.com/w80/ar.png"
   },
   {
    "match_id": "ifcpf-830",
@@ -99,7 +111,9 @@
    "away_score": 6,
    "venue": "Estadio Joaquin M. García",
    "referee": "Fransisco Moyano",
-   "source_url": "https://www.ifcpf.com/tournaments/match/830"
+   "source_url": "https://www.ifcpf.com/tournaments/match/830",
+   "home_flag": "https://flagcdn.com/w80/br.png",
+   "away_flag": "https://flagcdn.com/w80/ar.png"
   },
   {
    "match_id": "ifcpf-831",
@@ -113,7 +127,9 @@
    "away_score": 0,
    "venue": "Estadio Joaquin M. García",
    "referee": "Sergio Funes",
-   "source_url": "https://www.ifcpf.com/tournaments/match/831"
+   "source_url": "https://www.ifcpf.com/tournaments/match/831",
+   "home_flag": "https://flagcdn.com/w80/co.png",
+   "away_flag": "https://flagcdn.com/w80/cl.png"
   },
   {
    "match_id": "ifcpf-832",
@@ -127,7 +143,9 @@
    "away_score": 0,
    "venue": "Estadio Joaquin M. García",
    "referee": "Oporto Polan",
-   "source_url": "https://www.ifcpf.com/tournaments/match/832"
+   "source_url": "https://www.ifcpf.com/tournaments/match/832",
+   "home_flag": "https://flagcdn.com/w80/co.png",
+   "away_flag": "https://flagcdn.com/w80/mx.png"
   },
   {
    "match_id": "ifcpf-833",
@@ -141,7 +159,9 @@
    "away_score": 3,
    "venue": "Estadio Joaquin M. García",
    "referee": "Adrian Santa",
-   "source_url": "https://www.ifcpf.com/tournaments/match/833"
+   "source_url": "https://www.ifcpf.com/tournaments/match/833",
+   "home_flag": "https://flagcdn.com/w80/br.png",
+   "away_flag": "https://flagcdn.com/w80/cl.png"
   },
   {
    "match_id": "ifcpf-859",
@@ -155,7 +175,9 @@
    "away_score": 1,
    "venue": "Estadio Municipal Joaquin M. García",
    "referee": "Sergio Funes",
-   "source_url": "https://www.ifcpf.com/tournaments/match/859"
+   "source_url": "https://www.ifcpf.com/tournaments/match/859",
+   "home_flag": "https://flagcdn.com/w80/cl.png",
+   "away_flag": "https://flagcdn.com/w80/br.png"
   },
   {
    "match_id": "ifcpf-860",
@@ -169,7 +191,9 @@
    "away_score": 0,
    "venue": "Estadio Municipal Joaquin M. García",
    "referee": "Omar Oporto",
-   "source_url": "https://www.ifcpf.com/tournaments/match/860"
+   "source_url": "https://www.ifcpf.com/tournaments/match/860",
+   "home_flag": "https://flagcdn.com/w80/ar.png",
+   "away_flag": "https://flagcdn.com/w80/co.png"
   }
  ],
  "standings": [
@@ -181,7 +205,8 @@
    "won": 4,
    "drawn": 0,
    "lost": 0,
-   "points": 12
+   "points": 12,
+   "flag": "https://flagcdn.com/w80/ar.png"
   },
   {
    "group": "Group A",
@@ -191,7 +216,8 @@
    "won": 3,
    "drawn": 0,
    "lost": 1,
-   "points": 9
+   "points": 9,
+   "flag": "https://flagcdn.com/w80/co.png"
   },
   {
    "group": "Group A",
@@ -201,7 +227,8 @@
    "won": 2,
    "drawn": 0,
    "lost": 2,
-   "points": 6
+   "points": 6,
+   "flag": "https://flagcdn.com/w80/cl.png"
   },
   {
    "group": "Group A",
@@ -211,7 +238,8 @@
    "won": 1,
    "drawn": 0,
    "lost": 3,
-   "points": 3
+   "points": 3,
+   "flag": "https://flagcdn.com/w80/br.png"
   },
   {
    "group": "Group A",
@@ -221,12 +249,13 @@
    "won": 0,
    "drawn": 0,
    "lost": 4,
-   "points": 0
+   "points": 0,
+   "flag": "https://flagcdn.com/w80/mx.png"
   }
  ],
  "start": "2025-11-04",
  "end": "2025-11-09",
  "source_name": "IFCPF",
  "source_url": "https://www.ifcpf.com/tournaments/view/118",
- "updated_at": "2026-12-09T23:02:58Z"
+ "updated_at": "2026-12-09T23:08:43Z"
 }

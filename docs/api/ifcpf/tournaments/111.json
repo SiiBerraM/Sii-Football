@@ -15,7 +15,9 @@
    "away_score": 3,
    "venue": "Agapito Fernandez",
    "referee": "Yevay",
-   "source_url": "https://www.ifcpf.com/tournaments/match/697"
+   "source_url": "https://www.ifcpf.com/tournaments/match/697",
+   "home_flag": null,
+   "away_flag": null
   },
   {
    "match_id": "ifcpf-703",
@@ -29,7 +31,9 @@
    "away_score": 11,
    "venue": "Agapito Fernandez",
    "referee": "Nina Torralbo Lopez",
-   "source_url": "https://www.ifcpf.com/tournaments/match/703"
+   "source_url": "https://www.ifcpf.com/tournaments/match/703",
+   "home_flag": null,
+   "away_flag": null
   },
   {
    "match_id": "ifcpf-704",
@@ -43,7 +47,9 @@
    "away_score": 6,
    "venue": "Agapito Fernandez",
    "referee": "Jordi Cerda Belda",
-   "source_url": "https://www.ifcpf.com/tournaments/match/704"
+   "source_url": "https://www.ifcpf.com/tournaments/match/704",
+   "home_flag": null,
+   "away_flag": null
   },
   {
    "match_id": "ifcpf-701",
@@ -57,7 +63,9 @@
    "away_score": 5,
    "venue": "Agapito Fernandez",
    "referee": "Lucia Alvarez Pardo",
-   "source_url": "https://www.ifcpf.com/tournaments/match/701"
+   "source_url": "https://www.ifcpf.com/tournaments/match/701",
+   "home_flag": "https://flagcdn.com/w80/es-ct.png",
+   "away_flag": "https://flagcdn.com/w80/dk.png"
   },
   {
    "match_id": "ifcpf-705",
@@ -71,7 +79,9 @@
    "away_score": 2,
    "venue": "Agapito Fernandez",
    "referee": "Nabil Ghofal Azami",
-   "source_url": "https://www.ifcpf.com/tournaments/match/705"
+   "source_url": "https://www.ifcpf.com/tournaments/match/705",
+   "home_flag": null,
+   "away_flag": null
   }
  ],
  "standings": [
@@ -83,7 +93,8 @@
    "won": 2,
    "drawn": 0,
    "lost": 0,
-   "points": 6
+   "points": 6,
+   "flag": null
   },
   {
    "group": "Group A",
@@ -93,7 +104,8 @@
    "won": 1,
    "drawn": 0,
    "lost": 1,
-   "points": 3
+   "points": 3,
+   "flag": null
   },
   {
    "group": "Group A",
@@ -103,12 +115,13 @@
    "won": 0,
    "drawn": 0,
    "lost": 2,
-   "points": 0
+   "points": 0,
+   "flag": null
   }
  ],
  "start": "2024-07-03",
  "end": "2024-07-07",
  "source_name": "IFCPF",
  "source_url": "https://www.ifcpf.com/tournaments/view/111",
- "updated_at": "2026-12-09T23:02:58Z"
+ "updated_at": "2026-12-09T23:08:43Z"
 }

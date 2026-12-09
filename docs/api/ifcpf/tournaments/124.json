@@ -15,7 +15,9 @@
    "away_score": 0,
    "venue": "Nakhon Ratchasima",
    "referee": null,
-   "source_url": "https://www.ifcpf.com/tournaments/match/864"
+   "source_url": "https://www.ifcpf.com/tournaments/match/864",
+   "home_flag": "https://flagcdn.com/w80/id.png",
+   "away_flag": "https://flagcdn.com/w80/my.png"
   },
   {
    "match_id": "ifcpf-873",
@@ -29,7 +31,9 @@
    "away_score": 0,
    "venue": "Nakhon Ratchasima",
    "referee": null,
-   "source_url": "https://www.ifcpf.com/tournaments/match/873"
+   "source_url": "https://www.ifcpf.com/tournaments/match/873",
+   "home_flag": "https://flagcdn.com/w80/id.png",
+   "away_flag": "https://flagcdn.com/w80/my.png"
   }
  ],
  "standings": [],
@@ -37,5 +41,5 @@
  "end": "2026-01-25",
  "source_name": "IFCPF",
  "source_url": "https://www.ifcpf.com/tournaments/view/124",
- "updated_at": "2026-12-09T23:02:58Z"
+ "updated_at": "2026-12-09T23:08:43Z"
 }

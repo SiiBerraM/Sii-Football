@@ -15,7 +15,9 @@
    "away_score": 2,
    "venue": "US Soccer NTC",
    "referee": "Keith Stroud",
-   "source_url": "https://www.ifcpf.com/tournaments/match/911"
+   "source_url": "https://www.ifcpf.com/tournaments/match/911",
+   "home_flag": "https://flagcdn.com/w80/us.png",
+   "away_flag": "https://flagcdn.com/w80/fi.png"
   },
   {
    "match_id": "ifcpf-912",
@@ -29,7 +31,9 @@
    "away_score": 0,
    "venue": "US Soccer NTC",
    "referee": "Margaret and S. Rezaee",
-   "source_url": "https://www.ifcpf.com/tournaments/match/912"
+   "source_url": "https://www.ifcpf.com/tournaments/match/912",
+   "home_flag": "https://flagcdn.com/w80/au.png",
+   "away_flag": "https://flagcdn.com/w80/ie.png"
   },
   {
    "match_id": "ifcpf-913",
@@ -43,7 +47,9 @@
    "away_score": 2,
    "venue": "US Soccer NTC",
    "referee": "Keet and D. Gerson",
-   "source_url": "https://www.ifcpf.com/tournaments/match/913"
+   "source_url": "https://www.ifcpf.com/tournaments/match/913",
+   "home_flag": "https://flagcdn.com/w80/nl.png",
+   "away_flag": "https://flagcdn.com/w80/co.png"
   },
   {
    "match_id": "ifcpf-915",
@@ -57,7 +63,9 @@
    "away_score": 0,
    "venue": "US Soccer NTC",
    "referee": "Keet",
-   "source_url": "https://www.ifcpf.com/tournaments/match/915"
+   "source_url": "https://www.ifcpf.com/tournaments/match/915",
+   "home_flag": "https://flagcdn.com/w80/au.png",
+   "away_flag": "https://flagcdn.com/w80/co.png"
   },
   {
    "match_id": "ifcpf-916",
@@ -71,7 +79,9 @@
    "away_score": 3,
    "venue": "US Soccer NTC",
    "referee": "Margaret",
-   "source_url": "https://www.ifcpf.com/tournaments/match/916"
+   "source_url": "https://www.ifcpf.com/tournaments/match/916",
+   "home_flag": "https://flagcdn.com/w80/nl.png",
+   "away_flag": "https://flagcdn.com/w80/ie.png"
   },
   {
    "match_id": "ifcpf-918",
@@ -85,7 +95,9 @@
    "away_score": 2,
    "venue": "US Soccer NTC",
    "referee": "Adrian Santa",
-   "source_url": "https://www.ifcpf.com/tournaments/match/918"
+   "source_url": "https://www.ifcpf.com/tournaments/match/918",
+   "home_flag": "https://flagcdn.com/w80/jp.png",
+   "away_flag": "https://flagcdn.com/w80/us.png"
   },
   {
    "match_id": "ifcpf-919",
@@ -99,7 +111,9 @@
    "away_score": 0,
    "venue": "US Soccer NTC",
    "referee": "Keet",
-   "source_url": "https://www.ifcpf.com/tournaments/match/919"
+   "source_url": "https://www.ifcpf.com/tournaments/match/919",
+   "home_flag": "https://flagcdn.com/w80/ie.png",
+   "away_flag": "https://flagcdn.com/w80/co.png"
   },
   {
    "match_id": "ifcpf-920",
@@ -113,7 +127,9 @@
    "away_score": 0,
    "venue": "US Soccer NTC",
    "referee": "Karen - Adrian Santa",
-   "source_url": "https://www.ifcpf.com/tournaments/match/920"
+   "source_url": "https://www.ifcpf.com/tournaments/match/920",
+   "home_flag": "https://flagcdn.com/w80/au.png",
+   "away_flag": "https://flagcdn.com/w80/nl.png"
   },
   {
    "match_id": "ifcpf-922",
@@ -127,7 +143,9 @@
    "away_score": 1,
    "venue": "US Soccer NTC",
    "referee": "Margaret -S. Rezaee",
-   "source_url": "https://www.ifcpf.com/tournaments/match/922"
+   "source_url": "https://www.ifcpf.com/tournaments/match/922",
+   "home_flag": "https://flagcdn.com/w80/fi.png",
+   "away_flag": "https://flagcdn.com/w80/jp.png"
   },
   {
    "match_id": "ifcpf-947",
@@ -141,7 +159,9 @@
    "away_score": 2,
    "venue": "US Soccer NTC",
    "referee": "Karen Abt",
-   "source_url": "https://www.ifcpf.com/tournaments/match/947"
+   "source_url": "https://www.ifcpf.com/tournaments/match/947",
+   "home_flag": "https://flagcdn.com/w80/jp.png",
+   "away_flag": "https://flagcdn.com/w80/co.png"
   },
   {
    "match_id": "ifcpf-948",
@@ -155,7 +175,9 @@
    "away_score": 0,
    "venue": "US Soccer NTC",
    "referee": "Skye-Arthur Banning",
-   "source_url": "https://www.ifcpf.com/tournaments/match/948"
+   "source_url": "https://www.ifcpf.com/tournaments/match/948",
+   "home_flag": "https://flagcdn.com/w80/us.png",
+   "away_flag": "https://flagcdn.com/w80/ie.png"
   },
   {
    "match_id": "ifcpf-949",
@@ -169,7 +191,9 @@
    "away_score": 0,
    "venue": "US Soccer NTC",
    "referee": "Margaret Domka",
-   "source_url": "https://www.ifcpf.com/tournaments/match/949"
+   "source_url": "https://www.ifcpf.com/tournaments/match/949",
+   "home_flag": "https://flagcdn.com/w80/au.png",
+   "away_flag": "https://flagcdn.com/w80/fi.png"
   },
   {
    "match_id": "ifcpf-950",
@@ -183,7 +207,9 @@
    "away_score": 1,
    "venue": "US Soccer NTC",
    "referee": "Keet - Daniel Wong",
-   "source_url": "https://www.ifcpf.com/tournaments/match/950"
+   "source_url": "https://www.ifcpf.com/tournaments/match/950",
+   "home_flag": "https://flagcdn.com/w80/nl.png",
+   "away_flag": "https://flagcdn.com/w80/co.png"
   },
   {
    "match_id": "ifcpf-951",
@@ -197,7 +223,9 @@
    "away_score": 2,
    "venue": "US Soccer NTC",
    "referee": "Adrian Santa / Karen Abt",
-   "source_url": "https://www.ifcpf.com/tournaments/match/951"
+   "source_url": "https://www.ifcpf.com/tournaments/match/951",
+   "home_flag": "https://flagcdn.com/w80/jp.png",
+   "away_flag": "https://flagcdn.com/w80/nl.png"
   },
   {
    "match_id": "ifcpf-952",
@@ -211,7 +239,9 @@
    "away_score": 4,
    "venue": "US Soccer NTC",
    "referee": "Chun Keet Hee / Margaret Domka",
-   "source_url": "https://www.ifcpf.com/tournaments/match/952"
+   "source_url": "https://www.ifcpf.com/tournaments/match/952",
+   "home_flag": "https://flagcdn.com/w80/ie.png",
+   "away_flag": "https://flagcdn.com/w80/fi.png"
   },
   {
    "match_id": "ifcpf-953",
@@ -225,7 +255,9 @@
    "away_score": 3,
    "venue": "US Soccer NTC",
    "referee": "Scott Henry/ Keith Stroud",
-   "source_url": "https://www.ifcpf.com/tournaments/match/953"
+   "source_url": "https://www.ifcpf.com/tournaments/match/953",
+   "home_flag": "https://flagcdn.com/w80/au.png",
+   "away_flag": "https://flagcdn.com/w80/us.png"
   }
  ],
  "standings": [
@@ -237,7 +269,8 @@
    "won": 2,
    "drawn": 0,
    "lost": 0,
-   "points": 6
+   "points": 6,
+   "flag": "https://flagcdn.com/w80/us.png"
   },
   {
    "group": "Group A",
@@ -247,7 +280,8 @@
    "won": 1,
    "drawn": 0,
    "lost": 1,
-   "points": 3
+   "points": 3,
+   "flag": "https://flagcdn.com/w80/fi.png"
   },
   {
    "group": "Group A",
@@ -257,7 +291,8 @@
    "won": 0,
    "drawn": 0,
    "lost": 2,
-   "points": 0
+   "points": 0,
+   "flag": "https://flagcdn.com/w80/jp.png"
   },
   {
    "group": "Group B",
@@ -267,7 +302,8 @@
    "won": 3,
    "drawn": 0,
    "lost": 0,
-   "points": 9
+   "points": 9,
+   "flag": "https://flagcdn.com/w80/au.png"
   },
   {
    "group": "Group B",
@@ -277,7 +313,8 @@
    "won": 2,
    "drawn": 0,
    "lost": 1,
-   "points": 6
+   "points": 6,
+   "flag": "https://flagcdn.com/w80/ie.png"
   },
   {
    "group": "Group B",
@@ -287,7 +324,8 @@
    "won": 1,
    "drawn": 0,
    "lost": 2,
-   "points": 3
+   "points": 3,
+   "flag": "https://flagcdn.com/w80/nl.png"
   },
   {
    "group": "Group B",
@@ -297,12 +335,13 @@
    "won": 0,
    "drawn": 0,
    "lost": 3,
-   "points": 0
+   "points": 0,
+   "flag": "https://flagcdn.com/w80/co.png"
   }
  ],
  "start": "2026-10-15",
  "end": "2026-10-23",
  "source_name": "IFCPF",
  "source_url": "https://www.ifcpf.com/tournaments/view/122",
- "updated_at": "2026-12-09T23:02:58Z"
+ "updated_at": "2026-12-09T23:08:43Z"
 }
