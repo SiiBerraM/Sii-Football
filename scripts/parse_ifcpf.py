@@ -49,11 +49,39 @@ def parse(tid):
                         "referee": txt(g("match-referee")).replace("Referee:", "").strip() or None})
     return out
 
+def groups(tid):
+    h = get(f"{BASE}/tournaments/view/{tid}")
+    out = []
+    for gi in re.split(r'<li class="group-item">', h)[1:]:
+        t = re.search(r'class="group-title">(.*?)</span>', gi, flags=re.S)
+        if not t:
+            continue
+        title, pos = txt(t.group(1)), 0
+        for row in re.split(r'<span class="group-row">', gi)[1:]:
+            tm = re.search(r'class="rank-team">(.*?)</span>', row, flags=re.S)
+            if not tm:
+                continue
+            nums = [int(x) for x in re.findall(r'class="group-cell is-no">\s*(?:<span class="group-mp">)?\s*(\d+)', row)]
+            if len(nums) < 5:
+                continue
+            pos += 1
+            out.append({"group": title, "position": pos, "team": txt(tm.group(1)),
+                        "played": nums[0], "won": nums[1], "drawn": nums[2], "lost": nums[3], "points": nums[4]})
+    return out
+
 if __name__ == "__main__":
-    rows, now = [], datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    rows, srows, now = [], [], datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     tours = [t for t in listing() if t["start"] and int(t["start"][:4]) >= MIN_YEAR]
     print("tournaments:", len(tours))
     for t in tours:
+        try:
+            for r in groups(t["id"]):
+                srows.append({"position": r["position"], "team": r["team"], "category": "cp-football", "group": r["group"],
+                    "competition": t["name"], "tournament_id": t["id"], "played": r["played"], "won": r["won"],
+                    "drawn": r["drawn"], "lost": r["lost"], "points": r["points"], "source_name": "IFCPF",
+                    "source_url": f'{BASE}/tournaments/view/{t["id"]}', "fetched_at": now})
+        except Exception as e:
+            print("groups skip", t["id"], e)
         try:
             ms = parse(t["id"])
         except Exception as e:
@@ -72,10 +100,16 @@ if __name__ == "__main__":
                 "venue": m["venue"], "referee": m["referee"],
                 "source_name": "IFCPF", "source_url": f'{BASE}/tournaments/match/{m["id"]}',
                 "fetched_at": now, "is_stale": False, "source_updated_at": now})
-    print("rows:", len(rows))
+    print("rows:", len(rows), "| standings:", len(srows))
     if "--write" in sys.argv and rows:
         d = json.load(open(P, encoding="utf-8"))
         d["matches"] = [x for x in d["matches"] if not str(x.get("match_id", "")).startswith("ifcpf-")] + rows
         d["matches_count"] = len(d["matches"])
         json.dump(d, open(P, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         print("written, total:", d["matches_count"])
+        if srows:
+            sd = json.load(open("api/standings.json", encoding="utf-8"))
+            sd["standings"] = [x for x in sd["standings"] if x.get("source_name") != "IFCPF"] + srows
+            sd["standings_count"] = len(sd["standings"])
+            json.dump(sd, open("api/standings.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+            print("standings written, total:", sd["standings_count"])
