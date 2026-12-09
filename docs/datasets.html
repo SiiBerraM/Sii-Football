@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مكتبة بيانات Sii-Football</title>
+  <meta name="description" content="فهرس مجموعات بيانات Sii-Football المفتوحة: الدوريات والفرق والمباريات والترتيب، مع الترخيص ومعدل التحديث والروابط لكل مجموعة." />
+  <link rel="canonical" href="https://siiberram.github.io/Sii-Football/datasets.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="مكتبة بيانات Sii-Football" />
+  <meta property="og:description" content="مجموعات بيانات كرة القدم المفتوحة مع الترخيص والتحديث والروابط." />
+  <meta property="og:url" content="https://siiberram.github.io/Sii-Football/datasets.html" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"DataCatalog","name":"Sii-Football Data Library","url":"https://siiberram.github.io/Sii-Football/datasets.html","inLanguage":"ar","publisher":{"@type":"Organization","name":"Sii-Football","url":"https://siiberram.github.io/Sii-Football/"}}</script>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --line:#334155; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --ok:#34d399; --warn:#fbbf24; }
+    @media (prefers-color-scheme: light) { :root { --bg:#f8fafc; --card:#ffffff; --line:#cbd5e1; --text:#0f172a; --muted:#475569; --accent:#0369a1; --ok:#047857; --warn:#b45309; } }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family: system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif; line-height:1.65; }
+    .wrap { max-width:960px; margin:0 auto; padding:24px 16px 56px; }
+    h1 { margin:0 0 6px; color:var(--accent); font-size:1.7rem; }
+    .lead { color:var(--muted); margin:0 0 18px; }
+    nav a { color:var(--accent); text-decoration:none; font-size:.95rem; }
+    .tools { display:flex; gap:10px; flex-wrap:wrap; margin:16px 0; }
+    .tools input, .tools select { background:var(--card); color:var(--text); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font:inherit; min-height:44px; }
+    .tools input { flex:1 1 220px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin-top:14px; }
+    .card h2 { margin:0 0 4px; font-size:1.2rem; }
+    .card .en { color:var(--muted); font-size:.9rem; direction:ltr; text-align:right; }
+    .badge { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:2px 10px; font-size:.8rem; margin-inline-start:8px; }
+    .live { color:var(--ok); border-color:var(--ok); } .sample { color:var(--warn); border-color:var(--warn); }
+    dl { display:grid; grid-template-columns:max-content 1fr; gap:4px 14px; margin:12px 0; font-size:.93rem; }
+    dt { color:var(--muted); } dd { margin:0; }
+    .counts { display:flex; gap:8px; flex-wrap:wrap; margin:10px 0; }
+    .counts span { background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:3px 10px; font-size:.85rem; }
+    .eps { list-style:none; margin:10px 0 0; padding:0; display:grid; gap:6px; }
+    .eps li { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+    .eps a { direction:ltr; color:var(--accent); word-break:break-all; font-family:ui-monospace,Menlo,Consolas,monospace; font-size:.85rem; }
+    button { background:var(--bg); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:6px 12px; font:inherit; font-size:.82rem; cursor:pointer; min-height:36px; }
+    button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+    pre { direction:ltr; text-align:left; background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:12px; overflow:auto; font-size:.82rem; }
+    .conv { color:var(--muted); font-size:.9rem; }
+    .empty { color:var(--muted); text-align:center; padding:24px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav><a href="./">← الصفحة الرئيسية</a></nav>
+    <h1>مكتبة بيانات Sii-Football</h1>
+    <p class="lead">كل مجموعات البيانات المفتوحة في مكان واحد: مصدر كل مجموعة، ترخيصها، آخر تحديث، والروابط المباشرة.</p>
+    <div class="tools">
+      <input id="q" type="search" placeholder="ابحث عن مجموعة بيانات…" aria-label="بحث" />
+      <select id="st" aria-label="الحالة"><option value="">كل الحالات</option><option value="live">حيّة</option><option value="sample">عيّنة</option></select>
+    </div>
+    <div id="list" aria-live="polite"><p class="empty">جارٍ التحميل…</p></div>
+    <section class="card">
+      <h2>بدء سريع</h2>
+<pre>fetch("https://siiberram.github.io/Sii-Football/api/openfootball-world/leagues.json")
+  .then(r =&gt; r.json())
+  .then(d =&gt; console.log(d.count, "leagues"));</pre>
+      <p class="conv" id="conv"></p>
+    </section>
+  </div>
+  <script>
+  (function () {
+    var BASE = "https://siiberram.github.io/Sii-Football";
+    var all = [], conv = null;
+    function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
+    function fmt(s) { return s ? String(s).slice(0, 10) : "—"; }
+    var CN = { matches: "مباراة", teams: "فريق", leagues: "دوري", standings: "صف ترتيب", posts: "منشور", stale_leagues: "دوري قديم البيانات" };
+    function render() {
+      var q = document.getElementById("q").value.trim().toLowerCase(), st = document.getElementById("st").value;
+      var box = document.getElementById("list"); box.textContent = "";
+      var rows = all.filter(function (d) {
+        return (!st || d.status === st) && (!q || (d.name + " " + d.name_ar + " " + d.description_ar + " " + d.id).toLowerCase().indexOf(q) >= 0);
+      });
+      if (!rows.length) { box.appendChild(el("p", "empty", "لا توجد نتائج.")); return; }
+      rows.forEach(function (d) {
+        var c = el("article", "card");
+        var h = el("h2", null, d.name_ar); h.appendChild(el("span", "badge " + d.status, d.status === "live" ? "حيّة" : "عيّنة")); c.appendChild(h);
+        c.appendChild(el("div", "en", d.name));
+        c.appendChild(el("p", null, d.description_ar));
+        var dl = el("dl");
+        [["الترخيص", d.license], ["الإسناد", d.attribution], ["التحديث", d.update], ["آخر تحديث", fmt(d.updated_at)]].forEach(function (p) { dl.appendChild(el("dt", null, p[0])); dl.appendChild(el("dd", null, p[1] || "—")); });
+        c.appendChild(dl);
+        var cs = el("div", "counts");
+        Object.keys(d.counts || {}).forEach(function (k) { if (d.counts[k] != null) cs.appendChild(el("span", null, d.counts[k] + " " + (CN[k] || k))); });
+        c.appendChild(cs);
+        var ul = el("ul", "eps");
+        Object.keys(d.endpoints).forEach(function (k) {
+          var url = BASE + d.endpoints[k], li = el("li"), a = el("a", null, d.endpoints[k]);
+          a.href = url; a.target = "_blank"; a.rel = "noopener";
+          var b = el("button", null, "نسخ"); b.type = "button";
+          b.addEventListener("click", function () { (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function () { b.textContent = "تم ✓"; setTimeout(function () { b.textContent = "نسخ"; }, 1500); }, function () { b.textContent = "—"; }); });
+          li.appendChild(el("span", null, k)); li.appendChild(a); li.appendChild(b); ul.appendChild(li);
+        });
+        c.appendChild(ul); box.appendChild(c);
+      });
+    }
+    fetch("api/datasets.json").then(function (r) { return r.json(); }).then(function (d) {
+      all = d.datasets || []; conv = d.conventions || {};
+      document.getElementById("conv").textContent = "الصيغة: " + conv.format + " · التواريخ: " + conv.dates + " · حالات المباراة: " + (conv.match_status || []).join(", ");
+      render();
+    }).catch(function () { var b = document.getElementById("list"); b.textContent = ""; b.appendChild(el("p", "empty", "تعذّر تحميل الفهرس.")); });
+    document.getElementById("q").addEventListener("input", render);
+    document.getElementById("st").addEventListener("change", render);
+  })();
+  </script>
+</body>
+</html>

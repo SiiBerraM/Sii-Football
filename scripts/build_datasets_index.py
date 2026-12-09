@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""يبني فهرس مكتبة البيانات docs/api/datasets.json من الملفات الفعلية (أعداد وتواريخ حقيقية). لا يلمس أي ملف آخر.
+التشغيل: python3 scripts/build_datasets_index.py
+"""
+import json, os
+from datetime import datetime, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+API = os.path.join(ROOT, "docs", "api")
+BASE = "https://siiberram.github.io/Sii-Football"
+
+
+def load(rel):
+    try:
+        with open(os.path.join(API, rel), encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def main():
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    core_m = load("matches.json")
+    core_t = load("teams.json")
+    man = load("manual/morocco-amateur-d10.json")
+    ofb = load("openfootball/index.json")
+    ofw = load("openfootball-world/leagues.json")
+    tsd = load("thesportsdb/index.json")
+    stale = sum(1 for l in ofw.get("leagues", []) if l.get("stale"))
+    datasets = [
+        {"id": "core", "name": "Sii-Football Core", "name_ar": "البيانات الأساسية",
+         "description": "Para-football and multi-sport leagues, teams, matches, standings and news aggregated by Sii-Football.",
+         "description_ar": "بطولات وفرق ومباريات وترتيب وأخبار كرة القدم للمعاقين والرياضات الأخرى، مجمّعة في Sii-Football.",
+         "license": "Free and open (see disclaimer)", "attribution": "Sii-Football", "update": "automatic (every 30 min / 6 h)",
+         "status": "live", "updated_at": core_m.get("updated_at"),
+         "counts": {"matches": core_m.get("matches_count"), "teams": core_t.get("teams_count")},
+         "endpoints": {"index": "/api/index.json", "leagues": "/api/leagues.json", "teams": "/api/teams.json", "matches": "/api/matches.json",
+                       "standings": "/api/standings.json", "news": "/api/news.json", "sources": "/api/sources.json", "disclaimer": "/api/disclaimer.json"}},
+        {"id": "manual", "name": "Manual leagues - Moroccan Amateur League D10", "name_ar": "دوريات يدوية - الدوري المغربي للهواة الدرجة 10",
+         "description": "Hand-maintained league data (teams, matches, results, posts) with team logos provided with the owners' permission.",
+         "description_ar": "بيانات دوري تُدخل يدوياً (فرق ومباريات ونتائج ومنشورات) مع شعارات الفرق بإذن أصحابها.",
+         "license": "Owner data, free to use", "attribution": "Sii-Football", "update": "manual (scripts/ma_add.py)", "status": "live",
+         "updated_at": man.get("updated_at"),
+         "counts": {"teams": len(man.get("teams", [])), "matches": len(man.get("matches", [])), "posts": len(man.get("posts", []))},
+         "endpoints": {"index": "/api/manual/index.json", "morocco-amateur-d10": "/api/manual/morocco-amateur-d10.json"}},
+        {"id": "openfootball", "name": "openfootball - top leagues", "name_ar": "openfootball - الدوريات الكبرى",
+         "description": "Current-season fixtures and results for top European leagues and Brazil, with computed standings. No logos.",
+         "description_ar": "مباريات ونتائج الموسم الحالي للدوريات الأوروبية الكبرى والبرازيل مع ترتيب محسوب. بلا شعارات.",
+         "license": "CC0 1.0 (public domain)", "attribution": "openfootball (not required)", "update": "daily 06:30 UTC", "status": "live",
+         "updated_at": ofb.get("updated_at"), "counts": ofb.get("counts", {}),
+         "endpoints": {"index": "/api/openfootball/index.json", "leagues": "/api/openfootball/leagues.json", "teams": "/api/openfootball/teams.json",
+                       "matches": "/api/openfootball/matches.json", "standings": "/api/openfootball/standings.json"}},
+        {"id": "openfootball-world", "name": "openfootball - world leagues", "name_ar": "openfootball - دوريات العالم",
+         "description": "Latest available season of leagues and cups from Africa, Asia, the Americas and Europe. Each league has its own file. Check the 'stale' flag: some leagues stop before 2025-07.",
+         "description_ar": "أحدث موسم متاح لدوريات وكؤوس أفريقيا وآسيا والأمريكتين وأوروبا، ولكل دوري ملفه. انتبه لوسم stale: بعض الدوريات تتوقف قبل يوليو 2025.",
+         "license": "CC0 1.0 (public domain)", "attribution": "openfootball (not required)", "update": "daily 06:30 UTC", "status": "live",
+         "updated_at": ofw.get("updated_at"),
+         "counts": {"leagues": ofw.get("count"), "matches": sum(l.get("matches", 0) for l in ofw.get("leagues", [])), "stale_leagues": stale},
+         "endpoints": {"index": "/api/openfootball-world/index.json", "leagues": "/api/openfootball-world/leagues.json",
+                       "league": "/api/openfootball-world/leagues/{id}.json"}},
+        {"id": "thesportsdb", "name": "TheSportsDB (sample)", "name_ar": "TheSportsDB (عينة)",
+         "description": "Small sample from TheSportsDB free test key: 10 football leagues, teams of one league, a few matches and standings with badges.",
+         "description_ar": "عينة صغيرة من المفتاح التجريبي المجاني لـ TheSportsDB: 10 دوريات وفرق دوري واحد وبعض المباريات والترتيب مع الشعارات.",
+         "license": "TheSportsDB terms of use", "attribution": "Required: TheSportsDB (thesportsdb.com)", "update": "manual", "status": "sample",
+         "updated_at": tsd.get("updated_at"), "counts": tsd.get("counts", {}),
+         "endpoints": {"index": "/api/thesportsdb/index.json", "leagues": "/api/thesportsdb/leagues.json", "teams": "/api/thesportsdb/teams.json",
+                       "matches": "/api/thesportsdb/matches.json", "standings": "/api/thesportsdb/standings.json"}},
+    ]
+    doc = {"name": "Sii-Football Data Library", "version": 1, "base_url": BASE, "updated_at": now,
+           "page": BASE + "/datasets.html", "datasets": datasets,
+           "conventions": {"format": "JSON (UTF-8)", "cors": "open (GitHub Pages)", "dates": "ISO 8601 (YYYY-MM-DD)",
+                           "match_status": ["scheduled", "played", "unverified"],
+                           "logo_source": ["owner-permission", "thesportsdb", None]}}
+    with open(os.path.join(API, "datasets.json"), "w", encoding="utf-8") as f:
+        json.dump(doc, f, ensure_ascii=False, indent=1)
+    print("تم فهرس المكتبة:", len(datasets), "مجموعات")
+
+
+main()
