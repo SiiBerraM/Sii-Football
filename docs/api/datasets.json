@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-09T01:04:56Z",
+ "updated_at": "2026-12-09T21:27:40Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -15,10 +15,10 @@
    "attribution": "Sii-Football",
    "update": "automatic (every 30 min / 6 h)",
    "status": "live",
-   "updated_at": "2026-12-08T17:00:50Z",
+   "updated_at": "2026-12-09T15:14:06Z",
    "counts": {
-    "matches": 4847,
-    "teams": 2581
+    "matches": 5286,
+    "teams": 2937
    },
    "endpoints": {
     "index": "/api/index.json",
@@ -62,7 +62,7 @@
    "attribution": "openfootball (not required)",
    "update": "daily 06:30 UTC",
    "status": "live",
-   "updated_at": "2026-12-09T00:55:08Z",
+   "updated_at": "2026-12-09T21:27:37Z",
    "counts": {
     "leagues": 9,
     "teams": 176,
@@ -87,7 +87,7 @@
    "attribution": "openfootball (not required)",
    "update": "daily 06:30 UTC",
    "status": "live",
-   "updated_at": "2026-12-09T00:55:11Z",
+   "updated_at": "2026-12-09T21:27:40Z",
    "counts": {
     "leagues": 114,
     "matches": 23671,
