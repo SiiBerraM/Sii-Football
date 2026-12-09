@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-09T23:11:44Z",
+ "updated_at": "2026-12-09T23:44:02Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -97,6 +97,29 @@
     "index": "/api/openfootball-world/index.json",
     "leagues": "/api/openfootball-world/leagues.json",
     "league": "/api/openfootball-world/leagues/{id}.json"
+   }
+  },
+  {
+   "id": "worldcup-2026",
+   "name": "FIFA World Cup 2026",
+   "name_ar": "كأس العالم 2026",
+   "description": "All 104 matches of the 2026 World Cup (Canada, USA, Mexico): groups, results, extra time and penalties, venues, and computed group tables.",
+   "description_ar": "كل مباريات كأس العالم 2026 (104 مباراة): المجموعات والنتائج والوقت الإضافي وركلات الترجيح والملاعب، مع جداول مجموعات محسوبة.",
+   "license": "CC0 1.0 (public domain)",
+   "attribution": "openfootball (not required)",
+   "update": "daily 06:30 UTC",
+   "status": "live",
+   "updated_at": "2026-12-09T23:44:02Z",
+   "counts": {
+    "teams": 48,
+    "groups": 12,
+    "matches": 104
+   },
+   "endpoints": {
+    "index": "/api/worldcup-2026/index.json",
+    "matches": "/api/worldcup-2026/matches.json",
+    "standings": "/api/worldcup-2026/standings.json",
+    "teams": "/api/worldcup-2026/teams.json"
    }
   },
   {

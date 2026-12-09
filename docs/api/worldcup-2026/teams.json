@@ -1,0 +1,199 @@
+{
+ "source": "openfootball/worldcup (CC0 1.0)",
+ "source_url": "https://github.com/openfootball/worldcup",
+ "updated_at": "2026-12-09T23:44:02Z",
+ "teams": [
+  {
+   "team": "Mexico",
+   "group": "A"
+  },
+  {
+   "team": "South Africa",
+   "group": "A"
+  },
+  {
+   "team": "South Korea",
+   "group": "A"
+  },
+  {
+   "team": "Czech Republic",
+   "group": "A"
+  },
+  {
+   "team": "Canada",
+   "group": "B"
+  },
+  {
+   "team": "Bosnia & Herzegovina",
+   "group": "B"
+  },
+  {
+   "team": "Qatar",
+   "group": "B"
+  },
+  {
+   "team": "Switzerland",
+   "group": "B"
+  },
+  {
+   "team": "Brazil",
+   "group": "C"
+  },
+  {
+   "team": "Morocco",
+   "group": "C"
+  },
+  {
+   "team": "Haiti",
+   "group": "C"
+  },
+  {
+   "team": "Scotland",
+   "group": "C"
+  },
+  {
+   "team": "USA",
+   "group": "D"
+  },
+  {
+   "team": "Paraguay",
+   "group": "D"
+  },
+  {
+   "team": "Australia",
+   "group": "D"
+  },
+  {
+   "team": "Turkey",
+   "group": "D"
+  },
+  {
+   "team": "Germany",
+   "group": "E"
+  },
+  {
+   "team": "Curaçao",
+   "group": "E"
+  },
+  {
+   "team": "Ivory Coast",
+   "group": "E"
+  },
+  {
+   "team": "Ecuador",
+   "group": "E"
+  },
+  {
+   "team": "Netherlands",
+   "group": "F"
+  },
+  {
+   "team": "Japan",
+   "group": "F"
+  },
+  {
+   "team": "Sweden",
+   "group": "F"
+  },
+  {
+   "team": "Tunisia",
+   "group": "F"
+  },
+  {
+   "team": "Belgium",
+   "group": "G"
+  },
+  {
+   "team": "Egypt",
+   "group": "G"
+  },
+  {
+   "team": "Iran",
+   "group": "G"
+  },
+  {
+   "team": "New Zealand",
+   "group": "G"
+  },
+  {
+   "team": "Spain",
+   "group": "H"
+  },
+  {
+   "team": "Cape Verde",
+   "group": "H"
+  },
+  {
+   "team": "Saudi Arabia",
+   "group": "H"
+  },
+  {
+   "team": "Uruguay",
+   "group": "H"
+  },
+  {
+   "team": "France",
+   "group": "I"
+  },
+  {
+   "team": "Senegal",
+   "group": "I"
+  },
+  {
+   "team": "Iraq",
+   "group": "I"
+  },
+  {
+   "team": "Norway",
+   "group": "I"
+  },
+  {
+   "team": "Argentina",
+   "group": "J"
+  },
+  {
+   "team": "Algeria",
+   "group": "J"
+  },
+  {
+   "team": "Austria",
+   "group": "J"
+  },
+  {
+   "team": "Jordan",
+   "group": "J"
+  },
+  {
+   "team": "Portugal",
+   "group": "K"
+  },
+  {
+   "team": "DR Congo",
+   "group": "K"
+  },
+  {
+   "team": "Uzbekistan",
+   "group": "K"
+  },
+  {
+   "team": "Colombia",
+   "group": "K"
+  },
+  {
+   "team": "England",
+   "group": "L"
+  },
+  {
+   "team": "Croatia",
+   "group": "L"
+  },
+  {
+   "team": "Ghana",
+   "group": "L"
+  },
+  {
+   "team": "Panama",
+   "group": "L"
+  }
+ ]
+}

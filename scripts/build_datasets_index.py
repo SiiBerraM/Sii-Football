@@ -27,6 +27,7 @@ def main():
     ofw = load("openfootball-world/leagues.json")
     tsd = load("thesportsdb/index.json")
     ifc = load("ifcpf/index.json")
+    wc = load("worldcup-2026/index.json")
     stale = sum(1 for l in ofw.get("leagues", []) if l.get("stale"))
     datasets = [
         {"id": "core", "name": "Sii-Football Core", "name_ar": "البيانات الأساسية",
@@ -59,6 +60,13 @@ def main():
          "counts": {"leagues": ofw.get("count"), "matches": sum(l.get("matches", 0) for l in ofw.get("leagues", [])), "stale_leagues": stale},
          "endpoints": {"index": "/api/openfootball-world/index.json", "leagues": "/api/openfootball-world/leagues.json",
                        "league": "/api/openfootball-world/leagues/{id}.json"}},
+        {"id": "worldcup-2026", "name": "FIFA World Cup 2026", "name_ar": "كأس العالم 2026",
+         "description": "All 104 matches of the 2026 World Cup (Canada, USA, Mexico): groups, results, extra time and penalties, venues, and computed group tables.",
+         "description_ar": "كل مباريات كأس العالم 2026 (104 مباراة): المجموعات والنتائج والوقت الإضافي وركلات الترجيح والملاعب، مع جداول مجموعات محسوبة.",
+         "license": "CC0 1.0 (public domain)", "attribution": "openfootball (not required)", "update": "daily 06:30 UTC", "status": "live",
+         "updated_at": wc.get("updated_at"), "counts": wc.get("counts", {}),
+         "endpoints": {"index": "/api/worldcup-2026/index.json", "matches": "/api/worldcup-2026/matches.json",
+                       "standings": "/api/worldcup-2026/standings.json", "teams": "/api/worldcup-2026/teams.json"}},
         {"id": "ifcpf", "name": "IFCPF - CP Football tournaments", "name_ar": "IFCPF - بطولات كرة القدم للشلل الدماغي",
          "description": "Matches, results and group standings of IFCPF CP Football tournaments since 2024, one file per tournament.",
          "description_ar": "مباريات ونتائج وترتيب مجموعات بطولات IFCPF لكرة القدم للشلل الدماغي منذ 2024، لكل بطولة ملفها.",

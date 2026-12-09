@@ -1,0 +1,39 @@
+{
+ "name": "FIFA World Cup 2026",
+ "name_ar": "كأس العالم 2026",
+ "hosts": [
+  "Canada",
+  "USA",
+  "Mexico"
+ ],
+ "source": "openfootball/worldcup (CC0 1.0)",
+ "source_url": "https://github.com/openfootball/worldcup",
+ "updated_at": "2026-12-09T23:44:02Z",
+ "counts": {
+  "teams": 48,
+  "groups": 12,
+  "matches": 104
+ },
+ "final": {
+  "match_id": "wc2026-104",
+  "number": 104,
+  "stage": "Final",
+  "date_utc": "2026-07-19T19:00Z",
+  "local_time": "15:00",
+  "utc_offset": -4,
+  "home_team": "Spain",
+  "away_team": "Argentina",
+  "home_score": 1,
+  "away_score": 0,
+  "extra_time": true,
+  "penalties": null,
+  "venue": "New York/New Jersey (East Rutherford)",
+  "status": "played"
+ },
+ "standings_note": "Group tables are computed from results (points, goal difference, goals for, name); official FIFA tie-breakers are not applied.",
+ "endpoints": {
+  "matches": "/api/worldcup-2026/matches.json",
+  "standings": "/api/worldcup-2026/standings.json",
+  "teams": "/api/worldcup-2026/teams.json"
+ }
+}
