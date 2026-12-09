@@ -52,6 +52,11 @@
       <select id="st" aria-label="الحالة"><option value="">كل الحالات</option><option value="live">حيّة</option><option value="sample">عيّنة</option></select>
     </div>
     <div id="list" aria-live="polite"><p class="empty">جارٍ التحميل…</p></div>
+    <section class="card" id="covbox" hidden>
+      <h2>التغطية حسب المنطقة (دوريات العالم)</h2>
+      <div style="overflow-x:auto"><table id="cov" style="width:100%;border-collapse:collapse;font-size:.92rem"></table></div>
+      <p class="conv">«حديث» = دوري موسمه الأخير بعد يوليو 2025.</p>
+    </section>
     <section class="card">
       <h2>بدء سريع</h2>
 <pre>fetch("https://siiberram.github.io/Sii-Football/api/openfootball-world/leagues.json")
@@ -101,6 +106,15 @@
     }
     fetch("api/datasets.json").then(function (r) { return r.json(); }).then(function (d) {
       all = d.datasets || []; conv = d.conventions || {};
+      var RN = { europe: "أوروبا", africa: "أفريقيا", asia: "آسيا", "middle-east": "الشرق الأوسط", "south-america": "أمريكا الجنوبية", "north-america": "أمريكا الشمالية", "central-america": "أمريكا الوسطى", pacific: "المحيط الهادئ", other: "أخرى" };
+      var cv = d.coverage || [];
+      if (cv.length) {
+        var tb = document.getElementById("cov"), hr = el("tr");
+        ["المنطقة", "دوريات", "حديثة", "مباريات", "الدول"].forEach(function (h) { var th = el("th", null, h); th.style.cssText = "text-align:start;padding:6px 8px;color:var(--muted);font-size:.8rem"; hr.appendChild(th); });
+        tb.appendChild(hr);
+        cv.forEach(function (r) { var tr = el("tr"); [RN[r.region] || r.region, r.leagues, r.current, r.matches, r.countries.length].forEach(function (v) { var td = el("td", null, v); td.style.cssText = "padding:6px 8px;border-top:1px solid var(--line)"; tr.appendChild(td); }); tb.appendChild(tr); });
+        document.getElementById("covbox").hidden = false;
+      }
       document.getElementById("conv").textContent = "الصيغة: " + conv.format + " · التواريخ: " + conv.dates + " · حالات المباراة: " + (conv.match_status || []).join(", ");
       render();
     }).catch(function () { var b = document.getElementById("list"); b.textContent = ""; b.appendChild(el("p", "empty", "تعذّر تحميل الفهرس.")); });

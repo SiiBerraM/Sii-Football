@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-09T23:02:58Z",
+ "updated_at": "2026-12-09T23:07:19Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -144,6 +144,151 @@
     "matches": "/api/thesportsdb/matches.json",
     "standings": "/api/thesportsdb/standings.json"
    }
+  }
+ ],
+ "coverage": [
+  {
+   "region": "europe",
+   "leagues": 74,
+   "current": 22,
+   "matches": 14104,
+   "countries": [
+    "albania",
+    "andorra",
+    "armenia",
+    "azerbaijan",
+    "belarus",
+    "bosnia-herzegovina",
+    "bulgaria",
+    "croatia",
+    "cyprus",
+    "czech-republic",
+    "denmark",
+    "estonia",
+    "faroe-islands",
+    "finland",
+    "france",
+    "georgia",
+    "gibraltar",
+    "greece",
+    "hungary",
+    "iceland",
+    "ireland",
+    "kosovo",
+    "latvia",
+    "liechtenstein",
+    "lithuania",
+    "luxembourg",
+    "malta",
+    "moldova",
+    "montenegro",
+    "netherlands",
+    "north-macedonia",
+    "northern-ireland",
+    "norway",
+    "poland",
+    "portugal",
+    "romania",
+    "russia",
+    "san-marino",
+    "scotland",
+    "serbia",
+    "slovakia",
+    "slovenia",
+    "sweden",
+    "switzerland",
+    "turkey",
+    "ukraine",
+    "wales"
+   ]
+  },
+  {
+   "region": "africa",
+   "leagues": 17,
+   "current": 10,
+   "matches": 4212,
+   "countries": [
+    "african-football-league",
+    "algeria",
+    "champions-league",
+    "egypt",
+    "ghana",
+    "kenya",
+    "malawi",
+    "morocco",
+    "nigeria",
+    "rwanda",
+    "senegal",
+    "south-africa",
+    "tanzania",
+    "uganda",
+    "zambia",
+    "zimbabwe"
+   ]
+  },
+  {
+   "region": "south-america",
+   "leagues": 9,
+   "current": 6,
+   "matches": 1938,
+   "countries": [
+    "argentina",
+    "brazil",
+    "colombia",
+    "copa-libertadores",
+    "ecuador",
+    "paraguay"
+   ]
+  },
+  {
+   "region": "north-america",
+   "leagues": 5,
+   "current": 1,
+   "matches": 1294,
+   "countries": [
+    "champions-league",
+    "major-league-soccer",
+    "mexico"
+   ]
+  },
+  {
+   "region": "middle-east",
+   "leagues": 4,
+   "current": 0,
+   "matches": 873,
+   "countries": [
+    "israel",
+    "saudi-arabia"
+   ]
+  },
+  {
+   "region": "asia",
+   "leagues": 3,
+   "current": 3,
+   "matches": 802,
+   "countries": [
+    "china",
+    "japan",
+    "kazakhstan"
+   ]
+  },
+  {
+   "region": "central-america",
+   "leagues": 1,
+   "current": 0,
+   "matches": 272,
+   "countries": [
+    "costa-rica"
+   ]
+  },
+  {
+   "region": "pacific",
+   "leagues": 1,
+   "current": 0,
+   "matches": 176,
+   "countries": [
+    "australia"
+   ]
   }
  ],
  "conventions": {

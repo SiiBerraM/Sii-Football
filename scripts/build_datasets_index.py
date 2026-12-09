@@ -74,8 +74,13 @@ def main():
          "endpoints": {"index": "/api/thesportsdb/index.json", "leagues": "/api/thesportsdb/leagues.json", "teams": "/api/thesportsdb/teams.json",
                        "matches": "/api/thesportsdb/matches.json", "standings": "/api/thesportsdb/standings.json"}},
     ]
+    cov = {}
+    for l in ofw.get("leagues", []):
+        r = cov.setdefault(l.get("region") or "other", {"region": l.get("region") or "other", "leagues": 0, "current": 0, "matches": 0, "countries": set()})
+        r["leagues"] += 1; r["current"] += 0 if l.get("stale") else 1; r["matches"] += l.get("matches", 0); r["countries"].add(l.get("country"))
+    coverage = sorted(({**v, "countries": sorted(c for c in v["countries"] if c)} for v in cov.values()), key=lambda x: -x["leagues"])
     doc = {"name": "Sii-Football Data Library", "version": 1, "base_url": BASE, "updated_at": now,
-           "page": BASE + "/datasets.html", "datasets": datasets,
+           "page": BASE + "/datasets.html", "datasets": datasets, "coverage": coverage,
            "conventions": {"format": "JSON (UTF-8)", "cors": "open (GitHub Pages)", "dates": "ISO 8601 (YYYY-MM-DD)",
                            "match_status": ["scheduled", "played", "unverified"],
                            "logo_source": ["owner-permission", "thesportsdb", None]}}
