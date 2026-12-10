@@ -2,7 +2,7 @@
   "project": "Sii-Football",
   "consumer_app": "SiiMatchMind",
   "license_note": "Structured para-football standings from public HTML and PDF sources with attribution.",
-  "updated_at": "2026-12-09T20:07:20Z",
+  "updated_at": "2026-12-10T13:23:36Z",
   "standings_count": 119,
   "standings": [
     {
@@ -16,7 +16,7 @@
       "points": 1,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/2023-IBSA-Men%C2%B4s-Blind-Football-World-Championship_20250723072115212.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/tr.png"
     },
     {
@@ -30,7 +30,7 @@
       "points": 2,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/2023-IBSA-Men%C2%B4s-Blind-Football-World-Championship_20250723072115212.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/mx.png"
     },
     {
@@ -44,7 +44,7 @@
       "points": 1,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/2023-IBSA-Men%C2%B4s-Blind-Football-World-Championship_20250723072115212.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/gb-eng.png"
     },
     {
@@ -58,7 +58,7 @@
       "points": 0,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/2023-IBSA-Men%C2%B4s-Blind-Football-World-Championship_20250723072115212.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": null
     },
     {
@@ -72,7 +72,7 @@
       "points": 7,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/2023-IBSA-Men%C2%B4s-Blind-Football-World-Championship_20250723072115212.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/fr.png"
     },
     {
@@ -86,7 +86,7 @@
       "points": 7,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/2023-IBSA-Men%C2%B4s-Blind-Football-World-Championship_20250723072115212.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/jp.png"
     },
     {
@@ -100,7 +100,7 @@
       "points": 5,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/2023-IBSA-Men%C2%B4s-Blind-Football-World-Championship_20250723072115212.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/ar.png"
     },
     {
@@ -114,7 +114,7 @@
       "points": 4,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/2023-IBSA-Men%C2%B4s-Blind-Football-World-Championship_20250723072115212.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/ir.png"
     },
     {
@@ -128,7 +128,7 @@
       "points": 1,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Madrid-2018-results_20250724081823923.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/kr.png"
     },
     {
@@ -142,7 +142,7 @@
       "points": 3,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Madrid-2018-results_20250724081823923.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/tr.png"
     },
     {
@@ -156,7 +156,7 @@
       "points": 0,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Madrid-2018-results_20250724081823923.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": null
     },
     {
@@ -170,7 +170,7 @@
       "points": 0,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Madrid-2018-results_20250724081823923.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/fr.png"
     },
     {
@@ -184,7 +184,7 @@
       "points": 6,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Madrid-2018-results_20250724081823923.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/ma.png"
     },
     {
@@ -198,7 +198,7 @@
       "points": 7,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Madrid-2018-results_20250724081823923.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/co.png"
     },
     {
@@ -212,7 +212,7 @@
       "points": 6,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Madrid-2018-results_20250724081823923.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/gb-eng.png"
     },
     {
@@ -226,7 +226,7 @@
       "points": 4,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Madrid-2018-results_20250724081823923.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/ru.png"
     },
     {
@@ -240,7 +240,7 @@
       "points": 2,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/jp.png"
     },
     {
@@ -254,7 +254,7 @@
       "points": 4,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/ar.png"
     },
     {
@@ -268,7 +268,7 @@
       "points": 7,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/cn.png"
     },
     {
@@ -282,7 +282,7 @@
       "points": 9,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results_20250724081834388.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/gb-eng.png"
     },
     {
@@ -296,7 +296,7 @@
       "points": 1,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Jerez-Spain-2000-results_20250724081855198.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": null
     },
     {
@@ -310,7 +310,7 @@
       "points": 1,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Jerez-Spain-2000-results_20250724081855198.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/gb-eng.png"
     },
     {
@@ -324,7 +324,7 @@
       "points": 6,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Jerez-Spain-2000-results_20250724081855198.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/es.png"
     },
     {
@@ -338,7 +338,7 @@
       "points": 4,
       "source_name": "IBSA Football Historical Results (PDF)",
       "source_url": "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Jerez-Spain-2000-results_20250724081855198.pdf",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": null
     },
     {
@@ -352,7 +352,7 @@
       "points": 13,
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/gb-eng.png"
     },
     {
@@ -366,7 +366,7 @@
       "points": 13,
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/ir.png"
     },
     {
@@ -380,7 +380,7 @@
       "points": 9,
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/it.png"
     },
     {
@@ -394,7 +394,7 @@
       "points": 6,
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/in.png"
     },
     {
@@ -408,7 +408,7 @@
       "points": 3,
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/kr.png"
     },
     {
@@ -422,7 +422,7 @@
       "points": 0,
       "source_name": "IBSA Men's Blind Football Nations Cup",
       "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/pl.png"
     },
     {
@@ -436,7 +436,7 @@
       "points": 1,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": null
     },
     {
@@ -450,7 +450,7 @@
       "points": 0,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/ca.png"
     },
     {
@@ -464,7 +464,7 @@
       "points": 0,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/jp.png"
     },
     {
@@ -478,7 +478,7 @@
       "points": 7,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/es.png"
     },
     {
@@ -492,7 +492,7 @@
       "points": 6,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/id.png"
     },
     {
@@ -506,7 +506,7 @@
       "points": 6,
       "source_name": "IFCPF Tournament Standings & Matches (View 121)",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T20:05:04Z",
+      "fetched_at": "2026-12-10T13:21:18Z",
       "logo": "https://flagcdn.com/w80/nl.png"
     },
     {
@@ -523,7 +523,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/122",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/us.png"
     },
     {
       "position": 2,
@@ -539,7 +540,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/122",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/fi.png"
     },
     {
       "position": 3,
@@ -555,7 +557,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/122",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/jp.png"
     },
     {
       "position": 1,
@@ -571,7 +574,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/122",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/au.png"
     },
     {
       "position": 2,
@@ -587,7 +591,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/122",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ie.png"
     },
     {
       "position": 3,
@@ -603,7 +608,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/122",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/nl.png"
     },
     {
       "position": 4,
@@ -619,7 +625,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/122",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/co.png"
     },
     {
       "position": 1,
@@ -635,7 +642,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/us.png"
     },
     {
       "position": 2,
@@ -651,7 +659,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/nl.png"
     },
     {
       "position": 3,
@@ -667,7 +676,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/gb-sct.png"
     },
     {
       "position": 4,
@@ -683,7 +693,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ca.png"
     },
     {
       "position": 1,
@@ -699,7 +710,8 @@
       "points": 7,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/br.png"
     },
     {
       "position": 2,
@@ -715,7 +727,8 @@
       "points": 7,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/es.png"
     },
     {
       "position": 3,
@@ -731,7 +744,8 @@
       "points": 1,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/au.png"
     },
     {
       "position": 4,
@@ -747,7 +761,8 @@
       "points": 1,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 1,
@@ -763,7 +778,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/gb-eng.png"
     },
     {
       "position": 2,
@@ -779,7 +795,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/id.png"
     },
     {
       "position": 3,
@@ -795,7 +812,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ie.png"
     },
     {
       "position": 4,
@@ -811,7 +829,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/121",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/jp.png"
     },
     {
       "position": 1,
@@ -827,7 +846,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/123",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/it.png"
     },
     {
       "position": 2,
@@ -843,7 +863,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/123",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 3,
@@ -859,7 +880,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/123",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 4,
@@ -875,7 +897,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/123",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 1,
@@ -891,7 +914,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/114",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/id.png"
     },
     {
       "position": 2,
@@ -907,7 +931,8 @@
       "points": 1,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/114",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/au.png"
     },
     {
       "position": 3,
@@ -923,7 +948,8 @@
       "points": 1,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/114",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/jp.png"
     },
     {
       "position": 1,
@@ -939,7 +965,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/114",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ir.png"
     },
     {
       "position": 2,
@@ -955,7 +982,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/114",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/th.png"
     },
     {
       "position": 3,
@@ -971,7 +999,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/114",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 4,
@@ -987,7 +1016,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/114",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/kr.png"
     },
     {
       "position": 1,
@@ -1003,7 +1033,8 @@
       "points": 12,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/118",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ar.png"
     },
     {
       "position": 2,
@@ -1019,7 +1050,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/118",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/co.png"
     },
     {
       "position": 3,
@@ -1035,7 +1067,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/118",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 4,
@@ -1051,7 +1084,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/118",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/br.png"
     },
     {
       "position": 5,
@@ -1067,7 +1101,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/118",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/mx.png"
     },
     {
       "position": 1,
@@ -1083,7 +1118,8 @@
       "points": 4,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/117",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/us.png"
     },
     {
       "position": 2,
@@ -1099,7 +1135,8 @@
       "points": 4,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/117",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ar.png"
     },
     {
       "position": 3,
@@ -1115,7 +1152,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/117",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 1,
@@ -1131,7 +1169,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/117",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/br.png"
     },
     {
       "position": 2,
@@ -1147,7 +1186,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/117",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ca.png"
     },
     {
       "position": 3,
@@ -1163,7 +1203,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/117",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 4,
@@ -1179,7 +1220,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/117",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 1,
@@ -1195,7 +1237,8 @@
       "points": 12,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/113",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/us.png"
     },
     {
       "position": 2,
@@ -1211,7 +1254,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/113",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/au.png"
     },
     {
       "position": 3,
@@ -1227,7 +1271,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/113",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/nl.png"
     },
     {
       "position": 4,
@@ -1243,7 +1288,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/113",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 5,
@@ -1259,7 +1305,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/113",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 1,
@@ -1275,7 +1322,8 @@
       "points": 7,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/112",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ua.png"
     },
     {
       "position": 2,
@@ -1291,7 +1339,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/112",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/gb-eng.png"
     },
     {
       "position": 3,
@@ -1307,7 +1356,8 @@
       "points": 4,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/112",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/es.png"
     },
     {
       "position": 4,
@@ -1323,7 +1373,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/112",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 1,
@@ -1339,7 +1390,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/112",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/nl.png"
     },
     {
       "position": 2,
@@ -1355,7 +1407,8 @@
       "points": 4,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/112",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/de.png"
     },
     {
       "position": 3,
@@ -1371,7 +1424,8 @@
       "points": 2,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/112",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ie.png"
     },
     {
       "position": 4,
@@ -1387,7 +1441,8 @@
       "points": 1,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/112",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/gb-sct.png"
     },
     {
       "position": 1,
@@ -1403,7 +1458,8 @@
       "points": 12,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/108",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/au.png"
     },
     {
       "position": 2,
@@ -1419,7 +1475,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/108",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/us.png"
     },
     {
       "position": 3,
@@ -1435,7 +1492,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/108",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ie.png"
     },
     {
       "position": 4,
@@ -1451,7 +1509,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/108",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/jp.png"
     },
     {
       "position": 5,
@@ -1467,7 +1526,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/108",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 1,
@@ -1483,7 +1543,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ua.png"
     },
     {
       "position": 2,
@@ -1499,7 +1560,8 @@
       "points": 1,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ar.png"
     },
     {
       "position": 3,
@@ -1515,7 +1577,8 @@
       "points": 1,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/es.png"
     },
     {
       "position": 1,
@@ -1531,7 +1594,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/br.png"
     },
     {
       "position": 2,
@@ -1547,7 +1611,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/gb-eng.png"
     },
     {
       "position": 3,
@@ -1563,7 +1628,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ca.png"
     },
     {
       "position": 4,
@@ -1579,7 +1645,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/jp.png"
     },
     {
       "position": 1,
@@ -1595,7 +1662,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/nl.png"
     },
     {
       "position": 2,
@@ -1611,7 +1679,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/us.png"
     },
     {
       "position": 3,
@@ -1627,7 +1696,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/au.png"
     },
     {
       "position": 4,
@@ -1643,7 +1713,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/th.png"
     },
     {
       "position": 1,
@@ -1659,7 +1730,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ir.png"
     },
     {
       "position": 2,
@@ -1675,7 +1747,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/de.png"
     },
     {
       "position": 3,
@@ -1691,7 +1764,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/ie.png"
     },
     {
       "position": 4,
@@ -1707,7 +1781,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/107",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 1,
@@ -1723,7 +1798,8 @@
       "points": 6,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/111",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 2,
@@ -1739,7 +1815,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/111",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 3,
@@ -1755,7 +1832,8 @@
       "points": 0,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/111",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 1,
@@ -1771,7 +1849,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/109",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/gb-sct.png"
     },
     {
       "position": 2,
@@ -1787,7 +1866,8 @@
       "points": 9,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/109",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 3,
@@ -1803,7 +1883,8 @@
       "points": 4,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/109",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": null
     },
     {
       "position": 4,
@@ -1819,7 +1900,8 @@
       "points": 4,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/109",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/it.png"
     },
     {
       "position": 5,
@@ -1835,7 +1917,8 @@
       "points": 3,
       "source_name": "IFCPF",
       "source_url": "https://www.ifcpf.com/tournaments/view/109",
-      "fetched_at": "2026-12-09T22:58:18Z"
+      "fetched_at": "2026-12-10T13:23:36Z",
+      "logo": "https://flagcdn.com/w80/kr.png"
     }
   ]
 }
