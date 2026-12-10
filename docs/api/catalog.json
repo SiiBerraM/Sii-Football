@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T15:14:06Z",
-  "sports_count": 8,
+  "updated_at": "2026-12-10T05:53:47Z",
+  "sports_count": 7,
   "sports": [
     {
       "id": "football",
@@ -14,8 +14,8 @@
           "country": "England",
           "discipline": null,
           "matches": 552,
-          "finished": 236,
-          "upcoming": 316
+          "finished": 240,
+          "upcoming": 312
         },
         {
           "id": "football:la-liga",
@@ -23,7 +23,7 @@
           "country": "Spain",
           "discipline": null,
           "matches": 390,
-          "finished": 151,
+          "finished": 152,
           "upcoming": 238
         },
         {
@@ -95,8 +95,8 @@
           "country": "Europe",
           "discipline": null,
           "matches": 144,
-          "finished": 99,
-          "upcoming": 45
+          "finished": 108,
+          "upcoming": 36
         },
         {
           "id": "football:world-cup",
@@ -2181,7 +2181,7 @@
       "id": "hockey",
       "name": "Hockey",
       "competitions_count": 50,
-      "matches_count": 255,
+      "matches_count": 251,
       "competitions": [
         {
           "id": "hockey:usa-nhl",
@@ -2193,24 +2193,6 @@
           "upcoming": 3
         },
         {
-          "id": "hockey:usa-ncaa",
-          "name": "NCAA (USA)",
-          "country": "USA",
-          "discipline": null,
-          "matches": 12,
-          "finished": 7,
-          "upcoming": 5
-        },
-        {
-          "id": "hockey:usa-ahl",
-          "name": "AHL (USA)",
-          "country": "USA",
-          "discipline": null,
-          "matches": 12,
-          "finished": 6,
-          "upcoming": 5
-        },
-        {
           "id": "hockey:canada-whl",
           "name": "WHL (Canada)",
           "country": "Canada",
@@ -2218,6 +2200,15 @@
           "matches": 12,
           "finished": 11,
           "upcoming": 1
+        },
+        {
+          "id": "hockey:usa-ncaa",
+          "name": "NCAA (USA)",
+          "country": "USA",
+          "discipline": null,
+          "matches": 11,
+          "finished": 6,
+          "upcoming": 5
         },
         {
           "id": "hockey:canada-ohl",
@@ -2238,13 +2229,13 @@
           "upcoming": 10
         },
         {
-          "id": "hockey:usa-echl",
-          "name": "ECHL (USA)",
+          "id": "hockey:usa-ahl",
+          "name": "AHL (USA)",
           "country": "USA",
           "discipline": null,
           "matches": 10,
           "finished": 4,
-          "upcoming": 6
+          "upcoming": 5
         },
         {
           "id": "hockey:germany-del",
@@ -2263,6 +2254,15 @@
           "matches": 10,
           "finished": 0,
           "upcoming": 10
+        },
+        {
+          "id": "hockey:usa-echl",
+          "name": "ECHL (USA)",
+          "country": "USA",
+          "discipline": null,
+          "matches": 9,
+          "finished": 3,
+          "upcoming": 6
         },
         {
           "id": "hockey:canada-qmjhl",
@@ -3885,140 +3885,6 @@
           "id": "volleyball:poland-polish-cup-women",
           "name": "Polish Cup Women (Poland)",
           "country": "Poland",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 0
-        }
-      ]
-    },
-    {
-      "id": "cricket",
-      "name": "Cricket",
-      "competitions_count": 14,
-      "matches_count": 28,
-      "competitions": [
-        {
-          "id": "cricket:pakistan-quaid-e-azam-trophy-silver-league",
-          "name": "Quaid-e-Azam Trophy Silver League (Pakistan)",
-          "country": "Pakistan",
-          "discipline": null,
-          "matches": 4,
-          "finished": 0,
-          "upcoming": 0
-        },
-        {
-          "id": "cricket:new-zealand-nzc-women-s-one-day-competition",
-          "name": "NZC Women's One Day Competition (New Zealand)",
-          "country": "New Zealand",
-          "discipline": null,
-          "matches": 3,
-          "finished": 3,
-          "upcoming": 0
-        },
-        {
-          "id": "cricket:new-zealand-plunket-shield",
-          "name": "Plunket Shield (New Zealand)",
-          "country": "New Zealand",
-          "discipline": null,
-          "matches": 3,
-          "finished": 1,
-          "upcoming": 0
-        },
-        {
-          "id": "cricket:pakistan-quaid-e-azam-trophy-gold",
-          "name": "Quaid-e-Azam Trophy Gold (Pakistan)",
-          "country": "Pakistan",
-          "discipline": null,
-          "matches": 3,
-          "finished": 0,
-          "upcoming": 0
-        },
-        {
-          "id": "cricket:nepal-u19-men-s-national-cricket-tournament",
-          "name": "U19 Men's National Cricket Tournament (Nepal)",
-          "country": "Nepal",
-          "discipline": null,
-          "matches": 2,
-          "finished": 0,
-          "upcoming": 0
-        },
-        {
-          "id": "cricket:united-arab-emirates-international-league-t20",
-          "name": "International League T20 (United Arab Emirates)",
-          "country": "United Arab Emirates",
-          "discipline": null,
-          "matches": 2,
-          "finished": 0,
-          "upcoming": 2
-        },
-        {
-          "id": "cricket:south-africa-csa-women-pro20-series",
-          "name": "CSA Women Pro20 Series (South Africa)",
-          "country": "South Africa",
-          "discipline": null,
-          "matches": 2,
-          "finished": 0,
-          "upcoming": 2
-        },
-        {
-          "id": "cricket:australia-women-s-big-bash-league",
-          "name": "Women's Big Bash League (Australia)",
-          "country": "Australia",
-          "discipline": null,
-          "matches": 2,
-          "finished": 1,
-          "upcoming": 0
-        },
-        {
-          "id": "cricket:south-africa-csa-4-day-series-division-1",
-          "name": "CSA 4-Day Series Division 1 (South Africa)",
-          "country": "South Africa",
-          "discipline": null,
-          "matches": 2,
-          "finished": 0,
-          "upcoming": 0
-        },
-        {
-          "id": "cricket:pakistan-asia-cup-rising-stars",
-          "name": "Asia Cup Rising Stars (Pakistan)",
-          "country": "Pakistan",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
-          "id": "cricket:hong-kong-hkpl-one-day-tournament",
-          "name": "HKPL One-Day Tournament (Hong Kong)",
-          "country": "Hong Kong",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 0
-        },
-        {
-          "id": "cricket:south-africa-csa-provincial-one-day-challenge-division-two",
-          "name": "CSA Provincial One-Day Challenge Division Two (South Africa)",
-          "country": "South Africa",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
-          "id": "cricket:world-england-in-australia",
-          "name": "England in Australia",
-          "country": "World",
-          "discipline": null,
-          "matches": 1,
-          "finished": 0,
-          "upcoming": 1
-        },
-        {
-          "id": "cricket:world-india-in-new-zealand",
-          "name": "India in New Zealand",
-          "country": "World",
           "discipline": null,
           "matches": 1,
           "finished": 0,
