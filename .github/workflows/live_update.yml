@@ -41,7 +41,9 @@ jobs:
           if [ $(( 10#$(date -u +%H) % 6 )) -eq 0 ] && [ "$(date -u +%M)" -lt 30 ]; then python scripts/fetch_football_extra.py; fi
 
       - name: Organize by sport and competition
-        run: python scripts/organize.py
+        run: |
+          python scripts/organize.py
+          python scripts/build_teams.py
 
       - name: Publish to docs
         run: |

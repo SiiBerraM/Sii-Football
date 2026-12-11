@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-11T23:48:00Z",
+ "updated_at": "2026-12-11T23:49:20Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -12,7 +12,7 @@
    "description": "Verified-source football: 12 football-data.org competitions (live), para-football (IFCPF, IBSA, WAFF), standings and news.",
    "description_ar": "كرة قدم من مصادر موثّقة: 12 مسابقة من football-data.org (مباشر)، وكرة القدم للمعاقين (IFCPF وIBSA وWAFF)، مع الترتيب والأخبار.",
    "license": "Free and open (see disclaimer)",
-   "attribution": "Sii-Football",
+   "attribution": "Sii-Football; match data and crests by football-data.org",
    "update": "automatic (every 30 min / 6 h)",
    "status": "live",
    "updated_at": "2026-12-11T23:43:07Z",
@@ -305,8 +305,10 @@
    "unverified"
   ],
   "logo_source": [
+   "football-data.org",
    "owner-permission",
    "thesportsdb",
+   "flagcdn",
    null
   ]
  }

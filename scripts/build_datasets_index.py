@@ -32,7 +32,7 @@ def main():
         {"id": "core", "name": "Sii-Football Core", "name_ar": "البيانات الأساسية",
          "description": "Verified-source football: 12 football-data.org competitions (live), para-football (IFCPF, IBSA, WAFF), standings and news.",
          "description_ar": "كرة قدم من مصادر موثّقة: 12 مسابقة من football-data.org (مباشر)، وكرة القدم للمعاقين (IFCPF وIBSA وWAFF)، مع الترتيب والأخبار.",
-         "license": "Free and open (see disclaimer)", "attribution": "Sii-Football", "update": "automatic (every 30 min / 6 h)",
+         "license": "Free and open (see disclaimer)", "attribution": "Sii-Football; match data and crests by football-data.org", "update": "automatic (every 30 min / 6 h)",
          "status": "live", "updated_at": core_m.get("updated_at"),
          "counts": {"matches": core_m.get("matches_count"), "teams": core_t.get("teams_count")},
          "endpoints": {"index": "/api/index.json", "leagues": "/api/leagues.json", "teams": "/api/teams.json", "matches": "/api/matches.json",
@@ -83,7 +83,7 @@ def main():
            "page": BASE + "/datasets.html", "datasets": datasets, "coverage": coverage,
            "conventions": {"format": "JSON (UTF-8)", "cors": "open (GitHub Pages)", "dates": "ISO 8601 (YYYY-MM-DD)",
                            "match_status": ["scheduled", "played", "unverified"],
-                           "logo_source": ["owner-permission", "thesportsdb", None]}}
+                           "logo_source": ["football-data.org", "owner-permission", "thesportsdb", "flagcdn", None]}}
     with open(os.path.join(API, "datasets.json"), "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
     day = now[:10]

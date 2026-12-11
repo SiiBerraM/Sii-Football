@@ -1,7 +1,8 @@
 {
   "project": "Sii-Football",
+  "attribution": "Club data and crests: football-data.org",
   "consumer_app": "SiiMatchMind",
-  "updated_at": "2026-12-11T23:43:08Z",
+  "updated_at": "2026-12-11T23:49:19Z",
   "teams_count": 308,
   "teams": [
     {
@@ -695,7 +696,20 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 25,
-      "goals_against": 13
+      "goals_against": 13,
+      "short_name": "Germany",
+      "tla": "GER",
+      "country": "Germany",
+      "competitions": [
+        "European Championship",
+        "FIFA World Cup"
+      ],
+      "founded": 1900,
+      "stadium": null,
+      "website": "http://www.dfb.de",
+      "crest": "https://crests.football-data.org/759.svg",
+      "logo": "https://crests.football-data.org/759.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-64",
@@ -706,7 +720,20 @@
       "draws": 1,
       "losses": 4,
       "goals_for": 3,
-      "goals_against": 11
+      "goals_against": 11,
+      "short_name": "Scotland",
+      "tla": "SCO",
+      "country": "Scotland",
+      "competitions": [
+        "European Championship",
+        "FIFA World Cup"
+      ],
+      "founded": 1873,
+      "stadium": null,
+      "website": "http://www.scottishfa.co.uk",
+      "crest": "https://crests.football-data.org/814.svg",
+      "logo": "https://crests.football-data.org/814.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-65",
@@ -717,7 +744,19 @@
       "draws": 0,
       "losses": 2,
       "goals_for": 2,
-      "goals_against": 5
+      "goals_against": 5,
+      "short_name": "Hungary",
+      "tla": "HUN",
+      "country": "Hungary",
+      "competitions": [
+        "European Championship"
+      ],
+      "founded": 1901,
+      "stadium": "Puskás Aréna",
+      "website": "http://www.mlsz.hu",
+      "crest": "https://crests.football-data.org/827.svg",
+      "logo": "https://crests.football-data.org/827.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-66",
@@ -728,7 +767,20 @@
       "draws": 3,
       "losses": 2,
       "goals_for": 25,
-      "goals_against": 18
+      "goals_against": 18,
+      "short_name": "Switzerland",
+      "tla": "SUI",
+      "country": "Switzerland",
+      "competitions": [
+        "European Championship",
+        "FIFA World Cup"
+      ],
+      "founded": 1895,
+      "stadium": null,
+      "website": "http://www.football.ch",
+      "crest": "https://crests.football-data.org/788.svg",
+      "logo": "https://crests.football-data.org/788.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-67",
@@ -739,7 +791,20 @@
       "draws": 1,
       "losses": 0,
       "goals_for": 29,
-      "goals_against": 5
+      "goals_against": 5,
+      "short_name": "Spain",
+      "tla": "ESP",
+      "country": "Spain",
+      "competitions": [
+        "European Championship",
+        "FIFA World Cup"
+      ],
+      "founded": 1909,
+      "stadium": null,
+      "website": "http://www.rfef.es",
+      "crest": "https://crests.football-data.org/760.svg",
+      "logo": "https://crests.football-data.org/760.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-68",
@@ -750,7 +815,20 @@
       "draws": 2,
       "losses": 3,
       "goals_for": 9,
-      "goals_against": 13
+      "goals_against": 13,
+      "short_name": "Croatia",
+      "tla": "CRO",
+      "country": "Croatia",
+      "competitions": [
+        "European Championship",
+        "FIFA World Cup"
+      ],
+      "founded": 1912,
+      "stadium": null,
+      "website": "http://www.hns-cff.hr",
+      "crest": "https://crests.football-data.org/799.svg",
+      "logo": "https://crests.football-data.org/799.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-69",
@@ -761,7 +839,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 3,
-      "goals_against": 5
+      "goals_against": 5,
+      "short_name": "Italy",
+      "tla": "ITA",
+      "country": "Italy",
+      "competitions": [
+        "European Championship"
+      ],
+      "founded": 1898,
+      "stadium": "Stadio Artemio Franchi",
+      "website": "http://www.figc.it",
+      "crest": "https://crests.football-data.org/784.svg",
+      "logo": "https://crests.football-data.org/784.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-70",
@@ -772,7 +862,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 3,
-      "goals_against": 5
+      "goals_against": 5,
+      "short_name": "Albania",
+      "tla": "ALB",
+      "country": "Albania",
+      "competitions": [
+        "European Championship"
+      ],
+      "founded": 1930,
+      "stadium": "Air Albania Stadium",
+      "website": "http://www.fshf.org",
+      "crest": "https://upload.wikimedia.org/wikipedia/commons/3/36/Flag_of_Albania.svg",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/36/Flag_of_Albania.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-71",
@@ -783,7 +885,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 3,
-      "goals_against": 6
+      "goals_against": 6,
+      "short_name": "Poland",
+      "tla": "POL",
+      "country": "Poland",
+      "competitions": [
+        "European Championship"
+      ],
+      "founded": 1919,
+      "stadium": "Stadion Energa Gdańsk",
+      "website": "http://www.pzpn.pl",
+      "crest": "https://crests.football-data.org/794.svg",
+      "logo": "https://crests.football-data.org/794.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-72",
@@ -794,7 +908,20 @@
       "draws": 2,
       "losses": 3,
       "goals_for": 23,
-      "goals_against": 15
+      "goals_against": 15,
+      "short_name": "Netherlands",
+      "tla": "NED",
+      "country": "Netherlands",
+      "competitions": [
+        "European Championship",
+        "FIFA World Cup"
+      ],
+      "founded": 1889,
+      "stadium": null,
+      "website": "http://www.knvb.nl",
+      "crest": "https://crests.football-data.org/8601.svg",
+      "logo": "https://crests.football-data.org/8601.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-73",
@@ -805,7 +932,19 @@
       "draws": 3,
       "losses": 1,
       "goals_for": 2,
-      "goals_against": 5
+      "goals_against": 5,
+      "short_name": "Slovenia",
+      "tla": "SVN",
+      "country": "Slovenia",
+      "competitions": [
+        "European Championship"
+      ],
+      "founded": 1920,
+      "stadium": "Stadion Stožice",
+      "website": "http://www.nzs.si",
+      "crest": "https://crests.football-data.org/777.svg",
+      "logo": "https://crests.football-data.org/777.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-74",
@@ -816,7 +955,19 @@
       "draws": 3,
       "losses": 1,
       "goals_for": 2,
-      "goals_against": 4
+      "goals_against": 4,
+      "short_name": "Denmark",
+      "tla": "DEN",
+      "country": "Denmark",
+      "competitions": [
+        "European Championship"
+      ],
+      "founded": 1889,
+      "stadium": "Telia Parken",
+      "website": "http://www.dbu.dk",
+      "crest": "https://crests.football-data.org/782.svg",
+      "logo": "https://crests.football-data.org/782.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-75",
@@ -827,7 +978,19 @@
       "draws": 2,
       "losses": 1,
       "goals_for": 1,
-      "goals_against": 2
+      "goals_against": 2,
+      "short_name": "Serbia",
+      "tla": "SRB",
+      "country": "Serbia",
+      "competitions": [
+        "European Championship"
+      ],
+      "founded": 1919,
+      "stadium": "Stadion Rajko Mitić",
+      "website": "http://www.fss.rs",
+      "crest": "https://crests.football-data.org/780.svg",
+      "logo": "https://crests.football-data.org/780.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-76",
@@ -838,7 +1001,20 @@
       "draws": 3,
       "losses": 2,
       "goals_for": 33,
-      "goals_against": 21
+      "goals_against": 21,
+      "short_name": "England",
+      "tla": "ENG",
+      "country": "England",
+      "competitions": [
+        "European Championship",
+        "FIFA World Cup"
+      ],
+      "founded": 1863,
+      "stadium": null,
+      "website": "http://www.thefa.com",
+      "crest": "https://crests.football-data.org/770.svg",
+      "logo": "https://crests.football-data.org/770.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-77",
@@ -849,7 +1025,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 4,
-      "goals_against": 6
+      "goals_against": 6,
+      "short_name": "Romania",
+      "tla": "ROU",
+      "country": "Romania",
+      "competitions": [
+        "European Championship"
+      ],
+      "founded": 1909,
+      "stadium": "Stadionul Ilie Oană",
+      "website": "http://www.frf.ro",
+      "crest": "https://crests.football-data.org/811.svg",
+      "logo": "https://crests.football-data.org/811.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-78",
@@ -860,7 +1048,19 @@
       "draws": 1,
       "losses": 1,
       "goals_for": 2,
-      "goals_against": 4
+      "goals_against": 4,
+      "short_name": "Ukraine",
+      "tla": "UKR",
+      "country": "Ukraine",
+      "competitions": [
+        "European Championship"
+      ],
+      "founded": 1991,
+      "stadium": "NSK Olimpijs'kyj",
+      "website": "http://www.ffu.org.ua",
+      "crest": "https://crests.football-data.org/790.svg",
+      "logo": "https://crests.football-data.org/790.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-79",
@@ -871,7 +1071,20 @@
       "draws": 3,
       "losses": 3,
       "goals_for": 16,
-      "goals_against": 9
+      "goals_against": 9,
+      "short_name": "Belgium",
+      "tla": "BEL",
+      "country": "Belgium",
+      "competitions": [
+        "European Championship",
+        "FIFA World Cup"
+      ],
+      "founded": 1895,
+      "stadium": null,
+      "website": "https://www.rbfa.be",
+      "crest": "https://crests.football-data.org/805.svg",
+      "logo": "https://crests.football-data.org/805.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-80",
@@ -882,7 +1095,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 4,
-      "goals_against": 5
+      "goals_against": 5,
+      "short_name": "Slovakia",
+      "tla": "SVK",
+      "country": "Slovakia",
+      "competitions": [
+        "European Championship"
+      ],
+      "founded": 1938,
+      "stadium": "City Arena Trnava",
+      "website": "http://www.futbalsfz.sk",
+      "crest": "https://crests.football-data.org/768.svg",
+      "logo": "https://crests.football-data.org/768.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-81",
@@ -893,7 +1118,20 @@
       "draws": 1,
       "losses": 4,
       "goals_for": 13,
-      "goals_against": 15
+      "goals_against": 15,
+      "short_name": "Austria",
+      "tla": "AUT",
+      "country": "Austria",
+      "competitions": [
+        "European Championship",
+        "FIFA World Cup"
+      ],
+      "founded": 1904,
+      "stadium": null,
+      "website": "http://www.oefb.at",
+      "crest": "https://crests.football-data.org/816.svg",
+      "logo": "https://crests.football-data.org/816.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-82",
@@ -904,7 +1142,20 @@
       "draws": 2,
       "losses": 3,
       "goals_for": 29,
-      "goals_against": 16
+      "goals_against": 16,
+      "short_name": "France",
+      "tla": "FRA",
+      "country": "France",
+      "competitions": [
+        "European Championship",
+        "FIFA World Cup"
+      ],
+      "founded": 1919,
+      "stadium": null,
+      "website": "http://www.fff.fr",
+      "crest": "https://crests.football-data.org/773.svg",
+      "logo": "https://crests.football-data.org/773.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-83",
@@ -915,7 +1166,20 @@
       "draws": 0,
       "losses": 4,
       "goals_for": 11,
-      "goals_against": 13
+      "goals_against": 13,
+      "short_name": "Turkey",
+      "tla": "TUR",
+      "country": "Turkey",
+      "competitions": [
+        "European Championship",
+        "FIFA World Cup"
+      ],
+      "founded": 1923,
+      "stadium": null,
+      "website": "http://www.tff.org",
+      "crest": "https://crests.football-data.org/803.svg",
+      "logo": "https://crests.football-data.org/803.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-84",
@@ -926,7 +1190,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 5,
-      "goals_against": 8
+      "goals_against": 8,
+      "short_name": "Georgia",
+      "tla": "GEO",
+      "country": "Georgia",
+      "competitions": [
+        "European Championship"
+      ],
+      "founded": 1990,
+      "stadium": "Boris Paichadzis Dinamo Arena",
+      "website": "http://www.gff.ge",
+      "crest": "https://crests.football-data.org/ge.svg",
+      "logo": "https://crests.football-data.org/ge.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-85",
@@ -937,7 +1213,20 @@
       "draws": 2,
       "losses": 3,
       "goals_for": 19,
-      "goals_against": 11
+      "goals_against": 11,
+      "short_name": "Portugal",
+      "tla": "POR",
+      "country": "Portugal",
+      "competitions": [
+        "European Championship",
+        "FIFA World Cup"
+      ],
+      "founded": 1914,
+      "stadium": null,
+      "website": "http://www.fpf.pt",
+      "crest": "https://crests.football-data.org/765.svg",
+      "logo": "https://crests.football-data.org/765.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-86",
@@ -948,7 +1237,20 @@
       "draws": 2,
       "losses": 4,
       "goals_for": 5,
-      "goals_against": 11
+      "goals_against": 11,
+      "short_name": "Czechia",
+      "tla": "CZE",
+      "country": "Czech Republic",
+      "competitions": [
+        "European Championship",
+        "FIFA World Cup"
+      ],
+      "founded": 1901,
+      "stadium": null,
+      "website": "http://www.fotbal.cz",
+      "crest": "https://crests.football-data.org/798.svg",
+      "logo": "https://crests.football-data.org/798.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-87",
@@ -959,7 +1261,19 @@
       "draws": 10,
       "losses": 14,
       "goals_for": 46,
-      "goals_against": 45
+      "goals_against": 45,
+      "short_name": "Mineiro",
+      "tla": "CAM",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1908,
+      "stadium": "Estádio Raimundo Sampaio",
+      "website": "http://www.atletico.com.br",
+      "crest": "https://crests.football-data.org/1766.png",
+      "logo": "https://crests.football-data.org/1766.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-88",
@@ -970,7 +1284,19 @@
       "draws": 12,
       "losses": 5,
       "goals_for": 65,
-      "goals_against": 30
+      "goals_against": 30,
+      "short_name": "Palmeiras",
+      "tla": "PAL",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1914,
+      "stadium": "Allianz Parque",
+      "website": "http://www.palmeiras.com.br",
+      "crest": "https://crests.football-data.org/1769.png",
+      "logo": "https://crests.football-data.org/1769.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-89",
@@ -981,7 +1307,19 @@
       "draws": 11,
       "losses": 15,
       "goals_for": 44,
-      "goals_against": 55
+      "goals_against": 55,
+      "short_name": "Coritiba",
+      "tla": "COR",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1909,
+      "stadium": "Estádio Major Antônio Couto Pereira",
+      "website": "http://www.coritiba.com.br",
+      "crest": "https://crests.football-data.org/4241.png",
+      "logo": "https://crests.football-data.org/4241.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-90",
@@ -992,7 +1330,19 @@
       "draws": 8,
       "losses": 15,
       "goals_for": 48,
-      "goals_against": 43
+      "goals_against": 43,
+      "short_name": "Bragantino",
+      "tla": "RBB",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1928,
+      "stadium": "Estádio Nabi Abi Chedid",
+      "website": "http://www.bragantino.net",
+      "crest": "https://crests.football-data.org/4286.png",
+      "logo": "https://crests.football-data.org/4286.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-91",
@@ -1003,7 +1353,19 @@
       "draws": 11,
       "losses": 17,
       "goals_for": 44,
-      "goals_against": 52
+      "goals_against": 52,
+      "short_name": "Internacional",
+      "tla": "SCI",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1909,
+      "stadium": "Estádio José Pinheiro Borba",
+      "website": "http://www.internacional.com.br",
+      "crest": "https://crests.football-data.org/6684.png",
+      "logo": "https://crests.football-data.org/6684.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-92",
@@ -1014,7 +1376,19 @@
       "draws": 10,
       "losses": 12,
       "goals_for": 57,
-      "goals_against": 51
+      "goals_against": 51,
+      "short_name": "Paranaense",
+      "tla": "CAP",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1924,
+      "stadium": "Estádio Joaquim Américo Guimarães",
+      "website": "http://www.atleticoparanaense.com",
+      "crest": "https://crests.football-data.org/1768.png",
+      "logo": "https://crests.football-data.org/1768.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-93",
@@ -1025,7 +1399,19 @@
       "draws": 8,
       "losses": 18,
       "goals_for": 44,
-      "goals_against": 60
+      "goals_against": 60,
+      "short_name": "Vitória",
+      "tla": "VIT",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1899,
+      "stadium": "Estádio Manoel Barradas",
+      "website": "http://www.ecvitoria.com.br",
+      "crest": "https://crests.football-data.org/1782.png",
+      "logo": "https://crests.football-data.org/1782.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-94",
@@ -1036,7 +1422,19 @@
       "draws": 11,
       "losses": 20,
       "goals_for": 42,
-      "goals_against": 67
+      "goals_against": 67,
+      "short_name": "Clube do Remo",
+      "tla": "CRE",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1905,
+      "stadium": "Estádio Estadual Jornalista Edgar Augusto Proença",
+      "website": "http://www.clubedoremo.com.br",
+      "crest": "https://crests.football-data.org/4287.png",
+      "logo": "https://crests.football-data.org/4287.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-95",
@@ -1047,7 +1445,19 @@
       "draws": 9,
       "losses": 11,
       "goals_for": 58,
-      "goals_against": 45
+      "goals_against": 45,
+      "short_name": "Fluminense",
+      "tla": "FLU",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1902,
+      "stadium": "Estadio Jornalista Mário Filho",
+      "website": "http://www.fluminense.com.br",
+      "crest": "https://crests.football-data.org/1765.png",
+      "logo": "https://crests.football-data.org/1765.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-96",
@@ -1058,7 +1468,19 @@
       "draws": 11,
       "losses": 16,
       "goals_for": 42,
-      "goals_against": 50
+      "goals_against": 50,
+      "short_name": "Grêmio",
+      "tla": "FBP",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1903,
+      "stadium": "Arena do Grêmio",
+      "website": "http://www.gremio.net",
+      "crest": "https://crests.football-data.org/1767.png",
+      "logo": "https://crests.football-data.org/1767.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-97",
@@ -1069,7 +1491,19 @@
       "draws": 10,
       "losses": 23,
       "goals_for": 37,
-      "goals_against": 74
+      "goals_against": 74,
+      "short_name": "Chapecoense",
+      "tla": "CHA",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1973,
+      "stadium": "Arena Condá",
+      "website": "http://www.chapecoense.com",
+      "crest": "https://crests.football-data.org/1772_large.png",
+      "logo": "https://crests.football-data.org/1772_large.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-98",
@@ -1080,7 +1514,19 @@
       "draws": 11,
       "losses": 12,
       "goals_for": 58,
-      "goals_against": 53
+      "goals_against": 53,
+      "short_name": "Santos",
+      "tla": "SAN",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1912,
+      "stadium": "Estádio Urbano Caldeira",
+      "website": "http://santosfc.com.br",
+      "crest": "https://crests.football-data.org/6685.png",
+      "logo": "https://crests.football-data.org/6685.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-99",
@@ -1091,7 +1537,19 @@
       "draws": 11,
       "losses": 15,
       "goals_for": 47,
-      "goals_against": 44
+      "goals_against": 44,
+      "short_name": "Corinthians",
+      "tla": "COR",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1910,
+      "stadium": "Neo Química Arena",
+      "website": "http://www.corinthians.com.br",
+      "crest": "https://crests.football-data.org/1779.png",
+      "logo": "https://crests.football-data.org/1779.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-100",
@@ -1102,7 +1560,19 @@
       "draws": 12,
       "losses": 10,
       "goals_for": 54,
-      "goals_against": 48
+      "goals_against": 48,
+      "short_name": "Bahia",
+      "tla": "BAH",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1931,
+      "stadium": "Estádio Governador Roberto Santos",
+      "website": "http://www.esporteclubebahia.com.br",
+      "crest": "https://crests.football-data.org/1777.png",
+      "logo": "https://crests.football-data.org/1777.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-101",
@@ -1113,7 +1583,19 @@
       "draws": 10,
       "losses": 15,
       "goals_for": 44,
-      "goals_against": 43
+      "goals_against": 43,
+      "short_name": "São Paulo",
+      "tla": "PAU",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1930,
+      "stadium": "Estádio do Morumbi",
+      "website": "http://www.saopaulofc.net",
+      "crest": "https://crests.football-data.org/1776.png",
+      "logo": "https://crests.football-data.org/1776.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-102",
@@ -1124,7 +1606,19 @@
       "draws": 10,
       "losses": 4,
       "goals_for": 76,
-      "goals_against": 33
+      "goals_against": 33,
+      "short_name": "Flamengo",
+      "tla": "FLA",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1919,
+      "stadium": "Estadio Jornalista Mário Filho",
+      "website": "https://www.flamengo.com.br/pagina-inicial-basquete",
+      "crest": "https://crests.football-data.org/1783.png",
+      "logo": "https://crests.football-data.org/1783.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-103",
@@ -1135,7 +1629,19 @@
       "draws": 11,
       "losses": 16,
       "goals_for": 42,
-      "goals_against": 50
+      "goals_against": 50,
+      "short_name": "Mirassol",
+      "tla": "MIR",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1925,
+      "stadium": "Estádio José Maria de Campos Maia",
+      "website": "http://www.mirassolfc.com.br",
+      "crest": "https://crests.football-data.org/4364.png",
+      "logo": "https://crests.football-data.org/4364.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-104",
@@ -1146,7 +1652,19 @@
       "draws": 8,
       "losses": 15,
       "goals_for": 52,
-      "goals_against": 52
+      "goals_against": 52,
+      "short_name": "Vasco da Gama",
+      "tla": "VAS",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1898,
+      "stadium": "Estádio Club de Regatas Vasco da Gama",
+      "website": "http://www.vasco.com.br",
+      "crest": "https://crests.football-data.org/1780.png",
+      "logo": "https://crests.football-data.org/1780.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-105",
@@ -1157,7 +1675,19 @@
       "draws": 10,
       "losses": 17,
       "goals_for": 48,
-      "goals_against": 64
+      "goals_against": 64,
+      "short_name": "Botafogo",
+      "tla": "BOT",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1904,
+      "stadium": "Estádio Nilton Santos",
+      "website": "http://www.botafogo.com.br",
+      "crest": "https://crests.football-data.org/1770.png",
+      "logo": "https://crests.football-data.org/1770.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-106",
@@ -1168,7 +1698,19 @@
       "draws": 6,
       "losses": 10,
       "goals_for": 63,
-      "goals_against": 52
+      "goals_against": 52,
+      "short_name": "Cruzeiro",
+      "tla": "CRU",
+      "country": "Brazil",
+      "competitions": [
+        "Campeonato Brasileiro Série A"
+      ],
+      "founded": 1921,
+      "stadium": "Estádio Governador Magalhães Pinto",
+      "website": "http://www.cruzeiro.com.br",
+      "crest": "https://crests.football-data.org/1771.png",
+      "logo": "https://crests.football-data.org/1771.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-107",
@@ -1179,7 +1721,19 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 10,
-      "goals_against": 3
+      "goals_against": 3,
+      "short_name": "Mexico",
+      "tla": "MEX",
+      "country": "Mexico",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1927,
+      "stadium": null,
+      "website": "http://www.femexfut.org.mx",
+      "crest": "https://crests.football-data.org/769.svg",
+      "logo": "https://crests.football-data.org/769.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-108",
@@ -1190,7 +1744,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 2,
-      "goals_against": 4
+      "goals_against": 4,
+      "short_name": "South Africa",
+      "tla": "RSA",
+      "country": "South Africa",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1991,
+      "stadium": null,
+      "website": "http://www.safa.net",
+      "crest": "https://crests.football-data.org/9396.svg",
+      "logo": "https://crests.football-data.org/9396.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-109",
@@ -1201,7 +1767,19 @@
       "draws": 0,
       "losses": 2,
       "goals_for": 2,
-      "goals_against": 3
+      "goals_against": 3,
+      "short_name": "Korea Republic",
+      "tla": "KOR",
+      "country": "South Korea",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1928,
+      "stadium": null,
+      "website": "http://www.kfa.or.kr",
+      "crest": "https://crests.football-data.org/772.png",
+      "logo": "https://crests.football-data.org/772.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-110",
@@ -1212,7 +1790,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 9,
-      "goals_against": 6
+      "goals_against": 6,
+      "short_name": "Canada",
+      "tla": "CAN",
+      "country": "Canada",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": null,
+      "stadium": null,
+      "website": null,
+      "crest": "https://crests.football-data.org/canada.svg",
+      "logo": "https://crests.football-data.org/canada.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-111",
@@ -1223,7 +1813,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 5,
-      "goals_against": 8
+      "goals_against": 8,
+      "short_name": "Bosnia-H.",
+      "tla": "BIH",
+      "country": "Bosnia and Herzegovina",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1992,
+      "stadium": null,
+      "website": "http://www.nfsbih.ba",
+      "crest": "https://crests.football-data.org/bosnia.svg",
+      "logo": "https://crests.football-data.org/bosnia.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-112",
@@ -1234,7 +1836,19 @@
       "draws": 0,
       "losses": 2,
       "goals_for": 11,
-      "goals_against": 8
+      "goals_against": 8,
+      "short_name": "USA",
+      "tla": "USA",
+      "country": "United States",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1913,
+      "stadium": null,
+      "website": "http://www.ussoccer.com",
+      "crest": "https://crests.football-data.org/usa.svg",
+      "logo": "https://crests.football-data.org/usa.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-113",
@@ -1245,7 +1859,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 7,
-      "goals_against": 9
+      "goals_against": 9,
+      "short_name": "Paraguay",
+      "tla": "PAR",
+      "country": "Paraguay",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1906,
+      "stadium": null,
+      "website": "http://www.apf.org.py",
+      "crest": "https://crests.football-data.org/761.svg",
+      "logo": "https://crests.football-data.org/761.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-114",
@@ -1256,7 +1882,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 2,
-      "goals_against": 10
+      "goals_against": 10,
+      "short_name": "Qatar",
+      "tla": "QAT",
+      "country": "Qatar",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1960,
+      "stadium": null,
+      "website": "http://www.qfa.com.qa",
+      "crest": "https://crests.football-data.org/8030.svg",
+      "logo": "https://crests.football-data.org/8030.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-115",
@@ -1267,7 +1905,19 @@
       "draws": 1,
       "losses": 1,
       "goals_for": 10,
-      "goals_against": 4
+      "goals_against": 4,
+      "short_name": "Brazil",
+      "tla": "BRA",
+      "country": "Brazil",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1914,
+      "stadium": null,
+      "website": "http://www.cbf.com.br/",
+      "crest": "https://crests.football-data.org/764.svg",
+      "logo": "https://crests.football-data.org/764.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-116",
@@ -1278,7 +1928,19 @@
       "draws": 1,
       "losses": 1,
       "goals_for": 13,
-      "goals_against": 8
+      "goals_against": 8,
+      "short_name": "Morocco",
+      "tla": "MAR",
+      "country": "Morocco",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1955,
+      "stadium": null,
+      "website": "http://www.frmf.ma",
+      "crest": "https://crests.football-data.org/morocco.svg",
+      "logo": "https://crests.football-data.org/morocco.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-117",
@@ -1289,7 +1951,19 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 2,
-      "goals_against": 8
+      "goals_against": 8,
+      "short_name": "Haiti",
+      "tla": "HAI",
+      "country": "Haiti",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1904,
+      "stadium": null,
+      "website": "http://fhfhaiti.com",
+      "crest": "https://crests.football-data.org/haiti.svg",
+      "logo": "https://crests.football-data.org/haiti.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-118",
@@ -1300,7 +1974,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 5,
-      "goals_against": 7
+      "goals_against": 7,
+      "short_name": "Australia",
+      "tla": "AUS",
+      "country": "Australia",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1961,
+      "stadium": null,
+      "website": "http://www.footballaustralia.com.au",
+      "crest": "https://crests.football-data.org/779.svg",
+      "logo": "https://crests.football-data.org/779.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-119",
@@ -1311,7 +1997,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 1,
-      "goals_against": 9
+      "goals_against": 9,
+      "short_name": "Curaçao",
+      "tla": "CUW",
+      "country": "Curaçao",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": null,
+      "stadium": null,
+      "website": null,
+      "crest": "https://crests.football-data.org/curacao.svg",
+      "logo": "https://crests.football-data.org/curacao.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-120",
@@ -1322,7 +2020,19 @@
       "draws": 2,
       "losses": 1,
       "goals_for": 8,
-      "goals_against": 5
+      "goals_against": 5,
+      "short_name": "Japan",
+      "tla": "JPN",
+      "country": "Japan",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1921,
+      "stadium": null,
+      "website": "http://www.jfa.or.jp",
+      "crest": "https://crests.football-data.org/766.svg",
+      "logo": "https://crests.football-data.org/766.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-121",
@@ -1333,7 +2043,19 @@
       "draws": 0,
       "losses": 2,
       "goals_for": 5,
-      "goals_against": 4
+      "goals_against": 4,
+      "short_name": "Ivory Coast",
+      "tla": "CIV",
+      "country": "Ivory Coast",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1960,
+      "stadium": null,
+      "website": "http://www.fif-ci.com",
+      "crest": "https://crests.football-data.org/787.svg",
+      "logo": "https://crests.football-data.org/787.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-122",
@@ -1344,7 +2066,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 2,
-      "goals_against": 4
+      "goals_against": 4,
+      "short_name": "Ecuador",
+      "tla": "ECU",
+      "country": "Ecuador",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1925,
+      "stadium": null,
+      "website": "http://www.ecuafutbol.org",
+      "crest": "https://crests.football-data.org/791.svg",
+      "logo": "https://crests.football-data.org/791.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-123",
@@ -1355,7 +2089,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 7,
-      "goals_against": 10
+      "goals_against": 10,
+      "short_name": "Sweden",
+      "tla": "SWE",
+      "country": "Sweden",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1904,
+      "stadium": null,
+      "website": "http://www.svenskfotboll.se",
+      "crest": "https://crests.football-data.org/792.svg",
+      "logo": "https://crests.football-data.org/792.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-124",
@@ -1366,7 +2112,19 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 2,
-      "goals_against": 12
+      "goals_against": 12,
+      "short_name": "Tunisia",
+      "tla": "TUN",
+      "country": "Tunisia",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1957,
+      "stadium": null,
+      "website": "http://www.ftf.org.tn",
+      "crest": "https://crests.football-data.org/tunisia.svg",
+      "logo": "https://crests.football-data.org/tunisia.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-125",
@@ -1377,7 +2135,19 @@
       "draws": 3,
       "losses": 1,
       "goals_for": 4,
-      "goals_against": 5
+      "goals_against": 5,
+      "short_name": "Cape Verde",
+      "tla": "CPV",
+      "country": "Cape Verde Islands",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1982,
+      "stadium": null,
+      "website": "http://www.fcf.cv",
+      "crest": "https://crests.football-data.org/cape_verde.svg",
+      "logo": "https://crests.football-data.org/cape_verde.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-126",
@@ -1388,7 +2158,19 @@
       "draws": 2,
       "losses": 1,
       "goals_for": 12,
-      "goals_against": 9
+      "goals_against": 9,
+      "short_name": "Egypt",
+      "tla": "EGY",
+      "country": "Egypt",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1921,
+      "stadium": null,
+      "website": "http://www.efa.com.eg",
+      "crest": "https://crests.football-data.org/825.svg",
+      "logo": "https://crests.football-data.org/825.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-127",
@@ -1399,7 +2181,19 @@
       "draws": 2,
       "losses": 1,
       "goals_for": 1,
-      "goals_against": 5
+      "goals_against": 5,
+      "short_name": "Saudi Arabia",
+      "tla": "KSA",
+      "country": "Saudi Arabia",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1956,
+      "stadium": null,
+      "website": "http://www.thesaff.com.sa",
+      "crest": "https://crests.football-data.org/saudi_arabia.svg",
+      "logo": "https://crests.football-data.org/saudi_arabia.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-128",
@@ -1410,7 +2204,19 @@
       "draws": 2,
       "losses": 1,
       "goals_for": 3,
-      "goals_against": 4
+      "goals_against": 4,
+      "short_name": "Uruguay",
+      "tla": "URU",
+      "country": "Uruguay",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1900,
+      "stadium": null,
+      "website": "http://www.auf.org.uy",
+      "crest": "https://crests.football-data.org/758.svg",
+      "logo": "https://crests.football-data.org/758.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-129",
@@ -1421,7 +2227,19 @@
       "draws": 3,
       "losses": 0,
       "goals_for": 3,
-      "goals_against": 3
+      "goals_against": 3,
+      "short_name": "Iran",
+      "tla": "IRN",
+      "country": "Iran",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1920,
+      "stadium": null,
+      "website": "http://www.ffiri.ir",
+      "crest": "https://crests.football-data.org/iran.svg",
+      "logo": "https://crests.football-data.org/iran.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-130",
@@ -1432,7 +2250,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 4,
-      "goals_against": 10
+      "goals_against": 10,
+      "short_name": "New Zealand",
+      "tla": "NZL",
+      "country": "New Zealand",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1891,
+      "stadium": null,
+      "website": "http://www.nzfootball.co.nz",
+      "crest": "https://crests.football-data.org/783.svg",
+      "logo": "https://crests.football-data.org/783.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-131",
@@ -1443,7 +2273,19 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 10,
-      "goals_against": 9
+      "goals_against": 9,
+      "short_name": "Senegal",
+      "tla": "SEN",
+      "country": "Senegal",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1960,
+      "stadium": null,
+      "website": "http://www.fsfoot.sn",
+      "crest": "https://crests.football-data.org/senegal.svg",
+      "logo": "https://crests.football-data.org/senegal.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-132",
@@ -1454,7 +2296,19 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 1,
-      "goals_against": 12
+      "goals_against": 12,
+      "short_name": "Iraq",
+      "tla": "IRQ",
+      "country": "Iraq",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1948,
+      "stadium": null,
+      "website": "http://www.ifa.iq",
+      "crest": "https://crests.football-data.org/iraq.svg",
+      "logo": "https://crests.football-data.org/iraq.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-133",
@@ -1465,7 +2319,19 @@
       "draws": 0,
       "losses": 2,
       "goals_for": 13,
-      "goals_against": 11
+      "goals_against": 11,
+      "short_name": "Norway",
+      "tla": "NOR",
+      "country": "Norway",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1902,
+      "stadium": null,
+      "website": "http://www.fotball.no",
+      "crest": "https://crests.football-data.org/813.svg",
+      "logo": "https://crests.football-data.org/813.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-134",
@@ -1476,7 +2342,19 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 19,
-      "goals_against": 8
+      "goals_against": 8,
+      "short_name": "Argentina",
+      "tla": "ARG",
+      "country": "Argentina",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1893,
+      "stadium": null,
+      "website": "http://www.afa.org.ar",
+      "crest": "https://crests.football-data.org/762.png",
+      "logo": "https://crests.football-data.org/762.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-135",
@@ -1487,7 +2365,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 5,
-      "goals_against": 9
+      "goals_against": 9,
+      "short_name": "Algeria",
+      "tla": "ALG",
+      "country": "Algeria",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1962,
+      "stadium": null,
+      "website": "http://www.faf.dz",
+      "crest": "https://crests.football-data.org/algeria.svg",
+      "logo": "https://crests.football-data.org/algeria.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-136",
@@ -1498,7 +2388,19 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 3,
-      "goals_against": 8
+      "goals_against": 8,
+      "short_name": "Jordan",
+      "tla": "JOR",
+      "country": "Jordan",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1949,
+      "stadium": null,
+      "website": "http://www.jfa.com.jo",
+      "crest": "https://crests.football-data.org/8049.png",
+      "logo": "https://crests.football-data.org/8049.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-137",
@@ -1509,7 +2411,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 5,
-      "goals_against": 5
+      "goals_against": 5,
+      "short_name": "Congo DR",
+      "tla": "COD",
+      "country": "Congo DR",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1919,
+      "stadium": null,
+      "website": "http://www.fecofa.cd",
+      "crest": "https://crests.football-data.org/congo_dr.svg",
+      "logo": "https://crests.football-data.org/congo_dr.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-138",
@@ -1520,7 +2434,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 2,
-      "goals_against": 3
+      "goals_against": 3,
+      "short_name": "Ghana",
+      "tla": "GHA",
+      "country": "Ghana",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1957,
+      "stadium": null,
+      "website": "http://www.ghanafa.org",
+      "crest": "https://crests.football-data.org/ghana.svg",
+      "logo": "https://crests.football-data.org/ghana.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-139",
@@ -1531,7 +2457,19 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 0,
-      "goals_against": 4
+      "goals_against": 4,
+      "short_name": "Panama",
+      "tla": "PAN",
+      "country": "Panama",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1937,
+      "stadium": null,
+      "website": "http://www.fepafut.com",
+      "crest": "https://crests.football-data.org/panama.svg",
+      "logo": "https://crests.football-data.org/panama.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-140",
@@ -1542,7 +2480,19 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 2,
-      "goals_against": 11
+      "goals_against": 11,
+      "short_name": "Uzbekistan",
+      "tla": "UZB",
+      "country": "Uzbekistan",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1946,
+      "stadium": null,
+      "website": "http://www.the-uff.com",
+      "crest": "https://crests.football-data.org/8070.png",
+      "logo": "https://crests.football-data.org/8070.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-141",
@@ -1553,7 +2503,19 @@
       "draws": 1,
       "losses": 1,
       "goals_for": 8,
-      "goals_against": 5
+      "goals_against": 5,
+      "short_name": "Colombia",
+      "tla": "COL",
+      "country": "Colombia",
+      "competitions": [
+        "FIFA World Cup"
+      ],
+      "founded": 1924,
+      "stadium": null,
+      "website": "http://www.fcf.com.co",
+      "crest": "https://crests.football-data.org/818.svg",
+      "logo": "https://crests.football-data.org/818.svg",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-142",
@@ -1564,7 +2526,19 @@
       "draws": 4,
       "losses": 6,
       "goals_for": 31,
-      "goals_against": 33
+      "goals_against": 33,
+      "short_name": "Cambuur",
+      "tla": "CAM",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1917,
+      "stadium": "Cambuurstadion",
+      "website": "http://www.cambuur.nl",
+      "crest": "https://crests.football-data.org/1909.png",
+      "logo": "https://crests.football-data.org/1909.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-143",
@@ -1575,7 +2549,19 @@
       "draws": 2,
       "losses": 7,
       "goals_for": 20,
-      "goals_against": 31
+      "goals_against": 31,
+      "short_name": "Excelsior",
+      "tla": "EXC",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1902,
+      "stadium": "Van Donge & De Roo Stadion",
+      "website": "http://www.sbvexcelsior.nl",
+      "crest": "https://crests.football-data.org/670.png",
+      "logo": "https://crests.football-data.org/670.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-144",
@@ -1586,7 +2572,19 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 6,
-      "goals_against": 23
+      "goals_against": 23,
+      "short_name": "Estoril Praia",
+      "tla": "EST",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1939,
+      "stadium": "Estádio António Coimbra da Mota",
+      "website": "http://www.estorilpraia.pt",
+      "crest": "https://crests.football-data.org/582.png",
+      "logo": "https://crests.football-data.org/582.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-145",
@@ -1597,7 +2595,19 @@
       "draws": 4,
       "losses": 5,
       "goals_for": 18,
-      "goals_against": 19
+      "goals_against": 19,
+      "short_name": "Famalicão",
+      "tla": "FAM",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1931,
+      "stadium": "Estádio Municipal 22 de Junho",
+      "website": "http://www.fcfamalicao.pt",
+      "crest": "https://crests.football-data.org/5531.png",
+      "logo": "https://crests.football-data.org/5531.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-146",
@@ -1608,7 +2618,19 @@
       "draws": 5,
       "losses": 6,
       "goals_for": 24,
-      "goals_against": 26
+      "goals_against": 26,
+      "short_name": "NEC",
+      "tla": "NEC",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1900,
+      "stadium": "Goffertstadion",
+      "website": "http://www.nec-nijmegen.nl",
+      "crest": "https://crests.football-data.org/1915.png",
+      "logo": "https://crests.football-data.org/1915.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-147",
@@ -1619,7 +2641,19 @@
       "draws": 5,
       "losses": 8,
       "goals_for": 20,
-      "goals_against": 30
+      "goals_against": 30,
+      "short_name": "Telstar",
+      "tla": "TEL",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1963,
+      "stadium": "Rabobank IJmond Stadion",
+      "website": "http://www.sctelstar.nl",
+      "crest": "https://crests.football-data.org/1912.png",
+      "logo": "https://crests.football-data.org/1912.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-148",
@@ -1630,7 +2664,19 @@
       "draws": 2,
       "losses": 8,
       "goals_for": 12,
-      "goals_against": 26
+      "goals_against": 26,
+      "short_name": "Marítimo",
+      "tla": "CSM",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1910,
+      "stadium": "Estádio dos Barreiros",
+      "website": "http://www.csmaritimo.org.pt",
+      "crest": "https://crests.football-data.org/5575.png",
+      "logo": "https://crests.football-data.org/5575.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-149",
@@ -1641,7 +2687,19 @@
       "draws": 4,
       "losses": 7,
       "goals_for": 9,
-      "goals_against": 23
+      "goals_against": 23,
+      "short_name": "Casa Pia",
+      "tla": "CAS",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1920,
+      "stadium": "Estádio Pina Manique",
+      "website": "http://www.casapia-ac.pt",
+      "crest": "https://crests.football-data.org/6618.png",
+      "logo": "https://crests.football-data.org/6618.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-150",
@@ -1652,7 +2710,19 @@
       "draws": 5,
       "losses": 5,
       "goals_for": 27,
-      "goals_against": 34
+      "goals_against": 34,
+      "short_name": "Go Ahead",
+      "tla": "GOA",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1902,
+      "stadium": "De Adelaarshorst",
+      "website": "http://www.ga-eagles.nl",
+      "crest": "https://crests.football-data.org/718.png",
+      "logo": "https://crests.football-data.org/718.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-151",
@@ -1663,7 +2733,19 @@
       "draws": 4,
       "losses": 10,
       "goals_for": 14,
-      "goals_against": 43
+      "goals_against": 43,
+      "short_name": "Willem II",
+      "tla": "WII",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1896,
+      "stadium": "Koning Willem II Stadion",
+      "website": "http://www.willem-II.nl",
+      "crest": "https://crests.football-data.org/672.png",
+      "logo": "https://crests.football-data.org/672.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-152",
@@ -1674,7 +2756,19 @@
       "draws": 5,
       "losses": 6,
       "goals_for": 12,
-      "goals_against": 13
+      "goals_against": 13,
+      "short_name": "Vitória SC",
+      "tla": "GUI",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1922,
+      "stadium": "Estádio Dom Afonso Henriques",
+      "website": "http://www.vitoriasc.pt",
+      "crest": "https://crests.football-data.org/5543.png",
+      "logo": "https://crests.football-data.org/5543.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-153",
@@ -1685,7 +2779,19 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 15,
-      "goals_against": 11
+      "goals_against": 11,
+      "short_name": "Arouca",
+      "tla": "FCA",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1952,
+      "stadium": "Estádio Municipal de Arouca",
+      "website": "http://www.fcarouca.eu",
+      "crest": "https://crests.football-data.org/712.png",
+      "logo": "https://crests.football-data.org/712.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-154",
@@ -1696,7 +2802,20 @@
       "draws": 4,
       "losses": 5,
       "goals_for": 55,
-      "goals_against": 27
+      "goals_against": 27,
+      "short_name": "PSV",
+      "tla": "PSV",
+      "country": "Netherlands",
+      "competitions": [
+        "UEFA Champions League",
+        "Eredivisie"
+      ],
+      "founded": 1913,
+      "stadium": "Philips Stadion",
+      "website": "http://www.psv.nl",
+      "crest": "https://crests.football-data.org/674.png",
+      "logo": "https://crests.football-data.org/674.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-155",
@@ -1707,7 +2826,19 @@
       "draws": 6,
       "losses": 3,
       "goals_for": 22,
-      "goals_against": 22
+      "goals_against": 22,
+      "short_name": "Sittard",
+      "tla": "SIT",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1968,
+      "stadium": "Fortuna Sittard Stadion",
+      "website": "http://www.fortuna-sittard.nl",
+      "crest": "https://crests.football-data.org/1920.png",
+      "logo": "https://crests.football-data.org/1920.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-156",
@@ -1718,7 +2849,19 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 31,
-      "goals_against": 20
+      "goals_against": 20,
+      "short_name": "AZ",
+      "tla": "AZ",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1967,
+      "stadium": "AFAS Stadion",
+      "website": "http://www.az.nl",
+      "crest": "https://crests.football-data.org/682.png",
+      "logo": "https://crests.football-data.org/682.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-157",
@@ -1729,7 +2872,19 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 19,
-      "goals_against": 32
+      "goals_against": 32,
+      "short_name": "Den Haag",
+      "tla": "ADO",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1905,
+      "stadium": "Cars Jeans Stadion",
+      "website": "http://www.adodenhaag.nl",
+      "crest": "https://crests.football-data.org/680.png",
+      "logo": "https://crests.football-data.org/680.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-158",
@@ -1740,7 +2895,19 @@
       "draws": 5,
       "losses": 5,
       "goals_for": 19,
-      "goals_against": 23
+      "goals_against": 23,
+      "short_name": "Amadora",
+      "tla": "AMA",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": null,
+      "stadium": "Estádio Nacional",
+      "website": null,
+      "crest": "https://crests.football-data.org/9136.png",
+      "logo": "https://crests.football-data.org/9136.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-159",
@@ -1751,7 +2918,20 @@
       "draws": 5,
       "losses": 3,
       "goals_for": 37,
-      "goals_against": 21
+      "goals_against": 21,
+      "short_name": "Sporting CP",
+      "tla": "SPO",
+      "country": "Portugal",
+      "competitions": [
+        "UEFA Champions League",
+        "Primeira Liga"
+      ],
+      "founded": 1906,
+      "stadium": "Estádio José Alvalade",
+      "website": "http://www.sporting.pt",
+      "crest": "https://crests.football-data.org/498.png",
+      "logo": "https://crests.football-data.org/498.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-160",
@@ -1762,7 +2942,19 @@
       "draws": 4,
       "losses": 8,
       "goals_for": 24,
-      "goals_against": 39
+      "goals_against": 39,
+      "short_name": "Sparta",
+      "tla": "SPA",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1888,
+      "stadium": "Sparta-Stadion Het Kasteel",
+      "website": "http://www.sparta-rotterdam.nl",
+      "crest": "https://crests.football-data.org/6806.png",
+      "logo": "https://crests.football-data.org/6806.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-161",
@@ -1773,7 +2965,20 @@
       "draws": 5,
       "losses": 8,
       "goals_for": 45,
-      "goals_against": 37
+      "goals_against": 37,
+      "short_name": "Feyenoord",
+      "tla": "FEY",
+      "country": "Netherlands",
+      "competitions": [
+        "UEFA Champions League",
+        "Eredivisie"
+      ],
+      "founded": 1908,
+      "stadium": "Stadion Feijenoord",
+      "website": "http://www.feyenoord.nl",
+      "crest": "https://crests.football-data.org/675.png",
+      "logo": "https://crests.football-data.org/675.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-162",
@@ -1784,7 +2989,19 @@
       "draws": 5,
       "losses": 6,
       "goals_for": 32,
-      "goals_against": 33
+      "goals_against": 33,
+      "short_name": "Groningen",
+      "tla": "GRO",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1921,
+      "stadium": "Hitachi Capital Mobility Stadion",
+      "website": "http://www.fcgroningen.nl",
+      "crest": "https://crests.football-data.org/677.png",
+      "logo": "https://crests.football-data.org/677.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-163",
@@ -1795,7 +3012,19 @@
       "draws": 3,
       "losses": 8,
       "goals_for": 27,
-      "goals_against": 44
+      "goals_against": 44,
+      "short_name": "Utrecht",
+      "tla": "UTR",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1970,
+      "stadium": "Stadion Galgenwaard",
+      "website": "http://www.fc-utrecht.nl",
+      "crest": "https://crests.football-data.org/676.png",
+      "logo": "https://crests.football-data.org/676.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-164",
@@ -1806,7 +3035,19 @@
       "draws": 5,
       "losses": 6,
       "goals_for": 17,
-      "goals_against": 26
+      "goals_against": 26,
+      "short_name": "Zwolle",
+      "tla": "ZWO",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1910,
+      "stadium": "MAC³PARK Stadion",
+      "website": "http://www.peczwolle.nl",
+      "crest": "https://crests.football-data.org/684.png",
+      "logo": "https://crests.football-data.org/684.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-165",
@@ -1817,7 +3058,19 @@
       "draws": 5,
       "losses": 1,
       "goals_for": 40,
-      "goals_against": 16
+      "goals_against": 16,
+      "short_name": "Ajax",
+      "tla": "AJA",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1900,
+      "stadium": "Johan Cruyff ArenA",
+      "website": "http://www.ajax.nl",
+      "crest": "https://crests.football-data.org/678.png",
+      "logo": "https://crests.football-data.org/678.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-166",
@@ -1828,7 +3081,19 @@
       "draws": 3,
       "losses": 3,
       "goals_for": 31,
-      "goals_against": 19
+      "goals_against": 19,
+      "short_name": "Heerenveen",
+      "tla": "HEE",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1920,
+      "stadium": "Abe Lenstra Stadion",
+      "website": "http://www.sc-heerenveen.nl",
+      "crest": "https://crests.football-data.org/673.png",
+      "logo": "https://crests.football-data.org/673.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-167",
@@ -1839,7 +3104,19 @@
       "draws": 3,
       "losses": 3,
       "goals_for": 35,
-      "goals_against": 16
+      "goals_against": 16,
+      "short_name": "Twente",
+      "tla": "TWE",
+      "country": "Netherlands",
+      "competitions": [
+        "Eredivisie"
+      ],
+      "founded": 1965,
+      "stadium": "De Grolsch Veste",
+      "website": "http://www.fctwente.nl",
+      "crest": "https://crests.football-data.org/666.png",
+      "logo": "https://crests.football-data.org/666.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-168",
@@ -1850,7 +3127,20 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 40,
-      "goals_against": 15
+      "goals_against": 15,
+      "short_name": "Porto",
+      "tla": "FCP",
+      "country": "Portugal",
+      "competitions": [
+        "UEFA Champions League",
+        "Primeira Liga"
+      ],
+      "founded": 1893,
+      "stadium": "Estádio Do Dragão",
+      "website": "http://www.fcporto.pt",
+      "crest": "https://crests.football-data.org/503.png",
+      "logo": "https://crests.football-data.org/503.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-169",
@@ -1861,7 +3151,19 @@
       "draws": 3,
       "losses": 5,
       "goals_for": 20,
-      "goals_against": 18
+      "goals_against": 18,
+      "short_name": "Alverca",
+      "tla": "ALV",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1939,
+      "stadium": "Campo Futebol Clube Alverca",
+      "website": "http://www.fcalverca.pt/",
+      "crest": "https://crests.football-data.org/7822.png",
+      "logo": "https://crests.football-data.org/7822.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-170",
@@ -1872,7 +3174,19 @@
       "draws": 2,
       "losses": 7,
       "goals_for": 15,
-      "goals_against": 24
+      "goals_against": 24,
+      "short_name": "Moreirense",
+      "tla": "MOR",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1938,
+      "stadium": "P.D. Comendador Joaquim de Almeida Freitas",
+      "website": "http://www.moreirensefc.pt",
+      "crest": "https://crests.football-data.org/583.png",
+      "logo": "https://crests.football-data.org/583.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-171",
@@ -1883,7 +3197,19 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 17,
-      "goals_against": 14
+      "goals_against": 14,
+      "short_name": "Braga",
+      "tla": "SCB",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1921,
+      "stadium": "Estádio Municipal de Braga",
+      "website": "http://www.scbraga.pt",
+      "crest": "https://crests.football-data.org/5613.png",
+      "logo": "https://crests.football-data.org/5613.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-172",
@@ -1894,7 +3220,19 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 14,
-      "goals_against": 10
+      "goals_against": 10,
+      "short_name": "Gil Vicente",
+      "tla": "GIL",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1924,
+      "stadium": "Estádio Cidade de Barcelos",
+      "website": "http://www.gilvicentefc.pt",
+      "crest": "https://crests.football-data.org/5533.png",
+      "logo": "https://crests.football-data.org/5533.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-173",
@@ -1905,7 +3243,19 @@
       "draws": 3,
       "losses": 8,
       "goals_for": 11,
-      "goals_against": 26
+      "goals_against": 26,
+      "short_name": "Rio Ave",
+      "tla": "RIO",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1939,
+      "stadium": "Estádio do Rio Ave Futebol Clube",
+      "website": "http://www.rioave-fc.pt",
+      "crest": "https://crests.football-data.org/496.png",
+      "logo": "https://crests.football-data.org/496.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-174",
@@ -1916,7 +3266,19 @@
       "draws": 1,
       "losses": 1,
       "goals_for": 38,
-      "goals_against": 10
+      "goals_against": 10,
+      "short_name": "SL Benfica",
+      "tla": "BEN",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1904,
+      "stadium": "Estádio do Sport Lisboa e Benfica",
+      "website": "https://www.slbenfica.pt",
+      "crest": "https://crests.football-data.org/1903.png",
+      "logo": "https://crests.football-data.org/1903.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-175",
@@ -1927,7 +3289,19 @@
       "draws": 2,
       "losses": 5,
       "goals_for": 17,
-      "goals_against": 18
+      "goals_against": 18,
+      "short_name": "Acad. Viseu",
+      "tla": "ACV",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1914,
+      "stadium": "Estádio Municipal do Fontelo",
+      "website": "http://www.academicodeviseufc.com",
+      "crest": "https://crests.football-data.org/5527.png",
+      "logo": "https://crests.football-data.org/5527.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-176",
@@ -1938,7 +3312,19 @@
       "draws": 4,
       "losses": 2,
       "goals_for": 20,
-      "goals_against": 10
+      "goals_against": 10,
+      "short_name": "Santa Clara",
+      "tla": "CD ",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1921,
+      "stadium": "Cidade do Futebol",
+      "website": "http://www.cdsantaclara.pt",
+      "crest": "https://crests.football-data.org/5530.png",
+      "logo": "https://crests.football-data.org/5530.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-177",
@@ -1949,7 +3335,19 @@
       "draws": 1,
       "losses": 8,
       "goals_for": 13,
-      "goals_against": 24
+      "goals_against": 24,
+      "short_name": "CD Nacional",
+      "tla": "CDN",
+      "country": "Portugal",
+      "competitions": [
+        "Primeira Liga"
+      ],
+      "founded": 1910,
+      "stadium": "Estádio da Madeira",
+      "website": "http://www.cdnacional.pt",
+      "crest": "https://crests.football-data.org/5529.png",
+      "logo": "https://crests.football-data.org/5529.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-178",
@@ -1960,7 +3358,19 @@
       "draws": 5,
       "losses": 3,
       "goals_for": 36,
-      "goals_against": 20
+      "goals_against": 20,
+      "short_name": "Wolverhampton",
+      "tla": "WOL",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1877,
+      "stadium": "Molineux Stadium",
+      "website": "http://www.wolves.co.uk",
+      "crest": "https://crests.football-data.org/76.png",
+      "logo": "https://crests.football-data.org/76.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-179",
@@ -1971,7 +3381,19 @@
       "draws": 5,
       "losses": 7,
       "goals_for": 29,
-      "goals_against": 30
+      "goals_against": 30,
+      "short_name": "Blackburn",
+      "tla": "BLA",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1874,
+      "stadium": "Ewood Park",
+      "website": "http://www.rovers.co.uk",
+      "crest": "https://crests.football-data.org/59.png",
+      "logo": "https://crests.football-data.org/59.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-180",
@@ -1982,7 +3404,19 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 31,
-      "goals_against": 37
+      "goals_against": 37,
+      "short_name": "Bolton",
+      "tla": "BOL",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1874,
+      "stadium": "University of Bolton Stadium",
+      "website": "http://www.bwfc.co.uk",
+      "crest": "https://crests.football-data.org/60.png",
+      "logo": "https://crests.football-data.org/60.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-181",
@@ -1993,7 +3427,19 @@
       "draws": 5,
       "losses": 12,
       "goals_for": 20,
-      "goals_against": 34
+      "goals_against": 34,
+      "short_name": "Preston NE",
+      "tla": "PNE",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1863,
+      "stadium": "Deepdale Stadium",
+      "website": "http://www.pnefc.net",
+      "crest": "https://crests.football-data.org/1081.png",
+      "logo": "https://crests.football-data.org/1081.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-182",
@@ -2004,7 +3450,19 @@
       "draws": 4,
       "losses": 8,
       "goals_for": 39,
-      "goals_against": 30
+      "goals_against": 30,
+      "short_name": "Norwich",
+      "tla": "NOR",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1902,
+      "stadium": "Carrow Road",
+      "website": "http://www.canaries.co.uk",
+      "crest": "https://crests.football-data.org/68.png",
+      "logo": "https://crests.football-data.org/68.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-183",
@@ -2015,7 +3473,19 @@
       "draws": 6,
       "losses": 3,
       "goals_for": 32,
-      "goals_against": 19
+      "goals_against": 19,
+      "short_name": "West Brom",
+      "tla": "WBA",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1879,
+      "stadium": "The Hawthorns",
+      "website": "http://www.wba.co.uk",
+      "crest": "https://crests.football-data.org/74.png",
+      "logo": "https://crests.football-data.org/74.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-184",
@@ -2026,7 +3496,19 @@
       "draws": 4,
       "losses": 11,
       "goals_for": 19,
-      "goals_against": 35
+      "goals_against": 35,
+      "short_name": "Bristol City",
+      "tla": "BRI",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1894,
+      "stadium": "Ashton Gate Stadium",
+      "website": "http://www.bcfc.co.uk",
+      "crest": "https://crests.football-data.org/387.png",
+      "logo": "https://crests.football-data.org/387.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-185",
@@ -2037,7 +3519,19 @@
       "draws": 4,
       "losses": 10,
       "goals_for": 28,
-      "goals_against": 34
+      "goals_against": 34,
+      "short_name": "Millwall",
+      "tla": "MIL",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1885,
+      "stadium": "The Den",
+      "website": "http://www.millwallfc.co.uk",
+      "crest": "https://crests.football-data.org/384.png",
+      "logo": "https://crests.football-data.org/384.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-186",
@@ -2048,7 +3542,19 @@
       "draws": 6,
       "losses": 3,
       "goals_for": 37,
-      "goals_against": 23
+      "goals_against": 23,
+      "short_name": "Middlesbrough",
+      "tla": "MID",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1876,
+      "stadium": "Riverside Stadium",
+      "website": "http://www.mfc.co.uk",
+      "crest": "https://crests.football-data.org/343.png",
+      "logo": "https://crests.football-data.org/343.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-187",
@@ -2059,7 +3565,19 @@
       "draws": 4,
       "losses": 11,
       "goals_for": 19,
-      "goals_against": 34
+      "goals_against": 34,
+      "short_name": "Lincoln City",
+      "tla": "LIN",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1883,
+      "stadium": "Sincil Bank Stadium",
+      "website": "http://www.redimps.com",
+      "crest": "https://crests.football-data.org/1126.png",
+      "logo": "https://crests.football-data.org/1126.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-188",
@@ -2070,7 +3588,19 @@
       "draws": 2,
       "losses": 6,
       "goals_for": 28,
-      "goals_against": 22
+      "goals_against": 22,
+      "short_name": "Stoke",
+      "tla": "STK",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1863,
+      "stadium": "Bet365 Stadium",
+      "website": "http://www.stokecityfc.com",
+      "crest": "https://crests.football-data.org/70.png",
+      "logo": "https://crests.football-data.org/70.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-189",
@@ -2081,7 +3611,19 @@
       "draws": 3,
       "losses": 7,
       "goals_for": 33,
-      "goals_against": 26
+      "goals_against": 26,
+      "short_name": "Swansea",
+      "tla": "SWA",
+      "country": "Wales",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1912,
+      "stadium": "Liberty Stadium",
+      "website": "http://www.swanseacity.net",
+      "crest": "https://crests.football-data.org/72.png",
+      "logo": "https://crests.football-data.org/72.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-190",
@@ -2092,7 +3634,19 @@
       "draws": 5,
       "losses": 9,
       "goals_for": 20,
-      "goals_against": 29
+      "goals_against": 29,
+      "short_name": "Charlton",
+      "tla": "CHA",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1905,
+      "stadium": "The Valley",
+      "website": "http://www.cafc.co.uk",
+      "crest": "https://crests.football-data.org/348.png",
+      "logo": "https://crests.football-data.org/348.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-191",
@@ -2103,7 +3657,19 @@
       "draws": 6,
       "losses": 11,
       "goals_for": 18,
-      "goals_against": 36
+      "goals_against": 36,
+      "short_name": "Derby County",
+      "tla": "DER",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1884,
+      "stadium": "iPro Stadium",
+      "website": "http://www.dcfc.co.uk",
+      "crest": "https://crests.football-data.org/342.png",
+      "logo": "https://crests.football-data.org/342.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-192",
@@ -2114,7 +3680,19 @@
       "draws": 5,
       "losses": 7,
       "goals_for": 23,
-      "goals_against": 22
+      "goals_against": 22,
+      "short_name": "Portsmouth",
+      "tla": "POR",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1898,
+      "stadium": "Fratton Park",
+      "website": "http://www.portsmouthfc.co.uk",
+      "crest": "https://crests.football-data.org/325.png",
+      "logo": "https://crests.football-data.org/325.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-193",
@@ -2125,7 +3703,19 @@
       "draws": 8,
       "losses": 5,
       "goals_for": 27,
-      "goals_against": 22
+      "goals_against": 22,
+      "short_name": "QPR",
+      "tla": "QPR",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1882,
+      "stadium": "Kiyan Prince Foundation Stadium",
+      "website": "http://www.qpr.co.uk",
+      "crest": "https://crests.football-data.org/69.png",
+      "logo": "https://crests.football-data.org/69.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-194",
@@ -2136,7 +3726,19 @@
       "draws": 8,
       "losses": 5,
       "goals_for": 30,
-      "goals_against": 24
+      "goals_against": 24,
+      "short_name": "Sheffield Utd",
+      "tla": "SHE",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": null,
+      "stadium": "Bramall Lane",
+      "website": "http://www.sufc.co.uk",
+      "crest": "https://crests.football-data.org/356.png",
+      "logo": "https://crests.football-data.org/356.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-195",
@@ -2147,7 +3749,19 @@
       "draws": 6,
       "losses": 5,
       "goals_for": 36,
-      "goals_against": 24
+      "goals_against": 24,
+      "short_name": "Birmingham",
+      "tla": "BIR",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1875,
+      "stadium": "St Andrew's Trillion Trophy Stadium",
+      "website": "http://www.bcfc.com",
+      "crest": "https://crests.football-data.org/332.png",
+      "logo": "https://crests.football-data.org/332.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-196",
@@ -2158,7 +3772,19 @@
       "draws": 5,
       "losses": 5,
       "goals_for": 22,
-      "goals_against": 21
+      "goals_against": 21,
+      "short_name": "Alavés",
+      "tla": "ALA",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1921,
+      "stadium": "Estadio de Mendizorroza",
+      "website": "http://www.alaves.com",
+      "crest": "https://crests.football-data.org/263.png",
+      "logo": "https://crests.football-data.org/263.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-197",
@@ -2169,7 +3795,19 @@
       "draws": 4,
       "losses": 8,
       "goals_for": 8,
-      "goals_against": 24
+      "goals_against": 24,
+      "short_name": "Getafe",
+      "tla": "GET",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1946,
+      "stadium": "Coliseum Alfonso Pérez",
+      "website": "http://www.getafecf.com",
+      "crest": "https://crests.football-data.org/82.png",
+      "logo": "https://crests.football-data.org/82.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-198",
@@ -2180,7 +3818,19 @@
       "draws": 4,
       "losses": 4,
       "goals_for": 28,
-      "goals_against": 23
+      "goals_against": 23,
+      "short_name": "Sevilla FC",
+      "tla": "SEV",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1905,
+      "stadium": "Estadio Ramón Sánchez Pizjuán",
+      "website": "http://www.sevillafc.es",
+      "crest": "https://crests.football-data.org/559.png",
+      "logo": "https://crests.football-data.org/559.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-199",
@@ -2191,7 +3841,19 @@
       "draws": 3,
       "losses": 7,
       "goals_for": 18,
-      "goals_against": 28
+      "goals_against": 28,
+      "short_name": "Rayo Vallecano",
+      "tla": "RAY",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1924,
+      "stadium": "Estadio del Rayo Vallecano",
+      "website": "http://www.rayovallecano.es",
+      "crest": "https://crests.football-data.org/87.png",
+      "logo": "https://crests.football-data.org/87.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-200",
@@ -2202,7 +3864,19 @@
       "draws": 5,
       "losses": 11,
       "goals_for": 17,
-      "goals_against": 33
+      "goals_against": 33,
+      "short_name": "Watford",
+      "tla": "WAT",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1881,
+      "stadium": "Vicarage Road Stadium",
+      "website": "http://www.watfordfc.com",
+      "crest": "https://crests.football-data.org/346.png",
+      "logo": "https://crests.football-data.org/346.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-201",
@@ -2213,7 +3887,19 @@
       "draws": 6,
       "losses": 4,
       "goals_for": 36,
-      "goals_against": 21
+      "goals_against": 21,
+      "short_name": "Southampton",
+      "tla": "SOU",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1885,
+      "stadium": "St. Mary's Stadium",
+      "website": "http://www.saintsfc.co.uk",
+      "crest": "https://crests.football-data.org/340.png",
+      "logo": "https://crests.football-data.org/340.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-202",
@@ -2224,7 +3910,19 @@
       "draws": 2,
       "losses": 7,
       "goals_for": 24,
-      "goals_against": 35
+      "goals_against": 35,
+      "short_name": "Santander",
+      "tla": "SAN",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1913,
+      "stadium": "Campos de Sport de El Sardinero",
+      "website": "http://www.realracingclub.com",
+      "crest": "https://crests.football-data.org/5335.png",
+      "logo": "https://crests.football-data.org/5335.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-203",
@@ -2235,7 +3933,20 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 37,
-      "goals_against": 36
+      "goals_against": 36,
+      "short_name": "Villarreal",
+      "tla": "VIL",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division",
+        "UEFA Champions League"
+      ],
+      "founded": 1923,
+      "stadium": "Estadio de la Cerámica",
+      "website": "http://www.villarrealcf.es",
+      "crest": "https://crests.football-data.org/94.png",
+      "logo": "https://crests.football-data.org/94.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-204",
@@ -2246,7 +3957,19 @@
       "draws": 10,
       "losses": 8,
       "goals_for": 27,
-      "goals_against": 37
+      "goals_against": 37,
+      "short_name": "Burnley",
+      "tla": "BUR",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1881,
+      "stadium": "Turf Moor",
+      "website": "http://www.burnleyfootballclub.com",
+      "crest": "https://crests.football-data.org/328.png",
+      "logo": "https://crests.football-data.org/328.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-205",
@@ -2257,7 +3980,19 @@
       "draws": 7,
       "losses": 6,
       "goals_for": 40,
-      "goals_against": 28
+      "goals_against": 28,
+      "short_name": "West Ham",
+      "tla": "WHU",
+      "country": "England",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1895,
+      "stadium": "London Stadium",
+      "website": "http://www.whufc.com",
+      "crest": "https://crests.football-data.org/563.png",
+      "logo": "https://crests.football-data.org/563.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-206",
@@ -2268,7 +4003,19 @@
       "draws": 5,
       "losses": 6,
       "goals_for": 16,
-      "goals_against": 16
+      "goals_against": 16,
+      "short_name": "Espanyol",
+      "tla": "ESP",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1900,
+      "stadium": "RCDE Stadium",
+      "website": "http://www.rcdespanyol.com",
+      "crest": "https://crests.football-data.org/80.png",
+      "logo": "https://crests.football-data.org/80.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-207",
@@ -2279,7 +4026,19 @@
       "draws": 6,
       "losses": 7,
       "goals_for": 19,
-      "goals_against": 27
+      "goals_against": 27,
+      "short_name": "Levante",
+      "tla": "LEV",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1909,
+      "stadium": "Estadio Ciudad de Valencia",
+      "website": "http://www.levanteud.com",
+      "crest": "https://crests.football-data.org/88.png",
+      "logo": "https://crests.football-data.org/88.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-208",
@@ -2290,7 +4049,19 @@
       "draws": 6,
       "losses": 5,
       "goals_for": 19,
-      "goals_against": 23
+      "goals_against": 23,
+      "short_name": "Deportivo",
+      "tla": "DEP",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1906,
+      "stadium": "Estadio Abanca-Riazor",
+      "website": "http://www.rcdeportivo.es",
+      "crest": "https://crests.football-data.org/560.png",
+      "logo": "https://crests.football-data.org/560.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-209",
@@ -2301,7 +4072,19 @@
       "draws": 5,
       "losses": 8,
       "goals_for": 17,
-      "goals_against": 26
+      "goals_against": 26,
+      "short_name": "Elche",
+      "tla": "ELC",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1923,
+      "stadium": "Estadio Manuel Martínez Valero",
+      "website": "http://www.elchecf.es",
+      "crest": "https://crests.football-data.org/285.png",
+      "logo": "https://crests.football-data.org/285.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-210",
@@ -2312,7 +4095,19 @@
       "draws": 7,
       "losses": 8,
       "goals_for": 32,
-      "goals_against": 39
+      "goals_against": 39,
+      "short_name": "Cardiff",
+      "tla": "CAR",
+      "country": "Wales",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1899,
+      "stadium": "Cardiff City Stadium",
+      "website": "http://www.cardiffcityfc.co.uk",
+      "crest": "https://crests.football-data.org/715.png",
+      "logo": "https://crests.football-data.org/715.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-211",
@@ -2323,7 +4118,19 @@
       "draws": 8,
       "losses": 5,
       "goals_for": 24,
-      "goals_against": 22
+      "goals_against": 22,
+      "short_name": "Wrexham",
+      "tla": "WRE",
+      "country": "Wales",
+      "competitions": [
+        "Championship"
+      ],
+      "founded": 1864,
+      "stadium": "Racecourse Ground",
+      "website": "http://www.wrexhamafc.co.uk",
+      "crest": "https://crests.football-data.org/404.png",
+      "logo": "https://crests.football-data.org/404.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-212",
@@ -2334,7 +4141,20 @@
       "draws": 3,
       "losses": 6,
       "goals_for": 42,
-      "goals_against": 26
+      "goals_against": 26,
+      "short_name": "Atleti",
+      "tla": "ATL",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division",
+        "UEFA Champions League"
+      ],
+      "founded": 1903,
+      "stadium": "Estadio Wanda Metropolitano",
+      "website": "http://www.clubatleticodemadrid.com",
+      "crest": "https://crests.football-data.org/78.png",
+      "logo": "https://crests.football-data.org/78.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-213",
@@ -2345,7 +4165,19 @@
       "draws": 5,
       "losses": 10,
       "goals_for": 13,
-      "goals_against": 34
+      "goals_against": 34,
+      "short_name": "Málaga",
+      "tla": "MAL",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1933,
+      "stadium": "Estadio La Rosaleda",
+      "website": "http://www.malagacf.es",
+      "crest": "https://crests.football-data.org/84.png",
+      "logo": "https://crests.football-data.org/84.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-214",
@@ -2356,7 +4188,19 @@
       "draws": 0,
       "losses": 5,
       "goals_for": 27,
-      "goals_against": 17
+      "goals_against": 17,
+      "short_name": "Marseille",
+      "tla": "MAR",
+      "country": "France",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1898,
+      "stadium": "Orange Vélodrome",
+      "website": "http://www.om.net",
+      "crest": "https://crests.football-data.org/516.png",
+      "logo": "https://crests.football-data.org/516.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-215",
@@ -2367,7 +4211,19 @@
       "draws": 1,
       "losses": 8,
       "goals_for": 21,
-      "goals_against": 26
+      "goals_against": 26,
+      "short_name": "Strasbourg",
+      "tla": "RC ",
+      "country": "France",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1906,
+      "stadium": "Stade de la Meinau",
+      "website": "http://www.rcstrasbourgalsace.fr",
+      "crest": "https://crests.football-data.org/576.png",
+      "logo": "https://crests.football-data.org/576.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-216",
@@ -2378,7 +4234,20 @@
       "draws": 6,
       "losses": 2,
       "goals_for": 32,
-      "goals_against": 19
+      "goals_against": 19,
+      "short_name": "Arsenal",
+      "tla": "ARS",
+      "country": "England",
+      "competitions": [
+        "Premier League",
+        "UEFA Champions League"
+      ],
+      "founded": 1886,
+      "stadium": "Emirates Stadium",
+      "website": "http://www.arsenal.com",
+      "crest": "https://crests.football-data.org/57.png",
+      "logo": "https://crests.football-data.org/57.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-217",
@@ -2389,7 +4258,19 @@
       "draws": 0,
       "losses": 9,
       "goals_for": 16,
-      "goals_against": 27
+      "goals_against": 27,
+      "short_name": "Coventry City",
+      "tla": "COV",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1883,
+      "stadium": "Coventry Building Society Arena",
+      "website": "http://www.ccfc.co.uk",
+      "crest": "https://crests.football-data.org/1076.png",
+      "logo": "https://crests.football-data.org/1076.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-218",
@@ -2400,7 +4281,20 @@
       "draws": 4,
       "losses": 4,
       "goals_for": 37,
-      "goals_against": 28
+      "goals_against": 28,
+      "short_name": "Real Betis",
+      "tla": "BET",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division",
+        "UEFA Champions League"
+      ],
+      "founded": 1907,
+      "stadium": "Estadio Benito Villamarín",
+      "website": "http://www.realbetisbalompie.es",
+      "crest": "https://crests.football-data.org/90.png",
+      "logo": "https://crests.football-data.org/90.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-219",
@@ -2411,7 +4305,19 @@
       "draws": 1,
       "losses": 8,
       "goals_for": 26,
-      "goals_against": 34
+      "goals_against": 34,
+      "short_name": "Real Sociedad",
+      "tla": "RSO",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1903,
+      "stadium": "Estadio Municipal de Anoeta",
+      "website": "http://www.realsociedad.com",
+      "crest": "https://crests.football-data.org/92.png",
+      "logo": "https://crests.football-data.org/92.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-220",
@@ -2422,7 +4328,19 @@
       "draws": 6,
       "losses": 3,
       "goals_for": 19,
-      "goals_against": 14
+      "goals_against": 14,
+      "short_name": "Hull City",
+      "tla": "HUL",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1904,
+      "stadium": "Kingston Communications Stadium",
+      "website": "http://www.hullcitytigers.com",
+      "crest": "https://crests.football-data.org/322.png",
+      "logo": "https://crests.football-data.org/322.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-221",
@@ -2433,7 +4351,20 @@
       "draws": 7,
       "losses": 9,
       "goals_for": 29,
-      "goals_against": 41
+      "goals_against": 41,
+      "short_name": "Man United",
+      "tla": "MUN",
+      "country": "England",
+      "competitions": [
+        "Premier League",
+        "UEFA Champions League"
+      ],
+      "founded": 1878,
+      "stadium": "Old Trafford",
+      "website": "http://www.manutd.com",
+      "crest": "https://crests.football-data.org/66.png",
+      "logo": "https://crests.football-data.org/66.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-222",
@@ -2444,7 +4375,19 @@
       "draws": 3,
       "losses": 8,
       "goals_for": 18,
-      "goals_against": 28
+      "goals_against": 28,
+      "short_name": "Ipswich Town",
+      "tla": "IPS",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1887,
+      "stadium": "Portman Road Stadium",
+      "website": "http://www.itfc.co.uk",
+      "crest": "https://crests.football-data.org/349.png",
+      "logo": "https://crests.football-data.org/349.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-223",
@@ -2455,7 +4398,19 @@
       "draws": 3,
       "losses": 8,
       "goals_for": 10,
-      "goals_against": 21
+      "goals_against": 21,
+      "short_name": "Sunderland",
+      "tla": "SUN",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1879,
+      "stadium": "Stadium of Light",
+      "website": "http://www.safc.com",
+      "crest": "https://crests.football-data.org/71.png",
+      "logo": "https://crests.football-data.org/71.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-224",
@@ -2466,7 +4421,19 @@
       "draws": 5,
       "losses": 6,
       "goals_for": 13,
-      "goals_against": 18
+      "goals_against": 18,
+      "short_name": "Nottingham",
+      "tla": "NOT",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1865,
+      "stadium": "The City Ground",
+      "website": "http://www.nottinghamforest.co.uk",
+      "crest": "https://crests.football-data.org/351.png",
+      "logo": "https://crests.football-data.org/351.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-225",
@@ -2477,7 +4444,19 @@
       "draws": 5,
       "losses": 3,
       "goals_for": 19,
-      "goals_against": 12
+      "goals_against": 12,
+      "short_name": "Leeds United",
+      "tla": "LEE",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1904,
+      "stadium": "Elland Road",
+      "website": "http://www.leedsunited.com",
+      "crest": "https://crests.football-data.org/341.png",
+      "logo": "https://crests.football-data.org/341.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-226",
@@ -2488,7 +4467,19 @@
       "draws": 6,
       "losses": 4,
       "goals_for": 16,
-      "goals_against": 19
+      "goals_against": 19,
+      "short_name": "Everton",
+      "tla": "EVE",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1878,
+      "stadium": "Goodison Park",
+      "website": "http://www.evertonfc.com",
+      "crest": "https://crests.football-data.org/62.png",
+      "logo": "https://crests.football-data.org/62.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-227",
@@ -2499,7 +4490,19 @@
       "draws": 2,
       "losses": 10,
       "goals_for": 18,
-      "goals_against": 35
+      "goals_against": 35,
+      "short_name": "Crystal Palace",
+      "tla": "CRY",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1905,
+      "stadium": "Selhurst Park",
+      "website": "http://www.cpfc.co.uk",
+      "crest": "https://crests.football-data.org/354.png",
+      "logo": "https://crests.football-data.org/354.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-228",
@@ -2510,7 +4513,19 @@
       "draws": 5,
       "losses": 4,
       "goals_for": 25,
-      "goals_against": 16
+      "goals_against": 16,
+      "short_name": "Athletic",
+      "tla": "ATH",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1898,
+      "stadium": "San Mamés",
+      "website": "http://www.athletic-club.eus",
+      "crest": "https://crests.football-data.org/77.png",
+      "logo": "https://crests.football-data.org/77.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-229",
@@ -2521,7 +4536,20 @@
       "draws": 2,
       "losses": 10,
       "goals_for": 32,
-      "goals_against": 38
+      "goals_against": 38,
+      "short_name": "RC Lens",
+      "tla": "RCL",
+      "country": "France",
+      "competitions": [
+        "Ligue 1",
+        "UEFA Champions League"
+      ],
+      "founded": 1906,
+      "stadium": "Stade Bollaert-Delelis",
+      "website": "http://www.rclens.fr",
+      "crest": "https://crests.football-data.org/546.png",
+      "logo": "https://crests.football-data.org/546.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-230",
@@ -2532,7 +4560,19 @@
       "draws": 3,
       "losses": 7,
       "goals_for": 15,
-      "goals_against": 28
+      "goals_against": 28,
+      "short_name": "Auxerre",
+      "tla": "AJA",
+      "country": "France",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1905,
+      "stadium": "Stade de l'Abbé Deschamps",
+      "website": "http://www.aja.fr",
+      "crest": "https://crests.football-data.org/519.png",
+      "logo": "https://crests.football-data.org/519.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-231",
@@ -2543,7 +4583,19 @@
       "draws": 7,
       "losses": 2,
       "goals_for": 26,
-      "goals_against": 13
+      "goals_against": 13,
+      "short_name": "Brentford",
+      "tla": "BRE",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1889,
+      "stadium": "Griffin Park",
+      "website": "http://www.brentfordfc.co.uk",
+      "crest": "https://crests.football-data.org/402.png",
+      "logo": "https://crests.football-data.org/402.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-232",
@@ -2554,7 +4606,19 @@
       "draws": 5,
       "losses": 4,
       "goals_for": 16,
-      "goals_against": 13
+      "goals_against": 13,
+      "short_name": "Tottenham",
+      "tla": "TOT",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1882,
+      "stadium": "Tottenham Hotspur Stadium",
+      "website": "http://www.tottenhamhotspur.com",
+      "crest": "https://crests.football-data.org/73.png",
+      "logo": "https://crests.football-data.org/73.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-233",
@@ -2565,7 +4629,19 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 14,
-      "goals_against": 30
+      "goals_against": 30,
+      "short_name": "Udinese",
+      "tla": "UDI",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1896,
+      "stadium": "Dacia Arena",
+      "website": "http://www.udinese.it",
+      "crest": "https://crests.football-data.org/115.png",
+      "logo": "https://crests.football-data.org/115.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-234",
@@ -2576,7 +4652,20 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 43,
-      "goals_against": 18
+      "goals_against": 18,
+      "short_name": "Como 1907",
+      "tla": "COM",
+      "country": "Italy",
+      "competitions": [
+        "Serie A",
+        "UEFA Champions League"
+      ],
+      "founded": 1907,
+      "stadium": "Stadio Giuseppe Sinigaglia",
+      "website": "http://www.como1907.net/",
+      "crest": "https://crests.football-data.org/7397.png",
+      "logo": "https://crests.football-data.org/7397.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-235",
@@ -2587,7 +4676,20 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 51,
-      "goals_against": 29
+      "goals_against": 29,
+      "short_name": "Inter",
+      "tla": "INT",
+      "country": "Italy",
+      "competitions": [
+        "Serie A",
+        "UEFA Champions League"
+      ],
+      "founded": 1908,
+      "stadium": "Stadio Giuseppe Meazza",
+      "website": "http://www.inter.it",
+      "crest": "https://crests.football-data.org/108.png",
+      "logo": "https://crests.football-data.org/108.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-236",
@@ -2598,7 +4700,19 @@
       "draws": 1,
       "losses": 9,
       "goals_for": 22,
-      "goals_against": 29
+      "goals_against": 29,
+      "short_name": "Monza",
+      "tla": "MON",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1912,
+      "stadium": "Stadio Comunale Brianteo",
+      "website": "http://www.monza1912.it",
+      "crest": "https://crests.football-data.org/5911.png",
+      "logo": "https://crests.football-data.org/5911.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-237",
@@ -2609,7 +4723,19 @@
       "draws": 4,
       "losses": 7,
       "goals_for": 13,
-      "goals_against": 21
+      "goals_against": 21,
+      "short_name": "Valencia",
+      "tla": "VAL",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1919,
+      "stadium": "Estadio de Mestalla",
+      "website": "http://www.valenciacf.com",
+      "crest": "https://crests.football-data.org/95.png",
+      "logo": "https://crests.football-data.org/95.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-238",
@@ -2620,7 +4746,19 @@
       "draws": 7,
       "losses": 6,
       "goals_for": 13,
-      "goals_against": 18
+      "goals_against": 18,
+      "short_name": "Celta",
+      "tla": "CEL",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1923,
+      "stadium": "Estadio de Balaídos",
+      "website": "http://www.celtavigo.net",
+      "crest": "https://crests.football-data.org/558.png",
+      "logo": "https://crests.football-data.org/558.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-239",
@@ -2631,7 +4769,19 @@
       "draws": 2,
       "losses": 7,
       "goals_for": 15,
-      "goals_against": 22
+      "goals_against": 22,
+      "short_name": "Genoa",
+      "tla": "GEN",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1893,
+      "stadium": "Stadio Comunale Luigi Ferraris",
+      "website": "http://www.genoacfc.it",
+      "crest": "https://crests.football-data.org/107.png",
+      "logo": "https://crests.football-data.org/107.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-240",
@@ -2642,7 +4792,20 @@
       "draws": 5,
       "losses": 8,
       "goals_for": 29,
-      "goals_against": 29
+      "goals_against": 29,
+      "short_name": "Napoli",
+      "tla": "NAP",
+      "country": "Italy",
+      "competitions": [
+        "Serie A",
+        "UEFA Champions League"
+      ],
+      "founded": 1904,
+      "stadium": "Stadio San Paolo",
+      "website": "http://www.sscnapoli.it",
+      "crest": "https://crests.football-data.org/113.png",
+      "logo": "https://crests.football-data.org/113.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-241",
@@ -2653,7 +4816,19 @@
       "draws": 2,
       "losses": 10,
       "goals_for": 10,
-      "goals_against": 26
+      "goals_against": 26,
+      "short_name": "Parma",
+      "tla": "PAR",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1913,
+      "stadium": "Stadio Ennio Tardini",
+      "website": "http://www.parmacalcio1913.com",
+      "crest": "https://crests.football-data.org/112.png",
+      "logo": "https://crests.football-data.org/112.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-242",
@@ -2664,7 +4839,19 @@
       "draws": 1,
       "losses": 8,
       "goals_for": 11,
-      "goals_against": 21
+      "goals_against": 21,
+      "short_name": "Cagliari",
+      "tla": "CAG",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1920,
+      "stadium": "Sardegna Arena",
+      "website": "http://www.cagliaricalcio.net",
+      "crest": "https://crests.football-data.org/104.png",
+      "logo": "https://crests.football-data.org/104.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-243",
@@ -2675,7 +4862,19 @@
       "draws": 6,
       "losses": 4,
       "goals_for": 17,
-      "goals_against": 22
+      "goals_against": 22,
+      "short_name": "Le Mans",
+      "tla": "LMF",
+      "country": "France",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1985,
+      "stadium": "MMArena",
+      "website": "http://www.lemansfc.fr/",
+      "crest": "https://crests.football-data.org/535.png",
+      "logo": "https://crests.football-data.org/535.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-244",
@@ -2686,7 +4885,19 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 23,
-      "goals_against": 16
+      "goals_against": 16,
+      "short_name": "Brest",
+      "tla": "BRE",
+      "country": "France",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1903,
+      "stadium": "Stade Francis-Le Blé",
+      "website": "http://www.stade-brestois.com",
+      "crest": "https://crests.football-data.org/512.png",
+      "logo": "https://crests.football-data.org/512.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-245",
@@ -2697,7 +4908,19 @@
       "draws": 2,
       "losses": 8,
       "goals_for": 12,
-      "goals_against": 24
+      "goals_against": 24,
+      "short_name": "Troyes",
+      "tla": "ETR",
+      "country": "France",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1986,
+      "stadium": "Stade de l'Aube",
+      "website": "http://www.estac.fr",
+      "crest": "https://crests.football-data.org/531.png",
+      "logo": "https://crests.football-data.org/531.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-246",
@@ -2708,7 +4931,19 @@
       "draws": 3,
       "losses": 3,
       "goals_for": 21,
-      "goals_against": 11
+      "goals_against": 11,
+      "short_name": "Paris FC",
+      "tla": "PFC",
+      "country": "France",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1969,
+      "stadium": "Stade Sébastien Charléty",
+      "website": "http://www.parisfootballclub.com",
+      "crest": "https://crests.football-data.org/1045.png",
+      "logo": "https://crests.football-data.org/1045.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-247",
@@ -2719,7 +4954,19 @@
       "draws": 2,
       "losses": 5,
       "goals_for": 21,
-      "goals_against": 17
+      "goals_against": 17,
+      "short_name": "Nice",
+      "tla": "NIC",
+      "country": "France",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1904,
+      "stadium": "Stade de Nice",
+      "website": "http://www.ogcnice.com",
+      "crest": "https://crests.football-data.org/522.png",
+      "logo": "https://crests.football-data.org/522.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-248",
@@ -2730,7 +4977,19 @@
       "draws": 4,
       "losses": 4,
       "goals_for": 12,
-      "goals_against": 11
+      "goals_against": 11,
+      "short_name": "Lorient",
+      "tla": "FCL",
+      "country": "France",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1926,
+      "stadium": "Stade Yves Allainmat - Le Moustoir",
+      "website": "http://www.fclweb.fr",
+      "crest": "https://crests.football-data.org/525.png",
+      "logo": "https://crests.football-data.org/525.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-249",
@@ -2741,7 +5000,19 @@
       "draws": 5,
       "losses": 4,
       "goals_for": 19,
-      "goals_against": 19
+      "goals_against": 19,
+      "short_name": "Toulouse",
+      "tla": "TOU",
+      "country": "France",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1937,
+      "stadium": "Stadium Municipal",
+      "website": "http://www.tfc.info",
+      "crest": "https://crests.football-data.org/511.png",
+      "logo": "https://crests.football-data.org/511.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-250",
@@ -2752,7 +5023,19 @@
       "draws": 2,
       "losses": 4,
       "goals_for": 19,
-      "goals_against": 13
+      "goals_against": 13,
+      "short_name": "Olympique Lyon",
+      "tla": "LYO",
+      "country": "France",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1896,
+      "stadium": "Groupama Stadium",
+      "website": "http://www.olweb.fr",
+      "crest": "https://crests.football-data.org/523.png",
+      "logo": "https://crests.football-data.org/523.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-251",
@@ -2763,7 +5046,20 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 61,
-      "goals_against": 24
+      "goals_against": 24,
+      "short_name": "Real Madrid",
+      "tla": "RMA",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division",
+        "UEFA Champions League"
+      ],
+      "founded": 1902,
+      "stadium": "Estadio Santiago Bernabéu",
+      "website": "http://www.realmadrid.com",
+      "crest": "https://crests.football-data.org/86.png",
+      "logo": "https://crests.football-data.org/86.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-252",
@@ -2774,7 +5070,20 @@
       "draws": 4,
       "losses": 5,
       "goals_for": 42,
-      "goals_against": 28
+      "goals_against": 28,
+      "short_name": "Man City",
+      "tla": "MCI",
+      "country": "England",
+      "competitions": [
+        "Premier League",
+        "UEFA Champions League"
+      ],
+      "founded": 1880,
+      "stadium": "Etihad Stadium",
+      "website": "https://www.mancity.com",
+      "crest": "https://crests.football-data.org/65.png",
+      "logo": "https://crests.football-data.org/65.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-253",
@@ -2785,7 +5094,19 @@
       "draws": 4,
       "losses": 4,
       "goals_for": 20,
-      "goals_against": 17
+      "goals_against": 17,
+      "short_name": "Bournemouth",
+      "tla": "BOU",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1890,
+      "stadium": "Vitality Stadium",
+      "website": "http://www.afcb.co.uk",
+      "crest": "https://crests.football-data.org/bournemouth.png",
+      "logo": "https://crests.football-data.org/bournemouth.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-254",
@@ -2796,7 +5117,19 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 26,
-      "goals_against": 10
+      "goals_against": 10,
+      "short_name": "Brighton Hove",
+      "tla": "BHA",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1898,
+      "stadium": "The American Express Community Stadium",
+      "website": "http://www.seagulls.co.uk",
+      "crest": "https://crests.football-data.org/397.png",
+      "logo": "https://crests.football-data.org/397.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-255",
@@ -2807,7 +5140,20 @@
       "draws": 8,
       "losses": 5,
       "goals_for": 34,
-      "goals_against": 31
+      "goals_against": 31,
+      "short_name": "Aston Villa",
+      "tla": "AVL",
+      "country": "England",
+      "competitions": [
+        "Premier League",
+        "UEFA Champions League"
+      ],
+      "founded": 1872,
+      "stadium": "Villa Park",
+      "website": "http://www.avfc.co.uk",
+      "crest": "https://crests.football-data.org/58.png",
+      "logo": "https://crests.football-data.org/58.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-256",
@@ -2818,7 +5164,19 @@
       "draws": 2,
       "losses": 9,
       "goals_for": 12,
-      "goals_against": 30
+      "goals_against": 30,
+      "short_name": "Angers SCO",
+      "tla": "ANG",
+      "country": "France",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1919,
+      "stadium": "Stade Raymond Kopa",
+      "website": "http://www.angers-sco.fr",
+      "crest": "https://crests.football-data.org/532.png",
+      "logo": "https://crests.football-data.org/532.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-257",
@@ -2829,7 +5187,20 @@
       "draws": 5,
       "losses": 6,
       "goals_for": 23,
-      "goals_against": 22
+      "goals_against": 22,
+      "short_name": "Lille",
+      "tla": "LIL",
+      "country": "France",
+      "competitions": [
+        "Ligue 1",
+        "UEFA Champions League"
+      ],
+      "founded": 1944,
+      "stadium": "Stade Pierre-Mauroy",
+      "website": "http://www.losc.fr",
+      "crest": "https://crests.football-data.org/521.png",
+      "logo": "https://crests.football-data.org/521.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-258",
@@ -2840,7 +5211,19 @@
       "draws": 2,
       "losses": 10,
       "goals_for": 12,
-      "goals_against": 28
+      "goals_against": 28,
+      "short_name": "Le Havre",
+      "tla": "HAC",
+      "country": "France",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1872,
+      "stadium": "Stade Océane",
+      "website": "http://www.hac-foot.com",
+      "crest": "https://crests.football-data.org/533.png",
+      "logo": "https://crests.football-data.org/533.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-259",
@@ -2851,7 +5234,19 @@
       "draws": 5,
       "losses": 2,
       "goals_for": 19,
-      "goals_against": 14
+      "goals_against": 14,
+      "short_name": "Monaco",
+      "tla": "ASM",
+      "country": "Monaco",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1919,
+      "stadium": "Stade Louis II.",
+      "website": "http://www.asmonaco.com",
+      "crest": "https://crests.football-data.org/548.png",
+      "logo": "https://crests.football-data.org/548.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-260",
@@ -2862,7 +5257,19 @@
       "draws": 4,
       "losses": 5,
       "goals_for": 18,
-      "goals_against": 20
+      "goals_against": 20,
+      "short_name": "Newcastle",
+      "tla": "NEW",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1881,
+      "stadium": "St. James' Park",
+      "website": "http://www.nufc.co.uk",
+      "crest": "https://crests.football-data.org/67.png",
+      "logo": "https://crests.football-data.org/67.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-261",
@@ -2873,7 +5280,20 @@
       "draws": 4,
       "losses": 5,
       "goals_for": 39,
-      "goals_against": 27
+      "goals_against": 27,
+      "short_name": "Liverpool",
+      "tla": "LIV",
+      "country": "England",
+      "competitions": [
+        "Premier League",
+        "UEFA Champions League"
+      ],
+      "founded": 1892,
+      "stadium": "Anfield",
+      "website": "http://www.liverpoolfc.tv",
+      "crest": "https://crests.football-data.org/64.png",
+      "logo": "https://crests.football-data.org/64.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-262",
@@ -2884,7 +5304,19 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 32,
-      "goals_against": 24
+      "goals_against": 24,
+      "short_name": "Frosinone",
+      "tla": "FRO",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1912,
+      "stadium": "Stadio Benito Stirpe",
+      "website": "http://www.frosinonecalcio.com",
+      "crest": "https://crests.football-data.org/470.png",
+      "logo": "https://crests.football-data.org/470.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-263",
@@ -2895,7 +5327,19 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 23,
-      "goals_against": 15
+      "goals_against": 15,
+      "short_name": "Juventus",
+      "tla": "JUV",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1897,
+      "stadium": "Allianz Stadium",
+      "website": "http://www.juventus.com",
+      "crest": "https://crests.football-data.org/109.png",
+      "logo": "https://crests.football-data.org/109.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-264",
@@ -2906,7 +5350,19 @@
       "draws": 1,
       "losses": 10,
       "goals_for": 10,
-      "goals_against": 26
+      "goals_against": 26,
+      "short_name": "Venezia FC",
+      "tla": "VEN",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1907,
+      "stadium": "Stadio Pierluigi Penzo",
+      "website": "http://www.veneziafc.club",
+      "crest": "https://crests.football-data.org/454.png",
+      "logo": "https://crests.football-data.org/454.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-265",
@@ -2917,7 +5373,19 @@
       "draws": 1,
       "losses": 9,
       "goals_for": 14,
-      "goals_against": 27
+      "goals_against": 27,
+      "short_name": "Lecce",
+      "tla": "USL",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1908,
+      "stadium": "Stadio Comunale Via Del Mare",
+      "website": "http://www.uslecce.it",
+      "crest": "https://crests.football-data.org/5890.png",
+      "logo": "https://crests.football-data.org/5890.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-266",
@@ -2928,7 +5396,19 @@
       "draws": 4,
       "losses": 5,
       "goals_for": 25,
-      "goals_against": 27
+      "goals_against": 27,
+      "short_name": "Atalanta",
+      "tla": "ATA",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1904,
+      "stadium": "Stadio Atleti Azzurri d'Italia",
+      "website": "http://www.atalanta.it",
+      "crest": "https://crests.football-data.org/102.png",
+      "logo": "https://crests.football-data.org/102.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-267",
@@ -2939,7 +5419,19 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 17,
-      "goals_against": 33
+      "goals_against": 33,
+      "short_name": "Sassuolo",
+      "tla": "SAS",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1920,
+      "stadium": "Mapei Stadium - Città del Tricolore",
+      "website": "http://www.sassuolocalcio.it",
+      "crest": "https://crests.football-data.org/471.png",
+      "logo": "https://crests.football-data.org/471.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-268",
@@ -2950,7 +5442,19 @@
       "draws": 3,
       "losses": 7,
       "goals_for": 18,
-      "goals_against": 22
+      "goals_against": 22,
+      "short_name": "Torino",
+      "tla": "TOR",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1894,
+      "stadium": "Stadio Olimpico di Torino",
+      "website": "http://www.torinofc.it",
+      "crest": "https://crests.football-data.org/586.png",
+      "logo": "https://crests.football-data.org/586.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-269",
@@ -2961,7 +5465,19 @@
       "draws": 3,
       "losses": 1,
       "goals_for": 30,
-      "goals_against": 14
+      "goals_against": 14,
+      "short_name": "Milan",
+      "tla": "MIL",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1899,
+      "stadium": "Stadio Giuseppe Meazza",
+      "website": "http://www.acmilan.com",
+      "crest": "https://crests.football-data.org/98.png",
+      "logo": "https://crests.football-data.org/98.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-270",
@@ -2972,7 +5488,19 @@
       "draws": 2,
       "losses": 5,
       "goals_for": 28,
-      "goals_against": 28
+      "goals_against": 28,
+      "short_name": "Stade Rennais",
+      "tla": "REN",
+      "country": "France",
+      "competitions": [
+        "Ligue 1"
+      ],
+      "founded": 1901,
+      "stadium": "Roazhon Park",
+      "website": "http://www.staderennais.com",
+      "crest": "https://crests.football-data.org/529.png",
+      "logo": "https://crests.football-data.org/529.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-271",
@@ -2983,7 +5511,20 @@
       "draws": 4,
       "losses": 1,
       "goals_for": 52,
-      "goals_against": 20
+      "goals_against": 20,
+      "short_name": "PSG",
+      "tla": "PSG",
+      "country": "France",
+      "competitions": [
+        "Ligue 1",
+        "UEFA Champions League"
+      ],
+      "founded": 1904,
+      "stadium": "Parc des Princes",
+      "website": "http://www.psg.fr",
+      "crest": "https://crests.football-data.org/524.png",
+      "logo": "https://crests.football-data.org/524.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-272",
@@ -2994,7 +5535,20 @@
       "draws": 0,
       "losses": 2,
       "goals_for": 82,
-      "goals_against": 26
+      "goals_against": 26,
+      "short_name": "Barça",
+      "tla": "FCB",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division",
+        "UEFA Champions League"
+      ],
+      "founded": 1899,
+      "stadium": "Camp Nou",
+      "website": "http://www.fcbarcelona.com",
+      "crest": "https://crests.football-data.org/81.png",
+      "logo": "https://crests.football-data.org/81.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-273",
@@ -3005,7 +5559,19 @@
       "draws": 4,
       "losses": 4,
       "goals_for": 18,
-      "goals_against": 15
+      "goals_against": 15,
+      "short_name": "Bologna",
+      "tla": "BOL",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1909,
+      "stadium": "Stadio Renato Dall'Ara",
+      "website": "http://www.bolognafc.it",
+      "crest": "https://crests.football-data.org/103.png",
+      "logo": "https://crests.football-data.org/103.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-274",
@@ -3016,7 +5582,19 @@
       "draws": 3,
       "losses": 0,
       "goals_for": 32,
-      "goals_against": 12
+      "goals_against": 12,
+      "short_name": "Lazio",
+      "tla": "LAZ",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1900,
+      "stadium": "Stadio Olimpico",
+      "website": "http://www.sslazio.it",
+      "crest": "https://crests.football-data.org/110.png",
+      "logo": "https://crests.football-data.org/110.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-275",
@@ -3027,7 +5605,19 @@
       "draws": 4,
       "losses": 6,
       "goals_for": 16,
-      "goals_against": 24
+      "goals_against": 24,
+      "short_name": "Osasuna",
+      "tla": "OSA",
+      "country": "Spain",
+      "competitions": [
+        "Primera Division"
+      ],
+      "founded": 1920,
+      "stadium": "Estadio El Sadar",
+      "website": "http://www.osasuna.es",
+      "crest": "https://crests.football-data.org/79.png",
+      "logo": "https://crests.football-data.org/79.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-276",
@@ -3038,7 +5628,20 @@
       "draws": 6,
       "losses": 3,
       "goals_for": 52,
-      "goals_against": 22
+      "goals_against": 22,
+      "short_name": "Roma",
+      "tla": "ROM",
+      "country": "Italy",
+      "competitions": [
+        "Serie A",
+        "UEFA Champions League"
+      ],
+      "founded": 1927,
+      "stadium": "Stadio Olimpico",
+      "website": "http://www.asroma.it",
+      "crest": "https://crests.football-data.org/100.png",
+      "logo": "https://crests.football-data.org/100.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-277",
@@ -3049,7 +5652,19 @@
       "draws": 3,
       "losses": 8,
       "goals_for": 20,
-      "goals_against": 30
+      "goals_against": 30,
+      "short_name": "Fiorentina",
+      "tla": "FIO",
+      "country": "Italy",
+      "competitions": [
+        "Serie A"
+      ],
+      "founded": 1926,
+      "stadium": "Stadio Artemio Franchi",
+      "website": "http://www.acffiorentina.it",
+      "crest": "https://crests.football-data.org/99.png",
+      "logo": "https://crests.football-data.org/99.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-278",
@@ -3060,7 +5675,19 @@
       "draws": 7,
       "losses": 5,
       "goals_for": 15,
-      "goals_against": 18
+      "goals_against": 18,
+      "short_name": "Fulham",
+      "tla": "FUL",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1879,
+      "stadium": "Craven Cottage",
+      "website": "http://www.fulhamfc.com",
+      "crest": "https://crests.football-data.org/63.png",
+      "logo": "https://crests.football-data.org/63.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-279",
@@ -3071,7 +5698,19 @@
       "draws": 1,
       "losses": 6,
       "goals_for": 27,
-      "goals_against": 24
+      "goals_against": 24,
+      "short_name": "Chelsea",
+      "tla": "CHE",
+      "country": "England",
+      "competitions": [
+        "Premier League"
+      ],
+      "founded": 1905,
+      "stadium": "Stamford Bridge",
+      "website": "http://www.chelseafc.com",
+      "crest": "https://crests.football-data.org/61.png",
+      "logo": "https://crests.football-data.org/61.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-280",
@@ -3082,7 +5721,20 @@
       "draws": 7,
       "losses": 2,
       "goals_for": 47,
-      "goals_against": 22
+      "goals_against": 22,
+      "short_name": "Bayern",
+      "tla": "FCB",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga",
+        "UEFA Champions League"
+      ],
+      "founded": 1900,
+      "stadium": "Allianz Arena",
+      "website": "http://www.fcbayern.de",
+      "crest": "https://crests.football-data.org/5.png",
+      "logo": "https://crests.football-data.org/5.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-281",
@@ -3093,7 +5745,20 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 26,
-      "goals_against": 29
+      "goals_against": 29,
+      "short_name": "Stuttgart",
+      "tla": "VFB",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga",
+        "UEFA Champions League"
+      ],
+      "founded": 1893,
+      "stadium": "Mercedes-Benz Arena",
+      "website": "http://www.vfb.de",
+      "crest": "https://crests.football-data.org/10.png",
+      "logo": "https://crests.football-data.org/10.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-282",
@@ -3104,7 +5769,20 @@
       "draws": 2,
       "losses": 7,
       "goals_for": 44,
-      "goals_against": 32
+      "goals_against": 32,
+      "short_name": "RB Leipzig",
+      "tla": "RBL",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga",
+        "UEFA Champions League"
+      ],
+      "founded": 2009,
+      "stadium": "Red Bull Arena",
+      "website": "http://www.dierotenbullen.com",
+      "crest": "https://crests.football-data.org/721.png",
+      "logo": "https://crests.football-data.org/721.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-283",
@@ -3115,7 +5793,19 @@
       "draws": 2,
       "losses": 9,
       "goals_for": 16,
-      "goals_against": 32
+      "goals_against": 32,
+      "short_name": "M'gladbach",
+      "tla": "BMG",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga"
+      ],
+      "founded": 1900,
+      "stadium": "Stadion im Borussia-Park",
+      "website": "http://www.borussia.de",
+      "crest": "https://crests.football-data.org/18.png",
+      "logo": "https://crests.football-data.org/18.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-284",
@@ -3126,7 +5816,19 @@
       "draws": 1,
       "losses": 6,
       "goals_for": 24,
-      "goals_against": 24
+      "goals_against": 24,
+      "short_name": "Mainz",
+      "tla": "M05",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga"
+      ],
+      "founded": 1905,
+      "stadium": "Opel Arena",
+      "website": "http://www.mainz05.de",
+      "crest": "https://crests.football-data.org/15.png",
+      "logo": "https://crests.football-data.org/15.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-285",
@@ -3137,7 +5839,19 @@
       "draws": 4,
       "losses": 5,
       "goals_for": 16,
-      "goals_against": 17
+      "goals_against": 17,
+      "short_name": "SC Paderborn",
+      "tla": "SCP",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga"
+      ],
+      "founded": 1985,
+      "stadium": "Benteler-Arena",
+      "website": "http://www.scpaderborn07.de",
+      "crest": "https://crests.football-data.org/29.png",
+      "logo": "https://crests.football-data.org/29.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-286",
@@ -3148,7 +5862,19 @@
       "draws": 4,
       "losses": 7,
       "goals_for": 10,
-      "goals_against": 30
+      "goals_against": 30,
+      "short_name": "Union Berlin",
+      "tla": "UNB",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga"
+      ],
+      "founded": 1906,
+      "stadium": "Stadion An der Alten Försterei",
+      "website": "http://www.fc-union-berlin.de",
+      "crest": "https://crests.football-data.org/28.png",
+      "logo": "https://crests.football-data.org/28.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-287",
@@ -3159,7 +5885,19 @@
       "draws": 4,
       "losses": 3,
       "goals_for": 20,
-      "goals_against": 23
+      "goals_against": 23,
+      "short_name": "Frankfurt",
+      "tla": "SGE",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga"
+      ],
+      "founded": 1899,
+      "stadium": "Deutsche Bank Park",
+      "website": "http://www.eintracht.de",
+      "crest": "https://crests.football-data.org/19.png",
+      "logo": "https://crests.football-data.org/19.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-288",
@@ -3170,7 +5908,19 @@
       "draws": 1,
       "losses": 6,
       "goals_for": 22,
-      "goals_against": 26
+      "goals_against": 26,
+      "short_name": "Elversberg",
+      "tla": "ELV",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga"
+      ],
+      "founded": 1907,
+      "stadium": "Ursapharm-Arena an der Kaiserlinde",
+      "website": "http://www.sv07elversberg.de",
+      "crest": "https://crests.football-data.org/719.png",
+      "logo": "https://crests.football-data.org/719.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-289",
@@ -3181,7 +5931,19 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 29,
-      "goals_against": 19
+      "goals_against": 19,
+      "short_name": "Leverkusen",
+      "tla": "B04",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga"
+      ],
+      "founded": 1904,
+      "stadium": "BayArena",
+      "website": "http://www.bayer04.de",
+      "crest": "https://crests.football-data.org/3.png",
+      "logo": "https://crests.football-data.org/3.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-290",
@@ -3192,7 +5954,19 @@
       "draws": 4,
       "losses": 5,
       "goals_for": 16,
-      "goals_against": 17
+      "goals_against": 17,
+      "short_name": "1. FC Köln",
+      "tla": "KOE",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga"
+      ],
+      "founded": 1948,
+      "stadium": "RheinEnergieSTADION",
+      "website": "http://www.fc-koeln.de",
+      "crest": "https://crests.football-data.org/1.png",
+      "logo": "https://crests.football-data.org/1.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-291",
@@ -3203,7 +5977,19 @@
       "draws": 1,
       "losses": 7,
       "goals_for": 17,
-      "goals_against": 23
+      "goals_against": 23,
+      "short_name": "Hoffenheim",
+      "tla": "TSG",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga"
+      ],
+      "founded": 1921,
+      "stadium": "PreZero Arena",
+      "website": "http://www.achtzehn99.de",
+      "crest": "https://crests.football-data.org/2.png",
+      "logo": "https://crests.football-data.org/2.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-292",
@@ -3214,7 +6000,20 @@
       "draws": 4,
       "losses": 2,
       "goals_for": 29,
-      "goals_against": 16
+      "goals_against": 16,
+      "short_name": "Dortmund",
+      "tla": "BVB",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga",
+        "UEFA Champions League"
+      ],
+      "founded": 1909,
+      "stadium": "Signal Iduna Park",
+      "website": "http://www.bvb.de",
+      "crest": "https://crests.football-data.org/4.png",
+      "logo": "https://crests.football-data.org/4.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-293",
@@ -3225,7 +6024,19 @@
       "draws": 1,
       "losses": 6,
       "goals_for": 12,
-      "goals_against": 25
+      "goals_against": 25,
+      "short_name": "HSV",
+      "tla": "HSV",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga"
+      ],
+      "founded": 1887,
+      "stadium": "Volksparkstadion",
+      "website": "http://www.hsv.de",
+      "crest": "https://crests.football-data.org/7.png",
+      "logo": "https://crests.football-data.org/7.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-294",
@@ -3236,7 +6047,19 @@
       "draws": 3,
       "losses": 2,
       "goals_for": 24,
-      "goals_against": 13
+      "goals_against": 13,
+      "short_name": "Freiburg",
+      "tla": "SCF",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga"
+      ],
+      "founded": 1912,
+      "stadium": "Schwarzwald-Stadion",
+      "website": "http://www.scfreiburg.com",
+      "crest": "https://crests.football-data.org/17.png",
+      "logo": "https://crests.football-data.org/17.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-295",
@@ -3247,7 +6070,19 @@
       "draws": 4,
       "losses": 3,
       "goals_for": 25,
-      "goals_against": 20
+      "goals_against": 20,
+      "short_name": "Bremen",
+      "tla": "SVW",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga"
+      ],
+      "founded": 1899,
+      "stadium": "Weserstadion",
+      "website": "http://www.werder.de",
+      "crest": "https://crests.football-data.org/12.png",
+      "logo": "https://crests.football-data.org/12.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-296",
@@ -3258,7 +6093,19 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 29,
-      "goals_against": 21
+      "goals_against": 21,
+      "short_name": "Augsburg",
+      "tla": "FCA",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga"
+      ],
+      "founded": 1907,
+      "stadium": "WWK Arena",
+      "website": "http://www.fcaugsburg.de",
+      "crest": "https://crests.football-data.org/16.png",
+      "logo": "https://crests.football-data.org/16.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-297",
@@ -3269,7 +6116,19 @@
       "draws": 4,
       "losses": 7,
       "goals_for": 6,
-      "goals_against": 20
+      "goals_against": 20,
+      "short_name": "Schalke",
+      "tla": "S04",
+      "country": "Germany",
+      "competitions": [
+        "Bundesliga"
+      ],
+      "founded": 1904,
+      "stadium": "Veltins-Arena",
+      "website": "http://www.schalke04.de",
+      "crest": "https://crests.football-data.org/6.png",
+      "logo": "https://crests.football-data.org/6.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-298",
@@ -3280,7 +6139,19 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 12,
-      "goals_against": 12
+      "goals_against": 12,
+      "short_name": "Club Brugge",
+      "tla": "BRU",
+      "country": "Belgium",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "founded": 1894,
+      "stadium": "Jan Breydelstadion",
+      "website": "http://www.clubbrugge.be",
+      "crest": "https://crests.football-data.org/851.png",
+      "logo": "https://crests.football-data.org/851.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-299",
@@ -3291,7 +6162,19 @@
       "draws": 1,
       "losses": 4,
       "goals_for": 8,
-      "goals_against": 15
+      "goals_against": 15,
+      "short_name": "PAE AEK",
+      "tla": "AEK",
+      "country": "Greece",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "founded": 1924,
+      "stadium": "Olympiako Stadio Spyros Louis",
+      "website": "http://www.aekfc.gr",
+      "crest": "https://crests.football-data.org/1899.png",
+      "logo": "https://crests.football-data.org/1899.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-300",
@@ -3302,7 +6185,19 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 12,
-      "goals_against": 12
+      "goals_against": 12,
+      "short_name": "LASK",
+      "tla": "LIN",
+      "country": "Austria",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "founded": 1908,
+      "stadium": "Raiffeisen Arena",
+      "website": "http://www.lask.at",
+      "crest": "https://crests.football-data.org/2016.png",
+      "logo": "https://crests.football-data.org/2016.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-301",
@@ -3313,7 +6208,19 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 12,
-      "goals_against": 14
+      "goals_against": 14,
+      "short_name": "Viking",
+      "tla": "VIK",
+      "country": "Norway",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "founded": 1899,
+      "stadium": "SR-Bank Arena",
+      "website": "http://www.viking-fk.no",
+      "crest": "https://crests.football-data.org/5720.png",
+      "logo": "https://crests.football-data.org/5720.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-302",
@@ -3324,7 +6231,19 @@
       "draws": 0,
       "losses": 6,
       "goals_for": 1,
-      "goals_against": 22
+      "goals_against": 22,
+      "short_name": "Sl. Bratislava",
+      "tla": "SBA",
+      "country": "Slovakia",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "founded": 1919,
+      "stadium": "Štadión Tehelné pole",
+      "website": "http://www.skslovan.com",
+      "crest": "https://crests.football-data.org/7509.png",
+      "logo": "https://crests.football-data.org/7509.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-303",
@@ -3335,7 +6254,19 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 12,
-      "goals_against": 12
+      "goals_against": 12,
+      "short_name": "Galatasaray",
+      "tla": "GAL",
+      "country": "Turkey",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "founded": 1905,
+      "stadium": "Türk Telekom Arena",
+      "website": "http://www.galatasaray.org",
+      "crest": "https://crests.football-data.org/610.png",
+      "logo": "https://crests.football-data.org/610.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-304",
@@ -3346,7 +6277,19 @@
       "draws": 3,
       "losses": 1,
       "goals_for": 9,
-      "goals_against": 13
+      "goals_against": 13,
+      "short_name": "Fenerbahçe",
+      "tla": "FEN",
+      "country": "Turkey",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "founded": 1907,
+      "stadium": "Ülker Stadyumu Fenerbahçe Şükrü Saracoğlu Spor Kompleksi",
+      "website": "http://www.fenerbahce.org",
+      "crest": "https://crests.football-data.org/613.png",
+      "logo": "https://crests.football-data.org/613.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-305",
@@ -3357,7 +6300,19 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 7,
-      "goals_against": 5
+      "goals_against": 5,
+      "short_name": "Shaktar",
+      "tla": "SHD",
+      "country": "Ukraine",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "founded": 1936,
+      "stadium": "Oblasny SportKomplex Metalist",
+      "website": "https://shakhtar.com/",
+      "crest": "https://crests.football-data.org/1887.png",
+      "logo": "https://crests.football-data.org/1887.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-306",
@@ -3368,7 +6323,19 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 5,
-      "goals_against": 13
+      "goals_against": 13,
+      "short_name": "Bodø/Glimt",
+      "tla": "FK",
+      "country": "Norway",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "founded": 1916,
+      "stadium": "Aspmyra Stadion",
+      "website": "http://www.glimt.no",
+      "crest": "https://crests.football-data.org/5721.png",
+      "logo": "https://crests.football-data.org/5721.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-307",
@@ -3379,7 +6346,19 @@
       "draws": 0,
       "losses": 5,
       "goals_for": 7,
-      "goals_against": 18
+      "goals_against": 18,
+      "short_name": "Sabah FK",
+      "tla": "SAB",
+      "country": "Azerbaijan",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "founded": null,
+      "stadium": null,
+      "website": null,
+      "crest": "https://crests.football-data.org/10233.png",
+      "logo": "https://crests.football-data.org/10233.png",
+      "logo_source": "football-data.org"
     },
     {
       "id": "tm-308",
@@ -3390,7 +6369,19 @@
       "draws": 1,
       "losses": 4,
       "goals_for": 10,
-      "goals_against": 13
+      "goals_against": 13,
+      "short_name": "Slavia Praha",
+      "tla": "SLP",
+      "country": "Czech Republic",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "founded": 1892,
+      "stadium": "Sinobo Stadium",
+      "website": "http://www.slavia.cz",
+      "crest": "https://crests.football-data.org/930.png",
+      "logo": "https://crests.football-data.org/930.png",
+      "logo_source": "football-data.org"
     }
   ]
 }
