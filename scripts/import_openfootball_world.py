@@ -8,7 +8,10 @@ from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.environ.get("OFB_SRC") or os.path.expanduser("~/.ofdata")
-REPOS = ["world", "south-america", "europe"]
+SEASON_REPOS = {"england": "england", "espana": "spain", "austria": "austria", "deutschland": "germany"}  # مستودعات بتخطيط موسم/ملف
+SKIP_TOP = {"england", "espana", "deutschland"}  # الدرجة الأولى موجودة في openfootball (الدوريات الكبرى)
+SKIP_CODES = {"bundesliga2", "liga3", "de.1"}  # مكررة أو أقدم من ملفات de.2/de.3 الأحدث
+REPOS = ["world", "south-america", "europe"] + list(SEASON_REPOS)
 OUT = [os.path.join(ROOT, "docs", "api", "openfootball-world")]  # المجلد المنشور فقط (حجم كبير)
 ATTR = {"source": "openfootball", "url": "https://github.com/openfootball", "license": "CC0 1.0 (public domain)",
         "note": "Fixtures/results from openfootball (Football.TXT); standings computed by Sii-Football."}
@@ -89,11 +92,26 @@ def collect():
         for dp, _, fs in os.walk(base):
             for f in fs:
                 m = re.match(r"^(\d{4})(?:-(\d{2}))?_([a-z0-9.]+)\.txt$", f)
-                if not m or f.lower().startswith("readme"):
+                if not m or f.lower().startswith("readme") or (repo in SEASON_REPOS and m.group(3) in SKIP_CODES):
                     continue
                 key = (os.path.relpath(dp, base), m.group(3))
                 if key not in best or int(m.group(1)) > best[key][0]:
                     best[key] = (int(m.group(1)), os.path.join(dp, f), f[:f.index("_")], repo)
+    for repo, country in SEASON_REPOS.items():
+        base = os.path.join(SRC, repo)
+        if not os.path.isdir(base):
+            continue
+        for sd in sorted(os.listdir(base)):
+            m = re.match(r"^(\d{4})-(\d{2})$", sd)
+            if not m or not os.path.isdir(os.path.join(base, sd)):
+                continue
+            for f in sorted(os.listdir(os.path.join(base, sd))):
+                n = re.match(r"^(\d)-([a-z0-9-]+)\.txt$", f)
+                if not n or f.endswith("-full.txt") or n.group(2) in SKIP_CODES or (repo in SKIP_TOP and n.group(1) == "1"):
+                    continue
+                key = (country, n.group(2))
+                if key not in best or int(m.group(1)) > best[key][0]:
+                    best[key] = (int(m.group(1)), os.path.join(base, sd, f), sd, repo)
     return best
 
 
@@ -109,12 +127,12 @@ def main():
     leagues, files, stats = [], {}, {"bad": 0}
     for (rel, code), (_, path, season, repo) in sorted(best.items()):
         title, ms, bad = parse(path)
-        stats["bad"] += bad
+        stats["bad"] += bad if ms else 0
         if not ms:
             continue
         parts = [p for p in rel.replace("\\", "/").split("/") if p and p != "."]
         lid = "ofbw-" + slug("-".join(parts + [code]))
-        is_league = bool(re.search(r"\d$", code))
+        is_league = bool(re.search(r"\d$", code)) or (repo in SEASON_REPOS and "cup" not in code)
         teams, table, matches = {}, {}, []
         for i, m in enumerate(ms, start=1):
             hid, aid = "%s-%s" % (lid, slug(m["home_team"])), "%s-%s" % (lid, slug(m["away_team"]))
@@ -134,7 +152,7 @@ def main():
         rows = sorted(table.values(), key=lambda r: (-r["points"], -(r["goals_for"] - r["goals_against"]), -r["goals_for"], r["team"]))
         standings = [{"league_id": lid, "season": season, "rank": k, **r, "goal_diff": r["goals_for"] - r["goals_against"]} for k, r in enumerate(rows, start=1)]
         last = max(m["date"] for m in ms)
-        region = parts[0] if repo == "world" and parts else repo
+        region = parts[0] if repo == "world" and parts else ("europe" if repo in SEASON_REPOS else repo)
         country = parts[1] if repo == "world" and len(parts) > 1 else (parts[0] if parts else None)
         leagues.append({"id": lid, "name": title, "region": region, "country": country, "code": code, "season": season,
                         "type": "league" if is_league else "cup", "teams": len(teams), "matches": len(ms),

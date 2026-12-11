@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-11T08:59:45Z",
+ "updated_at": "2026-12-11T10:48:53Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -87,11 +87,11 @@
    "attribution": "openfootball (not required)",
    "update": "daily 06:30 UTC",
    "status": "live",
-   "updated_at": "2026-12-10T23:14:14Z",
+   "updated_at": "2026-12-11T10:48:51Z",
    "counts": {
-    "leagues": 114,
-    "matches": 23671,
-    "stale_leagues": 72
+    "leagues": 132,
+    "matches": 29987,
+    "stale_leagues": 79
    },
    "endpoints": {
     "index": "/api/openfootball-world/index.json",
@@ -172,13 +172,14 @@
  "coverage": [
   {
    "region": "europe",
-   "leagues": 74,
-   "current": 22,
-   "matches": 14104,
+   "leagues": 92,
+   "current": 33,
+   "matches": 20420,
    "countries": [
     "albania",
     "andorra",
     "armenia",
+    "austria",
     "azerbaijan",
     "belarus",
     "bosnia-herzegovina",
@@ -187,11 +188,13 @@
     "cyprus",
     "czech-republic",
     "denmark",
+    "england",
     "estonia",
     "faroe-islands",
     "finland",
     "france",
     "georgia",
+    "germany",
     "gibraltar",
     "greece",
     "hungary",
@@ -209,6 +212,7 @@
     "north-macedonia",
     "northern-ireland",
     "norway",
+    "openliga",
     "poland",
     "portugal",
     "romania",
@@ -218,6 +222,7 @@
     "serbia",
     "slovakia",
     "slovenia",
+    "spain",
     "sweden",
     "switzerland",
     "turkey",
