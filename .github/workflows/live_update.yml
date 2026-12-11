@@ -44,6 +44,7 @@ jobs:
         run: |
           python scripts/organize.py
           python scripts/build_teams.py
+          python scripts/build_live_leagues.py
 
       - name: Publish to docs
         run: |

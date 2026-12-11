@@ -1,0 +1,1001 @@
+{
+ "code": "WC",
+ "name": "FIFA World Cup",
+ "name_ar": "كأس العالم",
+ "country": "World",
+ "season": {
+  "start": "2026-06-11",
+  "end": "2026-07-19"
+ },
+ "matches_played_by_leaders": 3,
+ "tables": [
+  {
+   "group": "Group A",
+   "rows": [
+    {
+     "position": 1,
+     "team": "Mexico",
+     "short": "Mexico",
+     "tla": "MEX",
+     "crest": "https://crests.football-data.org/769.svg",
+     "played": 3,
+     "won": 3,
+     "drawn": 0,
+     "lost": 0,
+     "gf": 6,
+     "ga": 0,
+     "gd": 6,
+     "points": 9
+    },
+    {
+     "position": 2,
+     "team": "South Africa",
+     "short": "South Africa",
+     "tla": "RSA",
+     "crest": "https://crests.football-data.org/9396.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 2,
+     "ga": 3,
+     "gd": -1,
+     "points": 4
+    },
+    {
+     "position": 3,
+     "team": "South Korea",
+     "short": "Korea Republic",
+     "tla": "KOR",
+     "crest": "https://crests.football-data.org/772.png",
+     "played": 3,
+     "won": 1,
+     "drawn": 0,
+     "lost": 2,
+     "gf": 2,
+     "ga": 3,
+     "gd": -1,
+     "points": 3
+    },
+    {
+     "position": 4,
+     "team": "Czechia",
+     "short": "Czechia",
+     "tla": "CZE",
+     "crest": "https://crests.football-data.org/798.svg",
+     "played": 3,
+     "won": 0,
+     "drawn": 1,
+     "lost": 2,
+     "gf": 2,
+     "ga": 6,
+     "gd": -4,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "group": "Group B",
+   "rows": [
+    {
+     "position": 1,
+     "team": "Switzerland",
+     "short": "Switzerland",
+     "tla": "SUI",
+     "crest": "https://crests.football-data.org/788.svg",
+     "played": 3,
+     "won": 2,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 7,
+     "ga": 3,
+     "gd": 4,
+     "points": 7
+    },
+    {
+     "position": 2,
+     "team": "Canada",
+     "short": "Canada",
+     "tla": "CAN",
+     "crest": "https://crests.football-data.org/canada.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 8,
+     "ga": 3,
+     "gd": 5,
+     "points": 4
+    },
+    {
+     "position": 3,
+     "team": "Bosnia-Herzegovina",
+     "short": "Bosnia-H.",
+     "tla": "BIH",
+     "crest": "https://crests.football-data.org/bosnia.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 5,
+     "ga": 6,
+     "gd": -1,
+     "points": 4
+    },
+    {
+     "position": 4,
+     "team": "Qatar",
+     "short": "Qatar",
+     "tla": "QAT",
+     "crest": "https://crests.football-data.org/8030.svg",
+     "played": 3,
+     "won": 0,
+     "drawn": 1,
+     "lost": 2,
+     "gf": 2,
+     "ga": 10,
+     "gd": -8,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "group": "Group C",
+   "rows": [
+    {
+     "position": 1,
+     "team": "Brazil",
+     "short": "Brazil",
+     "tla": "BRA",
+     "crest": "https://crests.football-data.org/764.svg",
+     "played": 3,
+     "won": 2,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 7,
+     "ga": 1,
+     "gd": 6,
+     "points": 7
+    },
+    {
+     "position": 2,
+     "team": "Morocco",
+     "short": "Morocco",
+     "tla": "MAR",
+     "crest": "https://crests.football-data.org/morocco.svg",
+     "played": 3,
+     "won": 2,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 6,
+     "ga": 3,
+     "gd": 3,
+     "points": 7
+    },
+    {
+     "position": 3,
+     "team": "Scotland",
+     "short": "Scotland",
+     "tla": "SCO",
+     "crest": "https://crests.football-data.org/814.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 0,
+     "lost": 2,
+     "gf": 1,
+     "ga": 4,
+     "gd": -3,
+     "points": 3
+    },
+    {
+     "position": 4,
+     "team": "Haiti",
+     "short": "Haiti",
+     "tla": "HAI",
+     "crest": "https://crests.football-data.org/haiti.svg",
+     "played": 3,
+     "won": 0,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 2,
+     "ga": 8,
+     "gd": -6,
+     "points": 0
+    }
+   ]
+  },
+  {
+   "group": "Group D",
+   "rows": [
+    {
+     "position": 1,
+     "team": "United States",
+     "short": "USA",
+     "tla": "USA",
+     "crest": "https://crests.football-data.org/usa.svg",
+     "played": 3,
+     "won": 2,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 8,
+     "ga": 4,
+     "gd": 4,
+     "points": 6
+    },
+    {
+     "position": 2,
+     "team": "Australia",
+     "short": "Australia",
+     "tla": "AUS",
+     "crest": "https://crests.football-data.org/779.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 2,
+     "ga": 2,
+     "gd": 0,
+     "points": 4
+    },
+    {
+     "position": 3,
+     "team": "Paraguay",
+     "short": "Paraguay",
+     "tla": "PAR",
+     "crest": "https://crests.football-data.org/761.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 2,
+     "ga": 4,
+     "gd": -2,
+     "points": 4
+    },
+    {
+     "position": 4,
+     "team": "Turkey",
+     "short": "Turkey",
+     "tla": "TUR",
+     "crest": "https://crests.football-data.org/803.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 0,
+     "lost": 2,
+     "gf": 3,
+     "ga": 5,
+     "gd": -2,
+     "points": 3
+    }
+   ]
+  },
+  {
+   "group": "Group E",
+   "rows": [
+    {
+     "position": 1,
+     "team": "Germany",
+     "short": "Germany",
+     "tla": "GER",
+     "crest": "https://crests.football-data.org/759.svg",
+     "played": 3,
+     "won": 2,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 10,
+     "ga": 4,
+     "gd": 6,
+     "points": 6
+    },
+    {
+     "position": 2,
+     "team": "Ivory Coast",
+     "short": "Ivory Coast",
+     "tla": "CIV",
+     "crest": "https://crests.football-data.org/787.svg",
+     "played": 3,
+     "won": 2,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 4,
+     "ga": 2,
+     "gd": 2,
+     "points": 6
+    },
+    {
+     "position": 3,
+     "team": "Ecuador",
+     "short": "Ecuador",
+     "tla": "ECU",
+     "crest": "https://crests.football-data.org/791.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 2,
+     "ga": 2,
+     "gd": 0,
+     "points": 4
+    },
+    {
+     "position": 4,
+     "team": "Curaçao",
+     "short": "Curaçao",
+     "tla": "CUW",
+     "crest": "https://crests.football-data.org/curacao.svg",
+     "played": 3,
+     "won": 0,
+     "drawn": 1,
+     "lost": 2,
+     "gf": 1,
+     "ga": 9,
+     "gd": -8,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "group": "Group F",
+   "rows": [
+    {
+     "position": 1,
+     "team": "Netherlands",
+     "short": "Netherlands",
+     "tla": "NED",
+     "crest": "https://crests.football-data.org/8601.svg",
+     "played": 3,
+     "won": 2,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 10,
+     "ga": 4,
+     "gd": 6,
+     "points": 7
+    },
+    {
+     "position": 2,
+     "team": "Japan",
+     "short": "Japan",
+     "tla": "JPN",
+     "crest": "https://crests.football-data.org/766.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 2,
+     "lost": 0,
+     "gf": 7,
+     "ga": 3,
+     "gd": 4,
+     "points": 5
+    },
+    {
+     "position": 3,
+     "team": "Sweden",
+     "short": "Sweden",
+     "tla": "SWE",
+     "crest": "https://crests.football-data.org/792.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 7,
+     "ga": 7,
+     "gd": 0,
+     "points": 4
+    },
+    {
+     "position": 4,
+     "team": "Tunisia",
+     "short": "Tunisia",
+     "tla": "TUN",
+     "crest": "https://crests.football-data.org/tunisia.svg",
+     "played": 3,
+     "won": 0,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 2,
+     "ga": 12,
+     "gd": -10,
+     "points": 0
+    }
+   ]
+  },
+  {
+   "group": "Group G",
+   "rows": [
+    {
+     "position": 1,
+     "team": "Belgium",
+     "short": "Belgium",
+     "tla": "BEL",
+     "crest": "https://crests.football-data.org/805.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 2,
+     "lost": 0,
+     "gf": 6,
+     "ga": 2,
+     "gd": 4,
+     "points": 5
+    },
+    {
+     "position": 2,
+     "team": "Egypt",
+     "short": "Egypt",
+     "tla": "EGY",
+     "crest": "https://crests.football-data.org/825.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 2,
+     "lost": 0,
+     "gf": 5,
+     "ga": 3,
+     "gd": 2,
+     "points": 5
+    },
+    {
+     "position": 3,
+     "team": "Iran",
+     "short": "Iran",
+     "tla": "IRN",
+     "crest": "https://crests.football-data.org/iran.svg",
+     "played": 3,
+     "won": 0,
+     "drawn": 3,
+     "lost": 0,
+     "gf": 3,
+     "ga": 3,
+     "gd": 0,
+     "points": 3
+    },
+    {
+     "position": 4,
+     "team": "New Zealand",
+     "short": "New Zealand",
+     "tla": "NZL",
+     "crest": "https://crests.football-data.org/783.svg",
+     "played": 3,
+     "won": 0,
+     "drawn": 1,
+     "lost": 2,
+     "gf": 4,
+     "ga": 10,
+     "gd": -6,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "group": "Group H",
+   "rows": [
+    {
+     "position": 1,
+     "team": "Spain",
+     "short": "Spain",
+     "tla": "ESP",
+     "crest": "https://crests.football-data.org/760.svg",
+     "played": 3,
+     "won": 2,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 5,
+     "ga": 0,
+     "gd": 5,
+     "points": 7
+    },
+    {
+     "position": 2,
+     "team": "Cape Verde Islands",
+     "short": "Cape Verde",
+     "tla": "CPV",
+     "crest": "https://crests.football-data.org/cape_verde.svg",
+     "played": 3,
+     "won": 0,
+     "drawn": 3,
+     "lost": 0,
+     "gf": 2,
+     "ga": 2,
+     "gd": 0,
+     "points": 3
+    },
+    {
+     "position": 3,
+     "team": "Uruguay",
+     "short": "Uruguay",
+     "tla": "URU",
+     "crest": "https://crests.football-data.org/758.svg",
+     "played": 3,
+     "won": 0,
+     "drawn": 2,
+     "lost": 1,
+     "gf": 3,
+     "ga": 4,
+     "gd": -1,
+     "points": 2
+    },
+    {
+     "position": 4,
+     "team": "Saudi Arabia",
+     "short": "Saudi Arabia",
+     "tla": "KSA",
+     "crest": "https://crests.football-data.org/saudi_arabia.svg",
+     "played": 3,
+     "won": 0,
+     "drawn": 2,
+     "lost": 1,
+     "gf": 1,
+     "ga": 5,
+     "gd": -4,
+     "points": 2
+    }
+   ]
+  },
+  {
+   "group": "Group I",
+   "rows": [
+    {
+     "position": 1,
+     "team": "France",
+     "short": "France",
+     "tla": "FRA",
+     "crest": "https://crests.football-data.org/773.svg",
+     "played": 3,
+     "won": 3,
+     "drawn": 0,
+     "lost": 0,
+     "gf": 10,
+     "ga": 2,
+     "gd": 8,
+     "points": 9
+    },
+    {
+     "position": 2,
+     "team": "Norway",
+     "short": "Norway",
+     "tla": "NOR",
+     "crest": "https://crests.football-data.org/813.svg",
+     "played": 3,
+     "won": 2,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 8,
+     "ga": 7,
+     "gd": 1,
+     "points": 6
+    },
+    {
+     "position": 3,
+     "team": "Senegal",
+     "short": "Senegal",
+     "tla": "SEN",
+     "crest": "https://crests.football-data.org/senegal.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 0,
+     "lost": 2,
+     "gf": 8,
+     "ga": 6,
+     "gd": 2,
+     "points": 3
+    },
+    {
+     "position": 4,
+     "team": "Iraq",
+     "short": "Iraq",
+     "tla": "IRQ",
+     "crest": "https://crests.football-data.org/iraq.svg",
+     "played": 3,
+     "won": 0,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 1,
+     "ga": 12,
+     "gd": -11,
+     "points": 0
+    }
+   ]
+  },
+  {
+   "group": "Group J",
+   "rows": [
+    {
+     "position": 1,
+     "team": "Argentina",
+     "short": "Argentina",
+     "tla": "ARG",
+     "crest": "https://crests.football-data.org/762.png",
+     "played": 3,
+     "won": 3,
+     "drawn": 0,
+     "lost": 0,
+     "gf": 8,
+     "ga": 1,
+     "gd": 7,
+     "points": 9
+    },
+    {
+     "position": 2,
+     "team": "Austria",
+     "short": "Austria",
+     "tla": "AUT",
+     "crest": "https://crests.football-data.org/816.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 6,
+     "ga": 6,
+     "gd": 0,
+     "points": 4
+    },
+    {
+     "position": 3,
+     "team": "Algeria",
+     "short": "Algeria",
+     "tla": "ALG",
+     "crest": "https://crests.football-data.org/algeria.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 5,
+     "ga": 7,
+     "gd": -2,
+     "points": 4
+    },
+    {
+     "position": 4,
+     "team": "Jordan",
+     "short": "Jordan",
+     "tla": "JOR",
+     "crest": "https://crests.football-data.org/8049.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 3,
+     "ga": 8,
+     "gd": -5,
+     "points": 0
+    }
+   ]
+  },
+  {
+   "group": "Group K",
+   "rows": [
+    {
+     "position": 1,
+     "team": "Colombia",
+     "short": "Colombia",
+     "tla": "COL",
+     "crest": "https://crests.football-data.org/818.svg",
+     "played": 3,
+     "won": 2,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 4,
+     "ga": 1,
+     "gd": 3,
+     "points": 7
+    },
+    {
+     "position": 2,
+     "team": "Portugal",
+     "short": "Portugal",
+     "tla": "POR",
+     "crest": "https://crests.football-data.org/765.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 2,
+     "lost": 0,
+     "gf": 6,
+     "ga": 1,
+     "gd": 5,
+     "points": 5
+    },
+    {
+     "position": 3,
+     "team": "Congo DR",
+     "short": "Congo DR",
+     "tla": "COD",
+     "crest": "https://crests.football-data.org/congo_dr.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 4,
+     "ga": 3,
+     "gd": 1,
+     "points": 4
+    },
+    {
+     "position": 4,
+     "team": "Uzbekistan",
+     "short": "Uzbekistan",
+     "tla": "UZB",
+     "crest": "https://crests.football-data.org/8070.png",
+     "played": 3,
+     "won": 0,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 2,
+     "ga": 11,
+     "gd": -9,
+     "points": 0
+    }
+   ]
+  },
+  {
+   "group": "Group L",
+   "rows": [
+    {
+     "position": 1,
+     "team": "England",
+     "short": "England",
+     "tla": "ENG",
+     "crest": "https://crests.football-data.org/770.svg",
+     "played": 3,
+     "won": 2,
+     "drawn": 1,
+     "lost": 0,
+     "gf": 6,
+     "ga": 2,
+     "gd": 4,
+     "points": 7
+    },
+    {
+     "position": 2,
+     "team": "Croatia",
+     "short": "Croatia",
+     "tla": "CRO",
+     "crest": "https://crests.football-data.org/799.svg",
+     "played": 3,
+     "won": 2,
+     "drawn": 0,
+     "lost": 1,
+     "gf": 5,
+     "ga": 5,
+     "gd": 0,
+     "points": 6
+    },
+    {
+     "position": 3,
+     "team": "Ghana",
+     "short": "Ghana",
+     "tla": "GHA",
+     "crest": "https://crests.football-data.org/ghana.svg",
+     "played": 3,
+     "won": 1,
+     "drawn": 1,
+     "lost": 1,
+     "gf": 2,
+     "ga": 2,
+     "gd": 0,
+     "points": 4
+    },
+    {
+     "position": 4,
+     "team": "Panama",
+     "short": "Panama",
+     "tla": "PAN",
+     "crest": "https://crests.football-data.org/panama.svg",
+     "played": 3,
+     "won": 0,
+     "drawn": 0,
+     "lost": 3,
+     "gf": 0,
+     "ga": 4,
+     "gd": -4,
+     "points": 0
+    }
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "date_utc": "2026-07-19T19:00:00Z",
+   "home": "Spain",
+   "away": "Argentina",
+   "home_crest": "https://crests.football-data.org/760.svg",
+   "away_crest": "https://crests.football-data.org/762.png",
+   "home_score": 1,
+   "away_score": 0,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-07-18T21:00:00Z",
+   "home": "France",
+   "away": "England",
+   "home_crest": "https://crests.football-data.org/773.svg",
+   "away_crest": "https://crests.football-data.org/770.svg",
+   "home_score": 4,
+   "away_score": 6,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-07-15T19:00:00Z",
+   "home": "England",
+   "away": "Argentina",
+   "home_crest": "https://crests.football-data.org/770.svg",
+   "away_crest": "https://crests.football-data.org/762.png",
+   "home_score": 1,
+   "away_score": 2,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-07-14T19:00:00Z",
+   "home": "France",
+   "away": "Spain",
+   "home_crest": "https://crests.football-data.org/773.svg",
+   "away_crest": "https://crests.football-data.org/760.svg",
+   "home_score": 0,
+   "away_score": 2,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-07-12T01:00:00Z",
+   "home": "Argentina",
+   "away": "Switzerland",
+   "home_crest": "https://crests.football-data.org/762.png",
+   "away_crest": "https://crests.football-data.org/788.svg",
+   "home_score": 3,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-07-11T21:00:00Z",
+   "home": "Norway",
+   "away": "England",
+   "home_crest": "https://crests.football-data.org/813.svg",
+   "away_crest": "https://crests.football-data.org/770.svg",
+   "home_score": 1,
+   "away_score": 2,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-07-10T19:00:00Z",
+   "home": "Spain",
+   "away": "Belgium",
+   "home_crest": "https://crests.football-data.org/760.svg",
+   "away_crest": "https://crests.football-data.org/805.svg",
+   "home_score": 2,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-07-09T20:00:00Z",
+   "home": "France",
+   "away": "Morocco",
+   "home_crest": "https://crests.football-data.org/773.svg",
+   "away_crest": "https://crests.football-data.org/morocco.svg",
+   "home_score": 2,
+   "away_score": 0,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-07-07T20:00:00Z",
+   "home": "Switzerland",
+   "away": "Colombia",
+   "home_crest": "https://crests.football-data.org/788.svg",
+   "away_crest": "https://crests.football-data.org/818.svg",
+   "home_score": 4,
+   "away_score": 3,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-07-07T16:00:00Z",
+   "home": "Argentina",
+   "away": "Egypt",
+   "home_crest": "https://crests.football-data.org/762.png",
+   "away_crest": "https://crests.football-data.org/825.svg",
+   "home_score": 3,
+   "away_score": 2,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-07-07T00:00:00Z",
+   "home": "United States",
+   "away": "Belgium",
+   "home_crest": "https://crests.football-data.org/usa.svg",
+   "away_crest": "https://crests.football-data.org/805.svg",
+   "home_score": 1,
+   "away_score": 4,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-07-06T19:00:00Z",
+   "home": "Portugal",
+   "away": "Spain",
+   "home_crest": "https://crests.football-data.org/765.svg",
+   "away_crest": "https://crests.football-data.org/760.svg",
+   "home_score": 0,
+   "away_score": 1,
+   "status": "finished"
+  }
+ ],
+ "upcoming": [],
+ "scorers": [
+  {
+   "player": "Kylian Mbappé",
+   "team": "France",
+   "crest": "https://crests.football-data.org/773.svg",
+   "goals": 10,
+   "assists": 4,
+   "played": 8
+  },
+  {
+   "player": "Lionel Messi",
+   "team": "Argentina",
+   "crest": "https://crests.football-data.org/762.png",
+   "goals": 8,
+   "assists": 4,
+   "played": 8
+  },
+  {
+   "player": "Erling Haaland",
+   "team": "Norway",
+   "crest": "https://crests.football-data.org/813.svg",
+   "goals": 7,
+   "assists": null,
+   "played": 6
+  },
+  {
+   "player": "Jude Bellingham",
+   "team": "England",
+   "crest": "https://crests.football-data.org/770.svg",
+   "goals": 7,
+   "assists": 1,
+   "played": 8
+  },
+  {
+   "player": "Harry Kane",
+   "team": "England",
+   "crest": "https://crests.football-data.org/770.svg",
+   "goals": 6,
+   "assists": 1,
+   "played": 8
+  },
+  {
+   "player": "Ousmane Dembélé",
+   "team": "France",
+   "crest": "https://crests.football-data.org/773.svg",
+   "goals": 6,
+   "assists": 2,
+   "played": 8
+  },
+  {
+   "player": "Mikel Oyarzabal",
+   "team": "Spain",
+   "crest": "https://crests.football-data.org/760.svg",
+   "goals": 5,
+   "assists": 1,
+   "played": 8
+  },
+  {
+   "player": "Julián Quiñones",
+   "team": "Mexico",
+   "crest": "https://crests.football-data.org/769.svg",
+   "goals": 4,
+   "assists": 1,
+   "played": 5
+  },
+  {
+   "player": "Vinicius Junior",
+   "team": "Brazil",
+   "crest": "https://crests.football-data.org/764.svg",
+   "goals": 4,
+   "assists": 1,
+   "played": 5
+  },
+  {
+   "player": "Ismaïla Sarr",
+   "team": "Senegal",
+   "crest": "https://crests.football-data.org/senegal.svg",
+   "goals": 4,
+   "assists": 1,
+   "played": 4
+  }
+ ],
+ "source": "football-data.org",
+ "attribution": "Data and crests: football-data.org",
+ "updated_at": "2026-12-11T23:53:34Z"
+}

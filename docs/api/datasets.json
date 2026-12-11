@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-11T23:49:20Z",
+ "updated_at": "2026-12-11T23:53:34Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -26,6 +26,8 @@
     "teams": "/api/teams.json",
     "matches": "/api/matches.json",
     "standings": "/api/standings.json",
+    "live": "/api/live/index.json",
+    "page": "/live.html",
     "news": "/api/news.json",
     "sources": "/api/sources.json",
     "disclaimer": "/api/disclaimer.json"

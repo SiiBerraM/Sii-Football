@@ -1,0 +1,140 @@
+{
+ "name": "Sii-Football live leagues",
+ "source": "football-data.org",
+ "updated_at": "2026-12-11T23:53:34Z",
+ "count": 11,
+ "leagues": [
+  {
+   "code": "PL",
+   "name": "Premier League",
+   "name_ar": "الدوري الإنجليزي الممتاز",
+   "country": "England",
+   "season": {
+    "start": "2026-08-21",
+    "end": "2027-05-30"
+   },
+   "teams": 20,
+   "file": "/api/live/PL.json"
+  },
+  {
+   "code": "ELC",
+   "name": "Championship",
+   "name_ar": "تشامبيونشيب الإنجليزي",
+   "country": "England",
+   "season": {
+    "start": "2026-08-14",
+    "end": "2027-05-01"
+   },
+   "teams": 24,
+   "file": "/api/live/ELC.json"
+  },
+  {
+   "code": "PD",
+   "name": "Primera Division",
+   "name_ar": "الدوري الإسباني",
+   "country": "Spain",
+   "season": {
+    "start": "2026-08-16",
+    "end": "2027-05-30"
+   },
+   "teams": 20,
+   "file": "/api/live/PD.json"
+  },
+  {
+   "code": "SA",
+   "name": "Serie A",
+   "name_ar": "الدوري الإيطالي",
+   "country": "Italy",
+   "season": {
+    "start": "2026-08-23",
+    "end": "2027-05-30"
+   },
+   "teams": 20,
+   "file": "/api/live/SA.json"
+  },
+  {
+   "code": "BL1",
+   "name": "Bundesliga",
+   "name_ar": "الدوري الألماني",
+   "country": "Germany",
+   "season": {
+    "start": "2026-08-28",
+    "end": "2027-05-22"
+   },
+   "teams": 18,
+   "file": "/api/live/BL1.json"
+  },
+  {
+   "code": "FL1",
+   "name": "Ligue 1",
+   "name_ar": "الدوري الفرنسي",
+   "country": "France",
+   "season": {
+    "start": "2026-08-22",
+    "end": "2027-05-29"
+   },
+   "teams": 18,
+   "file": "/api/live/FL1.json"
+  },
+  {
+   "code": "DED",
+   "name": "Eredivisie",
+   "name_ar": "الدوري الهولندي",
+   "country": "Netherlands",
+   "season": {
+    "start": "2026-08-07",
+    "end": "2027-05-23"
+   },
+   "teams": 18,
+   "file": "/api/live/DED.json"
+  },
+  {
+   "code": "PPL",
+   "name": "Primeira Liga",
+   "name_ar": "الدوري البرتغالي",
+   "country": "Portugal",
+   "season": {
+    "start": "2026-08-08",
+    "end": "2027-05-16"
+   },
+   "teams": 18,
+   "file": "/api/live/PPL.json"
+  },
+  {
+   "code": "BSA",
+   "name": "Campeonato Brasileiro Série A",
+   "name_ar": "الدوري البرازيلي",
+   "country": "Brazil",
+   "season": {
+    "start": "2026-01-28",
+    "end": "2026-12-02"
+   },
+   "teams": 20,
+   "file": "/api/live/BSA.json"
+  },
+  {
+   "code": "CL",
+   "name": "UEFA Champions League",
+   "name_ar": "دوري أبطال أوروبا",
+   "country": "Europe",
+   "season": {
+    "start": "2026-09-08",
+    "end": "2027-01-27"
+   },
+   "teams": 36,
+   "file": "/api/live/CL.json"
+  },
+  {
+   "code": "WC",
+   "name": "FIFA World Cup",
+   "name_ar": "كأس العالم",
+   "country": "World",
+   "season": {
+    "start": "2026-06-11",
+    "end": "2026-07-19"
+   },
+   "teams": 48,
+   "file": "/api/live/WC.json"
+  }
+ ]
+}

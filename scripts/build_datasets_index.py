@@ -36,7 +36,7 @@ def main():
          "status": "live", "updated_at": core_m.get("updated_at"),
          "counts": {"matches": core_m.get("matches_count"), "teams": core_t.get("teams_count")},
          "endpoints": {"index": "/api/index.json", "leagues": "/api/leagues.json", "teams": "/api/teams.json", "matches": "/api/matches.json",
-                       "standings": "/api/standings.json", "news": "/api/news.json", "sources": "/api/sources.json", "disclaimer": "/api/disclaimer.json"}},
+                       "standings": "/api/standings.json", "live": "/api/live/index.json", "page": "/live.html", "news": "/api/news.json", "sources": "/api/sources.json", "disclaimer": "/api/disclaimer.json"}},
         {"id": "manual", "name": "Manual leagues - Moroccan Amateur League D10", "name_ar": "دوريات يدوية - الدوري المغربي للهواة الدرجة 10",
          "description": "Hand-maintained league data (teams, matches, results, posts) with team logos provided with the owners' permission.",
          "description_ar": "بيانات دوري تُدخل يدوياً (فرق ومباريات ونتائج ومنشورات) مع شعارات الفرق بإذن أصحابها.",
@@ -87,7 +87,7 @@ def main():
     with open(os.path.join(API, "datasets.json"), "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
     day = now[:10]
-    pages = ["/", "/datasets.html", "/ifcpf.html", "/worldcup-2026.html"]
+    pages = ["/", "/live.html", "/datasets.html", "/ifcpf.html", "/worldcup-2026.html"]
     with open(os.path.join(ROOT, "docs", "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for pg in pages:
