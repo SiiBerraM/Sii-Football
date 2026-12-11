@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-10T23:14:15Z",
+ "updated_at": "2026-12-11T08:59:45Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -132,7 +132,7 @@
    "attribution": "Required: IFCPF (ifcpf.com)",
    "update": "every 6 hours",
    "status": "live",
-   "updated_at": "2026-12-10T13:24:12Z",
+   "updated_at": "2026-12-11T08:59:45Z",
    "counts": {
     "tournaments": 13,
     "matches": 211
