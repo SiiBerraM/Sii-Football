@@ -17,7 +17,6 @@ jobs:
     runs-on: ubuntu-latest
     env:
       FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
-      HIGHLIGHTLY_KEY: ${{ secrets.HIGHLIGHTLY_KEY }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -37,10 +36,6 @@ jobs:
           python scripts/run_scrapers.py
           python scripts/merge_football.py
 
-      - name: Highlightly (hourly)
-        run: |
-          if [ "$(date -u +%M)" -lt 30 ] && [ $(( 10#$(date -u +%H) % 3 )) -eq 0 ]; then python scripts/fetch_highlightly.py; fi
-
       - name: Standings, scorers, teams (every 6 hours)
         run: |
           if [ $(( 10#$(date -u +%H) % 6 )) -eq 0 ] && [ "$(date -u +%M)" -lt 30 ]; then python scripts/fetch_football_extra.py; fi
@@ -57,7 +52,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add api docs data/highlightly.json data/latest.json data/latest.csv sitemap.xml
+          git add api docs data/latest.json data/latest.csv sitemap.xml
           git checkout -- .
           if ! git diff --staged --quiet; then
             git commit -m "chore: live update [skip ci]"

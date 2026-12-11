@@ -2,23 +2,23 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-11T23:33:29Z",
+ "updated_at": "2026-12-11T23:43:09Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
    "id": "core",
    "name": "Sii-Football Core",
    "name_ar": "البيانات الأساسية",
-   "description": "Para-football and multi-sport leagues, teams, matches, standings and news aggregated by Sii-Football.",
-   "description_ar": "بطولات وفرق ومباريات وترتيب وأخبار كرة القدم للمعاقين والرياضات الأخرى، مجمّعة في Sii-Football.",
+   "description": "Verified-source football: 12 football-data.org competitions (live), para-football (IFCPF, IBSA, WAFF), standings and news.",
+   "description_ar": "كرة قدم من مصادر موثّقة: 12 مسابقة من football-data.org (مباشر)، وكرة القدم للمعاقين (IFCPF وIBSA وWAFF)، مع الترتيب والأخبار.",
    "license": "Free and open (see disclaimer)",
    "attribution": "Sii-Football",
    "update": "automatic (every 30 min / 6 h)",
    "status": "live",
-   "updated_at": "2026-12-11T11:20:02Z",
+   "updated_at": "2026-12-11T23:43:07Z",
    "counts": {
-    "matches": 5286,
-    "teams": 2937
+    "matches": 3870,
+    "teams": 308
    },
    "endpoints": {
     "index": "/api/index.json",
@@ -141,31 +141,6 @@
     "index": "/api/ifcpf/index.json",
     "tournament": "/api/ifcpf/tournaments/{id}.json",
     "page": "/ifcpf.html"
-   }
-  },
-  {
-   "id": "thesportsdb",
-   "name": "TheSportsDB (sample)",
-   "name_ar": "TheSportsDB (عينة)",
-   "description": "Small sample from TheSportsDB free test key: 10 football leagues, teams of one league, a few matches and standings with badges.",
-   "description_ar": "عينة صغيرة من المفتاح التجريبي المجاني لـ TheSportsDB: 10 دوريات وفرق دوري واحد وبعض المباريات والترتيب مع الشعارات.",
-   "license": "TheSportsDB terms of use",
-   "attribution": "Required: TheSportsDB (thesportsdb.com)",
-   "update": "manual",
-   "status": "sample",
-   "updated_at": "2026-12-05T20:04:43Z",
-   "counts": {
-    "leagues": 10,
-    "teams": 24,
-    "matches": 23,
-    "standings": 50
-   },
-   "endpoints": {
-    "index": "/api/thesportsdb/index.json",
-    "leagues": "/api/thesportsdb/leagues.json",
-    "teams": "/api/thesportsdb/teams.json",
-    "matches": "/api/thesportsdb/matches.json",
-    "standings": "/api/thesportsdb/standings.json"
    }
   }
  ],

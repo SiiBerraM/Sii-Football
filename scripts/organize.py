@@ -20,6 +20,14 @@ PARA_COMP = {"ibsa-world-championships": "IBSA World Championships", "waff-world
              "IFCPF Tournament Standings & Matches (View 121)": "IFCPF Tournament"}
 
 
+# سياسة الثقة: لا يُنشر في الواجهة العامة إلا ما جاء من مصدر رسمي/مرخّص وموثّق.
+TRUSTED = ("football-data.org", "IFCPF", "ibsa-world-championships", "Manual")
+
+
+def trusted(m):
+    return str(m.get("source_name") or "").startswith(TRUSTED)
+
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", str(s or "").lower()).strip("-") or "unknown"
 
@@ -52,8 +60,8 @@ def main():
     dup = {"football:england-premier-league", "football:england-championship", "football:spain-la-liga",
            "football:italy-serie-a", "football:germany-bundesliga", "football:france-ligue-1",
            "football:netherlands-eredivisie", "football:portugal-primeira-liga", "football:brazil-serie-a"}
-    mdata["matches"] = [m for m in mdata.get("matches", [])
-                        if not (str(m.get("match_id", "")).startswith("hl-") and classify(m)[1] in dup)]
+    mdata["matches"] = [m for m in mdata.get("matches", []) if trusted(m)
+                        and not (str(m.get("match_id", "")).startswith("hl-") and classify(m)[1] in dup)]
     mdata["matches_count"] = len(mdata["matches"])
     sports = {}
     for m in mdata.get("matches", []):

@@ -25,14 +25,13 @@ def main():
     man = load("manual/morocco-amateur-d10.json")
     ofb = load("openfootball/index.json")
     ofw = load("openfootball-world/leagues.json")
-    tsd = load("thesportsdb/index.json")
     ifc = load("ifcpf/index.json")
     wc = load("worldcup-2026/index.json")
     stale = sum(1 for l in ofw.get("leagues", []) if l.get("stale"))
     datasets = [
         {"id": "core", "name": "Sii-Football Core", "name_ar": "البيانات الأساسية",
-         "description": "Para-football and multi-sport leagues, teams, matches, standings and news aggregated by Sii-Football.",
-         "description_ar": "بطولات وفرق ومباريات وترتيب وأخبار كرة القدم للمعاقين والرياضات الأخرى، مجمّعة في Sii-Football.",
+         "description": "Verified-source football: 12 football-data.org competitions (live), para-football (IFCPF, IBSA, WAFF), standings and news.",
+         "description_ar": "كرة قدم من مصادر موثّقة: 12 مسابقة من football-data.org (مباشر)، وكرة القدم للمعاقين (IFCPF وIBSA وWAFF)، مع الترتيب والأخبار.",
          "license": "Free and open (see disclaimer)", "attribution": "Sii-Football", "update": "automatic (every 30 min / 6 h)",
          "status": "live", "updated_at": core_m.get("updated_at"),
          "counts": {"matches": core_m.get("matches_count"), "teams": core_t.get("teams_count")},
@@ -74,13 +73,6 @@ def main():
          "updated_at": ifc.get("updated_at"),
          "counts": {"tournaments": ifc.get("count"), "matches": ifc.get("matches")},
          "endpoints": {"index": "/api/ifcpf/index.json", "tournament": "/api/ifcpf/tournaments/{id}.json", "page": "/ifcpf.html"}},
-        {"id": "thesportsdb", "name": "TheSportsDB (sample)", "name_ar": "TheSportsDB (عينة)",
-         "description": "Small sample from TheSportsDB free test key: 10 football leagues, teams of one league, a few matches and standings with badges.",
-         "description_ar": "عينة صغيرة من المفتاح التجريبي المجاني لـ TheSportsDB: 10 دوريات وفرق دوري واحد وبعض المباريات والترتيب مع الشعارات.",
-         "license": "TheSportsDB terms of use", "attribution": "Required: TheSportsDB (thesportsdb.com)", "update": "manual", "status": "sample",
-         "updated_at": tsd.get("updated_at"), "counts": tsd.get("counts", {}),
-         "endpoints": {"index": "/api/thesportsdb/index.json", "leagues": "/api/thesportsdb/leagues.json", "teams": "/api/thesportsdb/teams.json",
-                       "matches": "/api/thesportsdb/matches.json", "standings": "/api/thesportsdb/standings.json"}},
     ]
     cov = {}
     for l in ofw.get("leagues", []):
