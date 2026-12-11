@@ -65,7 +65,7 @@ def main():
          "license": "CC0 1.0 (public domain)", "attribution": "openfootball (not required)", "update": "daily 06:30 UTC", "status": "live",
          "updated_at": wc.get("updated_at"), "counts": wc.get("counts", {}),
          "endpoints": {"index": "/api/worldcup-2026/index.json", "matches": "/api/worldcup-2026/matches.json",
-                       "standings": "/api/worldcup-2026/standings.json", "teams": "/api/worldcup-2026/teams.json"}},
+                       "standings": "/api/worldcup-2026/standings.json", "teams": "/api/worldcup-2026/teams.json", "page": "/worldcup-2026.html"}},
         {"id": "ifcpf", "name": "IFCPF - CP Football tournaments", "name_ar": "IFCPF - بطولات كرة القدم للشلل الدماغي",
          "description": "Matches, results and group standings of IFCPF CP Football tournaments since 2024, one file per tournament.",
          "description_ar": "مباريات ونتائج وترتيب مجموعات بطولات IFCPF لكرة القدم للشلل الدماغي منذ 2024، لكل بطولة ملفها.",
@@ -87,7 +87,7 @@ def main():
     with open(os.path.join(API, "datasets.json"), "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
     day = now[:10]
-    pages = ["/", "/datasets.html", "/ifcpf.html"]
+    pages = ["/", "/datasets.html", "/ifcpf.html", "/worldcup-2026.html"]
     with open(os.path.join(ROOT, "docs", "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for pg in pages:

@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-11T23:43:09Z",
+ "updated_at": "2026-12-11T23:48:00Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -119,7 +119,8 @@
     "index": "/api/worldcup-2026/index.json",
     "matches": "/api/worldcup-2026/matches.json",
     "standings": "/api/worldcup-2026/standings.json",
-    "teams": "/api/worldcup-2026/teams.json"
+    "teams": "/api/worldcup-2026/teams.json",
+    "page": "/worldcup-2026.html"
    }
   },
   {

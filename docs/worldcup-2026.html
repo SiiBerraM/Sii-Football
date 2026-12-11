@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>كأس العالم 2026 — Sii-Football</title>
+<meta name="description" content="كأس العالم 2026 كاملاً: 12 مجموعة، 104 مباراة، النتائج والملاعب وأدوار خروج المغلوب، بيانات مفتوحة CC0 عبر API." />
+<link rel="canonical" href="https://siiberram.github.io/Sii-Football/worldcup-2026.html" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="كأس العالم 2026 — Sii-Football" />
+<meta property="og:url" content="https://siiberram.github.io/Sii-Football/worldcup-2026.html" />
+<link rel="icon" type="image/jpeg" href="./assets/sii-api-logo.jpg" />
+<style>
+:root{--bg:#071226;--card:#0e1e3a;--card2:#13284d;--gold:#f5b727;--gold2:#ffd36b;--text:#f8fafc;--muted:#b8c4d6;--line:rgba(245,183,39,.22)}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:radial-gradient(1000px 500px at 50% -10%,#16346a,var(--bg) 60%);background-color:var(--bg);color:var(--text);line-height:1.65}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+header{border-bottom:1px solid var(--line);background:rgba(7,18,38,.9)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gold);font-weight:800}
+.brand img{width:40px;height:40px;border-radius:10px;border:1.5px solid var(--gold)}
+nav a{color:var(--muted);text-decoration:none;padding:8px 10px;font-size:.92rem}
+nav a:hover{color:var(--gold)}
+h1{margin:26px 0 6px;font-size:1.8rem;color:var(--gold)}
+.lead{color:var(--muted);margin:0 0 16px}
+.champ{background:linear-gradient(135deg,rgba(245,183,39,.2),rgba(19,40,77,.95));border:1.5px solid var(--gold);border-radius:18px;padding:18px;text-align:center;margin:12px 0}
+.champ b{display:block;font-size:1.5rem;color:var(--gold2)}
+.champ span{color:var(--muted);font-size:.92rem}
+.tabs{display:flex;gap:8px;margin:18px 0 6px;flex-wrap:wrap}
+.tabs button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 18px;font:inherit;cursor:pointer;min-height:44px;font-weight:700}
+.tabs button.on{background:var(--gold);color:#101a30;border-color:var(--gold)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:12px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;overflow-x:auto}
+.box h3{margin:0 0 8px;color:var(--gold2);font-size:1rem}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{padding:6px 6px;text-align:center;border-bottom:1px solid rgba(255,255,255,.06)}
+th{color:var(--muted);font-weight:600;font-size:.78rem}
+td.t,th.t{text-align:start;white-space:nowrap}
+td.p{font-weight:800;color:var(--gold)}
+tr.q td:first-child{box-shadow:inset 3px 0 0 var(--gold)}
+.stage{margin-top:20px}
+.stage h3{margin:0 0 8px;color:var(--gold2)}
+.m{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.m .h{text-align:end}.m .a{text-align:start}
+.m .s{font-weight:800;font-size:1.1rem;background:var(--card2);border-radius:8px;padding:2px 12px;min-width:70px;text-align:center;direction:ltr}
+.m .i{grid-column:1/-1;color:var(--muted);font-size:.8rem;text-align:center}
+.note{color:var(--muted);font-size:.85rem;margin-top:22px}
+.note a{color:var(--gold)}
+.empty{color:var(--muted);text-align:center;padding:20px}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:22px 16px;text-align:center;color:var(--muted);font-size:.9rem}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="./"><img src="./assets/sii-api-logo.jpg" alt="" />Sii-Football</a>
+  <nav><a href="./">← الرئيسية</a><a href="datasets.html">المكتبة</a><a href="api/worldcup-2026/index.json">API</a></nav>
+</div></header>
+<main class="wrap">
+  <h1>كأس العالم 2026</h1>
+  <p class="lead">كندا · الولايات المتحدة · المكسيك — 48 منتخباً، 12 مجموعة، 104 مباراة.</p>
+  <div id="champ"></div>
+  <div class="tabs" role="tablist"><button type="button" class="on" data-t="g">دور المجموعات</button><button type="button" data-t="k">أدوار خروج المغلوب</button><button type="button" data-t="a">كل المباريات</button></div>
+  <div id="out" aria-live="polite"><p class="empty">جارٍ التحميل…</p></div>
+  <p class="note" id="note"></p>
+  <p class="note">المصدر: <a href="https://github.com/openfootball/worldcup" target="_blank" rel="noopener noreferrer">openfootball/worldcup</a> (CC0) · البيانات عبر <a href="api/worldcup-2026/index.json">/api/worldcup-2026/index.json</a></p>
+</main>
+<footer>
+  <a href="./" style="color:var(--gold);font-weight:700;text-decoration:none">Sii-Football</a> · <a href="datasets.html">المكتبة</a> · <a href="ifcpf.html">IFCPF</a> · <a href="https://github.com/SiiBerraM/Sii-Football" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://siiberram.github.io/siimatchmind-ai/" target="_blank" rel="noopener noreferrer">SiiMatchMind</a>
+  <div style="margin-top:6px">© 2026 Sii-Football</div>
+</footer>
+<script>
+(function(){
+var FL={"Algeria":"dz","Argentina":"ar","Australia":"au","Austria":"at","Belgium":"be","Bosnia & Herzegovina":"ba","Brazil":"br","Canada":"ca","Cape Verde":"cv","Colombia":"co","Croatia":"hr","Curaçao":"cw","Czech Republic":"cz","DR Congo":"cd","Ecuador":"ec","Egypt":"eg","England":"gb-eng","France":"fr","Germany":"de","Ghana":"gh","Haiti":"ht","Iran":"ir","Iraq":"iq","Ivory Coast":"ci","Japan":"jp","Jordan":"jo","Mexico":"mx","Morocco":"ma","Netherlands":"nl","New Zealand":"nz","Norway":"no","Panama":"pa","Paraguay":"py","Portugal":"pt","Qatar":"qa","Saudi Arabia":"sa","Scotland":"gb-sct","Senegal":"sn","South Africa":"za","South Korea":"kr","Spain":"es","Sweden":"se","Switzerland":"ch","Tunisia":"tn","Turkey":"tr","USA":"us","Uruguay":"uy","Uzbekistan":"uz"};
+var AR={"Group":"المجموعة","Round of 32":"دور الـ32","Round of 16":"دور الـ16","Quarter-final":"ربع النهائي","Semi-final":"نصف النهائي","Match for third place":"مباراة المركز الثالث","Final":"النهائي"};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function flag(n){var c=FL[n];if(!c)return null;var i=document.createElement("img");i.src="https://flagcdn.com/w80/"+c+".png";i.alt="";i.width=22;i.height=15;i.loading="lazy";i.style.cssText="vertical-align:middle;margin-inline:6px;border-radius:2px";return i}
+function team(c,n,first){var f=flag(n);if(first&&f)c.appendChild(f);c.appendChild(document.createTextNode(n));if(!first&&f)c.appendChild(f)}
+function stg(s){return s.indexOf("Group ")===0?"المجموعة "+s.slice(6):(AR[s]||s)}
+var out=document.getElementById("out"),M=[],S=[],tab="g";
+function score(m){var t=m.home_score+" - "+m.away_score;if(m.penalties)t+=" ("+m.penalties[0]+"-"+m.penalties[1]+" ر.ت)";else if(m.extra_time)t+=" (إضافي)";return t}
+function matchRow(m){var r=el("div","m"),h=el("div","h");team(h,m.home_team,false);r.appendChild(h);r.appendChild(el("div","s",score(m)));var a=el("div","a");team(a,m.away_team,true);r.appendChild(a);
+  r.appendChild(el("div","i",[m.date_utc.slice(0,10),m.venue].filter(Boolean).join(" · ")));return r}
+function stages(list){var order=[],by={};list.forEach(function(m){if(!by[m.stage]){by[m.stage]=[];order.push(m.stage)}by[m.stage].push(m)});
+  order.forEach(function(s){var d=el("div","stage");d.appendChild(el("h3",null,stg(s)));by[s].forEach(function(m){d.appendChild(matchRow(m))});out.appendChild(d)})}
+function draw(){out.textContent="";
+  if(tab==="g"){var g=el("div","groups"),by={};S.forEach(function(r){(by[r.group]=by[r.group]||[]).push(r)});
+    Object.keys(by).sort().forEach(function(k){var b=el("div","box");b.appendChild(el("h3",null,"المجموعة "+k));var tb=el("table"),hr=el("tr");
+      ["#","المنتخب","لعب","ف","ت","خ","له","عليه","نقاط"].forEach(function(h,i){hr.appendChild(el("th",i===1?"t":null,h))});tb.appendChild(hr);
+      by[k].forEach(function(r){var tr=el("tr",r.position<=2?"q":null);[r.position,r.team,r.played,r.won,r.drawn,r.lost,r.gf,r.ga,r.points].forEach(function(v,i){var td=el("td",i===1?"t":(i===8?"p":null),i===1?null:v);if(i===1)team(td,v,true);tr.appendChild(td)});tb.appendChild(tr)});
+      b.appendChild(tb);g.appendChild(b)});out.appendChild(g)}
+  else if(tab==="k")stages(M.filter(function(m){return m.stage.indexOf("Group")!==0}));
+  else stages(M)}
+function fail(){out.textContent="";out.appendChild(el("p","empty","تعذّر تحميل البيانات."))}
+document.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener("click",function(){tab=b.getAttribute("data-t");document.querySelectorAll(".tabs button").forEach(function(x){x.classList.toggle("on",x===b)});draw()})});
+Promise.all(["matches","standings","index"].map(function(n){return fetch("api/worldcup-2026/"+n+".json").then(function(r){return r.json()})})).then(function(r){
+  M=r[0].matches;S=r[1].standings;document.getElementById("note").textContent=r[1].note||"";
+  var f=M.filter(function(m){return m.stage==="Final"})[0];
+  if(f){var w=f.home_score>f.away_score?f.home_team:(f.home_score<f.away_score?f.away_team:(f.penalties&&f.penalties[0]>f.penalties[1]?f.home_team:f.away_team));
+    var c=el("div","champ");var b=el("b");team(b,w,true);c.appendChild(el("span",null,"بطل كأس العالم 2026"));c.appendChild(b);c.appendChild(el("span",null,"النهائي: "+f.home_team+" "+score(f)+" "+f.away_team));document.getElementById("champ").appendChild(c)}
+  draw()}).catch(fail);
+})();
+</script>
+</body>
+</html>
