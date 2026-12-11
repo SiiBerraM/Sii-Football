@@ -3,13 +3,13 @@
  "url": "https://github.com/openfootball",
  "license": "CC0 1.0 (public domain)",
  "note": "Fixtures/results from openfootball (Football.TXT); standings computed by Sii-Football.",
- "updated_at": "2026-12-11T10:48:51Z",
+ "updated_at": "2026-12-11T23:33:27Z",
  "endpoints": {
   "leagues": "/api/openfootball-world/leagues.json",
   "league": "/api/openfootball-world/leagues/{id}.json"
  },
  "counts": {
   "leagues": 132,
-  "matches": 29987
+  "matches": 29462
  }
 }

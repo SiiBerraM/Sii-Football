@@ -29,16 +29,20 @@ def slug(s):
 
 def parse(path):
     title, rnd, cur, year, last_m = None, None, None, None, 0
-    out, bad = [], 0
+    out, bad, in_goals = [], 0, False
     for raw in open(path, encoding="utf-8", errors="replace"):
         line = raw.rstrip("\n")
         if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        if in_goals:  # أسطر الهدافين المتعددة الأسطر: (..... حتى سطر ينتهي بـ )
+            in_goals = not line.rstrip().endswith(")")
             continue
         if title is None and line.startswith("="):
             title = line.lstrip("= ").strip(); continue
         if line.lstrip()[:1] in ("▪", "»"):
             rnd = line.lstrip()[1:].strip(); continue
         if line.lstrip().startswith(("(", "[")) or line.lstrip().startswith("--"):
+            in_goals = line.lstrip().startswith("(") and not line.rstrip().endswith(")")
             continue
         m = DATE.match(line)
         if m:
@@ -80,6 +84,8 @@ def parse(path):
                     bad += 1; continue
         if not cur:
             bad += 1; continue
+        if not h.strip() or not a.strip() or re.search(r"\d+'", h + " " + a):  # سطر هدافين وليس مباراة
+            continue
         out.append({"round": rnd, "date": cur, "time": t.replace(".", ":") if t else None, "home_team": h.strip(),
                     "away_team": a.strip(), "hs": int(hs) if hs is not None else None, "as": int(as_) if as_ is not None else None})
     return title, out, bad

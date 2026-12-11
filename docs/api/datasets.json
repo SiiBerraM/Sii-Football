@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-11T10:48:53Z",
+ "updated_at": "2026-12-11T23:33:29Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -15,7 +15,7 @@
    "attribution": "Sii-Football",
    "update": "automatic (every 30 min / 6 h)",
    "status": "live",
-   "updated_at": "2026-12-10T21:45:45Z",
+   "updated_at": "2026-12-11T11:20:02Z",
    "counts": {
     "matches": 5286,
     "teams": 2937
@@ -87,10 +87,10 @@
    "attribution": "openfootball (not required)",
    "update": "daily 06:30 UTC",
    "status": "live",
-   "updated_at": "2026-12-11T10:48:51Z",
+   "updated_at": "2026-12-11T23:33:27Z",
    "counts": {
     "leagues": 132,
-    "matches": 29987,
+    "matches": 29462,
     "stale_leagues": 79
    },
    "endpoints": {
@@ -174,7 +174,7 @@
    "region": "europe",
    "leagues": 92,
    "current": 33,
-   "matches": 20420,
+   "matches": 19897,
    "countries": [
     "albania",
     "andorra",
@@ -234,7 +234,7 @@
    "region": "africa",
    "leagues": 17,
    "current": 10,
-   "matches": 4212,
+   "matches": 4210,
    "countries": [
     "african-football-league",
     "algeria",
