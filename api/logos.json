@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:32:18Z",
+  "updated_at": "2026-12-12T10:50:12Z",
   "source": "TheSportsDB",
   "attribution": "Logos and badges: TheSportsDB (thesportsdb.com). Trademarks belong to their respective owners.",
   "teams": {
@@ -733,6 +733,25 @@
       "match": "exact",
       "note": "national team crest, not a para team crest"
     },
+    "soccer|catalonia": {
+      "name": "Catalonia",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/532x2g1586778262.png",
+      "logo": null,
+      "country": "Spain",
+      "tsdb_id": "139610",
+      "match": "exact"
+    },
+    "soccer|chile": {
+      "name": "Chile",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5xjsy41591988732.png",
+      "logo": null,
+      "country": "Chile",
+      "tsdb_id": "134499",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
     "soccer|denmark": {
       "name": "Denmark",
       "sport": "Soccer",
@@ -793,6 +812,36 @@
       "match": "exact",
       "note": "national team crest, not a para team crest"
     },
+    "soccer|kazakhstan": {
+      "name": "Kazakhstan",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/h3wfj01552944956.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/i0t8vc1794972708.png",
+      "country": "Kazakhstan",
+      "tsdb_id": "136449",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
+    "soccer|malaysia": {
+      "name": "Malaysia",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/opqzci1597866541.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/kc5d5v1597866541.png",
+      "country": "Malaysia",
+      "tsdb_id": "140138",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
+    "soccer|nepal": {
+      "name": "Nepal",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ns8ezg1597934556.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/z8jwpi1597934556.png",
+      "country": "Nepal",
+      "tsdb_id": "140146",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
     "soccer|netherlands": {
       "name": "Netherlands",
       "sport": "Soccer",
@@ -801,6 +850,16 @@
       "country": "The Netherlands",
       "tsdb_id": "133905",
       "match": "exact"
+    },
+    "soccer|northernireland": {
+      "name": "Northern Ireland",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pratdm1515531815.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/kv6ep61599315159.png",
+      "country": "Northern Ireland",
+      "tsdb_id": "135984",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
     },
     "soccer|scotland": {
       "name": "Scotland",
@@ -832,6 +891,16 @@
       "match": "exact",
       "note": "national team crest, not a para team crest"
     },
+    "soccer|venezuela": {
+      "name": "Venezuela",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/x167yg1690791367.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/0hhnos1691180453.png",
+      "country": "Venezuela",
+      "tsdb_id": "136473",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
     "soccer|1fckoln": {
       "name": "Köln",
       "sport": "Soccer",
@@ -849,6 +918,24 @@
       "country": "Germany",
       "tsdb_id": "134690",
       "match": "alias"
+    },
+    "soccer|15deagosto": {
+      "name": "15 de Agosto",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/byxz651759160988.png",
+      "logo": null,
+      "country": "Equatorial Guinea",
+      "tsdb_id": "153215",
+      "match": "exact"
+    },
+    "soccer|acdouane": {
+      "name": "AC Douane",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5cq6xm1714521289.png",
+      "logo": null,
+      "country": "Mauritania",
+      "tsdb_id": "145443",
+      "match": "exact"
     },
     "soccer|acmilan": {
       "name": "AC Milan",
@@ -875,6 +962,15 @@
       "logo": "https://r2.thesportsdb.com/images/media/team/logo/8ln5as1788083523.png",
       "country": "The Netherlands",
       "tsdb_id": "133769",
+      "match": "exact"
+    },
+    "soccer|afaddjekanou": {
+      "name": "AFAD Djékanou",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6tmlwe1790005388.png",
+      "logo": null,
+      "country": "Ivory Coast",
+      "tsdb_id": "145378",
       "match": "exact"
     },
     "soccer|afcajax": {
@@ -915,6 +1011,24 @@
       "tsdb_id": "157541",
       "match": "exact"
     },
+    "soccer|apr": {
+      "name": "APR",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/e746pu1764193505.png",
+      "logo": null,
+      "country": "Rwanda",
+      "tsdb_id": "140635",
+      "match": "exact"
+    },
+    "soccer|asport": {
+      "name": "AS Port",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vuhyk91759206320.png",
+      "logo": null,
+      "country": "Djibouti",
+      "tsdb_id": "153398",
+      "match": "exact"
+    },
     "soccer|asroma": {
       "name": "Roma",
       "sport": "Soccer",
@@ -923,6 +1037,15 @@
       "country": "Italy",
       "tsdb_id": "133682",
       "match": "alias"
+    },
+    "soccer|aszam": {
+      "name": "AS ZAM",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j2bq2t1791908185.png",
+      "logo": null,
+      "country": "Niger",
+      "tsdb_id": "156583",
+      "match": "exact"
     },
     "soccer|academicodeviseufc": {
       "name": "Académico de Viseu",
@@ -2627,15 +2750,6 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|asport": {
-      "name": "AS Port",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vuhyk91759206320.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|zamalek": {
       "name": "Zamalek",
       "sport": "Soccer",
@@ -2960,15 +3074,6 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|apr": {
-      "name": "APR",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/e746pu1764193505.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|nigelec": {
       "name": "Nigelec",
       "sport": "Soccer",
@@ -3009,15 +3114,6 @@
       "name": "Nsingizini Hotspurs",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/crm1o11747980764.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|15deagosto": {
-      "name": "15 de Agosto",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/byxz651759160988.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -3203,15 +3299,6 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|acdouane": {
-      "name": "AC Douane",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5cq6xm1714521289.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|hafia": {
       "name": "Hafia",
       "sport": "Soccer",
@@ -3252,24 +3339,6 @@
       "name": "Black Bulls",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/jrrbkt1732237858.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|aszam": {
-      "name": "AS ZAM",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j2bq2t1791908185.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|afaddjekanou": {
-      "name": "AFAD Djékanou",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6tmlwe1790005388.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -3732,26 +3801,13 @@
   "unmatched": {
     "teams": [
       "CP Soccer US",
-      "Catalonia",
-      "Chile",
       "FC Storebælt",
       "FECPC",
-      "Kazakhstan",
       "Loughborough Para Football",
-      "Malaysia",
-      "Nepal",
-      "Northern Ireland",
       "SJK",
-      "Venezuela",
       "1. FSV Mainz 05",
-      "15 de Agosto",
-      "AC Douane",
       "ACF Fiorentina",
-      "AFAD Djékanou",
-      "APR",
       "AS Monaco FC",
-      "AS Port",
-      "AS ZAM",
       "ASAS",
       "ASC Kara",
       "ASEC Mimosas",
