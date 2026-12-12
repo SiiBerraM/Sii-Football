@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-12T10:40:56Z",
+ "updated_at": "2026-12-12T21:44:53Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -15,10 +15,10 @@
    "attribution": "Sii-Football; match data and crests by football-data.org",
    "update": "automatic (every 30 min / 6 h)",
    "status": "live",
-   "updated_at": "2026-12-12T04:26:16Z",
+   "updated_at": "2026-12-12T19:57:21Z",
    "counts": {
-    "matches": 4293,
-    "teams": 436
+    "matches": 3870,
+    "teams": 308
    },
    "endpoints": {
     "index": "/api/index.json",
@@ -135,7 +135,7 @@
    "attribution": "Required: IFCPF (ifcpf.com)",
    "update": "every 6 hours",
    "status": "live",
-   "updated_at": "2026-12-12T10:40:56Z",
+   "updated_at": "2026-12-12T21:44:53Z",
    "counts": {
     "tournaments": 13,
     "matches": 211
