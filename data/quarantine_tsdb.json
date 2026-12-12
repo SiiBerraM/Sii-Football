@@ -1,0 +1,18 @@
+{
+  "updated_at": "2026-12-12T01:21:27Z",
+  "count": 2,
+  "items": [
+    {
+      "idEvent": "2606129",
+      "competition": "CAF Confederation Cup",
+      "reason": "bad_status",
+      "event": "The Panthers vs USM Alger"
+    },
+    {
+      "idEvent": "2606130",
+      "competition": "CAF Confederation Cup",
+      "reason": "bad_status",
+      "event": "USM Alger vs The Panthers"
+    }
+  ]
+}

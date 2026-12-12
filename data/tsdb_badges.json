@@ -1,0 +1,533 @@
+{
+  "teams": {
+    "jssaoura": {
+      "name": "JS Saoura",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/cnm0241793846639.png"
+    },
+    "horoya": {
+      "name": "Horoya",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xlpyzk1732933791.png"
+    },
+    "asswehly": {
+      "name": "Asswehly",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/d1k2iq1792726258.png"
+    },
+    "kvz": {
+      "name": "KVZ",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/7z9yos1784828217.png"
+    },
+    "asport": {
+      "name": "AS Port",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vuhyk91759206320.png"
+    },
+    "zamalek": {
+      "name": "Zamalek",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png"
+    },
+    "clubafricain": {
+      "name": "Club Africain",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png"
+    },
+    "djoliba": {
+      "name": "Djoliba",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fjw4cg1764470742.png"
+    },
+    "aiglenoir": {
+      "name": "Aigle Noir",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hpyq9k1776899745.png"
+    },
+    "alhilalomdurman": {
+      "name": "Al-Hilal Omdurman",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/b3sks31787610209.png"
+    },
+    "fcsanpedro": {
+      "name": "FC San Pédro",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3hjar61708390704.png"
+    },
+    "riversunited": {
+      "name": "Rivers United",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4atnuh1720155248.png"
+    },
+    "almerrikh": {
+      "name": "Al-Merrikh",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ys6n6s1736436881.png"
+    },
+    "powerdynamos": {
+      "name": "Power Dynamos",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1pp88q1721323532.png"
+    },
+    "gaboroneunited": {
+      "name": "Gaborone United",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/le0kmq1787330742.png"
+    },
+    "youngafricans": {
+      "name": "Young Africans",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/50evgz1673938693.png"
+    },
+    "mangasport": {
+      "name": "Mangasport",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rbw0dp1776382345.png"
+    },
+    "africanstars": {
+      "name": "African Stars",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pzz69i1776294370.png"
+    },
+    "vipers": {
+      "name": "Vipers",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4yw8a61674458369.png"
+    },
+    "nouadhibou": {
+      "name": "Nouadhibou",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ockak01589465000.png"
+    },
+    "cffa": {
+      "name": "CFFA",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ap4tf61786250966.png"
+    },
+    "lijabatho": {
+      "name": "Lijabatho",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lriaug1786250554.png"
+    },
+    "canchungo": {
+      "name": "Canchungo",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bizzda1786250191.png"
+    },
+    "teungueth": {
+      "name": "Teungueth",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/i6s10n1720157496.png"
+    },
+    "starsportacademy": {
+      "name": "Star Sport Academy",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/0aew9m1793077103.png"
+    },
+    "medinaunited": {
+      "name": "Medina United",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/w9fl8s1766163557.png"
+    },
+    "aiglons": {
+      "name": "Aiglons",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/d0utjq1786249184.png"
+    },
+    "sidamabunna": {
+      "name": "Sidama Bunna",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/45f96b1790265577.png"
+    },
+    "elmerriekhbentiu": {
+      "name": "El Merriekh Bentiu",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/s7yqrp1792986955.png"
+    },
+    "heegan": {
+      "name": "Heegan",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/d8juzs1758430935.png"
+    },
+    "gormahia": {
+      "name": "Gor Mahia",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yp6q111793071535.png"
+    },
+    "pyramids": {
+      "name": "Pyramids",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png"
+    },
+    "maghrebfez": {
+      "name": "Maghreb Fez",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ljxa1m1793156585.png"
+    },
+    "rahimo": {
+      "name": "Rahimo",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zm49rw1789748507.png"
+    },
+    "mightywanderers": {
+      "name": "Mighty Wanderers",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uynxur1759163231.png"
+    },
+    "simba": {
+      "name": "Simba",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/52p6sd1790008641.png"
+    },
+    "rangersinternational": {
+      "name": "Rangers International",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j6uqt31720154917.png"
+    },
+    "sobemap": {
+      "name": "SOBEMAP",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ao5u441727365136.png"
+    },
+    "colombesportive": {
+      "name": "Colombe Sportive",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png"
+    },
+    "stademalien": {
+      "name": "Stade Malien",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5j3oni1793252295.png"
+    },
+    "wiliete": {
+      "name": "Wiliete",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/k7jzxf1653070332.png"
+    },
+    "foresters": {
+      "name": "Foresters",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dy98lw1759508290.png"
+    },
+    "asckara": {
+      "name": "ASC Kara",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/p1lmjd1793158125.png"
+    },
+    "asecmimosas": {
+      "name": "ASEC Mimosas",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/b9e1cr1589312301.png"
+    },
+    "udsongo": {
+      "name": "UD Songo",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3998jg1589377722.png"
+    },
+    "atleticopetroleos": {
+      "name": "Atlético Petróleos",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/nqry6h1642709543.png"
+    },
+    "medeama": {
+      "name": "Medeama",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/p8p3jr1617287252.png"
+    },
+    "tpmazembe": {
+      "name": "TP Mazembe",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/niib4k1761259428.png"
+    },
+    "lesaiglesducongo": {
+      "name": "Les Aigles du Congo",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/7zaxqr1724604661.png"
+    },
+    "apr": {
+      "name": "APR",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/e746pu1764193505.png"
+    },
+    "nigelec": {
+      "name": "Nigelec",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kd3z4s1759165523.png"
+    },
+    "mcalger": {
+      "name": "MC Alger",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xxr6gc1776382874.png"
+    },
+    "lacurewaves": {
+      "name": "La Cure Waves",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yrtkqn1786251467.png"
+    },
+    "orlandopirates": {
+      "name": "Orlando Pirates",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/y6dbv61583616330.png"
+    },
+    "scottland": {
+      "name": "Scottland",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kez5cn1788670202.png"
+    },
+    "nsingizinihotspurs": {
+      "name": "Nsingizini Hotspurs",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/crm1o11747980764.png"
+    },
+    "15deagosto": {
+      "name": "15 de Agosto",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/byxz651759160988.png"
+    },
+    "fomboni": {
+      "name": "Fomboni",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/htwfy41589550532.png"
+    },
+    "rsberkane": {
+      "name": "RS Berkane",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/f296p91743053568.png"
+    },
+    "mamelodisundowns": {
+      "name": "Mamelodi Sundowns",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/u3md311784744590.png"
+    },
+    "esperancedetunis": {
+      "name": "Espérance de Tunis",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/csvbqw1753934121.png"
+    },
+    "eszarzis": {
+      "name": "ES Zarzis",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xorutz1753933741.png"
+    },
+    "diambars": {
+      "name": "Diambars",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png"
+    },
+    "pantheredunde": {
+      "name": "Panthère du Ndé",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8o27ie1793033101.png"
+    },
+    "rayonsports": {
+      "name": "Rayon Sports",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/a8ptnh1764214223.png"
+    },
+    "aspl2000": {
+      "name": "ASPL 2000",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tn6ug41786428042.png"
+    },
+    "jwanenggalaxy": {
+      "name": "Jwaneng Galaxy",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/9b12gr1679380629.png"
+    },
+    "hilalalsahil": {
+      "name": "Hilal Alsahil",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/0dni1o1736444103.png"
+    },
+    "welwaloadigratuniversity": {
+      "name": "Welwalo Adigrat University",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/x1aihm1727368029.png"
+    },
+    "psi": {
+      "name": "PSI",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zrtmza1740240472.png"
+    },
+    "korhogo": {
+      "name": "Korhogo",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/70f8o81790005478.png"
+    },
+    "redarrows": {
+      "name": "Red Arrows",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uopu1o1721323610.png"
+    },
+    "inaterouge": {
+      "name": "Inate Rouge",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/shzahx1786426462.png"
+    },
+    "universityofnamibia": {
+      "name": "University of Namibia",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/d98gvl1786428925.png"
+    },
+    "kabuscorp": {
+      "name": "Kabuscorp",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/78l3uz1786944301.png"
+    },
+    "shootingstars": {
+      "name": "Shooting Stars",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uk3c7q1720155122.png"
+    },
+    "cssfaxien": {
+      "name": "CS Sfaxien",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/d89tpa1589898020.png"
+    },
+    "greenmamba": {
+      "name": "Green Mamba",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rbgr741747982607.png"
+    },
+    "primeirodeagosto": {
+      "name": "Primeiro de Agosto",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/sg4l811653069283.png"
+    },
+    "kmkm": {
+      "name": "KMKM",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/0gcyxq1759721142.png"
+    },
+    "alahlitripoli": {
+      "name": "Al Ahli Tripoli",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yzflbx1769894908.png"
+    },
+    "acdouane": {
+      "name": "AC Douane",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5cq6xm1714521289.png"
+    },
+    "hafia": {
+      "name": "Hafia",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4ubiqm1761879261.png"
+    },
+    "diarra": {
+      "name": "Diarra",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j2crqx1786406592.png"
+    },
+    "nationsfc": {
+      "name": "Nations FC",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2r7y381691565379.png"
+    },
+    "atomicngome": {
+      "name": "Atomic Ngomé",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jx1vq01786424139.png"
+    },
+    "blackbulls": {
+      "name": "Black Bulls",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jrrbkt1732237858.png"
+    },
+    "aszam": {
+      "name": "AS ZAM",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j2bq2t1791908185.png"
+    },
+    "afaddjekanou": {
+      "name": "AFAD Djékanou",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6tmlwe1790005388.png"
+    },
+    "eastendlions": {
+      "name": "East End Lions",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ywvzao1777247374.png"
+    },
+    "elkanemiwarriors": {
+      "name": "El-Kanemi Warriors",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xzbi4a1675775490.png"
+    },
+    "udib": {
+      "name": "UDIB",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bkx7d71786424470.png"
+    },
+    "alahliwadmadani": {
+      "name": "Al-Ahli Wad Madani",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wsisvh1759164304.png"
+    },
+    "tusker": {
+      "name": "Tusker",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/7hgjyu1787075237.png"
+    },
+    "zed": {
+      "name": "ZED",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png"
+    },
+    "asas": {
+      "name": "ASAS",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/n4nc6f1776900406.png"
+    },
+    "mogadishucity": {
+      "name": "Mogadishu City",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xdvtau1758434085.png"
+    },
+    "kitara": {
+      "name": "Kitara",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/iky32j1732239409.png"
+    },
+    "vitessedebobodioulasso": {
+      "name": "Vitesse de Bobo-Dioulasso",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8mzouw1653067830.png"
+    },
+    "realbamako": {
+      "name": "Réal Bamako",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1183km1791908482.png"
+    },
+    "durbancity": {
+      "name": "Durban City",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/y6gzkf1754524958.png"
+    },
+    "rukinzo": {
+      "name": "Rukinzo",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wir88e1759447058.png"
+    },
+    "alghazal": {
+      "name": "Al-Ghazal",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/76ats41786430475.png"
+    },
+    "singidablackstars": {
+      "name": "Singida Black Stars",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/c5fx8s1776879019.png"
+    },
+    "virunga": {
+      "name": "Virunga",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/7l4gcn1786406222.png"
+    },
+    "bazarbrothers": {
+      "name": "Bazar Brothers",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/i7oh1o1786429795.png"
+    },
+    "thepanthers": {
+      "name": "The Panthers",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2acax31786425072.png"
+    },
+    "aspac": {
+      "name": "ASPAC",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5qvt2y1653076003.png"
+    },
+    "azam": {
+      "name": "Azam",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lzqhed1673938793.png"
+    },
+    "farrabat": {
+      "name": "FAR Rabat",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png"
+    },
+    "alahly": {
+      "name": "Al Ahly",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png"
+    },
+    "kaizerchiefs": {
+      "name": "Kaizer Chiefs",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/akwtlr1583614121.png"
+    },
+    "maniemaunion": {
+      "name": "Maniema Union",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dhx9ek1724570684.png"
+    },
+    "rajacasablanca": {
+      "name": "Raja Casablanca",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png"
+    },
+    "crbelouizdad": {
+      "name": "CR Belouizdad",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png"
+    },
+    "usmalger": {
+      "name": "USM Alger",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8tf8my1776275531.png"
+    },
+    "abongmbang": {
+      "name": "Abong-Mbang",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/sks4ad1793158653.png"
+    },
+    "staderenarddemelong": {
+      "name": "Stade Renard de Melong",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/faahj71793033630.png"
+    },
+    "cotonsportdegaroua": {
+      "name": "Coton Sport de Garoua",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qcn7721714346726.png"
+    },
+    "canonyaounde": {
+      "name": "Canon Yaoundé",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kuayxa1793032301.png"
+    },
+    "pwdbamenda": {
+      "name": "PWD Bamenda",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vibyhr1793033375.png"
+    },
+    "victoriaunited": {
+      "name": "Victoria United",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8tbxbo1793160693.png"
+    },
+    "aigleroyaldumoungo": {
+      "name": "Aigle Royal du Moungo",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/73x8wd1793031432.png"
+    },
+    "apejesacademy": {
+      "name": "APEJES Academy",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/g6nx261793031714.png"
+    },
+    "unisportduhautnkam": {
+      "name": "Unisport du Haut-Nkam",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png"
+    },
+    "dynamodouala": {
+      "name": "Dynamo Douala",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2fhngs1793032676.png"
+    },
+    "aigleroyal": {
+      "name": "Aigle Royal",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/m6avdf1759161434.png"
+    },
+    "gazelledegaroua": {
+      "name": "Gazelle de Garoua",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8cpz7j1793032816.png"
+    }
+  },
+  "leagues": {
+    "cafchampionsleague": {
+      "name": "CAF Champions League",
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/nxb5g41762186344.png",
+      "id": "4720"
+    },
+    "cafconfederationcup": {
+      "name": "CAF Confederation Cup",
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/faybl51762184629.png",
+      "id": "5057"
+    },
+    "cameroonianeliteone": {
+      "name": "Cameroonian Elite One",
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/lkxez11794174452.png",
+      "id": "5975"
+    }
+  }
+}
