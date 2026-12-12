@@ -41,7 +41,7 @@ jobs:
           python scripts/quality_gate.py
           python scripts/clean_api.py
           python scripts/validate_api.py
-          TSDB_MAX_NEW=40 timeout 240 python scripts/fetch_logos.py || echo "::warning::logo import failed"
+          TSDB_MAX_NEW=40 timeout 600 python scripts/fetch_logos.py || echo "::warning::logo import failed"
           python scripts/fetch_tsdb_events.py --badges || echo "::warning::tsdb badges failed"
           python scripts/quality_gate.py --score
           python - << 'PY'
