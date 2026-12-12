@@ -1,0 +1,23 @@
+[
+  {
+    "id": "4720",
+    "season": "2026-2027",
+    "slug": "caf-champions-league",
+    "name": "CAF Champions League",
+    "country": "Africa"
+  },
+  {
+    "id": "5057",
+    "season": "2026-2027",
+    "slug": "caf-confederation-cup",
+    "name": "CAF Confederation Cup",
+    "country": "Africa"
+  },
+  {
+    "id": "5975",
+    "season": "2027",
+    "slug": "cameroonian-elite-one",
+    "name": "Cameroonian Elite One",
+    "country": "Cameroon"
+  }
+]

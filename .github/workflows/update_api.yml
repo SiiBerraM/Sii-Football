@@ -37,10 +37,12 @@ jobs:
           timeout 120 python scripts/parse_ifcpf.py --write || echo "::warning::ifcpf import failed"
           python scripts/build_ifcpf_dataset.py || echo "::warning::ifcpf dataset build failed"
           python scripts/build_datasets_index.py || echo "::warning::datasets index failed"
+          python scripts/fetch_tsdb_events.py || echo "::warning::tsdb events failed"
           python scripts/quality_gate.py
           python scripts/clean_api.py
           python scripts/validate_api.py
           TSDB_MAX_NEW=40 timeout 240 python scripts/fetch_logos.py || echo "::warning::logo import failed"
+          python scripts/fetch_tsdb_events.py --badges || echo "::warning::tsdb badges failed"
           python scripts/quality_gate.py --score
           python - << 'PY'
           import json, os, subprocess, sys
