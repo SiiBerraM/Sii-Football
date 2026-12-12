@@ -287,6 +287,26 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-12T17:45:00Z",
+   "home": "SC Heerenveen",
+   "away": "Go Ahead Eagles",
+   "home_crest": "https://crests.football-data.org/673.png",
+   "away_crest": "https://crests.football-data.org/718.png",
+   "home_score": 3,
+   "away_score": 0,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T15:30:00Z",
+   "home": "FC Utrecht",
+   "away": "Fortuna Sittard",
+   "home_crest": "https://crests.football-data.org/676.png",
+   "away_crest": "https://crests.football-data.org/1920.png",
+   "home_score": 1,
+   "away_score": 0,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-06T13:30:00Z",
    "home": "AFC Ajax",
    "away": "FC Utrecht",
@@ -385,49 +405,9 @@
    "home_score": 1,
    "away_score": 1,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-11-29T13:30:00Z",
-   "home": "Fortuna Sittard",
-   "away": "SC Heerenveen",
-   "home_crest": "https://crests.football-data.org/1920.png",
-   "away_crest": "https://crests.football-data.org/673.png",
-   "home_score": 1,
-   "away_score": 2,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-11-29T13:30:00Z",
-   "home": "Feyenoord Rotterdam",
-   "away": "AFC Ajax",
-   "home_crest": "https://crests.football-data.org/675.png",
-   "away_crest": "https://crests.football-data.org/678.png",
-   "home_score": 1,
-   "away_score": 1,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-12T15:30:00Z",
-   "home": "FC Utrecht",
-   "away": "Fortuna Sittard",
-   "home_crest": "https://crests.football-data.org/676.png",
-   "away_crest": "https://crests.football-data.org/1920.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-12T17:45:00Z",
-   "home": "SC Heerenveen",
-   "away": "Go Ahead Eagles",
-   "home_crest": "https://crests.football-data.org/673.png",
-   "away_crest": "https://crests.football-data.org/718.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-12T20:00:00Z",
    "home": "PEC Zwolle",
@@ -527,6 +507,26 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-20T11:15:00Z",
+   "home": "NEC",
+   "away": "ADO Den Haag",
+   "home_crest": "https://crests.football-data.org/1915.png",
+   "away_crest": "https://crests.football-data.org/680.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-20T13:30:00Z",
+   "home": "SC Cambuur-Leeuwarden",
+   "away": "FC Groningen",
+   "home_crest": "https://crests.football-data.org/1909.png",
+   "away_crest": "https://crests.football-data.org/677.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-12T04:26:16Z"
+ "updated_at": "2026-12-12T19:57:21Z"
 }

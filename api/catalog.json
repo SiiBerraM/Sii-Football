@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:26:16Z",
+  "updated_at": "2026-12-12T19:57:21Z",
   "sports_count": 2,
   "sports": [
     {
@@ -14,8 +14,8 @@
           "country": "England",
           "discipline": null,
           "matches": 552,
-          "finished": 240,
-          "upcoming": 312
+          "finished": 251,
+          "upcoming": 301
         },
         {
           "id": "football:la-liga",
@@ -23,8 +23,8 @@
           "country": "Spain",
           "discipline": null,
           "matches": 390,
-          "finished": 152,
-          "upcoming": 238
+          "finished": 155,
+          "upcoming": 235
         },
         {
           "id": "football:brasileirao-serie-a",
@@ -41,8 +41,8 @@
           "country": "England",
           "discipline": null,
           "matches": 380,
-          "finished": 140,
-          "upcoming": 240
+          "finished": 144,
+          "upcoming": 236
         },
         {
           "id": "football:serie-a",
@@ -50,8 +50,8 @@
           "country": "Italy",
           "discipline": null,
           "matches": 380,
-          "finished": 140,
-          "upcoming": 240
+          "finished": 142,
+          "upcoming": 237
         },
         {
           "id": "football:eredivisie",
@@ -59,8 +59,8 @@
           "country": "Netherlands",
           "discipline": null,
           "matches": 306,
-          "finished": 134,
-          "upcoming": 171
+          "finished": 136,
+          "upcoming": 169
         },
         {
           "id": "football:primeira-liga",
@@ -77,8 +77,8 @@
           "country": "France",
           "discipline": null,
           "matches": 306,
-          "finished": 117,
-          "upcoming": 189
+          "finished": 118,
+          "upcoming": 184
         },
         {
           "id": "football:bundesliga",
@@ -86,8 +86,8 @@
           "country": "Germany",
           "discipline": null,
           "matches": 306,
-          "finished": 108,
-          "upcoming": 198
+          "finished": 113,
+          "upcoming": 193
         },
         {
           "id": "football:champions-league",
