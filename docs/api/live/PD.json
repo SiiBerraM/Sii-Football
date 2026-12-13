@@ -317,6 +317,16 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-12T20:00:00Z",
+   "home": "Real Betis Balompié",
+   "away": "Real Racing Club de Santander",
+   "home_crest": "https://crests.football-data.org/90.png",
+   "away_crest": "https://crests.football-data.org/5335.png",
+   "home_score": 1,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-12T17:30:00Z",
    "home": "Málaga CF",
    "away": "FC Barcelona",
@@ -344,6 +354,16 @@
    "away_crest": "https://crests.football-data.org/263.png",
    "home_score": 3,
    "away_score": 3,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-11T20:00:00Z",
+   "home": "Elche CF",
+   "away": "Sevilla FC",
+   "home_crest": "https://crests.football-data.org/285.png",
+   "away_crest": "https://crests.football-data.org/559.png",
+   "home_score": 0,
+   "away_score": 0,
    "status": "finished"
   },
   {
@@ -415,49 +435,9 @@
    "home_score": 4,
    "away_score": 1,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-05T17:30:00Z",
-   "home": "Villarreal CF",
-   "away": "Real Sociedad de Fútbol",
-   "home_crest": "https://crests.football-data.org/94.png",
-   "away_crest": "https://crests.football-data.org/92.png",
-   "home_score": 3,
-   "away_score": 1,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-05T15:15:00Z",
-   "home": "Rayo Vallecano de Madrid",
-   "away": "Levante UD",
-   "home_crest": "https://crests.football-data.org/87.png",
-   "away_crest": "https://crests.football-data.org/88.png",
-   "home_score": 2,
-   "away_score": 1,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-11T20:00:00Z",
-   "home": "Elche CF",
-   "away": "Sevilla FC",
-   "home_crest": "https://crests.football-data.org/285.png",
-   "away_crest": "https://crests.football-data.org/559.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-12T20:00:00Z",
-   "home": "Real Betis Balompié",
-   "away": "Real Racing Club de Santander",
-   "home_crest": "https://crests.football-data.org/90.png",
-   "away_crest": "https://crests.football-data.org/5335.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-13T13:00:00Z",
    "home": "Club Atlético de Madrid",
@@ -557,6 +537,26 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-20T00:00:00Z",
+   "home": "Valencia CF",
+   "away": "RCD Espanyol de Barcelona",
+   "home_crest": "https://crests.football-data.org/95.png",
+   "away_crest": "https://crests.football-data.org/80.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-20T00:00:00Z",
+   "home": "CA Osasuna",
+   "away": "Villarreal CF",
+   "home_crest": "https://crests.football-data.org/79.png",
+   "away_crest": "https://crests.football-data.org/94.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -643,5 +643,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-12T19:57:21Z"
+ "updated_at": "2026-12-13T08:22:57Z"
 }

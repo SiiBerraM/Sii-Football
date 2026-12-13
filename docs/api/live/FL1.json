@@ -287,6 +287,46 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-12T19:45:00Z",
+   "home": "OGC Nice",
+   "away": "Racing Club de Lens",
+   "home_crest": "https://crests.football-data.org/522.png",
+   "away_crest": "https://crests.football-data.org/546.png",
+   "home_score": 1,
+   "away_score": 2,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T19:45:00Z",
+   "home": "Angers SCO",
+   "away": "RC Strasbourg Alsace",
+   "home_crest": "https://crests.football-data.org/532.png",
+   "away_crest": "https://crests.football-data.org/576.png",
+   "home_score": 1,
+   "away_score": 0,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T19:45:00Z",
+   "home": "Stade Brestois 29",
+   "away": "ES Troyes AC",
+   "home_crest": "https://crests.football-data.org/512.png",
+   "away_crest": "https://crests.football-data.org/531.png",
+   "home_score": 0,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T19:45:00Z",
+   "home": "Le Havre AC",
+   "away": "Le Mans FC",
+   "home_crest": "https://crests.football-data.org/533.png",
+   "away_crest": "https://crests.football-data.org/535.png",
+   "home_score": 2,
+   "away_score": 0,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-12T16:15:00Z",
    "home": "Paris Saint-Germain FC",
    "away": "Paris FC",
@@ -294,6 +334,16 @@
    "away_crest": "https://crests.football-data.org/1045.png",
    "home_score": 2,
    "away_score": 0,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-11T19:45:00Z",
+   "home": "AJ Auxerre",
+   "away": "Toulouse FC",
+   "home_crest": "https://crests.football-data.org/519.png",
+   "away_crest": "https://crests.football-data.org/511.png",
+   "home_score": 1,
+   "away_score": 1,
    "status": "finished"
   },
   {
@@ -355,69 +405,9 @@
    "home_score": 0,
    "away_score": 2,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-05T19:45:00Z",
-   "home": "Paris FC",
-   "away": "Le Mans FC",
-   "home_crest": "https://crests.football-data.org/1045.png",
-   "away_crest": "https://crests.football-data.org/535.png",
-   "home_score": 0,
-   "away_score": 0,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-05T16:15:00Z",
-   "home": "Lille OSC",
-   "away": "AJ Auxerre",
-   "home_crest": "https://crests.football-data.org/521.png",
-   "away_crest": "https://crests.football-data.org/519.png",
-   "home_score": 1,
-   "away_score": 1,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-04T19:45:00Z",
-   "home": "Toulouse FC",
-   "away": "Paris Saint-Germain FC",
-   "home_crest": "https://crests.football-data.org/511.png",
-   "away_crest": "https://crests.football-data.org/524.png",
-   "home_score": 0,
-   "away_score": 2,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-11-29T19:45:00Z",
-   "home": "Olympique Lyonnais",
-   "away": "AS Monaco FC",
-   "home_crest": "https://crests.football-data.org/523.png",
-   "away_crest": "https://crests.football-data.org/548.png",
-   "home_score": 1,
-   "away_score": 3,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-11-29T16:15:00Z",
-   "home": "Toulouse FC",
-   "away": "Stade Rennais FC 1901",
-   "home_crest": "https://crests.football-data.org/511.png",
-   "away_crest": "https://crests.football-data.org/529.png",
-   "home_score": 3,
-   "away_score": 2,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-11T19:45:00Z",
-   "home": "AJ Auxerre",
-   "away": "Toulouse FC",
-   "home_crest": "https://crests.football-data.org/519.png",
-   "away_crest": "https://crests.football-data.org/511.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-13T14:00:00Z",
    "home": "FC Lorient",
@@ -527,6 +517,16 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-03T19:45:00Z",
+   "home": "Racing Club de Lens",
+   "away": "Paris Saint-Germain FC",
+   "home_crest": "https://crests.football-data.org/546.png",
+   "away_crest": "https://crests.football-data.org/524.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-12T19:57:21Z"
+ "updated_at": "2026-12-13T08:22:57Z"
 }
