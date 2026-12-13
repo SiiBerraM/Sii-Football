@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:50:12Z",
+  "updated_at": "2026-12-13T12:10:20Z",
   "source": "TheSportsDB",
   "attribution": "Logos and badges: TheSportsDB (thesportsdb.com). Trademarks belong to their respective owners.",
   "teams": {
@@ -1047,6 +1047,51 @@
       "tsdb_id": "156583",
       "match": "exact"
     },
+    "soccer|asas": {
+      "name": "ASAS",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/n4nc6f1776900406.png",
+      "logo": null,
+      "country": "Djibouti",
+      "tsdb_id": "146779",
+      "match": "exact"
+    },
+    "soccer|asckara": {
+      "name": "ASC Kara",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/p1lmjd1793158125.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/9ar8dx1589382818.png",
+      "country": "Togo",
+      "tsdb_id": "139760",
+      "match": "exact"
+    },
+    "soccer|asecmimosas": {
+      "name": "ASEC Mimosas",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/b9e1cr1589312301.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/7hc59f1589312294.png",
+      "country": "Ivory Coast",
+      "tsdb_id": "139744",
+      "match": "exact"
+    },
+    "soccer|aspac": {
+      "name": "ASPAC",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5qvt2y1653076003.png",
+      "logo": null,
+      "country": "Benin",
+      "tsdb_id": "145643",
+      "match": "exact"
+    },
+    "soccer|aspl2000": {
+      "name": "ASPL 2000",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tn6ug41786428042.png",
+      "logo": null,
+      "country": "Mauritius",
+      "tsdb_id": "156588",
+      "match": "exact"
+    },
     "soccer|academicodeviseufc": {
       "name": "Académico de Viseu",
       "sport": "Soccer",
@@ -1057,6 +1102,24 @@
       "match": "variant",
       "note": "matched via simplified name"
     },
+    "soccer|africanstars": {
+      "name": "African Stars",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pzz69i1776294370.png",
+      "logo": null,
+      "country": "Namibia",
+      "tsdb_id": "139769",
+      "match": "exact"
+    },
+    "soccer|aiglenoir": {
+      "name": "Aigle Noir",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hpyq9k1776899745.png",
+      "logo": null,
+      "country": "Burundi",
+      "tsdb_id": "139778",
+      "match": "exact"
+    },
     "soccer|aigleroyal": {
       "name": "Aigle Royal",
       "sport": "Soccer",
@@ -1064,6 +1127,33 @@
       "logo": null,
       "country": "Cameroon",
       "tsdb_id": "153214",
+      "match": "exact"
+    },
+    "soccer|aigleroyaldumoungo": {
+      "name": "Aigle Royal du Moungo",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/73x8wd1793031432.png",
+      "logo": null,
+      "country": "Cameroon",
+      "tsdb_id": "157540",
+      "match": "exact"
+    },
+    "soccer|aiglons": {
+      "name": "Aiglons",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/d0utjq1786249184.png",
+      "logo": null,
+      "country": "Chad",
+      "tsdb_id": "156561",
+      "match": "exact"
+    },
+    "soccer|alahlitripoli": {
+      "name": "Al Ahli Tripoli",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yzflbx1769894908.png",
+      "logo": null,
+      "country": "Libya",
+      "tsdb_id": "142451",
       "match": "exact"
     },
     "soccer|alahly": {
@@ -1114,6 +1204,15 @@
       "match": "variant",
       "note": "matched via simplified name"
     },
+    "soccer|asswehly": {
+      "name": "Asswehly",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/d1k2iq1792726258.png",
+      "logo": null,
+      "country": "Libya",
+      "tsdb_id": "145597",
+      "match": "exact"
+    },
     "soccer|astonvillafc": {
       "name": "Aston Villa",
       "sport": "Soccer",
@@ -1132,6 +1231,24 @@
       "tsdb_id": "134782",
       "match": "alias"
     },
+    "soccer|atleticopetroleos": {
+      "name": "Atlético Petróleos",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/nqry6h1642709543.png",
+      "logo": null,
+      "country": "Angola",
+      "tsdb_id": "139099",
+      "match": "exact"
+    },
+    "soccer|atomicngome": {
+      "name": "Atomic Ngomé",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jx1vq01786424139.png",
+      "logo": null,
+      "country": "Comoros",
+      "tsdb_id": "156584",
+      "match": "exact"
+    },
     "soccer|austria": {
       "name": "Austria",
       "sport": "Soccer",
@@ -1142,6 +1259,15 @@
       "match": "exact",
       "note": "national team crest, not a para team crest"
     },
+    "soccer|azam": {
+      "name": "Azam",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lzqhed1673938793.png",
+      "logo": null,
+      "country": "Tanzania",
+      "tsdb_id": "143551",
+      "match": "exact"
+    },
     "soccer|bayer04leverkusen": {
       "name": "Bayer Leverkusen",
       "sport": "Soccer",
@@ -1150,6 +1276,15 @@
       "country": "Germany",
       "tsdb_id": "133666",
       "match": "alias"
+    },
+    "soccer|bazarbrothers": {
+      "name": "Bazar Brothers",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/i7oh1o1786429795.png",
+      "logo": null,
+      "country": "Seychelles",
+      "tsdb_id": "156590",
+      "match": "exact"
     },
     "soccer|belgium": {
       "name": "Belgium",
@@ -1170,6 +1305,15 @@
       "tsdb_id": "133597",
       "match": "variant",
       "note": "matched via simplified name"
+    },
+    "soccer|blackbulls": {
+      "name": "Black Bulls",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jrrbkt1732237858.png",
+      "logo": null,
+      "country": "Mozambique",
+      "tsdb_id": "146761",
+      "match": "exact"
     },
     "soccer|blackburnroversfc": {
       "name": "Blackburn Rovers",
@@ -1275,6 +1419,24 @@
       "match": "variant",
       "note": "matched via simplified name"
     },
+    "soccer|cffa": {
+      "name": "CFFA",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ap4tf61786250966.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/5ekrx51786250965.png",
+      "country": "Madagascar",
+      "tsdb_id": "143561",
+      "match": "exact"
+    },
+    "soccer|crbelouizdad": {
+      "name": "CR Belouizdad",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
+      "logo": null,
+      "country": "Algeria",
+      "tsdb_id": "139278",
+      "match": "exact"
+    },
     "soccer|cssfaxien": {
       "name": "CS Sfaxien",
       "sport": "Soccer",
@@ -1292,6 +1454,24 @@
       "country": "Italy",
       "tsdb_id": "134783",
       "match": "alias"
+    },
+    "soccer|canchungo": {
+      "name": "Canchungo",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bizzda1786250191.png",
+      "logo": null,
+      "country": "Guinea-Bissau",
+      "tsdb_id": "156562",
+      "match": "exact"
+    },
+    "soccer|canonyaounde": {
+      "name": "Canon Yaoundé",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kuayxa1793032301.png",
+      "logo": null,
+      "country": "Cameroon",
+      "tsdb_id": "157542",
+      "match": "exact"
     },
     "soccer|cardiffcityfc": {
       "name": "Cardiff City",
@@ -1322,6 +1502,15 @@
       "tsdb_id": "133610",
       "match": "alias"
     },
+    "soccer|clubafricain": {
+      "name": "Club Africain",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/ivanzb1589897991.png",
+      "country": "Tunisia",
+      "tsdb_id": "139862",
+      "match": "exact"
+    },
     "soccer|clubatleticodemadrid": {
       "name": "Atlético Madrid",
       "sport": "Soccer",
@@ -1339,6 +1528,24 @@
       "country": "Brazil",
       "tsdb_id": "137818",
       "match": "alias"
+    },
+    "soccer|colombesportive": {
+      "name": "Colombe Sportive",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
+      "logo": null,
+      "country": "Cameroon",
+      "tsdb_id": "153208",
+      "match": "exact"
+    },
+    "soccer|cotonsportdegaroua": {
+      "name": "Coton Sport de Garoua",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qcn7721714346726.png",
+      "logo": null,
+      "country": "Cameroon",
+      "tsdb_id": "142438",
+      "match": "exact"
     },
     "soccer|coventrycityfc": {
       "name": "Coventry City",
@@ -2732,15 +2939,6 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|asswehly": {
-      "name": "Asswehly",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/d1k2iq1792726258.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|kvz": {
       "name": "KVZ",
       "sport": "Soccer",
@@ -2759,28 +2957,10 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|clubafricain": {
-      "name": "Club Africain",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2gijg71753933998.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|djoliba": {
       "name": "Djoliba",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/fjw4cg1764470742.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|aiglenoir": {
-      "name": "Aigle Noir",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hpyq9k1776899745.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -2831,37 +3011,10 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|africanstars": {
-      "name": "African Stars",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pzz69i1776294370.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|vipers": {
       "name": "Vipers",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/4yw8a61674458369.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|cffa": {
-      "name": "CFFA",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ap4tf61786250966.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|canchungo": {
-      "name": "Canchungo",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bizzda1786250191.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -2889,15 +3042,6 @@
       "name": "Medina United",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/w9fl8s1766163557.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|aiglons": {
-      "name": "Aiglons",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/d0utjq1786249184.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -2984,15 +3128,6 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|colombesportive": {
-      "name": "Colombe Sportive",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/l8ph1z1776727063.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|stademalien": {
       "name": "Stade Malien",
       "sport": "Soccer",
@@ -3020,37 +3155,10 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|asckara": {
-      "name": "ASC Kara",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/p1lmjd1793158125.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|asecmimosas": {
-      "name": "ASEC Mimosas",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/b9e1cr1589312301.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|udsongo": {
       "name": "UD Songo",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/3998jg1589377722.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|atleticopetroleos": {
-      "name": "Atlético Petróleos",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/nqry6h1642709543.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -3191,15 +3299,6 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|aspl2000": {
-      "name": "ASPL 2000",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tn6ug41786428042.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|jwanenggalaxy": {
       "name": "Jwaneng Galaxy",
       "sport": "Soccer",
@@ -3290,15 +3389,6 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|alahlitripoli": {
-      "name": "Al Ahli Tripoli",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yzflbx1769894908.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|hafia": {
       "name": "Hafia",
       "sport": "Soccer",
@@ -3321,24 +3411,6 @@
       "name": "Nations FC",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/2r7y381691565379.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|atomicngome": {
-      "name": "Atomic Ngomé",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jx1vq01786424139.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|blackbulls": {
-      "name": "Black Bulls",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jrrbkt1732237858.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -3384,15 +3456,6 @@
       "name": "ZED",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|asas": {
-      "name": "ASAS",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/n4nc6f1776900406.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -3470,37 +3533,10 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|bazarbrothers": {
-      "name": "Bazar Brothers",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/i7oh1o1786429795.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|thepanthers": {
       "name": "The Panthers",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/2acax31786425072.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|aspac": {
-      "name": "ASPAC",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5qvt2y1653076003.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|azam": {
-      "name": "Azam",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lzqhed1673938793.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -3533,15 +3569,6 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|crbelouizdad": {
-      "name": "CR Belouizdad",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/88vcd41695448814.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|abongmbang": {
       "name": "Abong-Mbang",
       "sport": "Soccer",
@@ -3560,37 +3587,10 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|cotonsportdegaroua": {
-      "name": "Coton Sport de Garoua",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qcn7721714346726.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|canonyaounde": {
-      "name": "Canon Yaoundé",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kuayxa1793032301.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|pwdbamenda": {
       "name": "PWD Bamenda",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/vibyhr1793033375.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|aigleroyaldumoungo": {
-      "name": "Aigle Royal du Moungo",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/73x8wd1793031432.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -3808,52 +3808,29 @@
       "1. FSV Mainz 05",
       "ACF Fiorentina",
       "AS Monaco FC",
-      "ASAS",
-      "ASC Kara",
-      "ASEC Mimosas",
-      "ASPAC",
-      "ASPL 2000",
       "AZ",
       "Abong-Mbang",
-      "African Stars",
-      "Aigle Noir",
-      "Aigle Royal du Moungo",
-      "Aiglons",
-      "Al Ahli Tripoli",
       "Al-Ahli Wad Madani",
       "Al-Ghazal",
       "Al-Merrikh",
       "Angers SCO",
-      "Asswehly",
       "Athletic Club",
-      "Atlético Petróleos",
-      "Atomic Ngomé",
-      "Azam",
-      "Bazar Brothers",
-      "Black Bulls",
       "Bosnia-Herzegovina",
       "Botafogo FR",
       "Brighton & Hove Albion FC",
       "CA Mineiro",
       "CA Paranaense",
       "CD Nacional",
-      "CFFA",
-      "CR Belouizdad",
       "CR Flamengo",
       "CR Vasco da Gama",
       "CS Marítimo",
-      "Canchungo",
-      "Canon Yaoundé",
       "Cape Verde Islands",
       "Casa Pia AC",
       "Chapecoense AF",
-      "Club Africain",
       "Club Brugge KV",
-      "Colombe Sportive",
       "Como 1907",
       "Congo DR",
       "Coritiba FBC",
-      "Coton Sport de Garoua",
       "Diambars",
       "Diarra",
       "Djoliba",
