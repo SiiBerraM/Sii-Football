@@ -377,6 +377,16 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-13T14:00:00Z",
+   "home": "Lincoln City FC",
+   "away": "Norwich City FC",
+   "home_crest": "https://crests.football-data.org/1126.png",
+   "away_crest": "https://crests.football-data.org/68.png",
+   "home_score": 2,
+   "away_score": 2,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-12T15:00:00Z",
    "home": "Charlton Athletic FC",
    "away": "Swansea City AFC",
@@ -485,29 +495,9 @@
    "home_score": 1,
    "away_score": 0,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-09T20:00:00Z",
-   "home": "Southampton FC",
-   "away": "Burnley FC",
-   "home_crest": "https://crests.football-data.org/340.png",
-   "away_crest": "https://crests.football-data.org/328.png",
-   "home_score": 1,
-   "away_score": 1,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-13T14:00:00Z",
-   "home": "Lincoln City FC",
-   "away": "Norwich City FC",
-   "home_crest": "https://crests.football-data.org/1126.png",
-   "away_crest": "https://crests.football-data.org/68.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-18T20:00:00Z",
    "home": "West Bromwich Albion FC",
@@ -617,6 +607,16 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-19T15:00:00Z",
+   "home": "Southampton FC",
+   "away": "Blackburn Rovers FC",
+   "home_crest": "https://crests.football-data.org/340.png",
+   "away_crest": "https://crests.football-data.org/59.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -703,5 +703,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-13T23:59:41Z"
+ "updated_at": "2026-12-14T12:45:33Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:59:41Z",
+  "updated_at": "2026-12-14T12:45:33Z",
   "sports_count": 2,
   "sports": [
     {
@@ -14,8 +14,8 @@
           "country": "England",
           "discipline": null,
           "matches": 552,
-          "finished": 251,
-          "upcoming": 301
+          "finished": 252,
+          "upcoming": 300
         },
         {
           "id": "football:la-liga",
@@ -41,8 +41,8 @@
           "country": "England",
           "discipline": null,
           "matches": 380,
-          "finished": 144,
-          "upcoming": 236
+          "finished": 149,
+          "upcoming": 231
         },
         {
           "id": "football:serie-a",
@@ -50,8 +50,8 @@
           "country": "Italy",
           "discipline": null,
           "matches": 380,
-          "finished": 144,
-          "upcoming": 236
+          "finished": 148,
+          "upcoming": 232
         },
         {
           "id": "football:eredivisie",
@@ -86,8 +86,8 @@
           "country": "Germany",
           "discipline": null,
           "matches": 306,
-          "finished": 114,
-          "upcoming": 192
+          "finished": 117,
+          "upcoming": 189
         },
         {
           "id": "football:champions-league",

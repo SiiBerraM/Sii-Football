@@ -317,6 +317,46 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-13T19:45:00Z",
+   "home": "SSC Napoli",
+   "away": "AC Milan",
+   "home_crest": "https://crests.football-data.org/113.png",
+   "away_crest": "https://crests.football-data.org/98.png",
+   "home_score": 1,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-13T17:00:00Z",
+   "home": "Parma Calcio 1913",
+   "away": "ACF Fiorentina",
+   "home_crest": "https://crests.football-data.org/112.png",
+   "away_crest": "https://crests.football-data.org/99.png",
+   "home_score": 1,
+   "away_score": 0,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-13T14:00:00Z",
+   "home": "FC Internazionale Milano",
+   "away": "Torino FC",
+   "home_crest": "https://crests.football-data.org/108.png",
+   "away_crest": "https://crests.football-data.org/586.png",
+   "home_score": 3,
+   "away_score": 3,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-13T11:30:00Z",
+   "home": "SS Lazio",
+   "away": "AS Roma",
+   "home_crest": "https://crests.football-data.org/110.png",
+   "away_crest": "https://crests.football-data.org/100.png",
+   "home_score": 2,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-12T19:45:00Z",
    "home": "Como 1907",
    "away": "Bologna FC 1909",
@@ -395,89 +435,9 @@
    "home_score": 4,
    "away_score": 0,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-06T14:00:00Z",
-   "home": "SS Lazio",
-   "away": "Atalanta BC",
-   "home_crest": "https://crests.football-data.org/110.png",
-   "away_crest": "https://crests.football-data.org/102.png",
-   "home_score": 2,
-   "away_score": 2,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-06T11:30:00Z",
-   "home": "Genoa CFC",
-   "away": "Torino FC",
-   "home_crest": "https://crests.football-data.org/107.png",
-   "away_crest": "https://crests.football-data.org/586.png",
-   "home_score": 2,
-   "away_score": 2,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-05T19:45:00Z",
-   "home": "SSC Napoli",
-   "away": "US Lecce",
-   "home_crest": "https://crests.football-data.org/113.png",
-   "away_crest": "https://crests.football-data.org/5890.png",
-   "home_score": 0,
-   "away_score": 1,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-05T17:00:00Z",
-   "home": "Frosinone Calcio",
-   "away": "FC Internazionale Milano",
-   "home_crest": "https://crests.football-data.org/470.png",
-   "away_crest": "https://crests.football-data.org/108.png",
-   "home_score": 4,
-   "away_score": 4,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-13T11:30:00Z",
-   "home": "SS Lazio",
-   "away": "AS Roma",
-   "home_crest": "https://crests.football-data.org/110.png",
-   "away_crest": "https://crests.football-data.org/100.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-13T14:00:00Z",
-   "home": "FC Internazionale Milano",
-   "away": "Torino FC",
-   "home_crest": "https://crests.football-data.org/108.png",
-   "away_crest": "https://crests.football-data.org/586.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-13T17:00:00Z",
-   "home": "Parma Calcio 1913",
-   "away": "ACF Fiorentina",
-   "home_crest": "https://crests.football-data.org/112.png",
-   "away_crest": "https://crests.football-data.org/99.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-13T19:45:00Z",
-   "home": "SSC Napoli",
-   "away": "AC Milan",
-   "home_crest": "https://crests.football-data.org/113.png",
-   "away_crest": "https://crests.football-data.org/98.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-14T17:30:00Z",
    "home": "Atalanta BC",
@@ -554,6 +514,46 @@
    "away": "Bologna FC 1909",
    "home_crest": "https://crests.football-data.org/99.png",
    "away_crest": "https://crests.football-data.org/103.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-20T14:00:00Z",
+   "home": "Torino FC",
+   "away": "Cagliari Calcio",
+   "home_crest": "https://crests.football-data.org/586.png",
+   "away_crest": "https://crests.football-data.org/104.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-20T14:00:00Z",
+   "home": "Venezia FC",
+   "away": "AC Monza",
+   "home_crest": "https://crests.football-data.org/454.png",
+   "away_crest": "https://crests.football-data.org/5911.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-20T17:00:00Z",
+   "home": "Genoa CFC",
+   "away": "Udinese Calcio",
+   "home_crest": "https://crests.football-data.org/107.png",
+   "away_crest": "https://crests.football-data.org/115.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-20T19:45:00Z",
+   "home": "Atalanta BC",
+   "away": "SSC Napoli",
+   "home_crest": "https://crests.football-data.org/102.png",
+   "away_crest": "https://crests.football-data.org/113.png",
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
@@ -643,5 +643,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-13T23:59:41Z"
+ "updated_at": "2026-12-14T12:45:33Z"
 }
