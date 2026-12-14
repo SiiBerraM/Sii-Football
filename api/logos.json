@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T12:10:20Z",
+  "updated_at": "2026-12-14T03:54:13Z",
   "source": "TheSportsDB",
   "attribution": "Logos and badges: TheSportsDB (thesportsdb.com). Trademarks belong to their respective owners.",
   "teams": {
@@ -1617,6 +1617,51 @@
       "match": "variant",
       "note": "matched via simplified name"
     },
+    "soccer|diambars": {
+      "name": "Diambars",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
+      "logo": null,
+      "country": "Senegal",
+      "tsdb_id": "139291",
+      "match": "exact"
+    },
+    "soccer|diarra": {
+      "name": "Diarra",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j2crqx1786406592.png",
+      "logo": null,
+      "country": "Mali",
+      "tsdb_id": "156580",
+      "match": "exact"
+    },
+    "soccer|djoliba": {
+      "name": "Djoliba",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fjw4cg1764470742.png",
+      "logo": null,
+      "country": "Mali",
+      "tsdb_id": "146764",
+      "match": "exact"
+    },
+    "soccer|durbancity": {
+      "name": "Durban City",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/y6gzkf1754524958.png",
+      "logo": null,
+      "country": "South Africa",
+      "tsdb_id": "152822",
+      "match": "exact"
+    },
+    "soccer|dynamodouala": {
+      "name": "Dynamo Douala",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2fhngs1793032676.png",
+      "logo": null,
+      "country": "Cameroon",
+      "tsdb_id": "154898",
+      "match": "exact"
+    },
     "soccer|ecbahia": {
       "name": "Bahia",
       "sport": "Soccer",
@@ -1637,6 +1682,24 @@
       "match": "variant",
       "note": "matched via simplified name"
     },
+    "soccer|eszarzis": {
+      "name": "ES Zarzis",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xorutz1753933741.png",
+      "logo": null,
+      "country": "Tunisia",
+      "tsdb_id": "144134",
+      "match": "exact"
+    },
+    "soccer|eastendlions": {
+      "name": "East End Lions",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ywvzao1777247374.png",
+      "logo": null,
+      "country": "Sierra Leone",
+      "tsdb_id": "150959",
+      "match": "exact"
+    },
     "soccer|ecuador": {
       "name": "Ecuador",
       "sport": "Soccer",
@@ -1656,6 +1719,15 @@
       "tsdb_id": "133814",
       "match": "exact"
     },
+    "soccer|elmerriekhbentiu": {
+      "name": "El Merriekh Bentiu",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/s7yqrp1792986955.png",
+      "logo": null,
+      "country": "South Sudan",
+      "tsdb_id": "157538",
+      "match": "exact"
+    },
     "soccer|elchecf": {
       "name": "Elche",
       "sport": "Soccer",
@@ -1664,6 +1736,15 @@
       "country": "Spain",
       "tsdb_id": "134384",
       "match": "alias"
+    },
+    "soccer|esperancedetunis": {
+      "name": "Espérance de Tunis",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/csvbqw1753934121.png",
+      "logo": null,
+      "country": "Tunisia",
+      "tsdb_id": "137650",
+      "match": "exact"
     },
     "soccer|evertonfc": {
       "name": "Everton",
@@ -1674,6 +1755,15 @@
       "tsdb_id": "133615",
       "match": "variant",
       "note": "matched via simplified name"
+    },
+    "soccer|farrabat": {
+      "name": "FAR Rabat",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/lmbbkb1653313665.png",
+      "country": "Morocco",
+      "tsdb_id": "136403",
+      "match": "exact"
     },
     "soccer|fcalverca": {
       "name": "Alverca",
@@ -1771,6 +1861,15 @@
       "match": "variant",
       "note": "matched via simplified name"
     },
+    "soccer|fcsanpedro": {
+      "name": "FC San Pédro",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3hjar61708390704.png",
+      "logo": null,
+      "country": "Ivory Coast",
+      "tsdb_id": "142431",
+      "match": "exact"
+    },
     "soccer|fcschalke04": {
       "name": "Schalke 04",
       "sport": "Soccer",
@@ -1810,6 +1909,24 @@
       "match": "variant",
       "note": "matched via simplified name"
     },
+    "soccer|fomboni": {
+      "name": "Fomboni",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/htwfy41589550532.png",
+      "logo": null,
+      "country": "Comoros",
+      "tsdb_id": "139776",
+      "match": "exact"
+    },
+    "soccer|foresters": {
+      "name": "Foresters",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dy98lw1759508290.png",
+      "logo": null,
+      "country": "Seychelles",
+      "tsdb_id": "150960",
+      "match": "exact"
+    },
     "soccer|fortunasittard": {
       "name": "Fortuna Sittard",
       "sport": "Soccer",
@@ -1844,6 +1961,15 @@
       "logo": null,
       "country": "Botswana",
       "tsdb_id": "145563",
+      "match": "exact"
+    },
+    "soccer|gazelledegaroua": {
+      "name": "Gazelle de Garoua",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8cpz7j1793032816.png",
+      "logo": null,
+      "country": "Cameroon",
+      "tsdb_id": "157543",
       "match": "exact"
     },
     "soccer|genoacfc": {
@@ -1881,6 +2007,15 @@
       "logo": "https://r2.thesportsdb.com/images/media/team/logo/wtsppr1426153479.png",
       "country": "The Netherlands",
       "tsdb_id": "134304",
+      "match": "exact"
+    },
+    "soccer|gormahia": {
+      "name": "Gor Mahia",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yp6q111793071535.png",
+      "logo": null,
+      "country": "Kenya",
+      "tsdb_id": "139253",
       "match": "exact"
     },
     "soccer|greenmamba": {
@@ -2957,24 +3092,6 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|djoliba": {
-      "name": "Djoliba",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fjw4cg1764470742.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|fcsanpedro": {
-      "name": "FC San Pédro",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3hjar61708390704.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|riversunited": {
       "name": "Rivers United",
       "sport": "Soccer",
@@ -3047,28 +3164,10 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|elmerriekhbentiu": {
-      "name": "El Merriekh Bentiu",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/s7yqrp1792986955.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|heegan": {
       "name": "Heegan",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/d8juzs1758430935.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|gormahia": {
-      "name": "Gor Mahia",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yp6q111793071535.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -3146,15 +3245,6 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|foresters": {
-      "name": "Foresters",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dy98lw1759508290.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|udsongo": {
       "name": "UD Songo",
       "sport": "Soccer",
@@ -3227,15 +3317,6 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|fomboni": {
-      "name": "Fomboni",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/htwfy41589550532.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|rsberkane": {
       "name": "RS Berkane",
       "sport": "Soccer",
@@ -3249,33 +3330,6 @@
       "name": "Mamelodi Sundowns",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/u3md311784744590.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|esperancedetunis": {
-      "name": "Espérance de Tunis",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/csvbqw1753934121.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|eszarzis": {
-      "name": "ES Zarzis",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xorutz1753933741.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|diambars": {
-      "name": "Diambars",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6jrusg1788217677.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -3398,28 +3452,10 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|diarra": {
-      "name": "Diarra",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j2crqx1786406592.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|nationsfc": {
       "name": "Nations FC",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/2r7y381691565379.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|eastendlions": {
-      "name": "East End Lions",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ywvzao1777247374.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -3488,15 +3524,6 @@
       "tsdb_id": null,
       "match": "event"
     },
-    "soccer|durbancity": {
-      "name": "Durban City",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/y6gzkf1754524958.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
     "soccer|rukinzo": {
       "name": "Rukinzo",
       "sport": "Soccer",
@@ -3537,15 +3564,6 @@
       "name": "The Panthers",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/2acax31786425072.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|farrabat": {
-      "name": "FAR Rabat",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -3600,24 +3618,6 @@
       "name": "Unisport du Haut-Nkam",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/g00t5a1793033949.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|dynamodouala": {
-      "name": "Dynamo Douala",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2fhngs1793032676.png",
-      "logo": null,
-      "country": null,
-      "tsdb_id": null,
-      "match": "event"
-    },
-    "soccer|gazelledegaroua": {
-      "name": "Gazelle de Garoua",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8cpz7j1793032816.png",
       "logo": null,
       "country": null,
       "tsdb_id": null,
@@ -3831,30 +3831,15 @@
       "Como 1907",
       "Congo DR",
       "Coritiba FBC",
-      "Diambars",
-      "Diarra",
-      "Djoliba",
-      "Durban City",
-      "Dynamo Douala",
       "ES Troyes AC",
-      "ES Zarzis",
-      "East End Lions",
-      "El Merriekh Bentiu",
       "El-Kanemi Warriors",
-      "Espérance de Tunis",
-      "FAR Rabat",
-      "FC San Pédro",
       "FC Twente '65",
       "FK Bodø/Glimt",
       "FK Shakhtar Donetsk",
       "Fenerbahçe SK",
-      "Fomboni",
-      "Foresters",
       "Frosinone Calcio",
       "Galatasaray SK",
-      "Gazelle de Garoua",
       "Georgia",
-      "Gor Mahia",
       "Grêmio FBPA",
       "Hafia",
       "Hamburger SV",
