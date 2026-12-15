@@ -39,3 +39,13 @@ Project brief file (اوامر_المشروع_والافكار_الاضافية.
 - TODO: SiiMatchMind should use api/logos.json to fill missing team and league logos (import_sii_football.py sets logo NULL now)
 - TODO: review data/quarantine.json (10 no_source), decide on Chi (China or Chile)
 - TODO: show logos and attribution (TheSportsDB) on the site pages; robots.txt check in scrapers/base.py
+
+## Session 02 - 2026-11-29 to 2026-12-16
+- news.json: removed full_text and excerpt (copyright); keeps title, link, status (sanitize_news.py in workflow)
+- matches.json: standard fields added (sport, competition, date_utc, venue, is_stale, source_updated_at); 5 placeholder matches removed
+- merge_v1.py merges data/api/v1 results; WAFF 2026 matches keep official URL amputeefootball.org so quality_gate accepts them
+- Workflow hangs fixed: fetch_data timeout 420s and 12s per request; logo import capped
+- Incident: fixes landed on a stray branch (sii-football-2026-27-only) and were merged to main by taking code files only
+- Other team/account: IFCPF parser for all tournaments since 2024 with real names (13 tournaments, 211 matches), datasets library, homepage redesign, verified-sources policy
+- Added scripts/build_season.py and api/season-2026-27.json (3627 football matches, 3609 with both logos)
+- Open: see COORDINATION.md known gaps
