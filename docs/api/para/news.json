@@ -2,7 +2,7 @@
   "project": "Sii-Football",
   "consumer_app": "SiiMatchMind",
   "license_note": "Aggregated from public para-football HTML and PDF sources with attribution.",
-  "updated_at": "2026-12-16T01:58:36Z",
+  "updated_at": "2026-12-16T16:46:24Z",
   "count": 50,
   "items": [
     {
@@ -14,7 +14,7 @@
       "status": "ok",
       "discovered_pdfs": [],
       "char_length": 8322,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "WAFF World Cup 2026 – Mexico"
     },
     {
@@ -26,7 +26,7 @@
       "status": "ok",
       "discovered_pdfs": [],
       "char_length": 4163,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "WAFF World Cup 2026 – Matches & Results"
     },
     {
@@ -46,8 +46,8 @@
         "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Jerez-Spain-2000-results_20250724081855198.pdf",
         "https://fileservice.aifdigitalsolutions.com/ibsa/IBSA-Blind-Football-World-Championships-Campinhas-1998_20250724081901236.pdf"
       ],
-      "char_length": 2230,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "char_length": 2247,
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IBSA Football Historical Results"
     },
     {
@@ -58,7 +58,7 @@
       "category": "blind-football",
       "status": "ok",
       "char_length": 2864,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IBSA Football Historical Results (PDF)"
     },
     {
@@ -69,7 +69,7 @@
       "category": "blind-football",
       "status": "ok",
       "char_length": 6332,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IBSA Football Historical Results (PDF)"
     },
     {
@@ -80,7 +80,7 @@
       "category": "blind-football",
       "status": "ok",
       "char_length": 3963,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IBSA Football Historical Results (PDF)"
     },
     {
@@ -91,7 +91,7 @@
       "category": "blind-football",
       "status": "ok",
       "char_length": 1406,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IBSA Football Historical Results (PDF)"
     },
     {
@@ -102,7 +102,7 @@
       "category": "blind-football",
       "status": "ok",
       "char_length": 1535,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IBSA Football Historical Results (PDF)"
     },
     {
@@ -113,7 +113,7 @@
       "category": "blind-football",
       "status": "ok",
       "char_length": 1644,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IBSA Football Historical Results (PDF)"
     },
     {
@@ -124,7 +124,7 @@
       "category": "blind-football",
       "status": "ok",
       "char_length": 546,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IBSA Football Historical Results (PDF)"
     },
     {
@@ -138,7 +138,7 @@
         "https://ibsablindeuro2026.com/wp-content/uploads/2026/05/SDD_CharteOrga_Cecifoot_Signee.pdf"
       ],
       "char_length": 4527,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IBSA European Blind Football Championship 2026"
     },
     {
@@ -153,7 +153,7 @@
         "https://www.blindfootball.in/storage/pdf/NationsCup_Schedule.pdf"
       ],
       "char_length": 4908,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IBSA Men's Blind Football Nations Cup"
     },
     {
@@ -164,7 +164,7 @@
       "category": "blind-football",
       "status": "ok",
       "char_length": 8008,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IBSA Men's Blind Football Nations Cup (PDF)"
     },
     {
@@ -185,7 +185,7 @@
         "https://www.ifcpf.com/static/upload/raw/71cbe2b1-a44d-47f0-a371-6837cb604ee6/IFCPF+-+2019++Clean+Sports+Report.pdf"
       ],
       "char_length": 2061,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournaments & Results"
     },
     {
@@ -196,7 +196,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 26916,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournaments & Results (PDF)"
     },
     {
@@ -207,7 +207,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 653,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournaments & Results (PDF)"
     },
     {
@@ -218,7 +218,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 3461,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournaments & Results (PDF)"
     },
     {
@@ -229,7 +229,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 929,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournaments & Results (PDF)"
     },
     {
@@ -240,7 +240,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 2330,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournaments & Results (PDF)"
     },
     {
@@ -251,7 +251,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 6946,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournaments & Results (PDF)"
     },
     {
@@ -262,7 +262,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 2143,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournaments & Results (PDF)"
     },
     {
@@ -283,7 +283,7 @@
         "https://www.ifcpf.com/static/upload/raw/71cbe2b1-a44d-47f0-a371-6837cb604ee6/IFCPF+-+2019++Clean+Sports+Report.pdf"
       ],
       "char_length": 1118,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Official Results Page"
     },
     {
@@ -294,7 +294,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 26916,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Official Results Page (PDF)"
     },
     {
@@ -305,7 +305,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 653,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Official Results Page (PDF)"
     },
     {
@@ -316,7 +316,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 3461,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Official Results Page (PDF)"
     },
     {
@@ -327,7 +327,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 929,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Official Results Page (PDF)"
     },
     {
@@ -338,7 +338,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 2330,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Official Results Page (PDF)"
     },
     {
@@ -349,7 +349,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 6946,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Official Results Page (PDF)"
     },
     {
@@ -360,7 +360,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 2143,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Official Results Page (PDF)"
     },
     {
@@ -381,7 +381,7 @@
         "https://www.ifcpf.com/static/upload/raw/71cbe2b1-a44d-47f0-a371-6837cb604ee6/IFCPF+-+2019++Clean+Sports+Report.pdf"
       ],
       "char_length": 4445,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournament Standings & Matches (View 121)"
     },
     {
@@ -392,7 +392,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 26916,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournament Standings & Matches (View 121) (PDF)"
     },
     {
@@ -403,7 +403,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 15620,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournament Standings & Matches (View 121) (PDF)"
     },
     {
@@ -414,7 +414,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 653,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournament Standings & Matches (View 121) (PDF)"
     },
     {
@@ -425,7 +425,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 3461,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournament Standings & Matches (View 121) (PDF)"
     },
     {
@@ -436,7 +436,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 929,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournament Standings & Matches (View 121) (PDF)"
     },
     {
@@ -447,7 +447,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 2330,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournament Standings & Matches (View 121) (PDF)"
     },
     {
@@ -458,7 +458,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 6946,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournament Standings & Matches (View 121) (PDF)"
     },
     {
@@ -469,7 +469,7 @@
       "category": "cp-football",
       "status": "ok",
       "char_length": 2143,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "IFCPF Tournament Standings & Matches (View 121) (PDF)"
     },
     {
@@ -478,10 +478,10 @@
       "source_url": "https://www.espn.com/espn/rss/soccer/news",
       "source_type": "rss",
       "category": "world-football",
-      "status": "ok",
+      "status": "empty_or_unreadable",
       "discovered_pdfs": [],
-      "char_length": 3313,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "char_length": 0,
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "ESPN Soccer News RSS"
     },
     {
@@ -492,8 +492,8 @@
       "category": "world-football",
       "status": "ok",
       "discovered_pdfs": [],
-      "char_length": 19951,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "char_length": 19643,
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "BBC Sport Football RSS"
     },
     {
@@ -502,10 +502,10 @@
       "source_url": "https://www.espn.com/espn/rss/nba/news",
       "source_type": "rss",
       "category": "basketball",
-      "status": "ok",
+      "status": "empty_or_unreadable",
       "discovered_pdfs": [],
-      "char_length": 2176,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "char_length": 0,
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "ESPN NBA News RSS"
     },
     {
@@ -517,7 +517,7 @@
       "status": "ok",
       "discovered_pdfs": [],
       "char_length": 4380,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "BBC Sport Basketball RSS"
     },
     {
@@ -526,10 +526,10 @@
       "source_url": "https://www.espn.com/espn/rss/f1/news",
       "source_type": "rss",
       "category": "motorsport",
-      "status": "ok",
+      "status": "empty_or_unreadable",
       "discovered_pdfs": [],
-      "char_length": 5185,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "char_length": 0,
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "ESPN F1 News RSS"
     },
     {
@@ -540,8 +540,8 @@
       "category": "motorsport",
       "status": "ok",
       "discovered_pdfs": [],
-      "char_length": 12233,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "char_length": 11458,
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "BBC Sport Formula 1 RSS"
     },
     {
@@ -550,10 +550,10 @@
       "source_url": "https://www.espn.com/espn/rss/tennis/news",
       "source_type": "rss",
       "category": "tennis",
-      "status": "ok",
+      "status": "empty_or_unreadable",
       "discovered_pdfs": [],
-      "char_length": 2597,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "char_length": 0,
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "ESPN Tennis News RSS"
     },
     {
@@ -564,8 +564,8 @@
       "category": "tennis",
       "status": "ok",
       "discovered_pdfs": [],
-      "char_length": 13823,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "char_length": 13038,
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "BBC Sport Tennis RSS"
     },
     {
@@ -574,10 +574,10 @@
       "source_url": "https://www.espn.com/espn/rss/news",
       "source_type": "rss",
       "category": "multi-sport",
-      "status": "ok",
+      "status": "empty_or_unreadable",
       "discovered_pdfs": [],
-      "char_length": 5226,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "char_length": 0,
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "ESPN General Sports RSS"
     },
     {
@@ -588,8 +588,8 @@
       "category": "multi-sport",
       "status": "ok",
       "discovered_pdfs": [],
-      "char_length": 16707,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "char_length": 16348,
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "BBC Sport All Sports RSS"
     },
     {
@@ -600,8 +600,8 @@
       "category": "motorsport",
       "status": "ok",
       "discovered_pdfs": [],
-      "char_length": 4843,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "char_length": 4859,
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "BBC Sport Motorsport RSS"
     },
     {
@@ -610,10 +610,10 @@
       "source_url": "https://www.espn.com/espn/rss/rpm/news",
       "source_type": "rss",
       "category": "motorsport",
-      "status": "ok",
+      "status": "empty_or_unreadable",
       "discovered_pdfs": [],
-      "char_length": 2751,
-      "fetched_at": "2026-12-16T01:58:36Z",
+      "char_length": 0,
+      "fetched_at": "2026-12-16T16:46:24Z",
       "title": "ESPN Formula 1 RSS"
     }
   ]
