@@ -3,7 +3,7 @@
   "attribution": "Club data and crests: football-data.org",
   "consumer_app": "SiiMatchMind",
   "updated_at": "2026-12-15T10:30:34Z",
-  "teams_count": 308,
+  "teams_count": 312,
   "teams": [
     {
       "id": "tm-22",
@@ -16,7 +16,8 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 3,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bm2gzt1553208021.png"
     },
     {
       "id": "tm-19",
@@ -29,7 +30,8 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 1,
-      "goals_against": 2
+      "goals_against": 2,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jl6dip1726167280.png"
     },
     {
       "id": "tm-21",
@@ -42,7 +44,8 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 2,
-      "goals_against": 3
+      "goals_against": 3,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uheyzo1742102234.png"
     },
     {
       "id": "tm-26",
@@ -55,7 +58,8 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 1,
-      "goals_against": 2
+      "goals_against": 2,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vf5ttc1726166739.png"
     },
     {
       "id": "tm-17",
@@ -68,7 +72,8 @@
       "draws": 1,
       "losses": 0,
       "goals_for": 13,
-      "goals_against": 2
+      "goals_against": 2,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j589xw1751526124.png"
     },
     {
       "id": "tm-27",
@@ -81,7 +86,8 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 0,
-      "goals_against": 6
+      "goals_against": 6,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/aqidfn1742100110.png"
     },
     {
       "id": "tm-23",
@@ -94,7 +100,8 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 1,
-      "goals_against": 4
+      "goals_against": 4,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fxijcp1726167035.png"
     },
     {
       "id": "tm-18",
@@ -107,7 +114,8 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 10,
-      "goals_against": 4
+      "goals_against": 4,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hbmwkj1731791275.png"
     },
     {
       "id": "tm-25",
@@ -120,7 +128,8 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 1,
-      "goals_against": 2
+      "goals_against": 2,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ttvrxy1455466076.png"
     },
     {
       "id": "tm-20",
@@ -133,7 +142,8 @@
       "draws": 1,
       "losses": 0,
       "goals_for": 1,
-      "goals_against": 1
+      "goals_against": 1,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vhi9951794738535.png"
     },
     {
       "id": "tm-24",
@@ -146,7 +156,8 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 1,
-      "goals_against": 3
+      "goals_against": 3,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/21f0oi1597948195.png"
     },
     {
       "id": "tm-1",
@@ -159,7 +170,8 @@
       "draws": 2,
       "losses": 1,
       "goals_for": 6,
-      "goals_against": 3
+      "goals_against": 3,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3zplhu1726167477.png"
     },
     {
       "id": "tm-2",
@@ -172,7 +184,8 @@
       "draws": 0,
       "losses": 0,
       "goals_for": 29,
-      "goals_against": 2
+      "goals_against": 2,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jl6dip1726167280.png"
     },
     {
       "id": "tm-4",
@@ -185,7 +198,8 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 7,
-      "goals_against": 2
+      "goals_against": 2,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pycrnz1710606856.png"
     },
     {
       "id": "tm-6",
@@ -198,7 +212,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 9,
-      "goals_against": 10
+      "goals_against": 10,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4ymyku1691180081.png"
     },
     {
       "id": "tm-14",
@@ -211,7 +226,8 @@
       "draws": 0,
       "losses": 4,
       "goals_for": 4,
-      "goals_against": 30
+      "goals_against": 30,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bss90a1637840151.png"
     },
     {
       "id": "tm-7",
@@ -219,12 +235,13 @@
       "category": "blind-football",
       "code": "ENG",
       "logo": "https://flagcdn.com/w80/gb-eng.png",
-      "matches_played": 6,
-      "wins": 2,
-      "draws": 3,
-      "losses": 1,
-      "goals_for": 13,
-      "goals_against": 6
+      "matches_played": 11,
+      "wins": 4,
+      "draws": 4,
+      "losses": 3,
+      "goals_for": 24,
+      "goals_against": 12,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vf5ttc1726166739.png"
     },
     {
       "id": "tm-15",
@@ -232,12 +249,41 @@
       "category": "blind-football",
       "code": "FRA",
       "logo": "https://flagcdn.com/w80/fr.png",
-      "matches_played": 5,
-      "wins": 1,
+      "matches_played": 10,
+      "wins": 6,
       "draws": 0,
       "losses": 4,
-      "goals_for": 5,
-      "goals_against": 17
+      "goals_for": 15,
+      "goals_against": 18,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ejx5za1788198941.png"
+    },
+    {
+      "id": "blind-football-germany",
+      "name": "Germany",
+      "category": "blind-football",
+      "code": "GER",
+      "logo": "https://flagcdn.com/w80/de.png",
+      "matches_played": 5,
+      "wins": 3,
+      "draws": 1,
+      "losses": 1,
+      "goals_for": 10,
+      "goals_against": 3,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1xysi51726167152.png"
+    },
+    {
+      "id": "blind-football-greece",
+      "name": "Greece",
+      "category": "blind-football",
+      "code": null,
+      "logo": null,
+      "matches_played": 5,
+      "wins": 0,
+      "draws": 0,
+      "losses": 5,
+      "goals_for": 2,
+      "goals_against": 23,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8vlrs21794972577.png"
     },
     {
       "id": "tm-9",
@@ -250,7 +296,22 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 14,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uttpvw1455465617.png"
+    },
+    {
+      "id": "blind-football-italy",
+      "name": "Italy",
+      "category": "blind-football",
+      "code": "ITA",
+      "logo": "https://flagcdn.com/w80/it.png",
+      "matches_played": 5,
+      "wins": 3,
+      "draws": 0,
+      "losses": 2,
+      "goals_for": 9,
+      "goals_against": 5,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fxijcp1726167035.png"
     },
     {
       "id": "tm-10",
@@ -263,7 +324,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 6,
-      "goals_against": 13
+      "goals_against": 13,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/urrruy1455465656.png"
     },
     {
       "id": "tm-12",
@@ -276,7 +338,8 @@
       "draws": 2,
       "losses": 2,
       "goals_for": 5,
-      "goals_against": 6
+      "goals_against": 6,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3rmosi1748525208.png"
     },
     {
       "id": "tm-8",
@@ -289,7 +352,22 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 7,
-      "goals_against": 9
+      "goals_against": 9,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hbmwkj1731791275.png"
+    },
+    {
+      "id": "blind-football-romania",
+      "name": "Romania",
+      "category": "blind-football",
+      "code": null,
+      "logo": null,
+      "matches_played": 5,
+      "wins": 1,
+      "draws": 0,
+      "losses": 4,
+      "goals_for": 6,
+      "goals_against": 13,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/w903wb1689198300.png"
     },
     {
       "id": "tm-3",
@@ -302,7 +380,8 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 6,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/nz50i51689197440.png"
     },
     {
       "id": "tm-16",
@@ -315,7 +394,8 @@
       "draws": 1,
       "losses": 4,
       "goals_for": 2,
-      "goals_against": 11
+      "goals_against": 11,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/a8nqfs1589564916.png"
     },
     {
       "id": "tm-5",
@@ -323,12 +403,13 @@
       "category": "blind-football",
       "code": "ESP",
       "logo": "https://flagcdn.com/w80/es.png",
-      "matches_played": 6,
-      "wins": 3,
-      "draws": 1,
-      "losses": 2,
-      "goals_for": 9,
-      "goals_against": 4
+      "matches_played": 11,
+      "wins": 5,
+      "draws": 2,
+      "losses": 4,
+      "goals_for": 16,
+      "goals_against": 7,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ncgqyr1726166942.png"
     },
     {
       "id": "tm-11",
@@ -341,7 +422,8 @@
       "draws": 0,
       "losses": 4,
       "goals_for": 5,
-      "goals_against": 11
+      "goals_against": 11,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/mx57ux1597937566.png"
     },
     {
       "id": "tm-13",
@@ -349,12 +431,13 @@
       "category": "blind-football",
       "code": "TUR",
       "logo": "https://flagcdn.com/w80/tr.png",
-      "matches_played": 5,
-      "wins": 3,
-      "draws": 0,
-      "losses": 2,
-      "goals_for": 13,
-      "goals_against": 6
+      "matches_played": 10,
+      "wins": 5,
+      "draws": 1,
+      "losses": 4,
+      "goals_for": 18,
+      "goals_against": 12,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vhi9951794738535.png"
     },
     {
       "id": "tm-51",
@@ -367,7 +450,8 @@
       "draws": 3,
       "losses": 3,
       "goals_for": 54,
-      "goals_against": 16
+      "goals_against": 16,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3zplhu1726167477.png"
     },
     {
       "id": "tm-31",
@@ -380,7 +464,8 @@
       "draws": 4,
       "losses": 12,
       "goals_for": 124,
-      "goals_against": 57
+      "goals_against": 57,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/eylq8x1781926138.png"
     },
     {
       "id": "tm-37",
@@ -393,7 +478,8 @@
       "draws": 1,
       "losses": 8,
       "goals_for": 73,
-      "goals_against": 32
+      "goals_against": 32,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jl6dip1726167280.png"
     },
     {
       "id": "tm-43",
@@ -406,7 +492,8 @@
       "draws": 0,
       "losses": 6,
       "goals_for": 31,
-      "goals_against": 31
+      "goals_against": 31,
+      "badge": null
     },
     {
       "id": "tm-35",
@@ -419,7 +506,8 @@
       "draws": 0,
       "losses": 10,
       "goals_for": 30,
-      "goals_against": 64
+      "goals_against": 64,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2t631f1595154867.png"
     },
     {
       "id": "tm-61",
@@ -432,7 +520,8 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 2,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/532x2g1586778262.png"
     },
     {
       "id": "tm-39",
@@ -445,7 +534,8 @@
       "draws": 2,
       "losses": 9,
       "goals_for": 90,
-      "goals_against": 56
+      "goals_against": 56,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5xjsy41591988732.png"
     },
     {
       "id": "tm-34",
@@ -458,7 +548,8 @@
       "draws": 0,
       "losses": 7,
       "goals_for": 20,
-      "goals_against": 47
+      "goals_against": 47,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4ymyku1691180081.png"
     },
     {
       "id": "tm-53",
@@ -471,7 +562,8 @@
       "draws": 0,
       "losses": 7,
       "goals_for": 22,
-      "goals_against": 76
+      "goals_against": 76,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/e13arj1717365623.png"
     },
     {
       "id": "tm-40",
@@ -484,7 +576,8 @@
       "draws": 2,
       "losses": 3,
       "goals_for": 56,
-      "goals_against": 10
+      "goals_against": 10,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vf5ttc1726166739.png"
     },
     {
       "id": "tm-59",
@@ -497,7 +590,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 6,
-      "goals_against": 16
+      "goals_against": 16,
+      "badge": null
     },
     {
       "id": "tm-62",
@@ -510,7 +604,8 @@
       "draws": 0,
       "losses": 0,
       "goals_for": 17,
-      "goals_against": 3
+      "goals_against": 3,
+      "badge": null
     },
     {
       "id": "tm-29",
@@ -523,7 +618,8 @@
       "draws": 0,
       "losses": 2,
       "goals_for": 8,
-      "goals_against": 20
+      "goals_against": 20,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wgvfd21730303889.png"
     },
     {
       "id": "tm-57",
@@ -536,7 +632,8 @@
       "draws": 1,
       "losses": 7,
       "goals_for": 19,
-      "goals_against": 33
+      "goals_against": 33,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1xysi51726167152.png"
     },
     {
       "id": "tm-41",
@@ -549,7 +646,8 @@
       "draws": 0,
       "losses": 5,
       "goals_for": 32,
-      "goals_against": 25
+      "goals_against": 25,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hkg0st1656933330.png"
     },
     {
       "id": "tm-47",
@@ -562,7 +660,8 @@
       "draws": 0,
       "losses": 0,
       "goals_for": 43,
-      "goals_against": 2
+      "goals_against": 2,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uttpvw1455465617.png"
     },
     {
       "id": "tm-32",
@@ -575,7 +674,8 @@
       "draws": 2,
       "losses": 14,
       "goals_for": 79,
-      "goals_against": 120
+      "goals_against": 120,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3vq2cl1679073105.png"
     },
     {
       "id": "tm-44",
@@ -588,7 +688,8 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 39,
-      "goals_against": 14
+      "goals_against": 14,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fxijcp1726167035.png"
     },
     {
       "id": "tm-30",
@@ -601,7 +702,8 @@
       "draws": 2,
       "losses": 18,
       "goals_for": 39,
-      "goals_against": 74
+      "goals_against": 74,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ffsyxz1591989843.png"
     },
     {
       "id": "tm-42",
@@ -614,7 +716,8 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 16,
-      "goals_against": 26
+      "goals_against": 26,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/h3wfj01552944956.png"
     },
     {
       "id": "tm-45",
@@ -627,7 +730,8 @@
       "draws": 0,
       "losses": 5,
       "goals_for": 6,
-      "goals_against": 43
+      "goals_against": 43,
+      "badge": null
     },
     {
       "id": "tm-46",
@@ -640,7 +744,8 @@
       "draws": 0,
       "losses": 6,
       "goals_for": 3,
-      "goals_against": 31
+      "goals_against": 31,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/opqzci1597866541.png"
     },
     {
       "id": "tm-50",
@@ -653,7 +758,8 @@
       "draws": 0,
       "losses": 4,
       "goals_for": 1,
-      "goals_against": 47
+      "goals_against": 47,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3rmosi1748525208.png"
     },
     {
       "id": "tm-54",
@@ -666,7 +772,8 @@
       "draws": 0,
       "losses": 4,
       "goals_for": 2,
-      "goals_against": 31
+      "goals_against": 31,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ns8ezg1597934556.png"
     },
     {
       "id": "tm-33",
@@ -679,7 +786,8 @@
       "draws": 0,
       "losses": 10,
       "goals_for": 119,
-      "goals_against": 68
+      "goals_against": 68,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1p0hr41593787110.png"
     },
     {
       "id": "tm-55",
@@ -692,7 +800,8 @@
       "draws": 0,
       "losses": 6,
       "goals_for": 14,
-      "goals_against": 44
+      "goals_against": 44,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pratdm1515531815.png"
     },
     {
       "id": "tm-60",
@@ -705,7 +814,8 @@
       "draws": 1,
       "losses": 1,
       "goals_for": 6,
-      "goals_against": 10
+      "goals_against": 10,
+      "badge": null
     },
     {
       "id": "tm-36",
@@ -718,7 +828,8 @@
       "draws": 1,
       "losses": 8,
       "goals_for": 35,
-      "goals_against": 47
+      "goals_against": 47,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3691i11552945146.png"
     },
     {
       "id": "tm-49",
@@ -731,7 +842,8 @@
       "draws": 0,
       "losses": 7,
       "goals_for": 8,
-      "goals_against": 34
+      "goals_against": 34,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/a8nqfs1589564916.png"
     },
     {
       "id": "tm-38",
@@ -744,7 +856,8 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 37,
-      "goals_against": 18
+      "goals_against": 18,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ncgqyr1726166942.png"
     },
     {
       "id": "tm-48",
@@ -757,7 +870,8 @@
       "draws": 1,
       "losses": 7,
       "goals_for": 14,
-      "goals_against": 33
+      "goals_against": 33,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/mx57ux1597937566.png"
     },
     {
       "id": "tm-28",
@@ -770,7 +884,8 @@
       "draws": 1,
       "losses": 6,
       "goals_for": 174,
-      "goals_against": 40
+      "goals_against": 40,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/21f0oi1597948195.png"
     },
     {
       "id": "tm-56",
@@ -783,7 +898,8 @@
       "draws": 2,
       "losses": 1,
       "goals_for": 27,
-      "goals_against": 11
+      "goals_against": 11,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/k36g2e1591982718.png"
     },
     {
       "id": "tm-52",
@@ -796,7 +912,8 @@
       "draws": 0,
       "losses": 4,
       "goals_for": 0,
-      "goals_against": 57
+      "goals_against": 57,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6vjbr11726167756.png"
     },
     {
       "id": "tm-58",
@@ -809,7 +926,8 @@
       "draws": 0,
       "losses": 4,
       "goals_for": 10,
-      "goals_against": 15
+      "goals_against": 15,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/x167yg1690791367.png"
     },
     {
       "id": "tm-290",
@@ -822,7 +940,8 @@
       "draws": 4,
       "losses": 5,
       "goals_for": 20,
-      "goals_against": 18
+      "goals_against": 18,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2j1sc91566049407.png"
     },
     {
       "id": "tm-286",
@@ -835,7 +954,8 @@
       "draws": 4,
       "losses": 8,
       "goals_for": 11,
-      "goals_against": 32
+      "goals_against": 32,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/q0o5001599679795.png"
     },
     {
       "id": "tm-284",
@@ -848,7 +968,8 @@
       "draws": 1,
       "losses": 7,
       "goals_for": 25,
-      "goals_against": 28
+      "goals_against": 28,
+      "badge": null
     },
     {
       "id": "tm-269",
@@ -861,7 +982,8 @@
       "draws": 4,
       "losses": 1,
       "goals_for": 31,
-      "goals_against": 15
+      "goals_against": 15,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png"
     },
     {
       "id": "tm-236",
@@ -874,7 +996,8 @@
       "draws": 1,
       "losses": 9,
       "goals_for": 22,
-      "goals_against": 29
+      "goals_against": 29,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/bxearg1603170113.png"
     },
     {
       "id": "tm-277",
@@ -887,7 +1010,8 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 20,
-      "goals_against": 31
+      "goals_against": 31,
+      "badge": null
     },
     {
       "id": "tm-157",
@@ -900,7 +1024,8 @@
       "draws": 4,
       "losses": 9,
       "goals_for": 19,
-      "goals_against": 32
+      "goals_against": 32,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vpvtqt1473534732.png"
     },
     {
       "id": "tm-165",
@@ -913,7 +1038,8 @@
       "draws": 5,
       "losses": 1,
       "goals_for": 42,
-      "goals_against": 17
+      "goals_against": 17,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zg9tii1755495289.png"
     },
     {
       "id": "tm-253",
@@ -926,7 +1052,8 @@
       "draws": 4,
       "losses": 5,
       "goals_for": 21,
-      "goals_against": 21
+      "goals_against": 21,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png"
     },
     {
       "id": "tm-230",
@@ -939,7 +1066,8 @@
       "draws": 4,
       "losses": 7,
       "goals_for": 16,
-      "goals_against": 29
+      "goals_against": 29,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lzdtbf1658753355.png"
     },
     {
       "id": "tm-259",
@@ -952,7 +1080,8 @@
       "draws": 5,
       "losses": 3,
       "goals_for": 21,
-      "goals_against": 18
+      "goals_against": 18,
+      "badge": null
     },
     {
       "id": "tm-276",
@@ -965,7 +1094,8 @@
       "draws": 6,
       "losses": 4,
       "goals_for": 53,
-      "goals_against": 24
+      "goals_against": 24,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jwro2s1760820674.png"
     },
     {
       "id": "tm-156",
@@ -978,7 +1108,8 @@
       "draws": 3,
       "losses": 5,
       "goals_for": 31,
-      "goals_against": 21
+      "goals_against": 21,
+      "badge": null
     },
     {
       "id": "tm-175",
@@ -991,7 +1122,8 @@
       "draws": 3,
       "losses": 5,
       "goals_for": 18,
-      "goals_against": 19
+      "goals_against": 19,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/l9okbc1593020122.png"
     },
     {
       "id": "tm-70",
@@ -1004,7 +1136,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 3,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/b8t4241794971838.png"
     },
     {
       "id": "tm-135",
@@ -1017,7 +1150,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 5,
-      "goals_against": 9
+      "goals_against": 9,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rrwpry1455460218.png"
     },
     {
       "id": "tm-256",
@@ -1030,7 +1164,8 @@
       "draws": 2,
       "losses": 9,
       "goals_for": 13,
-      "goals_against": 30
+      "goals_against": 30,
+      "badge": null
     },
     {
       "id": "tm-134",
@@ -1043,7 +1178,8 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 19,
-      "goals_against": 8
+      "goals_against": 8,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3zplhu1726167477.png"
     },
     {
       "id": "tm-216",
@@ -1056,7 +1192,8 @@
       "draws": 6,
       "losses": 2,
       "goals_for": 36,
-      "goals_against": 20
+      "goals_against": 20,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
     },
     {
       "id": "tm-255",
@@ -1069,7 +1206,8 @@
       "draws": 8,
       "losses": 5,
       "goals_for": 40,
-      "goals_against": 31
+      "goals_against": 31,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png"
     },
     {
       "id": "tm-266",
@@ -1082,7 +1220,8 @@
       "draws": 4,
       "losses": 5,
       "goals_for": 25,
-      "goals_against": 27
+      "goals_against": 27,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qix5ku1780561327.png"
     },
     {
       "id": "tm-228",
@@ -1095,7 +1234,8 @@
       "draws": 6,
       "losses": 4,
       "goals_for": 26,
-      "goals_against": 17
+      "goals_against": 17,
+      "badge": null
     },
     {
       "id": "tm-118",
@@ -1108,7 +1248,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 5,
-      "goals_against": 7
+      "goals_against": 7,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/eylq8x1781926138.png"
     },
     {
       "id": "tm-81",
@@ -1121,7 +1262,8 @@
       "draws": 1,
       "losses": 4,
       "goals_for": 13,
-      "goals_against": 15
+      "goals_against": 15,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/874p631628721400.png"
     },
     {
       "id": "tm-289",
@@ -1134,7 +1276,8 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 32,
-      "goals_against": 19
+      "goals_against": 19,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3x9k851726760113.png"
     },
     {
       "id": "tm-79",
@@ -1147,7 +1290,8 @@
       "draws": 3,
       "losses": 3,
       "goals_for": 16,
-      "goals_against": 9
+      "goals_against": 9,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8xlvxv1592062265.png"
     },
     {
       "id": "tm-195",
@@ -1160,7 +1304,8 @@
       "draws": 6,
       "losses": 5,
       "goals_for": 37,
-      "goals_against": 24
+      "goals_against": 24,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wufs551672950865.png"
     },
     {
       "id": "tm-179",
@@ -1173,7 +1318,8 @@
       "draws": 5,
       "losses": 8,
       "goals_for": 29,
-      "goals_against": 31
+      "goals_against": 31,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rvryut1448810814.png"
     },
     {
       "id": "tm-273",
@@ -1186,7 +1332,8 @@
       "draws": 4,
       "losses": 5,
       "goals_for": 19,
-      "goals_against": 17
+      "goals_against": 17,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2qi1u31655592366.png"
     },
     {
       "id": "tm-180",
@@ -1199,7 +1346,8 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 32,
-      "goals_against": 37
+      "goals_against": 37,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yvxxrv1448808301.png"
     },
     {
       "id": "tm-292",
@@ -1212,7 +1360,8 @@
       "draws": 4,
       "losses": 2,
       "goals_for": 33,
-      "goals_against": 18
+      "goals_against": 18,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tqo8ge1716960353.png"
     },
     {
       "id": "tm-283",
@@ -1225,7 +1374,8 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 18,
-      "goals_against": 34
+      "goals_against": 34,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/sysurw1473453380.png"
     },
     {
       "id": "tm-111",
@@ -1238,7 +1388,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 5,
-      "goals_against": 8
+      "goals_against": 8,
+      "badge": null
     },
     {
       "id": "tm-105",
@@ -1251,7 +1402,8 @@
       "draws": 10,
       "losses": 17,
       "goals_for": 48,
-      "goals_against": 64
+      "goals_against": 64,
+      "badge": null
     },
     {
       "id": "tm-115",
@@ -1264,7 +1416,8 @@
       "draws": 1,
       "losses": 1,
       "goals_for": 10,
-      "goals_against": 4
+      "goals_against": 4,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jl6dip1726167280.png"
     },
     {
       "id": "tm-231",
@@ -1277,7 +1430,8 @@
       "draws": 7,
       "losses": 2,
       "goals_for": 28,
-      "goals_against": 13
+      "goals_against": 13,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/grv1aw1546453779.png"
     },
     {
       "id": "tm-254",
@@ -1290,7 +1444,8 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 28,
-      "goals_against": 11
+      "goals_against": 11,
+      "badge": null
     },
     {
       "id": "tm-184",
@@ -1303,7 +1458,8 @@
       "draws": 4,
       "losses": 12,
       "goals_for": 19,
-      "goals_against": 37
+      "goals_against": 37,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/0ejxwz1601721013.png"
     },
     {
       "id": "tm-204",
@@ -1316,7 +1472,8 @@
       "draws": 10,
       "losses": 9,
       "goals_for": 27,
-      "goals_against": 40
+      "goals_against": 40,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ql7nl31686893820.png"
     },
     {
       "id": "tm-87",
@@ -1329,7 +1486,8 @@
       "draws": 10,
       "losses": 14,
       "goals_for": 46,
-      "goals_against": 45
+      "goals_against": 45,
+      "badge": null
     },
     {
       "id": "tm-275",
@@ -1342,7 +1500,8 @@
       "draws": 4,
       "losses": 7,
       "goals_for": 16,
-      "goals_against": 29
+      "goals_against": 29,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rvspvt1473502960.png"
     },
     {
       "id": "tm-92",
@@ -1355,7 +1514,8 @@
       "draws": 10,
       "losses": 12,
       "goals_for": 57,
-      "goals_against": 51
+      "goals_against": 51,
+      "badge": null
     },
     {
       "id": "tm-177",
@@ -1368,7 +1528,8 @@
       "draws": 1,
       "losses": 8,
       "goals_for": 14,
-      "goals_against": 24
+      "goals_against": 24,
+      "badge": null
     },
     {
       "id": "tm-176",
@@ -1381,7 +1542,8 @@
       "draws": 4,
       "losses": 3,
       "goals_for": 20,
-      "goals_against": 12
+      "goals_against": 12,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/7337a61724860742.png"
     },
     {
       "id": "tm-158",
@@ -1394,7 +1556,8 @@
       "draws": 5,
       "losses": 6,
       "goals_for": 21,
-      "goals_against": 26
+      "goals_against": 26,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2tx5621626095555.png"
     },
     {
       "id": "tm-102",
@@ -1407,7 +1570,8 @@
       "draws": 10,
       "losses": 4,
       "goals_for": 76,
-      "goals_against": 33
+      "goals_against": 33,
+      "badge": null
     },
     {
       "id": "tm-104",
@@ -1420,7 +1584,8 @@
       "draws": 8,
       "losses": 15,
       "goals_for": 52,
-      "goals_against": 52
+      "goals_against": 52,
+      "badge": null
     },
     {
       "id": "tm-148",
@@ -1433,7 +1598,8 @@
       "draws": 2,
       "losses": 9,
       "goals_for": 13,
-      "goals_against": 28
+      "goals_against": 28,
+      "badge": null
     },
     {
       "id": "tm-242",
@@ -1446,7 +1612,8 @@
       "draws": 2,
       "losses": 8,
       "goals_for": 11,
-      "goals_against": 21
+      "goals_against": 21,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wvsvxt1447534471.png"
     },
     {
       "id": "tm-110",
@@ -1459,7 +1626,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 9,
-      "goals_against": 6
+      "goals_against": 6,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2t631f1595154867.png"
     },
     {
       "id": "tm-125",
@@ -1472,7 +1640,8 @@
       "draws": 3,
       "losses": 1,
       "goals_for": 4,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": null
     },
     {
       "id": "tm-210",
@@ -1485,7 +1654,8 @@
       "draws": 7,
       "losses": 8,
       "goals_for": 36,
-      "goals_against": 40
+      "goals_against": 40,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xtytpt1448808285.png"
     },
     {
       "id": "tm-149",
@@ -1498,7 +1668,8 @@
       "draws": 4,
       "losses": 8,
       "goals_for": 9,
-      "goals_against": 24
+      "goals_against": 24,
+      "badge": null
     },
     {
       "id": "tm-97",
@@ -1511,7 +1682,8 @@
       "draws": 10,
       "losses": 23,
       "goals_for": 37,
-      "goals_against": 74
+      "goals_against": 74,
+      "badge": null
     },
     {
       "id": "tm-190",
@@ -1524,7 +1696,8 @@
       "draws": 6,
       "losses": 9,
       "goals_for": 21,
-      "goals_against": 30
+      "goals_against": 30,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/o08wvi1635872307.png"
     },
     {
       "id": "tm-279",
@@ -1537,7 +1710,8 @@
       "draws": 2,
       "losses": 6,
       "goals_for": 30,
-      "goals_against": 27
+      "goals_against": 27,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png"
     },
     {
       "id": "tm-212",
@@ -1550,7 +1724,8 @@
       "draws": 4,
       "losses": 6,
       "goals_for": 44,
-      "goals_against": 28
+      "goals_against": 28,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png"
     },
     {
       "id": "tm-298",
@@ -1563,7 +1738,8 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 12,
-      "goals_against": 12
+      "goals_against": 12,
+      "badge": null
     },
     {
       "id": "tm-94",
@@ -1576,7 +1752,8 @@
       "draws": 11,
       "losses": 20,
       "goals_for": 42,
-      "goals_against": 67
+      "goals_against": 67,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/u36jfy1579341655.png"
     },
     {
       "id": "tm-141",
@@ -1589,7 +1766,8 @@
       "draws": 1,
       "losses": 1,
       "goals_for": 8,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4ymyku1691180081.png"
     },
     {
       "id": "tm-234",
@@ -1602,7 +1780,8 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 45,
-      "goals_against": 19
+      "goals_against": 19,
+      "badge": null
     },
     {
       "id": "tm-137",
@@ -1615,7 +1794,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 5,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": null
     },
     {
       "id": "tm-89",
@@ -1628,7 +1808,8 @@
       "draws": 11,
       "losses": 15,
       "goals_for": 44,
-      "goals_against": 55
+      "goals_against": 55,
+      "badge": null
     },
     {
       "id": "tm-217",
@@ -1641,7 +1822,8 @@
       "draws": 0,
       "losses": 10,
       "goals_for": 16,
-      "goals_against": 33
+      "goals_against": 33,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png"
     },
     {
       "id": "tm-68",
@@ -1654,7 +1836,8 @@
       "draws": 2,
       "losses": 3,
       "goals_for": 9,
-      "goals_against": 13
+      "goals_against": 13,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/84cfeg1789271106.png"
     },
     {
       "id": "tm-106",
@@ -1667,7 +1850,8 @@
       "draws": 6,
       "losses": 10,
       "goals_for": 63,
-      "goals_against": 52
+      "goals_against": 52,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/upsvvu1473538059.png"
     },
     {
       "id": "tm-227",
@@ -1680,7 +1864,8 @@
       "draws": 2,
       "losses": 10,
       "goals_for": 20,
-      "goals_against": 36
+      "goals_against": 36,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png"
     },
     {
       "id": "tm-119",
@@ -1693,7 +1878,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 1,
-      "goals_against": 9
+      "goals_against": 9,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/itygvb1600955363.png"
     },
     {
       "id": "tm-86",
@@ -1706,7 +1892,8 @@
       "draws": 2,
       "losses": 4,
       "goals_for": 5,
-      "goals_against": 11
+      "goals_against": 11,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1o0cx31654205806.png"
     },
     {
       "id": "tm-74",
@@ -1719,7 +1906,8 @@
       "draws": 3,
       "losses": 1,
       "goals_for": 2,
-      "goals_against": 4
+      "goals_against": 4,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/e13arj1717365623.png"
     },
     {
       "id": "tm-196",
@@ -1732,7 +1920,8 @@
       "draws": 6,
       "losses": 5,
       "goals_for": 25,
-      "goals_against": 24
+      "goals_against": 24,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/mfn99h1734673842.png"
     },
     {
       "id": "tm-191",
@@ -1745,7 +1934,8 @@
       "draws": 6,
       "losses": 11,
       "goals_for": 19,
-      "goals_against": 36
+      "goals_against": 36,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jioo4z1557155744.png"
     },
     {
       "id": "tm-100",
@@ -1758,7 +1948,8 @@
       "draws": 12,
       "losses": 10,
       "goals_for": 54,
-      "goals_against": 48
+      "goals_against": 48,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xuvtsv1473539308.png"
     },
     {
       "id": "tm-93",
@@ -1771,7 +1962,8 @@
       "draws": 8,
       "losses": 18,
       "goals_for": 44,
-      "goals_against": 60
+      "goals_against": 60,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tysrrx1473538156.png"
     },
     {
       "id": "tm-245",
@@ -1784,7 +1976,8 @@
       "draws": 2,
       "losses": 8,
       "goals_for": 13,
-      "goals_against": 24
+      "goals_against": 24,
+      "badge": null
     },
     {
       "id": "tm-122",
@@ -1797,7 +1990,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 2,
-      "goals_against": 4
+      "goals_against": 4,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/47wv2y1591989301.png"
     },
     {
       "id": "tm-126",
@@ -1810,7 +2004,8 @@
       "draws": 2,
       "losses": 1,
       "goals_for": 12,
-      "goals_against": 9
+      "goals_against": 9,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uheyzo1742102234.png"
     },
     {
       "id": "tm-287",
@@ -1823,7 +2018,8 @@
       "draws": 5,
       "losses": 3,
       "goals_for": 22,
-      "goals_against": 25
+      "goals_against": 25,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rurwpy1473453269.png"
     },
     {
       "id": "tm-209",
@@ -1836,7 +2032,8 @@
       "draws": 6,
       "losses": 8,
       "goals_for": 17,
-      "goals_against": 26
+      "goals_against": 26,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/e4vaw51655594332.png"
     },
     {
       "id": "tm-76",
@@ -1849,7 +2046,8 @@
       "draws": 3,
       "losses": 2,
       "goals_for": 33,
-      "goals_against": 21
+      "goals_against": 21,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vf5ttc1726166739.png"
     },
     {
       "id": "tm-226",
@@ -1862,7 +2060,8 @@
       "draws": 6,
       "losses": 5,
       "goals_for": 17,
-      "goals_against": 21
+      "goals_against": 21,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
     },
     {
       "id": "tm-169",
@@ -1875,7 +2074,8 @@
       "draws": 3,
       "losses": 6,
       "goals_for": 21,
-      "goals_against": 20
+      "goals_against": 20,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6ljryf1691990098.png"
     },
     {
       "id": "tm-153",
@@ -1888,7 +2088,8 @@
       "draws": 4,
       "losses": 4,
       "goals_for": 16,
-      "goals_against": 12
+      "goals_against": 12,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vgbzjq1628853833.png"
     },
     {
       "id": "tm-296",
@@ -1901,7 +2102,8 @@
       "draws": 3,
       "losses": 5,
       "goals_for": 31,
-      "goals_against": 25
+      "goals_against": 25,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xqyyvq1473453233.png"
     },
     {
       "id": "tm-272",
@@ -1914,7 +2116,8 @@
       "draws": 0,
       "losses": 2,
       "goals_for": 88,
-      "goals_against": 26
+      "goals_against": 26,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png"
     },
     {
       "id": "tm-280",
@@ -1927,7 +2130,8 @@
       "draws": 7,
       "losses": 3,
       "goals_for": 48,
-      "goals_against": 25
+      "goals_against": 25,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/01ogkh1716960412.png"
     },
     {
       "id": "tm-145",
@@ -1940,7 +2144,8 @@
       "draws": 5,
       "losses": 5,
       "goals_for": 20,
-      "goals_against": 21
+      "goals_against": 21,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/a3f4er1563653256.png"
     },
     {
       "id": "tm-162",
@@ -1953,7 +2158,8 @@
       "draws": 5,
       "losses": 6,
       "goals_for": 38,
-      "goals_against": 38
+      "goals_against": 38,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/f36qnp1666107447.png"
     },
     {
       "id": "tm-235",
@@ -1966,7 +2172,8 @@
       "draws": 4,
       "losses": 4,
       "goals_for": 54,
-      "goals_against": 32
+      "goals_against": 32,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ryhu6d1617113103.png"
     },
     {
       "id": "tm-248",
@@ -1979,7 +2186,8 @@
       "draws": 4,
       "losses": 4,
       "goals_for": 14,
-      "goals_against": 11
+      "goals_against": 11,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/sxsttw1473504748.png"
     },
     {
       "id": "tm-168",
@@ -1992,7 +2200,8 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 43,
-      "goals_against": 17
+      "goals_against": 17,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png"
     },
     {
       "id": "tm-297",
@@ -2005,7 +2214,8 @@
       "draws": 4,
       "losses": 7,
       "goals_for": 9,
-      "goals_against": 21
+      "goals_against": 21,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hnci291621593978.png"
     },
     {
       "id": "tm-167",
@@ -2018,7 +2228,8 @@
       "draws": 3,
       "losses": 3,
       "goals_for": 35,
-      "goals_against": 16
+      "goals_against": 16,
+      "badge": null
     },
     {
       "id": "tm-163",
@@ -2031,7 +2242,8 @@
       "draws": 3,
       "losses": 8,
       "goals_for": 28,
-      "goals_against": 44
+      "goals_against": 44,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yuhha71625167104.png"
     },
     {
       "id": "tm-306",
@@ -2044,7 +2256,8 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 5,
-      "goals_against": 13
+      "goals_against": 13,
+      "badge": null
     },
     {
       "id": "tm-305",
@@ -2057,7 +2270,8 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 7,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": null
     },
     {
       "id": "tm-304",
@@ -2070,7 +2284,8 @@
       "draws": 3,
       "losses": 1,
       "goals_for": 9,
-      "goals_against": 13
+      "goals_against": 13,
+      "badge": null
     },
     {
       "id": "tm-161",
@@ -2083,7 +2298,8 @@
       "draws": 5,
       "losses": 9,
       "goals_for": 50,
-      "goals_against": 43
+      "goals_against": 43,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uturtx1473534803.png"
     },
     {
       "id": "tm-95",
@@ -2096,7 +2312,8 @@
       "draws": 9,
       "losses": 11,
       "goals_for": 58,
-      "goals_against": 45
+      "goals_against": 45,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/stvvwp1473538082.png"
     },
     {
       "id": "tm-155",
@@ -2109,7 +2326,8 @@
       "draws": 6,
       "losses": 4,
       "goals_for": 22,
-      "goals_against": 23
+      "goals_against": 23,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/aqr7it1685596947.png"
     },
     {
       "id": "tm-82",
@@ -2122,7 +2340,8 @@
       "draws": 2,
       "losses": 3,
       "goals_for": 29,
-      "goals_against": 16
+      "goals_against": 16,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ejx5za1788198941.png"
     },
     {
       "id": "tm-262",
@@ -2135,7 +2354,8 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 35,
-      "goals_against": 26
+      "goals_against": 26,
+      "badge": null
     },
     {
       "id": "tm-278",
@@ -2148,7 +2368,8 @@
       "draws": 7,
       "losses": 6,
       "goals_for": 15,
-      "goals_against": 20
+      "goals_against": 20,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png"
     },
     {
       "id": "tm-144",
@@ -2161,7 +2382,8 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 8,
-      "goals_against": 23
+      "goals_against": 23,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lq9h8m1628854051.png"
     },
     {
       "id": "tm-303",
@@ -2174,7 +2396,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 12,
-      "goals_against": 12
+      "goals_against": 12,
+      "badge": null
     },
     {
       "id": "tm-239",
@@ -2187,7 +2410,8 @@
       "draws": 2,
       "losses": 7,
       "goals_for": 15,
-      "goals_against": 22
+      "goals_against": 22,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/52s8dn1655553600.png"
     },
     {
       "id": "tm-84",
@@ -2200,7 +2424,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 5,
-      "goals_against": 8
+      "goals_against": 8,
+      "badge": null
     },
     {
       "id": "tm-63",
@@ -2213,7 +2438,8 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 25,
-      "goals_against": 13
+      "goals_against": 13,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1xysi51726167152.png"
     },
     {
       "id": "tm-197",
@@ -2226,7 +2452,8 @@
       "draws": 4,
       "losses": 9,
       "goals_for": 8,
-      "goals_against": 26
+      "goals_against": 26,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/eyh2891655594452.png"
     },
     {
       "id": "tm-138",
@@ -2239,7 +2466,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 2,
-      "goals_against": 3
+      "goals_against": 3,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j589xw1751526124.png"
     },
     {
       "id": "tm-172",
@@ -2252,7 +2480,8 @@
       "draws": 3,
       "losses": 5,
       "goals_for": 14,
-      "goals_against": 14
+      "goals_against": 14,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/88bsg41626201503.png"
     },
     {
       "id": "tm-150",
@@ -2265,7 +2494,8 @@
       "draws": 5,
       "losses": 6,
       "goals_for": 27,
-      "goals_against": 37
+      "goals_against": 37,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3hq2cy1685597026.png"
     },
     {
       "id": "tm-96",
@@ -2278,7 +2508,8 @@
       "draws": 11,
       "losses": 16,
       "goals_for": 42,
-      "goals_against": 50
+      "goals_against": 50,
+      "badge": null
     },
     {
       "id": "tm-117",
@@ -2291,7 +2522,8 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 2,
-      "goals_against": 8
+      "goals_against": 8,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gml8wx1598135302.png"
     },
     {
       "id": "tm-293",
@@ -2304,7 +2536,8 @@
       "draws": 1,
       "losses": 7,
       "goals_for": 13,
-      "goals_against": 28
+      "goals_against": 28,
+      "badge": null
     },
     {
       "id": "tm-220",
@@ -2317,7 +2550,8 @@
       "draws": 6,
       "losses": 3,
       "goals_for": 19,
-      "goals_against": 14
+      "goals_against": 14,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png"
     },
     {
       "id": "tm-65",
@@ -2330,7 +2564,8 @@
       "draws": 0,
       "losses": 2,
       "goals_for": 2,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/czo4md1794972600.png"
     },
     {
       "id": "tm-222",
@@ -2343,7 +2578,8 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 18,
-      "goals_against": 31
+      "goals_against": 31,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/mdj1ey1634670785.png"
     },
     {
       "id": "tm-129",
@@ -2356,7 +2592,8 @@
       "draws": 3,
       "losses": 0,
       "goals_for": 3,
-      "goals_against": 3
+      "goals_against": 3,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uttpvw1455465617.png"
     },
     {
       "id": "tm-132",
@@ -2369,7 +2606,8 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 1,
-      "goals_against": 12
+      "goals_against": 12,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/aqidfn1742100110.png"
     },
     {
       "id": "tm-69",
@@ -2382,7 +2620,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 3,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fxijcp1726167035.png"
     },
     {
       "id": "tm-121",
@@ -2395,7 +2634,8 @@
       "draws": 0,
       "losses": 2,
       "goals_for": 5,
-      "goals_against": 4
+      "goals_against": 4,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rwxuuu1455465643.png"
     },
     {
       "id": "tm-120",
@@ -2408,7 +2648,8 @@
       "draws": 2,
       "losses": 1,
       "goals_for": 8,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ffsyxz1591989843.png"
     },
     {
       "id": "tm-136",
@@ -2421,7 +2662,8 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 3,
-      "goals_against": 8
+      "goals_against": 8,
+      "badge": null
     },
     {
       "id": "tm-263",
@@ -2434,7 +2676,8 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 23,
-      "goals_against": 15
+      "goals_against": 15,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uxf0gr1742983727.png"
     },
     {
       "id": "tm-300",
@@ -2447,7 +2690,8 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 12,
-      "goals_against": 12
+      "goals_against": 12,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/oox26l1683556395.png"
     },
     {
       "id": "tm-258",
@@ -2460,7 +2704,8 @@
       "draws": 2,
       "losses": 10,
       "goals_for": 14,
-      "goals_against": 28
+      "goals_against": 28,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/aikowk1546475003.png"
     },
     {
       "id": "tm-243",
@@ -2473,7 +2718,8 @@
       "draws": 6,
       "losses": 5,
       "goals_for": 17,
-      "goals_against": 24
+      "goals_against": 24,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wjhziv1700145026.png"
     },
     {
       "id": "tm-225",
@@ -2486,7 +2732,8 @@
       "draws": 6,
       "losses": 3,
       "goals_for": 19,
-      "goals_against": 12
+      "goals_against": 12,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png"
     },
     {
       "id": "tm-207",
@@ -2499,7 +2746,8 @@
       "draws": 7,
       "losses": 7,
       "goals_for": 22,
-      "goals_against": 30
+      "goals_against": 30,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xwtxsx1473503739.png"
     },
     {
       "id": "tm-257",
@@ -2512,7 +2760,8 @@
       "draws": 5,
       "losses": 7,
       "goals_for": 23,
-      "goals_against": 24
+      "goals_against": 24,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2giize1534005340.png"
     },
     {
       "id": "tm-187",
@@ -2525,7 +2774,8 @@
       "draws": 5,
       "losses": 11,
       "goals_for": 21,
-      "goals_against": 36
+      "goals_against": 36,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/x46tji1719860130.png"
     },
     {
       "id": "tm-261",
@@ -2538,7 +2788,8 @@
       "draws": 5,
       "losses": 5,
       "goals_for": 39,
-      "goals_against": 27
+      "goals_against": 27,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png"
     },
     {
       "id": "tm-252",
@@ -2551,7 +2802,8 @@
       "draws": 5,
       "losses": 5,
       "goals_for": 45,
-      "goals_against": 31
+      "goals_against": 31,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
     },
     {
       "id": "tm-221",
@@ -2564,7 +2816,8 @@
       "draws": 7,
       "losses": 10,
       "goals_for": 30,
-      "goals_against": 43
+      "goals_against": 43,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
     },
     {
       "id": "tm-107",
@@ -2577,7 +2830,8 @@
       "draws": 0,
       "losses": 1,
       "goals_for": 10,
-      "goals_against": 3
+      "goals_against": 3,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3rmosi1748525208.png"
     },
     {
       "id": "tm-186",
@@ -2590,7 +2844,8 @@
       "draws": 6,
       "losses": 3,
       "goals_for": 40,
-      "goals_against": 24
+      "goals_against": 24,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/advjg71780068902.png"
     },
     {
       "id": "tm-185",
@@ -2603,7 +2858,8 @@
       "draws": 5,
       "losses": 10,
       "goals_for": 29,
-      "goals_against": 35
+      "goals_against": 35,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5p1z5k1537208888.png"
     },
     {
       "id": "tm-103",
@@ -2616,7 +2872,8 @@
       "draws": 11,
       "losses": 16,
       "goals_for": 42,
-      "goals_against": 50
+      "goals_against": 50,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pw8uo11765900737.png"
     },
     {
       "id": "tm-170",
@@ -2629,7 +2886,8 @@
       "draws": 3,
       "losses": 7,
       "goals_for": 17,
-      "goals_against": 26
+      "goals_against": 26,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yrquxu1471878153.png"
     },
     {
       "id": "tm-116",
@@ -2642,7 +2900,8 @@
       "draws": 1,
       "losses": 1,
       "goals_for": 13,
-      "goals_against": 8
+      "goals_against": 8,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hbmwkj1731791275.png"
     },
     {
       "id": "tm-213",
@@ -2655,7 +2914,8 @@
       "draws": 5,
       "losses": 11,
       "goals_for": 13,
-      "goals_against": 40
+      "goals_against": 40,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/upqyvr1473502952.png"
     },
     {
       "id": "tm-146",
@@ -2668,7 +2928,8 @@
       "draws": 5,
       "losses": 6,
       "goals_for": 25,
-      "goals_against": 26
+      "goals_against": 26,
+      "badge": null
     },
     {
       "id": "tm-72",
@@ -2681,7 +2942,8 @@
       "draws": 2,
       "losses": 3,
       "goals_for": 23,
-      "goals_against": 15
+      "goals_against": 15,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1p0hr41593787110.png"
     },
     {
       "id": "tm-130",
@@ -2694,7 +2956,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 4,
-      "goals_against": 10
+      "goals_against": 10,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/91xpk81742982935.png"
     },
     {
       "id": "tm-260",
@@ -2707,7 +2970,8 @@
       "draws": 4,
       "losses": 5,
       "goals_for": 21,
-      "goals_against": 20
+      "goals_against": 20,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png"
     },
     {
       "id": "tm-133",
@@ -2720,7 +2984,8 @@
       "draws": 0,
       "losses": 2,
       "goals_for": 13,
-      "goals_against": 11
+      "goals_against": 11,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gyfn811591973155.png"
     },
     {
       "id": "tm-182",
@@ -2733,7 +2998,8 @@
       "draws": 5,
       "losses": 8,
       "goals_for": 41,
-      "goals_against": 32
+      "goals_against": 32,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pabczm1679951464.png"
     },
     {
       "id": "tm-224",
@@ -2746,7 +3012,8 @@
       "draws": 6,
       "losses": 6,
       "goals_for": 15,
-      "goals_against": 20
+      "goals_against": 20,
+      "badge": null
     },
     {
       "id": "tm-247",
@@ -2759,7 +3026,8 @@
       "draws": 2,
       "losses": 6,
       "goals_for": 22,
-      "goals_against": 19
+      "goals_against": 19,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/msy7ly1621593859.png"
     },
     {
       "id": "tm-250",
@@ -2772,7 +3040,8 @@
       "draws": 2,
       "losses": 5,
       "goals_for": 20,
-      "goals_against": 15
+      "goals_against": 15,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/blk9771656932845.png"
     },
     {
       "id": "tm-214",
@@ -2785,7 +3054,8 @@
       "draws": 0,
       "losses": 5,
       "goals_for": 29,
-      "goals_against": 18
+      "goals_against": 18,
+      "badge": null
     },
     {
       "id": "tm-299",
@@ -2798,7 +3068,8 @@
       "draws": 1,
       "losses": 4,
       "goals_for": 8,
-      "goals_against": 15
+      "goals_against": 15,
+      "badge": null
     },
     {
       "id": "tm-164",
@@ -2811,7 +3082,8 @@
       "draws": 5,
       "losses": 7,
       "goals_for": 17,
-      "goals_against": 28
+      "goals_against": 28,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qpvqwy1473534822.png"
     },
     {
       "id": "tm-154",
@@ -2824,7 +3096,8 @@
       "draws": 4,
       "losses": 5,
       "goals_for": 59,
-      "goals_against": 28
+      "goals_against": 28,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xfsz6i1721297428.png"
     },
     {
       "id": "tm-139",
@@ -2837,7 +3110,8 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 0,
-      "goals_against": 4
+      "goals_against": 4,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/asp2ck1715849700.png"
     },
     {
       "id": "tm-113",
@@ -2850,7 +3124,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 7,
-      "goals_against": 9
+      "goals_against": 9,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/khgav41553419195.png"
     },
     {
       "id": "tm-246",
@@ -2863,7 +3138,8 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 21,
-      "goals_against": 13
+      "goals_against": 13,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yuvtsy1447594254.png"
     },
     {
       "id": "tm-271",
@@ -2876,7 +3152,8 @@
       "draws": 4,
       "losses": 1,
       "goals_for": 54,
-      "goals_against": 20
+      "goals_against": 20,
+      "badge": null
     },
     {
       "id": "tm-241",
@@ -2889,7 +3166,8 @@
       "draws": 2,
       "losses": 10,
       "goals_for": 11,
-      "goals_against": 26
+      "goals_against": 26,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6yiaxs1627406063.png"
     },
     {
       "id": "tm-71",
@@ -2902,7 +3180,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 3,
-      "goals_against": 6
+      "goals_against": 6,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ttvrxy1455466076.png"
     },
     {
       "id": "tm-192",
@@ -2915,7 +3194,8 @@
       "draws": 5,
       "losses": 8,
       "goals_for": 23,
-      "goals_against": 23
+      "goals_against": 23,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j13pfe1601726274.png"
     },
     {
       "id": "tm-85",
@@ -2928,7 +3208,8 @@
       "draws": 2,
       "losses": 3,
       "goals_for": 19,
-      "goals_against": 11
+      "goals_against": 11,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/swqvpy1455466083.png"
     },
     {
       "id": "tm-181",
@@ -2941,7 +3222,8 @@
       "draws": 5,
       "losses": 13,
       "goals_for": 21,
-      "goals_against": 37
+      "goals_against": 37,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wqtwvw1448811512.png"
     },
     {
       "id": "tm-114",
@@ -2954,7 +3236,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 2,
-      "goals_against": 10
+      "goals_against": 10,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rs3ir31642708685.png"
     },
     {
       "id": "tm-193",
@@ -2967,7 +3250,8 @@
       "draws": 8,
       "losses": 5,
       "goals_for": 30,
-      "goals_against": 24
+      "goals_against": 24,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/l4qscx1601721022.png"
     },
     {
       "id": "tm-90",
@@ -2980,7 +3264,8 @@
       "draws": 8,
       "losses": 15,
       "goals_for": 48,
-      "goals_against": 43
+      "goals_against": 43,
+      "badge": null
     },
     {
       "id": "tm-282",
@@ -2993,7 +3278,8 @@
       "draws": 2,
       "losses": 8,
       "goals_for": 45,
-      "goals_against": 36
+      "goals_against": 36,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zjgapo1594244951.png"
     },
     {
       "id": "tm-238",
@@ -3006,7 +3292,8 @@
       "draws": 7,
       "losses": 6,
       "goals_for": 13,
-      "goals_against": 18
+      "goals_against": 18,
+      "badge": null
     },
     {
       "id": "tm-208",
@@ -3019,7 +3306,8 @@
       "draws": 7,
       "losses": 5,
       "goals_for": 20,
-      "goals_against": 24
+      "goals_against": 24,
+      "badge": null
     },
     {
       "id": "tm-215",
@@ -3032,7 +3320,8 @@
       "draws": 1,
       "losses": 9,
       "goals_for": 21,
-      "goals_against": 27
+      "goals_against": 27,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/b8k77w1766625501.png"
     },
     {
       "id": "tm-206",
@@ -3045,7 +3334,8 @@
       "draws": 5,
       "losses": 6,
       "goals_for": 16,
-      "goals_against": 16
+      "goals_against": 16,
+      "badge": null
     },
     {
       "id": "tm-229",
@@ -3058,7 +3348,8 @@
       "draws": 2,
       "losses": 10,
       "goals_for": 34,
-      "goals_against": 39
+      "goals_against": 39,
+      "badge": null
     },
     {
       "id": "tm-199",
@@ -3071,7 +3362,8 @@
       "draws": 3,
       "losses": 8,
       "goals_for": 18,
-      "goals_against": 30
+      "goals_against": 30,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/nzhu941655595465.png"
     },
     {
       "id": "tm-218",
@@ -3084,7 +3376,8 @@
       "draws": 5,
       "losses": 4,
       "goals_for": 38,
-      "goals_against": 29
+      "goals_against": 29,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/blblqw1786161527.png"
     },
     {
       "id": "tm-251",
@@ -3097,7 +3390,8 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 66,
-      "goals_against": 24
+      "goals_against": 24,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png"
     },
     {
       "id": "tm-202",
@@ -3110,7 +3404,8 @@
       "draws": 3,
       "losses": 7,
       "goals_for": 25,
-      "goals_against": 36
+      "goals_against": 36,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/97kkiq1536575158.png"
     },
     {
       "id": "tm-219",
@@ -3123,7 +3418,8 @@
       "draws": 1,
       "losses": 8,
       "goals_for": 28,
-      "goals_against": 34
+      "goals_against": 34,
+      "badge": null
     },
     {
       "id": "tm-173",
@@ -3136,7 +3432,8 @@
       "draws": 3,
       "losses": 8,
       "goals_for": 13,
-      "goals_against": 27
+      "goals_against": 27,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ngbklq1628851239.png"
     },
     {
       "id": "tm-77",
@@ -3149,7 +3446,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 4,
-      "goals_against": 6
+      "goals_against": 6,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/w903wb1689198300.png"
     },
     {
       "id": "tm-143",
@@ -3162,7 +3460,8 @@
       "draws": 2,
       "losses": 7,
       "goals_for": 22,
-      "goals_against": 31
+      "goals_against": 31,
+      "badge": null
     },
     {
       "id": "tm-142",
@@ -3175,7 +3474,8 @@
       "draws": 4,
       "losses": 7,
       "goals_for": 32,
-      "goals_against": 35
+      "goals_against": 35,
+      "badge": null
     },
     {
       "id": "tm-99",
@@ -3188,7 +3488,8 @@
       "draws": 11,
       "losses": 15,
       "goals_for": 47,
-      "goals_against": 44
+      "goals_against": 44,
+      "badge": null
     },
     {
       "id": "tm-294",
@@ -3201,7 +3502,8 @@
       "draws": 3,
       "losses": 2,
       "goals_for": 28,
-      "goals_against": 14
+      "goals_against": 14,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/urwtup1473453288.png"
     },
     {
       "id": "tm-166",
@@ -3214,7 +3516,8 @@
       "draws": 3,
       "losses": 3,
       "goals_for": 34,
-      "goals_against": 19
+      "goals_against": 19,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hsa6pb1795957031.png"
     },
     {
       "id": "tm-91",
@@ -3227,7 +3530,8 @@
       "draws": 11,
       "losses": 17,
       "goals_for": 44,
-      "goals_against": 52
+      "goals_against": 52,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/c3b8wq1795669610.png"
     },
     {
       "id": "tm-285",
@@ -3240,7 +3544,8 @@
       "draws": 4,
       "losses": 6,
       "goals_for": 17,
-      "goals_against": 21
+      "goals_against": 21,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kddvva1566048058.png"
     },
     {
       "id": "tm-88",
@@ -3253,7 +3558,8 @@
       "draws": 12,
       "losses": 5,
       "goals_for": 65,
-      "goals_against": 30
+      "goals_against": 30,
+      "badge": null
     },
     {
       "id": "tm-308",
@@ -3266,7 +3572,8 @@
       "draws": 1,
       "losses": 4,
       "goals_for": 10,
-      "goals_against": 13
+      "goals_against": 13,
+      "badge": null
     },
     {
       "id": "tm-274",
@@ -3279,7 +3586,8 @@
       "draws": 3,
       "losses": 0,
       "goals_for": 34,
-      "goals_against": 13
+      "goals_against": 13,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rwqyvs1448806608.png"
     },
     {
       "id": "tm-240",
@@ -3292,7 +3600,8 @@
       "draws": 6,
       "losses": 8,
       "goals_for": 30,
-      "goals_against": 30
+      "goals_against": 30,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/l8qyxv1742982541.png"
     },
     {
       "id": "tm-288",
@@ -3305,7 +3614,8 @@
       "draws": 1,
       "losses": 6,
       "goals_for": 26,
-      "goals_against": 27
+      "goals_against": 27,
+      "badge": null
     },
     {
       "id": "tm-295",
@@ -3318,7 +3628,8 @@
       "draws": 4,
       "losses": 4,
       "goals_for": 25,
-      "goals_against": 23
+      "goals_against": 23,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tkvqan1716960454.png"
     },
     {
       "id": "tm-307",
@@ -3331,7 +3642,8 @@
       "draws": 0,
       "losses": 5,
       "goals_for": 7,
-      "goals_against": 18
+      "goals_against": 18,
+      "badge": null
     },
     {
       "id": "tm-98",
@@ -3344,7 +3656,8 @@
       "draws": 11,
       "losses": 12,
       "goals_for": 58,
-      "goals_against": 53
+      "goals_against": 53,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j8xk9g1679447486.png"
     },
     {
       "id": "tm-127",
@@ -3357,7 +3670,8 @@
       "draws": 2,
       "losses": 1,
       "goals_for": 1,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/24xwpq1594125742.png"
     },
     {
       "id": "tm-64",
@@ -3370,7 +3684,8 @@
       "draws": 1,
       "losses": 4,
       "goals_for": 3,
-      "goals_against": 11
+      "goals_against": 11,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3691i11552945146.png"
     },
     {
       "id": "tm-131",
@@ -3383,7 +3698,8 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 10,
-      "goals_against": 9
+      "goals_against": 9,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/slayb01780546342.png"
     },
     {
       "id": "tm-75",
@@ -3396,7 +3712,8 @@
       "draws": 2,
       "losses": 1,
       "goals_for": 1,
-      "goals_against": 2
+      "goals_against": 2,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3b178f1794971718.png"
     },
     {
       "id": "tm-198",
@@ -3409,7 +3726,8 @@
       "draws": 5,
       "losses": 4,
       "goals_for": 28,
-      "goals_against": 23
+      "goals_against": 23,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vpsqqx1473502977.png"
     },
     {
       "id": "tm-194",
@@ -3422,7 +3740,8 @@
       "draws": 8,
       "losses": 5,
       "goals_for": 33,
-      "goals_against": 24
+      "goals_against": 24,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/w7f8pj1672950689.png"
     },
     {
       "id": "tm-80",
@@ -3435,7 +3754,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 4,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lcf7is1794971603.png"
     },
     {
       "id": "tm-73",
@@ -3448,7 +3768,8 @@
       "draws": 3,
       "losses": 1,
       "goals_for": 2,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qb3msw1794971363.png"
     },
     {
       "id": "tm-108",
@@ -3461,7 +3782,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 2,
-      "goals_against": 4
+      "goals_against": 4,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xjz9j91553368824.png"
     },
     {
       "id": "tm-109",
@@ -3474,7 +3796,8 @@
       "draws": 0,
       "losses": 2,
       "goals_for": 2,
-      "goals_against": 3
+      "goals_against": 3,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/a8nqfs1589564916.png"
     },
     {
       "id": "tm-201",
@@ -3487,7 +3810,8 @@
       "draws": 6,
       "losses": 5,
       "goals_for": 37,
-      "goals_against": 25
+      "goals_against": 25,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ggqtd01621593274.png"
     },
     {
       "id": "tm-67",
@@ -3500,7 +3824,8 @@
       "draws": 1,
       "losses": 0,
       "goals_for": 29,
-      "goals_against": 5
+      "goals_against": 5,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ncgqyr1726166942.png"
     },
     {
       "id": "tm-160",
@@ -3513,7 +3838,8 @@
       "draws": 4,
       "losses": 8,
       "goals_for": 24,
-      "goals_against": 39
+      "goals_against": 39,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/upluv31586362224.png"
     },
     {
       "id": "tm-174",
@@ -3526,7 +3852,8 @@
       "draws": 1,
       "losses": 1,
       "goals_for": 38,
-      "goals_against": 10
+      "goals_against": 10,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/s5kxf01794325225.png"
     },
     {
       "id": "tm-171",
@@ -3539,7 +3866,8 @@
       "draws": 3,
       "losses": 4,
       "goals_for": 17,
-      "goals_against": 14
+      "goals_against": 14,
+      "badge": null
     },
     {
       "id": "tm-159",
@@ -3552,7 +3880,8 @@
       "draws": 5,
       "losses": 3,
       "goals_for": 41,
-      "goals_against": 21
+      "goals_against": 21,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5hiuk71783137875.png"
     },
     {
       "id": "tm-244",
@@ -3565,7 +3894,8 @@
       "draws": 3,
       "losses": 5,
       "goals_for": 23,
-      "goals_against": 17
+      "goals_against": 17,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/z69be41598797026.png"
     },
     {
       "id": "tm-270",
@@ -3578,7 +3908,8 @@
       "draws": 2,
       "losses": 5,
       "goals_for": 32,
-      "goals_against": 30
+      "goals_against": 30,
+      "badge": null
     },
     {
       "id": "tm-188",
@@ -3591,7 +3922,8 @@
       "draws": 2,
       "losses": 6,
       "goals_for": 29,
-      "goals_against": 22
+      "goals_against": 22,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lz89v21781718914.png"
     },
     {
       "id": "tm-223",
@@ -3604,7 +3936,8 @@
       "draws": 4,
       "losses": 8,
       "goals_for": 12,
-      "goals_against": 23
+      "goals_against": 23,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
     },
     {
       "id": "tm-189",
@@ -3617,7 +3950,8 @@
       "draws": 4,
       "losses": 7,
       "goals_for": 34,
-      "goals_against": 27
+      "goals_against": 27,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/474rco1686920744.png"
     },
     {
       "id": "tm-123",
@@ -3630,7 +3964,8 @@
       "draws": 1,
       "losses": 2,
       "goals_for": 7,
-      "goals_against": 10
+      "goals_against": 10,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vz05091794973140.png"
     },
     {
       "id": "tm-66",
@@ -3643,7 +3978,8 @@
       "draws": 3,
       "losses": 2,
       "goals_for": 25,
-      "goals_against": 18
+      "goals_against": 18,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/z1l3ww1794973212.png"
     },
     {
       "id": "tm-101",
@@ -3656,7 +3992,8 @@
       "draws": 10,
       "losses": 15,
       "goals_for": 44,
-      "goals_against": 43
+      "goals_against": 43,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/sxpupx1473538135.png"
     },
     {
       "id": "tm-291",
@@ -3669,7 +4006,8 @@
       "draws": 1,
       "losses": 7,
       "goals_for": 20,
-      "goals_against": 24
+      "goals_against": 24,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/9hwvb21621593919.png"
     },
     {
       "id": "tm-147",
@@ -3682,7 +4020,8 @@
       "draws": 5,
       "losses": 9,
       "goals_for": 21,
-      "goals_against": 34
+      "goals_against": 34,
+      "badge": null
     },
     {
       "id": "tm-268",
@@ -3695,7 +4034,8 @@
       "draws": 4,
       "losses": 7,
       "goals_for": 21,
-      "goals_against": 25
+      "goals_against": 25,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xxprty1448806802.png"
     },
     {
       "id": "tm-232",
@@ -3708,7 +4048,8 @@
       "draws": 5,
       "losses": 4,
       "goals_for": 16,
-      "goals_against": 13
+      "goals_against": 13,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png"
     },
     {
       "id": "tm-249",
@@ -3721,7 +4062,8 @@
       "draws": 6,
       "losses": 4,
       "goals_for": 20,
-      "goals_against": 20
+      "goals_against": 20,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/17eqox1688449282.png"
     },
     {
       "id": "tm-124",
@@ -3734,7 +4076,8 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 2,
-      "goals_against": 12
+      "goals_against": 12,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/7r89rg1526727277.png"
     },
     {
       "id": "tm-83",
@@ -3747,7 +4090,8 @@
       "draws": 0,
       "losses": 4,
       "goals_for": 11,
-      "goals_against": 13
+      "goals_against": 13,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vhi9951794738535.png"
     },
     {
       "id": "tm-265",
@@ -3760,7 +4104,8 @@
       "draws": 1,
       "losses": 10,
       "goals_for": 14,
-      "goals_against": 28
+      "goals_against": 28,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j4vznr1567365249.png"
     },
     {
       "id": "tm-267",
@@ -3773,7 +4118,8 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 18,
-      "goals_against": 33
+      "goals_against": 33,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xystvp1448806138.png"
     },
     {
       "id": "tm-233",
@@ -3786,7 +4132,8 @@
       "draws": 3,
       "losses": 10,
       "goals_for": 16,
-      "goals_against": 33
+      "goals_against": 33,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vwvstr1448806811.png"
     },
     {
       "id": "tm-78",
@@ -3799,7 +4146,8 @@
       "draws": 1,
       "losses": 1,
       "goals_for": 2,
-      "goals_against": 4
+      "goals_against": 4,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/k36g2e1591982718.png"
     },
     {
       "id": "tm-112",
@@ -3812,7 +4160,8 @@
       "draws": 0,
       "losses": 2,
       "goals_for": 11,
-      "goals_against": 8
+      "goals_against": 8,
+      "badge": null
     },
     {
       "id": "tm-128",
@@ -3825,7 +4174,8 @@
       "draws": 2,
       "losses": 1,
       "goals_for": 3,
-      "goals_against": 4
+      "goals_against": 4,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6vjbr11726167756.png"
     },
     {
       "id": "tm-140",
@@ -3838,7 +4188,8 @@
       "draws": 0,
       "losses": 3,
       "goals_for": 2,
-      "goals_against": 11
+      "goals_against": 11,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/u5bgze1597943605.png"
     },
     {
       "id": "tm-237",
@@ -3851,7 +4202,8 @@
       "draws": 5,
       "losses": 7,
       "goals_for": 15,
-      "goals_against": 23
+      "goals_against": 23,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
     },
     {
       "id": "tm-264",
@@ -3864,7 +4216,8 @@
       "draws": 2,
       "losses": 10,
       "goals_for": 10,
-      "goals_against": 26
+      "goals_against": 26,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vbiget1781026964.png"
     },
     {
       "id": "tm-281",
@@ -3877,7 +4230,8 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 28,
-      "goals_against": 30
+      "goals_against": 30,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yppyux1473454085.png"
     },
     {
       "id": "tm-301",
@@ -3890,7 +4244,8 @@
       "draws": 1,
       "losses": 3,
       "goals_for": 12,
-      "goals_against": 14
+      "goals_against": 14,
+      "badge": null
     },
     {
       "id": "tm-203",
@@ -3903,7 +4258,8 @@
       "draws": 3,
       "losses": 9,
       "goals_for": 39,
-      "goals_against": 36
+      "goals_against": 36,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vrypqy1473503073.png"
     },
     {
       "id": "tm-152",
@@ -3916,7 +4272,8 @@
       "draws": 5,
       "losses": 6,
       "goals_for": 14,
-      "goals_against": 14
+      "goals_against": 14,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tysrrx1473538156.png"
     },
     {
       "id": "tm-200",
@@ -3929,7 +4286,8 @@
       "draws": 5,
       "losses": 12,
       "goals_for": 19,
-      "goals_against": 36
+      "goals_against": 36,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rsuswy1448813519.png"
     },
     {
       "id": "tm-183",
@@ -3942,7 +4300,8 @@
       "draws": 6,
       "losses": 4,
       "goals_for": 32,
-      "goals_against": 20
+      "goals_against": 20,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rsvuxw1448813527.png"
     },
     {
       "id": "tm-205",
@@ -3955,7 +4314,8 @@
       "draws": 7,
       "losses": 6,
       "goals_for": 42,
-      "goals_against": 28
+      "goals_against": 28,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yutyxs1467459956.png"
     },
     {
       "id": "tm-151",
@@ -3968,7 +4328,8 @@
       "draws": 5,
       "losses": 10,
       "goals_for": 14,
-      "goals_against": 43
+      "goals_against": 43,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ushlnc1666107465.png"
     },
     {
       "id": "tm-178",
@@ -3981,7 +4342,8 @@
       "draws": 6,
       "losses": 3,
       "goals_for": 37,
-      "goals_against": 21
+      "goals_against": 21,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/u9qr031621593327.png"
     },
     {
       "id": "tm-211",
@@ -3994,7 +4356,8 @@
       "draws": 8,
       "losses": 6,
       "goals_for": 24,
-      "goals_against": 23
+      "goals_against": 23,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ezpymt1675092551.png"
     },
     {
       "id": "tm-302",
@@ -4007,7 +4370,8 @@
       "draws": 0,
       "losses": 6,
       "goals_for": 1,
-      "goals_against": 22
+      "goals_against": 22,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uzkg701781199823.png"
     }
   ]
 }

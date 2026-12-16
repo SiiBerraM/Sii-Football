@@ -23206,5 +23206,17 @@
       "tsdb_id": "139253",
       "match": "exact"
     }
+  },
+  "team|Soccer|greece": {
+    "t": 1797380962.089557,
+    "res": {
+      "name": "Greece",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8vlrs21794972577.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/i9ccuq1718106693.png",
+      "country": "Greece",
+      "tsdb_id": "133902",
+      "match": "exact"
+    }
   }
 }

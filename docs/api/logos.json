@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:06:21Z",
+  "updated_at": "2026-12-16T00:29:21Z",
   "source": "TheSportsDB",
   "attribution": "Logos and badges: TheSportsDB (thesportsdb.com). Trademarks belong to their respective owners.",
   "teams": {
@@ -643,6 +643,26 @@
       "match": "exact",
       "note": "national team crest, not a para team crest"
     },
+    "soccer|germany": {
+      "name": "Germany",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1xysi51726167152.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/1048po1718110681.png",
+      "country": "Germany",
+      "tsdb_id": "133907",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
+    "soccer|greece": {
+      "name": "Greece",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8vlrs21794972577.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/i9ccuq1718106693.png",
+      "country": "Greece",
+      "tsdb_id": "133902",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
     "soccer|iran": {
       "name": "Iran",
       "sport": "Soccer",
@@ -670,6 +690,16 @@
       "logo": "https://r2.thesportsdb.com/images/media/team/logo/76mvr81597946801.png",
       "country": "Mexico",
       "tsdb_id": "134497",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
+    "soccer|romania": {
+      "name": "Romania",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/w903wb1689198300.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/hehqo31794972979.png",
+      "country": "Romania",
+      "tsdb_id": "135980",
       "match": "exact",
       "note": "national team crest, not a para team crest"
     },
@@ -769,16 +799,6 @@
       "logo": "https://r2.thesportsdb.com/images/media/team/logo/m0srbu1794972323.png",
       "country": "Finland",
       "tsdb_id": "136468",
-      "match": "exact",
-      "note": "national team crest, not a para team crest"
-    },
-    "soccer|germany": {
-      "name": "Germany",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1xysi51726167152.png",
-      "logo": "https://r2.thesportsdb.com/images/media/team/logo/1048po1718110681.png",
-      "country": "Germany",
-      "tsdb_id": "133907",
       "match": "exact",
       "note": "national team crest, not a para team crest"
     },
@@ -2000,16 +2020,6 @@
       "tsdb_id": "134107",
       "match": "variant",
       "note": "matched via simplified name"
-    },
-    "soccer|romania": {
-      "name": "Romania",
-      "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/w903wb1689198300.png",
-      "logo": "https://r2.thesportsdb.com/images/media/team/logo/hehqo31794972979.png",
-      "country": "Romania",
-      "tsdb_id": "135980",
-      "match": "exact",
-      "note": "national team crest, not a para team crest"
     },
     "soccer|scfreiburg": {
       "name": "Freiburg",
