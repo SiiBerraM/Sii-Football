@@ -317,6 +317,16 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-14T20:00:00Z",
+   "home": "RCD Espanyol de Barcelona",
+   "away": "RC Celta de Vigo",
+   "home_crest": "https://crests.football-data.org/80.png",
+   "away_crest": "https://crests.football-data.org/558.png",
+   "home_score": 1,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-13T20:00:00Z",
    "home": "Real Madrid CF",
    "away": "CA Osasuna",
@@ -425,29 +435,9 @@
    "home_score": 6,
    "away_score": 1,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-06T20:00:00Z",
-   "home": "Club Atlético de Madrid",
-   "away": "Real Betis Balompié",
-   "home_crest": "https://crests.football-data.org/78.png",
-   "away_crest": "https://crests.football-data.org/90.png",
-   "home_score": 5,
-   "away_score": 6,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-14T20:00:00Z",
-   "home": "RCD Espanyol de Barcelona",
-   "away": "RC Celta de Vigo",
-   "home_crest": "https://crests.football-data.org/80.png",
-   "away_crest": "https://crests.football-data.org/558.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-19T13:00:00Z",
    "home": "Sevilla FC",
@@ -557,6 +547,16 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-20T17:30:00Z",
+   "home": "Getafe CF",
+   "away": "Levante UD",
+   "home_crest": "https://crests.football-data.org/82.png",
+   "away_crest": "https://crests.football-data.org/88.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -643,5 +643,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-15T10:30:34Z"
+ "updated_at": "2026-12-16T04:51:57Z"
 }

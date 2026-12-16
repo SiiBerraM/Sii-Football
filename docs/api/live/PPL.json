@@ -287,6 +287,16 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-14T20:15:00Z",
+   "home": "Sport Lisboa e Benfica",
+   "away": "Sporting Clube de Braga",
+   "home_crest": "https://crests.football-data.org/1903.png",
+   "away_crest": "https://crests.football-data.org/5613.png",
+   "home_score": 3,
+   "away_score": 2,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-13T20:30:00Z",
    "home": "FC Porto",
    "away": "CF Estrela da Amadora",
@@ -395,29 +405,9 @@
    "home_score": 0,
    "away_score": 0,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-06T15:30:00Z",
-   "home": "CF Estrela da Amadora",
-   "away": "Gil Vicente FC",
-   "home_crest": "https://crests.football-data.org/9136.png",
-   "away_crest": "https://crests.football-data.org/5533.png",
-   "home_score": 1,
-   "away_score": 0,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-14T20:15:00Z",
-   "home": "Sport Lisboa e Benfica",
-   "away": "Sporting Clube de Braga",
-   "home_crest": "https://crests.football-data.org/1903.png",
-   "away_crest": "https://crests.football-data.org/5613.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-19T18:00:00Z",
    "home": "FC Alverca",
@@ -527,6 +517,16 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-28T18:45:00Z",
+   "home": "Gil Vicente FC",
+   "away": "FC Arouca",
+   "home_crest": "https://crests.football-data.org/5533.png",
+   "away_crest": "https://crests.football-data.org/712.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-15T10:30:34Z"
+ "updated_at": "2026-12-16T04:51:57Z"
 }
