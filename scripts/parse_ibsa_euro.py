@@ -40,7 +40,7 @@ def main():
         utc = loc - timedelta(hours=2)
         rid = hashlib.sha1(f"{loc.date()}|{h}|{a}".encode()).hexdigest()[:10]
         rows.append({"match_id": "ibsaeuro-" + rid, "category": "blind-football", "sport": "football",
-            "competition": COMP, "round": nice(lab),
+            "competition": COMP, "round": nice(lab), "date_utc": utc.strftime("%Y-%m-%dT%H:%M:00Z"),
             "kickoff_local": loc.strftime("%H:%M"), "timezone_local": "Europe/Paris (UTC+2)",
             "status": "finished", "home_team": h, "away_team": a, "home_score": int(hs), "away_score": int(as_),
             "venue": "Strasbourg, France", "source_name": "ibsa-european-championships-2026", "source_url": URL,
