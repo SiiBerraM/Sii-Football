@@ -34,6 +34,23 @@ def enrich(teams: dict, api_dir: str) -> None:
                   "crest": x.get("crest"), "logo": x.get("crest"), "logo_source": "football-data.org"})
 
 
+FLAGS = {"Angola": "ao", "Argentina": "ar", "Australia": "au", "Brazil": "br", "Canada": "ca", "Catalonia": "es-ct", "Chile": "cl",
+         "China": "cn", "Colombia": "co", "Costa Rica": "cr", "Denmark": "dk", "Egypt": "eg", "England": "gb-eng", "Finland": "fi",
+         "France": "fr", "Germany": "de", "Ghana": "gh", "Indonesia": "id", "Iran": "ir", "Iraq": "iq", "Ireland": "ie", "Italy": "it",
+         "Japan": "jp", "Kazakhstan": "kz", "Malaysia": "my", "Mali": "ml", "Mexico": "mx", "Morocco": "ma", "Nepal": "np",
+         "Netherlands": "nl", "Northern Ireland": "gb-nir", "Poland": "pl", "Russia": "ru", "Scotland": "gb-sct", "South Korea": "kr",
+         "Spain": "es", "Thailand": "th", "Turkey": "tr", "USA": "us", "Ukraine": "ua", "Uruguay": "uy", "Venezuela": "ve"}
+PARA = ("blind-football", "amputee-football", "cp-football")
+
+
+def add_flags(teams: dict) -> None:
+    """منتخبات كرة القدم للمعاقين: علم الدولة من flagcdn.com. الأندية (CP Soccer US وSJK ...) تبقى بلا شعار لعدم وجود مصدر رسمي لها."""
+    for t in teams.values():
+        iso = FLAGS.get(t["name"])
+        if t["category"] in PARA and iso and not t.get("logo"):
+            t.update({"logo": "https://flagcdn.com/w80/%s.png" % iso, "logo_source": "flagcdn"})
+
+
 def build_teams(api_dir: str) -> dict:
     matches_path = os.path.join(api_dir, "matches.json")
     with open(matches_path, "r", encoding="utf-8") as f:
@@ -76,6 +93,7 @@ def build_teams(api_dir: str) -> dict:
                     t["losses"] += 1
 
     enrich(teams, api_dir)
+    add_flags(teams)
     tdata = {
         "project": "Sii-Football",
         "attribution": "Club data and crests: football-data.org",
