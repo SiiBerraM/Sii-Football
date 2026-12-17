@@ -1,6 +1,6 @@
 {
  "project": "Sii-Football",
- "updated_at": "2026-12-17T00:17:55Z",
+ "updated_at": "2026-12-17T21:56:22Z",
  "attribution": "Names: Wikidata (CC0). Flags: flagcdn.com. Football naming and home nations: Sii-Football.",
  "count": 259,
  "countries": [
@@ -1807,23 +1807,6 @@
    "kind": "country"
   },
   {
-   "code": "ie",
-   "iso3": "IRL",
-   "wikidata": "Q27",
-   "names": {
-    "en": "Ireland",
-    "ar": "أيرلندا",
-    "fr": "Irlande",
-    "es": "Irlanda"
-   },
-   "flag": {
-    "png": "https://flagcdn.com/w80/ie.png",
-    "png_large": "https://flagcdn.com/w320/ie.png",
-    "svg": "https://flagcdn.com/ie.svg"
-   },
-   "kind": "country"
-  },
-  {
    "code": "im",
    "iso3": "IMN",
    "wikidata": "Q9676",
@@ -3096,6 +3079,23 @@
     "png": "https://flagcdn.com/w80/qa.png",
     "png_large": "https://flagcdn.com/w320/qa.png",
     "svg": "https://flagcdn.com/qa.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ie",
+   "iso3": "IRL",
+   "wikidata": "Q27",
+   "names": {
+    "en": "Republic of Ireland",
+    "ar": "أيرلندا",
+    "fr": "Irlande",
+    "es": "Irlanda"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ie.png",
+    "png_large": "https://flagcdn.com/w320/ie.png",
+    "svg": "https://flagcdn.com/ie.svg"
    },
    "kind": "country"
   },

@@ -1,8 +1,8 @@
 {
  "project": "Sii-Football",
- "updated_at": "2026-12-17T00:18:38Z",
+ "updated_at": "2026-12-17T21:56:46Z",
  "attribution": "Names: Wikidata (CC0).",
- "count": 9,
+ "count": 13,
  "items": [
   {
    "source_name": "Premier League",
@@ -113,6 +113,58 @@
     "en": "Ligue 1",
     "ar": "الدوري الفرنسي الدرجة الأولى",
     "fr": "championnat de France de football"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Primera Division",
+   "cc": "es",
+   "wikidata": "Q324867",
+   "country_code": "es",
+   "names": {
+    "en": "La Liga",
+    "ar": "الدوري الإسباني",
+    "fr": "championnat d'Espagne de football",
+    "es": "Primera División de España"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Championship",
+   "cc": "gb-eng",
+   "wikidata": "Q19510",
+   "country_code": "gb",
+   "names": {
+    "en": "EFL Championship",
+    "ar": "دوري البطولة الإنجليزية",
+    "fr": "championnat d'Angleterre de football de deuxième division",
+    "es": "EFL Championship"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "European Championship",
+   "cc": null,
+   "wikidata": "Q260858",
+   "country_code": null,
+   "names": {
+    "en": "UEFA European Championship",
+    "ar": "بطولة أمم أوروبا",
+    "fr": "championnat d'Europe de football",
+    "es": "Eurocopa de Naciones"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "Portuguese Primeira Liga",
+   "cc": "pt",
+   "wikidata": "Q182994",
+   "country_code": "pt",
+   "names": {
+    "en": "Primeira Liga",
+    "ar": "الدوري البرتغالي الممتاز",
+    "fr": "championnat du Portugal de football",
+    "es": "Liga Portugal"
    },
    "match": "exact+country"
   }
