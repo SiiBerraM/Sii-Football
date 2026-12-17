@@ -1,0 +1,4412 @@
+{
+ "project": "Sii-Football",
+ "updated_at": "2026-12-17T00:13:10Z",
+ "attribution": "Names: Wikidata (CC0). Flags: flagcdn.com. Football naming and home nations: Sii-Football.",
+ "count": 259,
+ "countries": [
+  {
+   "code": "af",
+   "iso3": "AFG",
+   "wikidata": "Q889",
+   "names": {
+    "en": "Afghanistan",
+    "ar": "أفغانستان",
+    "fr": "Afghanistan",
+    "es": "Afganistán"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/af.png",
+    "png_large": "https://flagcdn.com/w320/af.png",
+    "svg": "https://flagcdn.com/af.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "al",
+   "iso3": "ALB",
+   "wikidata": "Q222",
+   "names": {
+    "en": "Albania",
+    "ar": "ألبانيا",
+    "fr": "Albanie",
+    "es": "Albania"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/al.png",
+    "png_large": "https://flagcdn.com/w320/al.png",
+    "svg": "https://flagcdn.com/al.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "dz",
+   "iso3": "DZA",
+   "wikidata": "Q262",
+   "names": {
+    "en": "Algeria",
+    "ar": "الجزائر",
+    "fr": "Algérie",
+    "es": "Argelia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/dz.png",
+    "png_large": "https://flagcdn.com/w320/dz.png",
+    "svg": "https://flagcdn.com/dz.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "as",
+   "iso3": "ASM",
+   "wikidata": "Q16641",
+   "names": {
+    "en": "American Samoa",
+    "ar": "ساموا الأمريكية",
+    "fr": "Samoa américaines",
+    "es": "Samoa Americana"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/as.png",
+    "png_large": "https://flagcdn.com/w320/as.png",
+    "svg": "https://flagcdn.com/as.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ad",
+   "iso3": "AND",
+   "wikidata": "Q228",
+   "names": {
+    "en": "Andorra",
+    "ar": "أندورا",
+    "fr": "Andorre",
+    "es": "Andorra"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ad.png",
+    "png_large": "https://flagcdn.com/w320/ad.png",
+    "svg": "https://flagcdn.com/ad.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ao",
+   "iso3": "AGO",
+   "wikidata": "Q916",
+   "names": {
+    "en": "Angola",
+    "ar": "أنغولا",
+    "fr": "Angola",
+    "es": "Angola"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ao.png",
+    "png_large": "https://flagcdn.com/w320/ao.png",
+    "svg": "https://flagcdn.com/ao.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ai",
+   "iso3": "AIA",
+   "wikidata": "Q25228",
+   "names": {
+    "en": "Anguilla",
+    "ar": "أنغويلا",
+    "fr": "Anguilla",
+    "es": "Anguila"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ai.png",
+    "png_large": "https://flagcdn.com/w320/ai.png",
+    "svg": "https://flagcdn.com/ai.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "aq",
+   "iso3": "ATA",
+   "wikidata": "Q51",
+   "names": {
+    "en": "Antarctica",
+    "ar": "القارة القطبية الجنوبية",
+    "fr": "Antarctique",
+    "es": "Antártida"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/aq.png",
+    "png_large": "https://flagcdn.com/w320/aq.png",
+    "svg": "https://flagcdn.com/aq.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ag",
+   "iso3": "ATG",
+   "wikidata": "Q781",
+   "names": {
+    "en": "Antigua and Barbuda",
+    "ar": "أنتيغوا وباربودا",
+    "fr": "Antigua-et-Barbuda",
+    "es": "Antigua y Barbuda"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ag.png",
+    "png_large": "https://flagcdn.com/w320/ag.png",
+    "svg": "https://flagcdn.com/ag.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ar",
+   "iso3": "ARG",
+   "wikidata": "Q414",
+   "names": {
+    "en": "Argentina",
+    "ar": "الأرجنتين",
+    "fr": "Argentine",
+    "es": "Argentina"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ar.png",
+    "png_large": "https://flagcdn.com/w320/ar.png",
+    "svg": "https://flagcdn.com/ar.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "am",
+   "iso3": "ARM",
+   "wikidata": "Q399",
+   "names": {
+    "en": "Armenia",
+    "ar": "أرمينيا",
+    "fr": "Arménie",
+    "es": "Armenia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/am.png",
+    "png_large": "https://flagcdn.com/w320/am.png",
+    "svg": "https://flagcdn.com/am.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "aw",
+   "iso3": "ABW",
+   "wikidata": "Q21203",
+   "names": {
+    "en": "Aruba",
+    "ar": "أروبا",
+    "fr": "Aruba",
+    "es": "Aruba"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/aw.png",
+    "png_large": "https://flagcdn.com/w320/aw.png",
+    "svg": "https://flagcdn.com/aw.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ac",
+   "iso3": "ASC",
+   "wikidata": "Q31890709",
+   "names": {
+    "en": "Ascension",
+    "ar": null,
+    "fr": null,
+    "es": null
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ac.png",
+    "png_large": "https://flagcdn.com/w320/ac.png",
+    "svg": "https://flagcdn.com/ac.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "au",
+   "iso3": "AUS",
+   "wikidata": "Q408",
+   "names": {
+    "en": "Australia",
+    "ar": "أستراليا",
+    "fr": "Australie",
+    "es": "Australia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/au.png",
+    "png_large": "https://flagcdn.com/w320/au.png",
+    "svg": "https://flagcdn.com/au.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "at",
+   "iso3": "AUT",
+   "wikidata": "Q40",
+   "names": {
+    "en": "Austria",
+    "ar": "النمسا",
+    "fr": "Autriche",
+    "es": "Austria"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/at.png",
+    "png_large": "https://flagcdn.com/w320/at.png",
+    "svg": "https://flagcdn.com/at.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "az",
+   "iso3": "AZE",
+   "wikidata": "Q227",
+   "names": {
+    "en": "Azerbaijan",
+    "ar": "أذربيجان",
+    "fr": "Azerbaïdjan",
+    "es": "Azerbaiyán"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/az.png",
+    "png_large": "https://flagcdn.com/w320/az.png",
+    "svg": "https://flagcdn.com/az.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bh",
+   "iso3": "BHR",
+   "wikidata": "Q398",
+   "names": {
+    "en": "Bahrain",
+    "ar": "البحرين",
+    "fr": "Bahreïn",
+    "es": "Baréin"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bh.png",
+    "png_large": "https://flagcdn.com/w320/bh.png",
+    "svg": "https://flagcdn.com/bh.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bd",
+   "iso3": "BGD",
+   "wikidata": "Q902",
+   "names": {
+    "en": "Bangladesh",
+    "ar": "بنغلاديش",
+    "fr": "Bangladesh",
+    "es": "Bangladés"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bd.png",
+    "png_large": "https://flagcdn.com/w320/bd.png",
+    "svg": "https://flagcdn.com/bd.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bb",
+   "iso3": "BRB",
+   "wikidata": "Q244",
+   "names": {
+    "en": "Barbados",
+    "ar": "باربادوس",
+    "fr": "Barbade",
+    "es": "Barbados"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bb.png",
+    "png_large": "https://flagcdn.com/w320/bb.png",
+    "svg": "https://flagcdn.com/bb.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "by",
+   "iso3": "BLR",
+   "wikidata": "Q184",
+   "names": {
+    "en": "Belarus",
+    "ar": "بيلاروس",
+    "fr": "Biélorussie",
+    "es": "Bielorrusia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/by.png",
+    "png_large": "https://flagcdn.com/w320/by.png",
+    "svg": "https://flagcdn.com/by.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "be",
+   "iso3": "BEL",
+   "wikidata": "Q31",
+   "names": {
+    "en": "Belgium",
+    "ar": "بلجيكا",
+    "fr": "Belgique",
+    "es": "Bélgica"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/be.png",
+    "png_large": "https://flagcdn.com/w320/be.png",
+    "svg": "https://flagcdn.com/be.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bz",
+   "iso3": "BLZ",
+   "wikidata": "Q242",
+   "names": {
+    "en": "Belize",
+    "ar": "بليز",
+    "fr": "Belize",
+    "es": "Belice"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bz.png",
+    "png_large": "https://flagcdn.com/w320/bz.png",
+    "svg": "https://flagcdn.com/bz.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bj",
+   "iso3": "BEN",
+   "wikidata": "Q962",
+   "names": {
+    "en": "Benin",
+    "ar": "بنين",
+    "fr": "Bénin",
+    "es": "Benín"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bj.png",
+    "png_large": "https://flagcdn.com/w320/bj.png",
+    "svg": "https://flagcdn.com/bj.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bm",
+   "iso3": "BMU",
+   "wikidata": "Q23635",
+   "names": {
+    "en": "Bermuda",
+    "ar": "برمودا",
+    "fr": "Bermudes",
+    "es": "Bermudas"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bm.png",
+    "png_large": "https://flagcdn.com/w320/bm.png",
+    "svg": "https://flagcdn.com/bm.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bt",
+   "iso3": "BTN",
+   "wikidata": "Q917",
+   "names": {
+    "en": "Bhutan",
+    "ar": "بوتان",
+    "fr": "Bhoutan",
+    "es": "Bután"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bt.png",
+    "png_large": "https://flagcdn.com/w320/bt.png",
+    "svg": "https://flagcdn.com/bt.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bo",
+   "iso3": "BOL",
+   "wikidata": "Q750",
+   "names": {
+    "en": "Bolivia",
+    "ar": "بوليفيا",
+    "fr": "Bolivie",
+    "es": "Bolivia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bo.png",
+    "png_large": "https://flagcdn.com/w320/bo.png",
+    "svg": "https://flagcdn.com/bo.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ba",
+   "iso3": "BIH",
+   "wikidata": "Q225",
+   "names": {
+    "en": "Bosnia and Herzegovina",
+    "ar": "البوسنة والهرسك",
+    "fr": "Bosnie-Herzégovine",
+    "es": "Bosnia y Herzegovina"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ba.png",
+    "png_large": "https://flagcdn.com/w320/ba.png",
+    "svg": "https://flagcdn.com/ba.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bw",
+   "iso3": "BWA",
+   "wikidata": "Q963",
+   "names": {
+    "en": "Botswana",
+    "ar": "بوتسوانا",
+    "fr": "Botswana",
+    "es": "Botsuana"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bw.png",
+    "png_large": "https://flagcdn.com/w320/bw.png",
+    "svg": "https://flagcdn.com/bw.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bv",
+   "iso3": "BVT",
+   "wikidata": "Q23408",
+   "names": {
+    "en": "Bouvet Island",
+    "ar": "جزيرة بوفيه",
+    "fr": "île Bouvet",
+    "es": "Isla Bouvet"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bv.png",
+    "png_large": "https://flagcdn.com/w320/bv.png",
+    "svg": "https://flagcdn.com/bv.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "br",
+   "iso3": "BRA",
+   "wikidata": "Q155",
+   "names": {
+    "en": "Brazil",
+    "ar": "البرازيل",
+    "fr": "Brésil",
+    "es": "Brasil"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/br.png",
+    "png_large": "https://flagcdn.com/w320/br.png",
+    "svg": "https://flagcdn.com/br.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "io",
+   "iso3": "IOT",
+   "wikidata": "Q43448",
+   "names": {
+    "en": "British Indian Ocean Territory",
+    "ar": "إقليم المحيط الهندي البريطاني",
+    "fr": "Territoire britannique de l’océan Indien",
+    "es": "Territorio Británico del Océano Índico"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/io.png",
+    "png_large": "https://flagcdn.com/w320/io.png",
+    "svg": "https://flagcdn.com/io.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "vg",
+   "iso3": "VGB",
+   "wikidata": "Q25305",
+   "names": {
+    "en": "British Virgin Islands",
+    "ar": "جزر عذراء بريطانية",
+    "fr": "îles Vierges britanniques",
+    "es": "Islas Vírgenes Británicas"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/vg.png",
+    "png_large": "https://flagcdn.com/w320/vg.png",
+    "svg": "https://flagcdn.com/vg.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bn",
+   "iso3": "BRN",
+   "wikidata": "Q921",
+   "names": {
+    "en": "Brunei",
+    "ar": "بروناي",
+    "fr": "Brunei",
+    "es": "Brunéi"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bn.png",
+    "png_large": "https://flagcdn.com/w320/bn.png",
+    "svg": "https://flagcdn.com/bn.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bg",
+   "iso3": "BGR",
+   "wikidata": "Q219",
+   "names": {
+    "en": "Bulgaria",
+    "ar": "بلغاريا",
+    "fr": "Bulgarie",
+    "es": "Bulgaria"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bg.png",
+    "png_large": "https://flagcdn.com/w320/bg.png",
+    "svg": "https://flagcdn.com/bg.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bf",
+   "iso3": "BFA",
+   "wikidata": "Q965",
+   "names": {
+    "en": "Burkina Faso",
+    "ar": "بوركينا فاسو",
+    "fr": "Burkina Faso",
+    "es": "Burkina Faso"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bf.png",
+    "png_large": "https://flagcdn.com/w320/bf.png",
+    "svg": "https://flagcdn.com/bf.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bi",
+   "iso3": "BDI",
+   "wikidata": "Q967",
+   "names": {
+    "en": "Burundi",
+    "ar": "بوروندي",
+    "fr": "Burundi",
+    "es": "Burundi"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bi.png",
+    "png_large": "https://flagcdn.com/w320/bi.png",
+    "svg": "https://flagcdn.com/bi.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "kh",
+   "iso3": "KHM",
+   "wikidata": "Q424",
+   "names": {
+    "en": "Cambodia",
+    "ar": "كمبوديا",
+    "fr": "Cambodge",
+    "es": "Camboya"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/kh.png",
+    "png_large": "https://flagcdn.com/w320/kh.png",
+    "svg": "https://flagcdn.com/kh.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cm",
+   "iso3": "CMR",
+   "wikidata": "Q1009",
+   "names": {
+    "en": "Cameroon",
+    "ar": "الكاميرون",
+    "fr": "Cameroun",
+    "es": "Camerún"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cm.png",
+    "png_large": "https://flagcdn.com/w320/cm.png",
+    "svg": "https://flagcdn.com/cm.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ca",
+   "iso3": "CAN",
+   "wikidata": "Q16",
+   "names": {
+    "en": "Canada",
+    "ar": "كندا",
+    "fr": "Canada",
+    "es": "Canadá"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ca.png",
+    "png_large": "https://flagcdn.com/w320/ca.png",
+    "svg": "https://flagcdn.com/ca.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cv",
+   "iso3": "CPV",
+   "wikidata": "Q1011",
+   "names": {
+    "en": "Cape Verde",
+    "ar": "الرأس الأخضر",
+    "fr": "Cap-Vert",
+    "es": "Cabo Verde"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cv.png",
+    "png_large": "https://flagcdn.com/w320/cv.png",
+    "svg": "https://flagcdn.com/cv.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bq",
+   "iso3": "BES",
+   "wikidata": "Q27561",
+   "names": {
+    "en": "Caribbean Netherlands",
+    "ar": "الجزر الكاريبية الهولندية",
+    "fr": "Pays-Bas caribéens",
+    "es": "Caribe neerlandés"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bq.png",
+    "png_large": "https://flagcdn.com/w320/bq.png",
+    "svg": "https://flagcdn.com/bq.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "es-ct",
+   "iso3": null,
+   "wikidata": null,
+   "names": {
+    "en": "Catalonia",
+    "ar": "كاتالونيا",
+    "fr": "Catalogne",
+    "es": "Cataluña"
+   },
+   "kind": "football-nation",
+   "flag": {
+    "png": "https://flagcdn.com/w80/es-ct.png",
+    "png_large": "https://flagcdn.com/w320/es-ct.png",
+    "svg": "https://flagcdn.com/es-ct.svg"
+   }
+  },
+  {
+   "code": "ky",
+   "iso3": "CYM",
+   "wikidata": "Q5785",
+   "names": {
+    "en": "Cayman Islands",
+    "ar": "جزر كايمان",
+    "fr": "îles Caïmans",
+    "es": "Islas Caimán"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ky.png",
+    "png_large": "https://flagcdn.com/w320/ky.png",
+    "svg": "https://flagcdn.com/ky.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cf",
+   "iso3": "CAF",
+   "wikidata": "Q929",
+   "names": {
+    "en": "Central African Republic",
+    "ar": "جمهورية إفريقيا الوسطى",
+    "fr": "République centrafricaine",
+    "es": "República Centroafricana"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cf.png",
+    "png_large": "https://flagcdn.com/w320/cf.png",
+    "svg": "https://flagcdn.com/cf.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "td",
+   "iso3": "TCD",
+   "wikidata": "Q657",
+   "names": {
+    "en": "Chad",
+    "ar": "تشاد",
+    "fr": "Tchad",
+    "es": "Chad"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/td.png",
+    "png_large": "https://flagcdn.com/w320/td.png",
+    "svg": "https://flagcdn.com/td.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cl",
+   "iso3": "CHL",
+   "wikidata": "Q298",
+   "names": {
+    "en": "Chile",
+    "ar": "تشيلي",
+    "fr": "Chili",
+    "es": "Chile"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cl.png",
+    "png_large": "https://flagcdn.com/w320/cl.png",
+    "svg": "https://flagcdn.com/cl.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cx",
+   "iso3": "CXR",
+   "wikidata": "Q31063",
+   "names": {
+    "en": "Christmas Island",
+    "ar": "جزيرة عيد الميلاد",
+    "fr": "île Christmas",
+    "es": "Isla de Navidad"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cx.png",
+    "png_large": "https://flagcdn.com/w320/cx.png",
+    "svg": "https://flagcdn.com/cx.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cp",
+   "iso3": null,
+   "wikidata": "Q161258",
+   "names": {
+    "en": "Clipperton Island",
+    "ar": "جزيرة كليبرتون",
+    "fr": "La Passion–Clipperton",
+    "es": "Isla Clipperton"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cp.png",
+    "png_large": "https://flagcdn.com/w320/cp.png",
+    "svg": "https://flagcdn.com/cp.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cc",
+   "iso3": "CCK",
+   "wikidata": "Q36004",
+   "names": {
+    "en": "Cocos (Keeling) Islands",
+    "ar": "جزر كوكوس",
+    "fr": "îles Cocos",
+    "es": "islas Cocos"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cc.png",
+    "png_large": "https://flagcdn.com/w320/cc.png",
+    "svg": "https://flagcdn.com/cc.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "co",
+   "iso3": "COL",
+   "wikidata": "Q739",
+   "names": {
+    "en": "Colombia",
+    "ar": "كولومبيا",
+    "fr": "Colombie",
+    "es": "Colombia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/co.png",
+    "png_large": "https://flagcdn.com/w320/co.png",
+    "svg": "https://flagcdn.com/co.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "km",
+   "iso3": "COM",
+   "wikidata": "Q970",
+   "names": {
+    "en": "Comoros",
+    "ar": "جزر القمر",
+    "fr": "Comores",
+    "es": "Comoras"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/km.png",
+    "png_large": "https://flagcdn.com/w320/km.png",
+    "svg": "https://flagcdn.com/km.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ck",
+   "iso3": "COK",
+   "wikidata": "Q26988",
+   "names": {
+    "en": "Cook Islands",
+    "ar": "جزر كوك",
+    "fr": "Îles Cook",
+    "es": "Islas Cook"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ck.png",
+    "png_large": "https://flagcdn.com/w320/ck.png",
+    "svg": "https://flagcdn.com/ck.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cr",
+   "iso3": "CRI",
+   "wikidata": "Q800",
+   "names": {
+    "en": "Costa Rica",
+    "ar": "كوستاريكا",
+    "fr": "Costa Rica",
+    "es": "Costa Rica"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cr.png",
+    "png_large": "https://flagcdn.com/w320/cr.png",
+    "svg": "https://flagcdn.com/cr.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "hr",
+   "iso3": "HRV",
+   "wikidata": "Q224",
+   "names": {
+    "en": "Croatia",
+    "ar": "كرواتيا",
+    "fr": "Croatie",
+    "es": "Croacia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/hr.png",
+    "png_large": "https://flagcdn.com/w320/hr.png",
+    "svg": "https://flagcdn.com/hr.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cu",
+   "iso3": "CUB",
+   "wikidata": "Q241",
+   "names": {
+    "en": "Cuba",
+    "ar": "كوبا",
+    "fr": "Cuba",
+    "es": "Cuba"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cu.png",
+    "png_large": "https://flagcdn.com/w320/cu.png",
+    "svg": "https://flagcdn.com/cu.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cw",
+   "iso3": "CUW",
+   "wikidata": "Q25279",
+   "names": {
+    "en": "Curaçao",
+    "ar": "كوراساو",
+    "fr": "Curaçao",
+    "es": "Curazao"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cw.png",
+    "png_large": "https://flagcdn.com/w320/cw.png",
+    "svg": "https://flagcdn.com/cw.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cy",
+   "iso3": "CYP",
+   "wikidata": "Q229",
+   "names": {
+    "en": "Cyprus",
+    "ar": "قبرص",
+    "fr": "Chypre",
+    "es": "Chipre"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cy.png",
+    "png_large": "https://flagcdn.com/w320/cy.png",
+    "svg": "https://flagcdn.com/cy.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cz",
+   "iso3": "CZE",
+   "wikidata": "Q213",
+   "names": {
+    "en": "Czech Republic",
+    "ar": "جمهورية التشيك",
+    "fr": "Tchéquie",
+    "es": "República Checa"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cz.png",
+    "png_large": "https://flagcdn.com/w320/cz.png",
+    "svg": "https://flagcdn.com/cz.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cd",
+   "iso3": "COD",
+   "wikidata": "Q974",
+   "names": {
+    "en": "Democratic Republic of the Congo",
+    "ar": "جمهورية الكونغو الديمقراطية",
+    "fr": "République démocratique du Congo",
+    "es": "República Democrática del Congo"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cd.png",
+    "png_large": "https://flagcdn.com/w320/cd.png",
+    "svg": "https://flagcdn.com/cd.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "dk",
+   "iso3": "DNK",
+   "wikidata": "Q35",
+   "names": {
+    "en": "Denmark",
+    "ar": "الدنمارك",
+    "fr": "Danemark",
+    "es": "Dinamarca"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/dk.png",
+    "png_large": "https://flagcdn.com/w320/dk.png",
+    "svg": "https://flagcdn.com/dk.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "dj",
+   "iso3": "DJI",
+   "wikidata": "Q977",
+   "names": {
+    "en": "Djibouti",
+    "ar": "جيبوتي",
+    "fr": "Djibouti",
+    "es": "Yibuti"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/dj.png",
+    "png_large": "https://flagcdn.com/w320/dj.png",
+    "svg": "https://flagcdn.com/dj.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "dm",
+   "iso3": "DMA",
+   "wikidata": "Q784",
+   "names": {
+    "en": "Dominica",
+    "ar": "دومينيكا",
+    "fr": "Dominique",
+    "es": "Dominica"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/dm.png",
+    "png_large": "https://flagcdn.com/w320/dm.png",
+    "svg": "https://flagcdn.com/dm.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "do",
+   "iso3": "DOM",
+   "wikidata": "Q786",
+   "names": {
+    "en": "Dominican Republic",
+    "ar": "جمهورية الدومينيكان",
+    "fr": "République dominicaine",
+    "es": "República Dominicana"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/do.png",
+    "png_large": "https://flagcdn.com/w320/do.png",
+    "svg": "https://flagcdn.com/do.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ec",
+   "iso3": "ECU",
+   "wikidata": "Q736",
+   "names": {
+    "en": "Ecuador",
+    "ar": "الإكوادور",
+    "fr": "Équateur",
+    "es": "Ecuador"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ec.png",
+    "png_large": "https://flagcdn.com/w320/ec.png",
+    "svg": "https://flagcdn.com/ec.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "eg",
+   "iso3": "EGY",
+   "wikidata": "Q79",
+   "names": {
+    "en": "Egypt",
+    "ar": "مصر",
+    "fr": "Égypte",
+    "es": "Egipto"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/eg.png",
+    "png_large": "https://flagcdn.com/w320/eg.png",
+    "svg": "https://flagcdn.com/eg.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sv",
+   "iso3": "SLV",
+   "wikidata": "Q792",
+   "names": {
+    "en": "El Salvador",
+    "ar": "السلفادور",
+    "fr": "Salvador",
+    "es": "El Salvador"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sv.png",
+    "png_large": "https://flagcdn.com/w320/sv.png",
+    "svg": "https://flagcdn.com/sv.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gb-eng",
+   "iso3": null,
+   "wikidata": null,
+   "names": {
+    "en": "England",
+    "ar": "إنجلترا",
+    "fr": "Angleterre",
+    "es": "Inglaterra"
+   },
+   "kind": "football-nation",
+   "flag": {
+    "png": "https://flagcdn.com/w80/gb-eng.png",
+    "png_large": "https://flagcdn.com/w320/gb-eng.png",
+    "svg": "https://flagcdn.com/gb-eng.svg"
+   }
+  },
+  {
+   "code": "gq",
+   "iso3": "GNQ",
+   "wikidata": "Q983",
+   "names": {
+    "en": "Equatorial Guinea",
+    "ar": "غينيا الاستوائية",
+    "fr": "Guinée équatoriale",
+    "es": "Guinea Ecuatorial"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gq.png",
+    "png_large": "https://flagcdn.com/w320/gq.png",
+    "svg": "https://flagcdn.com/gq.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "er",
+   "iso3": "ERI",
+   "wikidata": "Q986",
+   "names": {
+    "en": "Eritrea",
+    "ar": "إرتريا",
+    "fr": "Érythrée",
+    "es": "Eritrea"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/er.png",
+    "png_large": "https://flagcdn.com/w320/er.png",
+    "svg": "https://flagcdn.com/er.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ee",
+   "iso3": "EST",
+   "wikidata": "Q191",
+   "names": {
+    "en": "Estonia",
+    "ar": "إستونيا",
+    "fr": "Estonie",
+    "es": "Estonia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ee.png",
+    "png_large": "https://flagcdn.com/w320/ee.png",
+    "svg": "https://flagcdn.com/ee.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sz",
+   "iso3": "SWZ",
+   "wikidata": "Q1050",
+   "names": {
+    "en": "Eswatini",
+    "ar": "إسواتيني",
+    "fr": "Eswatini",
+    "es": "Suazilandia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sz.png",
+    "png_large": "https://flagcdn.com/w320/sz.png",
+    "svg": "https://flagcdn.com/sz.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "et",
+   "iso3": "ETH",
+   "wikidata": "Q115",
+   "names": {
+    "en": "Ethiopia",
+    "ar": "إثيوبيا",
+    "fr": "Éthiopie",
+    "es": "Etiopía"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/et.png",
+    "png_large": "https://flagcdn.com/w320/et.png",
+    "svg": "https://flagcdn.com/et.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "fk",
+   "iso3": "FLK",
+   "wikidata": "Q9648",
+   "names": {
+    "en": "Falkland Islands",
+    "ar": "جزر فوكلاند",
+    "fr": "îles Malouines",
+    "es": "Islas Malvinas"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/fk.png",
+    "png_large": "https://flagcdn.com/w320/fk.png",
+    "svg": "https://flagcdn.com/fk.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "fo",
+   "iso3": "FRO",
+   "wikidata": "Q4628",
+   "names": {
+    "en": "Faroe Islands",
+    "ar": "جزر فارو",
+    "fr": "îles Féroé",
+    "es": "Islas Feroe"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/fo.png",
+    "png_large": "https://flagcdn.com/w320/fo.png",
+    "svg": "https://flagcdn.com/fo.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "fm",
+   "iso3": "FSM",
+   "wikidata": "Q702",
+   "names": {
+    "en": "Federated States of Micronesia",
+    "ar": "ولايات ميكرونيسيا المتحدة",
+    "fr": "États fédérés de Micronésie",
+    "es": "Estados Federados de Micronesia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/fm.png",
+    "png_large": "https://flagcdn.com/w320/fm.png",
+    "svg": "https://flagcdn.com/fm.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "fj",
+   "iso3": "FJI",
+   "wikidata": "Q712",
+   "names": {
+    "en": "Fiji",
+    "ar": "فيجي",
+    "fr": "Fidji",
+    "es": "Fiyi"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/fj.png",
+    "png_large": "https://flagcdn.com/w320/fj.png",
+    "svg": "https://flagcdn.com/fj.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "fi",
+   "iso3": "FIN",
+   "wikidata": "Q33",
+   "names": {
+    "en": "Finland",
+    "ar": "فنلندا",
+    "fr": "Finlande",
+    "es": "Finlandia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/fi.png",
+    "png_large": "https://flagcdn.com/w320/fi.png",
+    "svg": "https://flagcdn.com/fi.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "fr",
+   "iso3": "FRA",
+   "wikidata": "Q142",
+   "names": {
+    "en": "France",
+    "ar": "فرنسا",
+    "fr": "France",
+    "es": "Francia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/fr.png",
+    "png_large": "https://flagcdn.com/w320/fr.png",
+    "svg": "https://flagcdn.com/fr.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gf",
+   "iso3": "GUF",
+   "wikidata": "Q3769",
+   "names": {
+    "en": "French Guiana",
+    "ar": "غويانا الفرنسية",
+    "fr": "Guyane",
+    "es": "Guayana Francesa"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gf.png",
+    "png_large": "https://flagcdn.com/w320/gf.png",
+    "svg": "https://flagcdn.com/gf.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "pf",
+   "iso3": "PYF",
+   "wikidata": "Q30971",
+   "names": {
+    "en": "French Polynesia",
+    "ar": "بولنيزيا الفرنسية",
+    "fr": "Polynésie française",
+    "es": "Polinesia Francesa"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/pf.png",
+    "png_large": "https://flagcdn.com/w320/pf.png",
+    "svg": "https://flagcdn.com/pf.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "tf",
+   "iso3": "ATF",
+   "wikidata": "Q129003",
+   "names": {
+    "en": "French Southern and Antarctic Lands",
+    "ar": "أراض فرنسية جنوبية وأنتارتيكية",
+    "fr": "Terres australes et antarctiques françaises",
+    "es": "Tierras Australes y Antárticas Francesas"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/tf.png",
+    "png_large": "https://flagcdn.com/w320/tf.png",
+    "svg": "https://flagcdn.com/tf.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ga",
+   "iso3": "GAB",
+   "wikidata": "Q1000",
+   "names": {
+    "en": "Gabon",
+    "ar": "الغابون",
+    "fr": "Gabon",
+    "es": "Gabón"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ga.png",
+    "png_large": "https://flagcdn.com/w320/ga.png",
+    "svg": "https://flagcdn.com/ga.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ge",
+   "iso3": "GEO",
+   "wikidata": "Q230",
+   "names": {
+    "en": "Georgia",
+    "ar": "جورجيا",
+    "fr": "Géorgie",
+    "es": "Georgia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ge.png",
+    "png_large": "https://flagcdn.com/w320/ge.png",
+    "svg": "https://flagcdn.com/ge.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "de",
+   "iso3": "DEU",
+   "wikidata": "Q183",
+   "names": {
+    "en": "Germany",
+    "ar": "ألمانيا",
+    "fr": "Allemagne",
+    "es": "Alemania"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/de.png",
+    "png_large": "https://flagcdn.com/w320/de.png",
+    "svg": "https://flagcdn.com/de.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gh",
+   "iso3": "GHA",
+   "wikidata": "Q117",
+   "names": {
+    "en": "Ghana",
+    "ar": "غانا",
+    "fr": "Ghana",
+    "es": "Ghana"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gh.png",
+    "png_large": "https://flagcdn.com/w320/gh.png",
+    "svg": "https://flagcdn.com/gh.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gi",
+   "iso3": "GIB",
+   "wikidata": "Q1410",
+   "names": {
+    "en": "Gibraltar",
+    "ar": "جبل طارق",
+    "fr": "Gibraltar",
+    "es": "Gibraltar"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gi.png",
+    "png_large": "https://flagcdn.com/w320/gi.png",
+    "svg": "https://flagcdn.com/gi.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gr",
+   "iso3": "GRC",
+   "wikidata": "Q41",
+   "names": {
+    "en": "Greece",
+    "ar": "اليونان",
+    "fr": "Grèce",
+    "es": "Grecia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gr.png",
+    "png_large": "https://flagcdn.com/w320/gr.png",
+    "svg": "https://flagcdn.com/gr.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gl",
+   "iso3": "GRL",
+   "wikidata": "Q223",
+   "names": {
+    "en": "Greenland",
+    "ar": "جرينلاند",
+    "fr": "Groenland",
+    "es": "Groenlandia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gl.png",
+    "png_large": "https://flagcdn.com/w320/gl.png",
+    "svg": "https://flagcdn.com/gl.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gd",
+   "iso3": "GRD",
+   "wikidata": "Q769",
+   "names": {
+    "en": "Grenada",
+    "ar": "غرنادة",
+    "fr": "Grenade",
+    "es": "Granada"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gd.png",
+    "png_large": "https://flagcdn.com/w320/gd.png",
+    "svg": "https://flagcdn.com/gd.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gp",
+   "iso3": "GLP",
+   "wikidata": "Q17012",
+   "names": {
+    "en": "Guadeloupe",
+    "ar": "غوادلوب",
+    "fr": "Guadeloupe",
+    "es": "Guadalupe"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gp.png",
+    "png_large": "https://flagcdn.com/w320/gp.png",
+    "svg": "https://flagcdn.com/gp.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gu",
+   "iso3": "GUM",
+   "wikidata": "Q16635",
+   "names": {
+    "en": "Guam",
+    "ar": "غوام",
+    "fr": "Guam",
+    "es": "Guam"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gu.png",
+    "png_large": "https://flagcdn.com/w320/gu.png",
+    "svg": "https://flagcdn.com/gu.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gt",
+   "iso3": "GTM",
+   "wikidata": "Q774",
+   "names": {
+    "en": "Guatemala",
+    "ar": "غواتيمالا",
+    "fr": "Guatemala",
+    "es": "Guatemala"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gt.png",
+    "png_large": "https://flagcdn.com/w320/gt.png",
+    "svg": "https://flagcdn.com/gt.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gg",
+   "iso3": "GGY",
+   "wikidata": "Q25230",
+   "names": {
+    "en": "Guernsey",
+    "ar": "غيرنزي",
+    "fr": "Guernesey",
+    "es": "Guernsey"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gg.png",
+    "png_large": "https://flagcdn.com/w320/gg.png",
+    "svg": "https://flagcdn.com/gg.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gn",
+   "iso3": "GIN",
+   "wikidata": "Q1006",
+   "names": {
+    "en": "Guinea",
+    "ar": "غينيا",
+    "fr": "Guinée",
+    "es": "Guinea"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gn.png",
+    "png_large": "https://flagcdn.com/w320/gn.png",
+    "svg": "https://flagcdn.com/gn.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gw",
+   "iso3": "GNB",
+   "wikidata": "Q1007",
+   "names": {
+    "en": "Guinea-Bissau",
+    "ar": "غينيا بيساو",
+    "fr": "Guinée-Bissau",
+    "es": "Guinea-Bisáu"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gw.png",
+    "png_large": "https://flagcdn.com/w320/gw.png",
+    "svg": "https://flagcdn.com/gw.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gy",
+   "iso3": "GUY",
+   "wikidata": "Q734",
+   "names": {
+    "en": "Guyana",
+    "ar": "غيانا",
+    "fr": "Guyana",
+    "es": "Guyana"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gy.png",
+    "png_large": "https://flagcdn.com/w320/gy.png",
+    "svg": "https://flagcdn.com/gy.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ht",
+   "iso3": "HTI",
+   "wikidata": "Q790",
+   "names": {
+    "en": "Haiti",
+    "ar": "هايتي",
+    "fr": "Haïti",
+    "es": "Haití"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ht.png",
+    "png_large": "https://flagcdn.com/w320/ht.png",
+    "svg": "https://flagcdn.com/ht.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "hm",
+   "iso3": "HMD",
+   "wikidata": "Q131198",
+   "names": {
+    "en": "Heard Island and McDonald Islands",
+    "ar": "جزيرة هيرد وجزر ماكدونالد",
+    "fr": "îles Heard-et-MacDonald",
+    "es": "Islas Heard y McDonald"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/hm.png",
+    "png_large": "https://flagcdn.com/w320/hm.png",
+    "svg": "https://flagcdn.com/hm.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "hn",
+   "iso3": "HND",
+   "wikidata": "Q783",
+   "names": {
+    "en": "Honduras",
+    "ar": "هندوراس",
+    "fr": "Honduras",
+    "es": "Honduras"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/hn.png",
+    "png_large": "https://flagcdn.com/w320/hn.png",
+    "svg": "https://flagcdn.com/hn.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "hk",
+   "iso3": "HKG",
+   "wikidata": "Q8646",
+   "names": {
+    "en": "Hong Kong",
+    "ar": "هونغ كونغ",
+    "fr": "Hong Kong",
+    "es": "Hong Kong"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/hk.png",
+    "png_large": "https://flagcdn.com/w320/hk.png",
+    "svg": "https://flagcdn.com/hk.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "hu",
+   "iso3": "HUN",
+   "wikidata": "Q28",
+   "names": {
+    "en": "Hungary",
+    "ar": "المجر",
+    "fr": "Hongrie",
+    "es": "Hungría"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/hu.png",
+    "png_large": "https://flagcdn.com/w320/hu.png",
+    "svg": "https://flagcdn.com/hu.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "is",
+   "iso3": "ISL",
+   "wikidata": "Q189",
+   "names": {
+    "en": "Iceland",
+    "ar": "آيسلندا",
+    "fr": "Islande",
+    "es": "Islandia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/is.png",
+    "png_large": "https://flagcdn.com/w320/is.png",
+    "svg": "https://flagcdn.com/is.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "in",
+   "iso3": "IND",
+   "wikidata": "Q668",
+   "names": {
+    "en": "India",
+    "ar": "الهند",
+    "fr": "Inde",
+    "es": "India"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/in.png",
+    "png_large": "https://flagcdn.com/w320/in.png",
+    "svg": "https://flagcdn.com/in.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "id",
+   "iso3": "IDN",
+   "wikidata": "Q252",
+   "names": {
+    "en": "Indonesia",
+    "ar": "إندونيسيا",
+    "fr": "Indonésie",
+    "es": "Indonesia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/id.png",
+    "png_large": "https://flagcdn.com/w320/id.png",
+    "svg": "https://flagcdn.com/id.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ir",
+   "iso3": "IRN",
+   "wikidata": "Q794",
+   "names": {
+    "en": "Iran",
+    "ar": "إيران",
+    "fr": "Iran",
+    "es": "Irán"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ir.png",
+    "png_large": "https://flagcdn.com/w320/ir.png",
+    "svg": "https://flagcdn.com/ir.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "iq",
+   "iso3": "IRQ",
+   "wikidata": "Q796",
+   "names": {
+    "en": "Iraq",
+    "ar": "العراق",
+    "fr": "Irak",
+    "es": "Irak"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/iq.png",
+    "png_large": "https://flagcdn.com/w320/iq.png",
+    "svg": "https://flagcdn.com/iq.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ie",
+   "iso3": "IRL",
+   "wikidata": "Q27",
+   "names": {
+    "en": "Ireland",
+    "ar": "أيرلندا",
+    "fr": "Irlande",
+    "es": "Irlanda"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ie.png",
+    "png_large": "https://flagcdn.com/w320/ie.png",
+    "svg": "https://flagcdn.com/ie.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "im",
+   "iso3": "IMN",
+   "wikidata": "Q9676",
+   "names": {
+    "en": "Isle of Man",
+    "ar": "جزيرة مان",
+    "fr": "Île de Man",
+    "es": "Isla de Man"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/im.png",
+    "png_large": "https://flagcdn.com/w320/im.png",
+    "svg": "https://flagcdn.com/im.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "il",
+   "iso3": "ISR",
+   "wikidata": "Q801",
+   "names": {
+    "en": "Israel",
+    "ar": "إسرائيل",
+    "fr": "Israël",
+    "es": "Israel"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/il.png",
+    "png_large": "https://flagcdn.com/w320/il.png",
+    "svg": "https://flagcdn.com/il.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "it",
+   "iso3": "ITA",
+   "wikidata": "Q38",
+   "names": {
+    "en": "Italy",
+    "ar": "إيطاليا",
+    "fr": "Italie",
+    "es": "Italia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/it.png",
+    "png_large": "https://flagcdn.com/w320/it.png",
+    "svg": "https://flagcdn.com/it.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ci",
+   "iso3": "CIV",
+   "wikidata": "Q1008",
+   "names": {
+    "en": "Ivory Coast",
+    "ar": "ساحل العاج",
+    "fr": "Côte d'Ivoire",
+    "es": "Costa de Marfil"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ci.png",
+    "png_large": "https://flagcdn.com/w320/ci.png",
+    "svg": "https://flagcdn.com/ci.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "jm",
+   "iso3": "JAM",
+   "wikidata": "Q766",
+   "names": {
+    "en": "Jamaica",
+    "ar": "جامايكا",
+    "fr": "Jamaïque",
+    "es": "Jamaica"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/jm.png",
+    "png_large": "https://flagcdn.com/w320/jm.png",
+    "svg": "https://flagcdn.com/jm.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "jp",
+   "iso3": "JPN",
+   "wikidata": "Q17",
+   "names": {
+    "en": "Japan",
+    "ar": "اليابان",
+    "fr": "Japon",
+    "es": "Japón"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/jp.png",
+    "png_large": "https://flagcdn.com/w320/jp.png",
+    "svg": "https://flagcdn.com/jp.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "je",
+   "iso3": "JEY",
+   "wikidata": "Q785",
+   "names": {
+    "en": "Jersey",
+    "ar": "جيرزي",
+    "fr": "Jersey",
+    "es": null
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/je.png",
+    "png_large": "https://flagcdn.com/w320/je.png",
+    "svg": "https://flagcdn.com/je.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "jo",
+   "iso3": "JOR",
+   "wikidata": "Q810",
+   "names": {
+    "en": "Jordan",
+    "ar": "الأردن",
+    "fr": "Jordanie",
+    "es": "Jordania"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/jo.png",
+    "png_large": "https://flagcdn.com/w320/jo.png",
+    "svg": "https://flagcdn.com/jo.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "kz",
+   "iso3": "KAZ",
+   "wikidata": "Q232",
+   "names": {
+    "en": "Kazakhstan",
+    "ar": "كازاخستان",
+    "fr": "Kazakhstan",
+    "es": "Kazajistán"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/kz.png",
+    "png_large": "https://flagcdn.com/w320/kz.png",
+    "svg": "https://flagcdn.com/kz.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ke",
+   "iso3": "KEN",
+   "wikidata": "Q114",
+   "names": {
+    "en": "Kenya",
+    "ar": "كينيا",
+    "fr": "Kenya",
+    "es": "Kenia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ke.png",
+    "png_large": "https://flagcdn.com/w320/ke.png",
+    "svg": "https://flagcdn.com/ke.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "nl",
+   "iso3": "NLD",
+   "wikidata": "Q29999",
+   "names": {
+    "en": "Kingdom of the Netherlands",
+    "ar": "مملكة هولندا",
+    "fr": "Royaume des Pays-Bas",
+    "es": "Reino de los Países Bajos"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/nl.png",
+    "png_large": "https://flagcdn.com/w320/nl.png",
+    "svg": "https://flagcdn.com/nl.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ki",
+   "iso3": "KIR",
+   "wikidata": "Q710",
+   "names": {
+    "en": "Kiribati",
+    "ar": "كيريباتي",
+    "fr": "Kiribati",
+    "es": "Kiribati"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ki.png",
+    "png_large": "https://flagcdn.com/w320/ki.png",
+    "svg": "https://flagcdn.com/ki.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "xk",
+   "iso3": "XKS",
+   "wikidata": "Q1246",
+   "names": {
+    "en": "Kosovo",
+    "ar": "كوسوفو",
+    "fr": "Kosovo",
+    "es": "Kosovo"
+   },
+   "manual": true,
+   "flag": {
+    "png": "https://flagcdn.com/w80/xk.png",
+    "png_large": "https://flagcdn.com/w320/xk.png",
+    "svg": "https://flagcdn.com/xk.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "kw",
+   "iso3": "KWT",
+   "wikidata": "Q817",
+   "names": {
+    "en": "Kuwait",
+    "ar": "الكويت",
+    "fr": "Koweït",
+    "es": "Kuwait"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/kw.png",
+    "png_large": "https://flagcdn.com/w320/kw.png",
+    "svg": "https://flagcdn.com/kw.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "kg",
+   "iso3": "KGZ",
+   "wikidata": "Q813",
+   "names": {
+    "en": "Kyrgyzstan",
+    "ar": "قرغيزستان",
+    "fr": "Kirghizistan",
+    "es": "Kirguistán"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/kg.png",
+    "png_large": "https://flagcdn.com/w320/kg.png",
+    "svg": "https://flagcdn.com/kg.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "la",
+   "iso3": "LAO",
+   "wikidata": "Q819",
+   "names": {
+    "en": "Laos",
+    "ar": "لاوس",
+    "fr": "Laos",
+    "es": "Laos"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/la.png",
+    "png_large": "https://flagcdn.com/w320/la.png",
+    "svg": "https://flagcdn.com/la.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "lv",
+   "iso3": "LVA",
+   "wikidata": "Q211",
+   "names": {
+    "en": "Latvia",
+    "ar": "لاتفيا",
+    "fr": "Lettonie",
+    "es": "Letonia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/lv.png",
+    "png_large": "https://flagcdn.com/w320/lv.png",
+    "svg": "https://flagcdn.com/lv.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "lb",
+   "iso3": "LBN",
+   "wikidata": "Q822",
+   "names": {
+    "en": "Lebanon",
+    "ar": "لبنان",
+    "fr": "Liban",
+    "es": "Líbano"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/lb.png",
+    "png_large": "https://flagcdn.com/w320/lb.png",
+    "svg": "https://flagcdn.com/lb.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ls",
+   "iso3": "LSO",
+   "wikidata": "Q1013",
+   "names": {
+    "en": "Lesotho",
+    "ar": "ليسوتو",
+    "fr": "Lesotho",
+    "es": "Lesoto"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ls.png",
+    "png_large": "https://flagcdn.com/w320/ls.png",
+    "svg": "https://flagcdn.com/ls.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "lr",
+   "iso3": "LBR",
+   "wikidata": "Q1014",
+   "names": {
+    "en": "Liberia",
+    "ar": "ليبيريا",
+    "fr": "Liberia",
+    "es": "Liberia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/lr.png",
+    "png_large": "https://flagcdn.com/w320/lr.png",
+    "svg": "https://flagcdn.com/lr.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ly",
+   "iso3": "LBY",
+   "wikidata": "Q1016",
+   "names": {
+    "en": "Libya",
+    "ar": "ليبيا",
+    "fr": "Libye",
+    "es": "Libia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ly.png",
+    "png_large": "https://flagcdn.com/w320/ly.png",
+    "svg": "https://flagcdn.com/ly.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "li",
+   "iso3": "LIE",
+   "wikidata": "Q347",
+   "names": {
+    "en": "Liechtenstein",
+    "ar": "ليختنشتاين",
+    "fr": "Liechtenstein",
+    "es": "Liechtenstein"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/li.png",
+    "png_large": "https://flagcdn.com/w320/li.png",
+    "svg": "https://flagcdn.com/li.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "lt",
+   "iso3": "LTU",
+   "wikidata": "Q37",
+   "names": {
+    "en": "Lithuania",
+    "ar": "لتوانيا",
+    "fr": "Lituanie",
+    "es": "Lituania"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/lt.png",
+    "png_large": "https://flagcdn.com/w320/lt.png",
+    "svg": "https://flagcdn.com/lt.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "lu",
+   "iso3": "LUX",
+   "wikidata": "Q32",
+   "names": {
+    "en": "Luxembourg",
+    "ar": "لوكسمبورغ",
+    "fr": "Luxembourg",
+    "es": "Luxemburgo"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/lu.png",
+    "png_large": "https://flagcdn.com/w320/lu.png",
+    "svg": "https://flagcdn.com/lu.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mo",
+   "iso3": "MAC",
+   "wikidata": "Q14773",
+   "names": {
+    "en": "Macau",
+    "ar": "ماكاو",
+    "fr": "Macao",
+    "es": "Macao"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mo.png",
+    "png_large": "https://flagcdn.com/w320/mo.png",
+    "svg": "https://flagcdn.com/mo.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mg",
+   "iso3": "MDG",
+   "wikidata": "Q1019",
+   "names": {
+    "en": "Madagascar",
+    "ar": "مدغشقر",
+    "fr": "Madagascar",
+    "es": "Madagascar"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mg.png",
+    "png_large": "https://flagcdn.com/w320/mg.png",
+    "svg": "https://flagcdn.com/mg.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mw",
+   "iso3": "MWI",
+   "wikidata": "Q1020",
+   "names": {
+    "en": "Malawi",
+    "ar": "ملاوي",
+    "fr": "Malawi",
+    "es": "Malaui"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mw.png",
+    "png_large": "https://flagcdn.com/w320/mw.png",
+    "svg": "https://flagcdn.com/mw.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "my",
+   "iso3": "MYS",
+   "wikidata": "Q833",
+   "names": {
+    "en": "Malaysia",
+    "ar": "ماليزيا",
+    "fr": "Malaisie",
+    "es": "Malasia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/my.png",
+    "png_large": "https://flagcdn.com/w320/my.png",
+    "svg": "https://flagcdn.com/my.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mv",
+   "iso3": "MDV",
+   "wikidata": "Q826",
+   "names": {
+    "en": "Maldives",
+    "ar": "المالديف",
+    "fr": "Maldives",
+    "es": "Maldivas"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mv.png",
+    "png_large": "https://flagcdn.com/w320/mv.png",
+    "svg": "https://flagcdn.com/mv.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ml",
+   "iso3": "MLI",
+   "wikidata": "Q912",
+   "names": {
+    "en": "Mali",
+    "ar": "مالي",
+    "fr": "Mali",
+    "es": "Mali"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ml.png",
+    "png_large": "https://flagcdn.com/w320/ml.png",
+    "svg": "https://flagcdn.com/ml.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mt",
+   "iso3": "MLT",
+   "wikidata": "Q233",
+   "names": {
+    "en": "Malta",
+    "ar": "مالطا",
+    "fr": "Malte",
+    "es": "Malta"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mt.png",
+    "png_large": "https://flagcdn.com/w320/mt.png",
+    "svg": "https://flagcdn.com/mt.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mh",
+   "iso3": "MHL",
+   "wikidata": "Q709",
+   "names": {
+    "en": "Marshall Islands",
+    "ar": "جزر مارشال",
+    "fr": "Îles Marshall",
+    "es": "Islas Marshall"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mh.png",
+    "png_large": "https://flagcdn.com/w320/mh.png",
+    "svg": "https://flagcdn.com/mh.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mq",
+   "iso3": "MTQ",
+   "wikidata": "Q17054",
+   "names": {
+    "en": "Martinique",
+    "ar": "مارتينيك",
+    "fr": "Martinique",
+    "es": "Martinica"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mq.png",
+    "png_large": "https://flagcdn.com/w320/mq.png",
+    "svg": "https://flagcdn.com/mq.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mr",
+   "iso3": "MRT",
+   "wikidata": "Q1025",
+   "names": {
+    "en": "Mauritania",
+    "ar": "موريتانيا",
+    "fr": "Mauritanie",
+    "es": "Mauritania"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mr.png",
+    "png_large": "https://flagcdn.com/w320/mr.png",
+    "svg": "https://flagcdn.com/mr.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mu",
+   "iso3": "MUS",
+   "wikidata": "Q1027",
+   "names": {
+    "en": "Mauritius",
+    "ar": "موريشيوس",
+    "fr": "Maurice",
+    "es": "Mauricio"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mu.png",
+    "png_large": "https://flagcdn.com/w320/mu.png",
+    "svg": "https://flagcdn.com/mu.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "yt",
+   "iso3": "MYT",
+   "wikidata": "Q17063",
+   "names": {
+    "en": "Mayotte",
+    "ar": "مايوت",
+    "fr": "Mayotte",
+    "es": "Mayotte"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/yt.png",
+    "png_large": "https://flagcdn.com/w320/yt.png",
+    "svg": "https://flagcdn.com/yt.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mx",
+   "iso3": "MEX",
+   "wikidata": "Q96",
+   "names": {
+    "en": "Mexico",
+    "ar": "المكسيك",
+    "fr": "Mexique",
+    "es": "México"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mx.png",
+    "png_large": "https://flagcdn.com/w320/mx.png",
+    "svg": "https://flagcdn.com/mx.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "md",
+   "iso3": "MDA",
+   "wikidata": "Q217",
+   "names": {
+    "en": "Moldova",
+    "ar": "مولدوفا",
+    "fr": "Moldavie",
+    "es": "Moldavia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/md.png",
+    "png_large": "https://flagcdn.com/w320/md.png",
+    "svg": "https://flagcdn.com/md.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mc",
+   "iso3": "MCO",
+   "wikidata": "Q235",
+   "names": {
+    "en": "Monaco",
+    "ar": "موناكو",
+    "fr": "Monaco",
+    "es": "Mónaco"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mc.png",
+    "png_large": "https://flagcdn.com/w320/mc.png",
+    "svg": "https://flagcdn.com/mc.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mn",
+   "iso3": "MNG",
+   "wikidata": "Q711",
+   "names": {
+    "en": "Mongolia",
+    "ar": "منغوليا",
+    "fr": "Mongolie",
+    "es": "Mongolia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mn.png",
+    "png_large": "https://flagcdn.com/w320/mn.png",
+    "svg": "https://flagcdn.com/mn.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "me",
+   "iso3": "MNE",
+   "wikidata": "Q236",
+   "names": {
+    "en": "Montenegro",
+    "ar": "الجبل الأسود",
+    "fr": "Monténégro",
+    "es": "Montenegro"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/me.png",
+    "png_large": "https://flagcdn.com/w320/me.png",
+    "svg": "https://flagcdn.com/me.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ms",
+   "iso3": "MSR",
+   "wikidata": "Q13353",
+   "names": {
+    "en": "Montserrat",
+    "ar": "مونتسيرات",
+    "fr": "Montserrat",
+    "es": "Montserrat"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ms.png",
+    "png_large": "https://flagcdn.com/w320/ms.png",
+    "svg": "https://flagcdn.com/ms.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ma",
+   "iso3": "MAR",
+   "wikidata": "Q1028",
+   "names": {
+    "en": "Morocco",
+    "ar": "المغرب",
+    "fr": "Maroc",
+    "es": "Marruecos"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ma.png",
+    "png_large": "https://flagcdn.com/w320/ma.png",
+    "svg": "https://flagcdn.com/ma.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mz",
+   "iso3": "MOZ",
+   "wikidata": "Q1029",
+   "names": {
+    "en": "Mozambique",
+    "ar": "موزمبيق",
+    "fr": "Mozambique",
+    "es": "Mozambique"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mz.png",
+    "png_large": "https://flagcdn.com/w320/mz.png",
+    "svg": "https://flagcdn.com/mz.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mm",
+   "iso3": "MMR",
+   "wikidata": "Q836",
+   "names": {
+    "en": "Myanmar",
+    "ar": "ميانمار",
+    "fr": "Birmanie",
+    "es": "Birmania"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mm.png",
+    "png_large": "https://flagcdn.com/w320/mm.png",
+    "svg": "https://flagcdn.com/mm.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "na",
+   "iso3": "NAM",
+   "wikidata": "Q1030",
+   "names": {
+    "en": "Namibia",
+    "ar": "ناميبيا",
+    "fr": "Namibie",
+    "es": "Namibia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/na.png",
+    "png_large": "https://flagcdn.com/w320/na.png",
+    "svg": "https://flagcdn.com/na.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "nr",
+   "iso3": "NRU",
+   "wikidata": "Q697",
+   "names": {
+    "en": "Nauru",
+    "ar": "ناورو",
+    "fr": "Nauru",
+    "es": "Nauru"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/nr.png",
+    "png_large": "https://flagcdn.com/w320/nr.png",
+    "svg": "https://flagcdn.com/nr.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "np",
+   "iso3": "NPL",
+   "wikidata": "Q837",
+   "names": {
+    "en": "Nepal",
+    "ar": "نيبال",
+    "fr": "Népal",
+    "es": "Nepal"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/np.png",
+    "png_large": "https://flagcdn.com/w320/np.png",
+    "svg": "https://flagcdn.com/np.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "nc",
+   "iso3": "NCL",
+   "wikidata": "Q33788",
+   "names": {
+    "en": "New Caledonia",
+    "ar": "كاليدونيا الجديدة",
+    "fr": "Nouvelle-Calédonie",
+    "es": "Nueva Caledonia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/nc.png",
+    "png_large": "https://flagcdn.com/w320/nc.png",
+    "svg": "https://flagcdn.com/nc.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "nz",
+   "iso3": "NZL",
+   "wikidata": "Q664",
+   "names": {
+    "en": "New Zealand",
+    "ar": "نيوزيلندا",
+    "fr": "Nouvelle-Zélande",
+    "es": "Nueva Zelanda"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/nz.png",
+    "png_large": "https://flagcdn.com/w320/nz.png",
+    "svg": "https://flagcdn.com/nz.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ni",
+   "iso3": "NIC",
+   "wikidata": "Q811",
+   "names": {
+    "en": "Nicaragua",
+    "ar": "نيكاراغوا",
+    "fr": "Nicaragua",
+    "es": "Nicaragua"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ni.png",
+    "png_large": "https://flagcdn.com/w320/ni.png",
+    "svg": "https://flagcdn.com/ni.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ne",
+   "iso3": "NER",
+   "wikidata": "Q1032",
+   "names": {
+    "en": "Niger",
+    "ar": "النيجر",
+    "fr": "Niger",
+    "es": "Níger"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ne.png",
+    "png_large": "https://flagcdn.com/w320/ne.png",
+    "svg": "https://flagcdn.com/ne.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ng",
+   "iso3": "NGA",
+   "wikidata": "Q1033",
+   "names": {
+    "en": "Nigeria",
+    "ar": "نيجيريا",
+    "fr": "Nigeria",
+    "es": "Nigeria"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ng.png",
+    "png_large": "https://flagcdn.com/w320/ng.png",
+    "svg": "https://flagcdn.com/ng.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "nu",
+   "iso3": "NIU",
+   "wikidata": "Q34020",
+   "names": {
+    "en": "Niue",
+    "ar": "نييوي",
+    "fr": "Niue",
+    "es": "Niue"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/nu.png",
+    "png_large": "https://flagcdn.com/w320/nu.png",
+    "svg": "https://flagcdn.com/nu.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "nf",
+   "iso3": "NFK",
+   "wikidata": "Q31057",
+   "names": {
+    "en": "Norfolk Island",
+    "ar": "جزيرة نورفولك",
+    "fr": "île Norfolk",
+    "es": "Isla Norfolk"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/nf.png",
+    "png_large": "https://flagcdn.com/w320/nf.png",
+    "svg": "https://flagcdn.com/nf.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "kp",
+   "iso3": "PRK",
+   "wikidata": "Q423",
+   "names": {
+    "en": "North Korea",
+    "ar": "كوريا الشمالية",
+    "fr": "Corée du Nord",
+    "es": "Corea del Norte"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/kp.png",
+    "png_large": "https://flagcdn.com/w320/kp.png",
+    "svg": "https://flagcdn.com/kp.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mk",
+   "iso3": "MKD",
+   "wikidata": "Q221",
+   "names": {
+    "en": "North Macedonia",
+    "ar": "مقدونيا الشمالية",
+    "fr": "Macédoine du Nord",
+    "es": "Macedonia del Norte"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mk.png",
+    "png_large": "https://flagcdn.com/w320/mk.png",
+    "svg": "https://flagcdn.com/mk.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gb-nir",
+   "iso3": null,
+   "wikidata": null,
+   "names": {
+    "en": "Northern Ireland",
+    "ar": "أيرلندا الشمالية",
+    "fr": "Irlande du Nord",
+    "es": "Irlanda del Norte"
+   },
+   "kind": "football-nation",
+   "flag": {
+    "png": "https://flagcdn.com/w80/gb-nir.png",
+    "png_large": "https://flagcdn.com/w320/gb-nir.png",
+    "svg": "https://flagcdn.com/gb-nir.svg"
+   }
+  },
+  {
+   "code": "mp",
+   "iso3": "MNP",
+   "wikidata": "Q16644",
+   "names": {
+    "en": "Northern Mariana Islands",
+    "ar": "جزر ماريانا الشمالية",
+    "fr": "îles Mariannes du Nord",
+    "es": "Islas Marianas del Norte"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mp.png",
+    "png_large": "https://flagcdn.com/w320/mp.png",
+    "svg": "https://flagcdn.com/mp.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "no",
+   "iso3": "NOR",
+   "wikidata": "Q20",
+   "names": {
+    "en": "Norway",
+    "ar": "النرويج",
+    "fr": "Norvège",
+    "es": "Noruega"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/no.png",
+    "png_large": "https://flagcdn.com/w320/no.png",
+    "svg": "https://flagcdn.com/no.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "om",
+   "iso3": "OMN",
+   "wikidata": "Q842",
+   "names": {
+    "en": "Oman",
+    "ar": "سلطنة عمان",
+    "fr": "Oman",
+    "es": "Omán"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/om.png",
+    "png_large": "https://flagcdn.com/w320/om.png",
+    "svg": "https://flagcdn.com/om.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "pk",
+   "iso3": "PAK",
+   "wikidata": "Q843",
+   "names": {
+    "en": "Pakistan",
+    "ar": "باكستان",
+    "fr": "Pakistan",
+    "es": "Pakistán"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/pk.png",
+    "png_large": "https://flagcdn.com/w320/pk.png",
+    "svg": "https://flagcdn.com/pk.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "pw",
+   "iso3": "PLW",
+   "wikidata": "Q695",
+   "names": {
+    "en": "Palau",
+    "ar": "بالاو",
+    "fr": "Palaos",
+    "es": "Palaos"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/pw.png",
+    "png_large": "https://flagcdn.com/w320/pw.png",
+    "svg": "https://flagcdn.com/pw.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ps",
+   "iso3": "PSE",
+   "wikidata": "Q219060",
+   "names": {
+    "en": "Palestine",
+    "ar": "دولة فلسطين",
+    "fr": "État de Palestine",
+    "es": "Palestina"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ps.png",
+    "png_large": "https://flagcdn.com/w320/ps.png",
+    "svg": "https://flagcdn.com/ps.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "pa",
+   "iso3": "PAN",
+   "wikidata": "Q804",
+   "names": {
+    "en": "Panama",
+    "ar": "بنما",
+    "fr": "Panama",
+    "es": "Panamá"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/pa.png",
+    "png_large": "https://flagcdn.com/w320/pa.png",
+    "svg": "https://flagcdn.com/pa.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "pg",
+   "iso3": "PNG",
+   "wikidata": "Q691",
+   "names": {
+    "en": "Papua New Guinea",
+    "ar": "بابوا غينيا الجديدة",
+    "fr": "Papouasie-Nouvelle-Guinée",
+    "es": "Papúa Nueva Guinea"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/pg.png",
+    "png_large": "https://flagcdn.com/w320/pg.png",
+    "svg": "https://flagcdn.com/pg.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "py",
+   "iso3": "PRY",
+   "wikidata": "Q733",
+   "names": {
+    "en": "Paraguay",
+    "ar": "باراغواي",
+    "fr": "Paraguay",
+    "es": "Paraguay"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/py.png",
+    "png_large": "https://flagcdn.com/w320/py.png",
+    "svg": "https://flagcdn.com/py.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cn",
+   "iso3": "CHN",
+   "wikidata": "Q148",
+   "names": {
+    "en": "People's Republic of China",
+    "ar": "الصين",
+    "fr": "République populaire de Chine",
+    "es": "República Popular China"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cn.png",
+    "png_large": "https://flagcdn.com/w320/cn.png",
+    "svg": "https://flagcdn.com/cn.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "pe",
+   "iso3": "PER",
+   "wikidata": "Q419",
+   "names": {
+    "en": "Peru",
+    "ar": "بيرو",
+    "fr": "Pérou",
+    "es": "Perú"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/pe.png",
+    "png_large": "https://flagcdn.com/w320/pe.png",
+    "svg": "https://flagcdn.com/pe.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ph",
+   "iso3": "PHL",
+   "wikidata": "Q928",
+   "names": {
+    "en": "Philippines",
+    "ar": "الفلبين",
+    "fr": "Philippines",
+    "es": "Filipinas"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ph.png",
+    "png_large": "https://flagcdn.com/w320/ph.png",
+    "svg": "https://flagcdn.com/ph.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "pn",
+   "iso3": "PCN",
+   "wikidata": "Q35672",
+   "names": {
+    "en": "Pitcairn Islands",
+    "ar": "جزر بيتكيرن",
+    "fr": "îles Pitcairn",
+    "es": "Islas Pitcairn"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/pn.png",
+    "png_large": "https://flagcdn.com/w320/pn.png",
+    "svg": "https://flagcdn.com/pn.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "pl",
+   "iso3": "POL",
+   "wikidata": "Q36",
+   "names": {
+    "en": "Poland",
+    "ar": "بولندا",
+    "fr": "Pologne",
+    "es": "Polonia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/pl.png",
+    "png_large": "https://flagcdn.com/w320/pl.png",
+    "svg": "https://flagcdn.com/pl.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "pt",
+   "iso3": "PRT",
+   "wikidata": "Q45",
+   "names": {
+    "en": "Portugal",
+    "ar": "البرتغال",
+    "fr": "Portugal",
+    "es": "Portugal"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/pt.png",
+    "png_large": "https://flagcdn.com/w320/pt.png",
+    "svg": "https://flagcdn.com/pt.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "pr",
+   "iso3": "PRI",
+   "wikidata": "Q1183",
+   "names": {
+    "en": "Puerto Rico",
+    "ar": "بورتوريكو",
+    "fr": "Porto Rico",
+    "es": "Puerto Rico"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/pr.png",
+    "png_large": "https://flagcdn.com/w320/pr.png",
+    "svg": "https://flagcdn.com/pr.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "qa",
+   "iso3": "QAT",
+   "wikidata": "Q846",
+   "names": {
+    "en": "Qatar",
+    "ar": "قطر",
+    "fr": "Qatar",
+    "es": "Catar"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/qa.png",
+    "png_large": "https://flagcdn.com/w320/qa.png",
+    "svg": "https://flagcdn.com/qa.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cg",
+   "iso3": "COG",
+   "wikidata": "Q971",
+   "names": {
+    "en": "Republic of the Congo",
+    "ar": "جمهورية الكونغو",
+    "fr": "République du Congo",
+    "es": "Congo"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cg.png",
+    "png_large": "https://flagcdn.com/w320/cg.png",
+    "svg": "https://flagcdn.com/cg.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ro",
+   "iso3": "ROU",
+   "wikidata": "Q218",
+   "names": {
+    "en": "Romania",
+    "ar": "رومانيا",
+    "fr": "Roumanie",
+    "es": "Rumania"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ro.png",
+    "png_large": "https://flagcdn.com/w320/ro.png",
+    "svg": "https://flagcdn.com/ro.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ru",
+   "iso3": "RUS",
+   "wikidata": "Q159",
+   "names": {
+    "en": "Russia",
+    "ar": "روسيا",
+    "fr": "Russie",
+    "es": "Rusia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ru.png",
+    "png_large": "https://flagcdn.com/w320/ru.png",
+    "svg": "https://flagcdn.com/ru.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "rw",
+   "iso3": "RWA",
+   "wikidata": "Q1037",
+   "names": {
+    "en": "Rwanda",
+    "ar": "رواندا",
+    "fr": "Rwanda",
+    "es": "Ruanda"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/rw.png",
+    "png_large": "https://flagcdn.com/w320/rw.png",
+    "svg": "https://flagcdn.com/rw.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "re",
+   "iso3": "REU",
+   "wikidata": "Q17070",
+   "names": {
+    "en": "Réunion",
+    "ar": "ريونيون",
+    "fr": "La Réunion",
+    "es": "Reunión"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/re.png",
+    "png_large": "https://flagcdn.com/w320/re.png",
+    "svg": "https://flagcdn.com/re.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bl",
+   "iso3": "BLM",
+   "wikidata": "Q25362",
+   "names": {
+    "en": "Saint Barthélemy",
+    "ar": "سان بارتيلمي",
+    "fr": "Saint-Barthélemy",
+    "es": "San Bartolomé"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bl.png",
+    "png_large": "https://flagcdn.com/w320/bl.png",
+    "svg": "https://flagcdn.com/bl.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sh",
+   "iso3": "SHN",
+   "wikidata": "Q192184",
+   "names": {
+    "en": "Saint Helena, Ascension and Tristan da Cunha",
+    "ar": "سانت هيلانة وأسينشين وتريستان دا كونا",
+    "fr": "Sainte-Hélène, Ascension et Tristan da Cunha",
+    "es": "Santa Elena, Ascensión y Tristán de Acuña"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sh.png",
+    "png_large": "https://flagcdn.com/w320/sh.png",
+    "svg": "https://flagcdn.com/sh.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "kn",
+   "iso3": "KNA",
+   "wikidata": "Q763",
+   "names": {
+    "en": "Saint Kitts and Nevis",
+    "ar": "سانت كيتس ونيفيس",
+    "fr": "Saint-Christophe-et-Niévès",
+    "es": "San Cristóbal y Nieves"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/kn.png",
+    "png_large": "https://flagcdn.com/w320/kn.png",
+    "svg": "https://flagcdn.com/kn.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "lc",
+   "iso3": "LCA",
+   "wikidata": "Q760",
+   "names": {
+    "en": "Saint Lucia",
+    "ar": "سانت لوسيا",
+    "fr": "Sainte-Lucie",
+    "es": "Santa Lucía"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/lc.png",
+    "png_large": "https://flagcdn.com/w320/lc.png",
+    "svg": "https://flagcdn.com/lc.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "pm",
+   "iso3": "SPM",
+   "wikidata": "Q34617",
+   "names": {
+    "en": "Saint Pierre and Miquelon",
+    "ar": "سان بيير وميكلون",
+    "fr": "Saint-Pierre-et-Miquelon",
+    "es": "San Pedro y Miquelón"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/pm.png",
+    "png_large": "https://flagcdn.com/w320/pm.png",
+    "svg": "https://flagcdn.com/pm.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "vc",
+   "iso3": "VCT",
+   "wikidata": "Q757",
+   "names": {
+    "en": "Saint Vincent and the Grenadines",
+    "ar": "سانت فينسنت والغرينادين",
+    "fr": "Saint-Vincent-et-les-Grenadines",
+    "es": "San Vicente y las Granadinas"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/vc.png",
+    "png_large": "https://flagcdn.com/w320/vc.png",
+    "svg": "https://flagcdn.com/vc.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "mf",
+   "iso3": "MAF",
+   "wikidata": "Q126125",
+   "names": {
+    "en": "Saint-Martin",
+    "ar": "تجمع سان مارتين",
+    "fr": "Saint-Martin",
+    "es": "San Martín"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/mf.png",
+    "png_large": "https://flagcdn.com/w320/mf.png",
+    "svg": "https://flagcdn.com/mf.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ws",
+   "iso3": "WSM",
+   "wikidata": "Q683",
+   "names": {
+    "en": "Samoa",
+    "ar": "ساموا",
+    "fr": "Samoa",
+    "es": "Samoa"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ws.png",
+    "png_large": "https://flagcdn.com/w320/ws.png",
+    "svg": "https://flagcdn.com/ws.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sm",
+   "iso3": "SMR",
+   "wikidata": "Q238",
+   "names": {
+    "en": "San Marino",
+    "ar": "سان مارينو",
+    "fr": "Saint-Marin",
+    "es": "San Marino"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sm.png",
+    "png_large": "https://flagcdn.com/w320/sm.png",
+    "svg": "https://flagcdn.com/sm.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "cq",
+   "iso3": "CRQ",
+   "wikidata": "Q3405693",
+   "names": {
+    "en": "Sark",
+    "ar": "سارك",
+    "fr": "Sercq",
+    "es": "Sark"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/cq.png",
+    "png_large": "https://flagcdn.com/w320/cq.png",
+    "svg": "https://flagcdn.com/cq.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sa",
+   "iso3": "SAU",
+   "wikidata": "Q851",
+   "names": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية",
+    "fr": "Arabie saoudite",
+    "es": "Arabia Saudí"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sa.png",
+    "png_large": "https://flagcdn.com/w320/sa.png",
+    "svg": "https://flagcdn.com/sa.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gb-sct",
+   "iso3": null,
+   "wikidata": null,
+   "names": {
+    "en": "Scotland",
+    "ar": "اسكتلندا",
+    "fr": "Écosse",
+    "es": "Escocia"
+   },
+   "kind": "football-nation",
+   "flag": {
+    "png": "https://flagcdn.com/w80/gb-sct.png",
+    "png_large": "https://flagcdn.com/w320/gb-sct.png",
+    "svg": "https://flagcdn.com/gb-sct.svg"
+   }
+  },
+  {
+   "code": "sn",
+   "iso3": "SEN",
+   "wikidata": "Q1041",
+   "names": {
+    "en": "Senegal",
+    "ar": "السنغال",
+    "fr": "Sénégal",
+    "es": "Senegal"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sn.png",
+    "png_large": "https://flagcdn.com/w320/sn.png",
+    "svg": "https://flagcdn.com/sn.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "rs",
+   "iso3": "SRB",
+   "wikidata": "Q403",
+   "names": {
+    "en": "Serbia",
+    "ar": "صربيا",
+    "fr": "Serbie",
+    "es": "Serbia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/rs.png",
+    "png_large": "https://flagcdn.com/w320/rs.png",
+    "svg": "https://flagcdn.com/rs.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sc",
+   "iso3": "SYC",
+   "wikidata": "Q1042",
+   "names": {
+    "en": "Seychelles",
+    "ar": "سيشل",
+    "fr": "Seychelles",
+    "es": "Seychelles"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sc.png",
+    "png_large": "https://flagcdn.com/w320/sc.png",
+    "svg": "https://flagcdn.com/sc.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sl",
+   "iso3": "SLE",
+   "wikidata": "Q1044",
+   "names": {
+    "en": "Sierra Leone",
+    "ar": "سيراليون",
+    "fr": "Sierra Leone",
+    "es": "Sierra Leona"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sl.png",
+    "png_large": "https://flagcdn.com/w320/sl.png",
+    "svg": "https://flagcdn.com/sl.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sg",
+   "iso3": "SGP",
+   "wikidata": "Q334",
+   "names": {
+    "en": "Singapore",
+    "ar": "سنغافورة",
+    "fr": "Singapour",
+    "es": "Singapur"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sg.png",
+    "png_large": "https://flagcdn.com/w320/sg.png",
+    "svg": "https://flagcdn.com/sg.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sx",
+   "iso3": "SXM",
+   "wikidata": "Q26273",
+   "names": {
+    "en": "Sint Maarten",
+    "ar": "سينت مارتن",
+    "fr": "Saint-Martin",
+    "es": "San Martín"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sx.png",
+    "png_large": "https://flagcdn.com/w320/sx.png",
+    "svg": "https://flagcdn.com/sx.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sk",
+   "iso3": "SVK",
+   "wikidata": "Q214",
+   "names": {
+    "en": "Slovakia",
+    "ar": "سلوفاكيا",
+    "fr": "Slovaquie",
+    "es": "Eslovaquia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sk.png",
+    "png_large": "https://flagcdn.com/w320/sk.png",
+    "svg": "https://flagcdn.com/sk.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "si",
+   "iso3": "SVN",
+   "wikidata": "Q215",
+   "names": {
+    "en": "Slovenia",
+    "ar": "سلوفينيا",
+    "fr": "Slovénie",
+    "es": "Eslovenia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/si.png",
+    "png_large": "https://flagcdn.com/w320/si.png",
+    "svg": "https://flagcdn.com/si.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sb",
+   "iso3": "SLB",
+   "wikidata": "Q685",
+   "names": {
+    "en": "Solomon Islands",
+    "ar": "جزر سليمان",
+    "fr": "Îles Salomon",
+    "es": "Islas Salomón"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sb.png",
+    "png_large": "https://flagcdn.com/w320/sb.png",
+    "svg": "https://flagcdn.com/sb.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "so",
+   "iso3": "SOM",
+   "wikidata": "Q1045",
+   "names": {
+    "en": "Somalia",
+    "ar": "الصومال",
+    "fr": "Somalie",
+    "es": "Somalia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/so.png",
+    "png_large": "https://flagcdn.com/w320/so.png",
+    "svg": "https://flagcdn.com/so.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "za",
+   "iso3": "ZAF",
+   "wikidata": "Q258",
+   "names": {
+    "en": "South Africa",
+    "ar": "جنوب إفريقيا",
+    "fr": "Afrique du Sud",
+    "es": "Sudáfrica"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/za.png",
+    "png_large": "https://flagcdn.com/w320/za.png",
+    "svg": "https://flagcdn.com/za.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gs",
+   "iso3": "SGS",
+   "wikidata": "Q35086",
+   "names": {
+    "en": "South Georgia and the South Sandwich Islands",
+    "ar": "جورجيا الجنوبية وجزر ساندويتش الجنوبية",
+    "fr": "Géorgie du Sud-et-les Îles Sandwich du Sud",
+    "es": "Islas Georgias del Sur y Sandwich del Sur"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gs.png",
+    "png_large": "https://flagcdn.com/w320/gs.png",
+    "svg": "https://flagcdn.com/gs.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "kr",
+   "iso3": "KOR",
+   "wikidata": "Q884",
+   "names": {
+    "en": "South Korea",
+    "ar": "كوريا الجنوبية",
+    "fr": "Corée du Sud",
+    "es": "Corea del Sur"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/kr.png",
+    "png_large": "https://flagcdn.com/w320/kr.png",
+    "svg": "https://flagcdn.com/kr.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ss",
+   "iso3": "SSD",
+   "wikidata": "Q958",
+   "names": {
+    "en": "South Sudan",
+    "ar": "جنوب السودان",
+    "fr": "Soudan du Sud",
+    "es": "Sudán del Sur"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ss.png",
+    "png_large": "https://flagcdn.com/w320/ss.png",
+    "svg": "https://flagcdn.com/ss.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "es",
+   "iso3": "ESP",
+   "wikidata": "Q29",
+   "names": {
+    "en": "Spain",
+    "ar": "إسبانيا",
+    "fr": "Espagne",
+    "es": "España"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/es.png",
+    "png_large": "https://flagcdn.com/w320/es.png",
+    "svg": "https://flagcdn.com/es.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "lk",
+   "iso3": "LKA",
+   "wikidata": "Q854",
+   "names": {
+    "en": "Sri Lanka",
+    "ar": "سريلانكا",
+    "fr": "Sri Lanka",
+    "es": "Sri Lanka"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/lk.png",
+    "png_large": "https://flagcdn.com/w320/lk.png",
+    "svg": "https://flagcdn.com/lk.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sd",
+   "iso3": "SDN",
+   "wikidata": "Q1049",
+   "names": {
+    "en": "Sudan",
+    "ar": "السودان",
+    "fr": "Soudan",
+    "es": "Sudán"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sd.png",
+    "png_large": "https://flagcdn.com/w320/sd.png",
+    "svg": "https://flagcdn.com/sd.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sr",
+   "iso3": "SUR",
+   "wikidata": "Q730",
+   "names": {
+    "en": "Suriname",
+    "ar": "سورينام",
+    "fr": "Suriname",
+    "es": "Surinam"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sr.png",
+    "png_large": "https://flagcdn.com/w320/sr.png",
+    "svg": "https://flagcdn.com/sr.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sj",
+   "iso3": "SJM",
+   "wikidata": "Q842829",
+   "names": {
+    "en": "Svalbard and Jan Mayen",
+    "ar": "سفالبارد ويان ماين",
+    "fr": "Svalbard et Jan Mayen",
+    "es": "Svalbard y Jan Mayen"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sj.png",
+    "png_large": "https://flagcdn.com/w320/sj.png",
+    "svg": "https://flagcdn.com/sj.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "se",
+   "iso3": "SWE",
+   "wikidata": "Q34",
+   "names": {
+    "en": "Sweden",
+    "ar": "السويد",
+    "fr": "Suède",
+    "es": "Suecia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/se.png",
+    "png_large": "https://flagcdn.com/w320/se.png",
+    "svg": "https://flagcdn.com/se.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ch",
+   "iso3": "CHE",
+   "wikidata": "Q39",
+   "names": {
+    "en": "Switzerland",
+    "ar": "سويسرا",
+    "fr": "Suisse",
+    "es": "Suiza"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ch.png",
+    "png_large": "https://flagcdn.com/w320/ch.png",
+    "svg": "https://flagcdn.com/ch.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "sy",
+   "iso3": "SYR",
+   "wikidata": "Q858",
+   "names": {
+    "en": "Syria",
+    "ar": "سوريا",
+    "fr": "Syrie",
+    "es": "Siria"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/sy.png",
+    "png_large": "https://flagcdn.com/w320/sy.png",
+    "svg": "https://flagcdn.com/sy.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "st",
+   "iso3": "STP",
+   "wikidata": "Q1039",
+   "names": {
+    "en": "São Tomé and Príncipe",
+    "ar": "ساو تومي وبرينسيب",
+    "fr": "Sao Tomé-et-Principe",
+    "es": "Santo Tomé y Príncipe"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/st.png",
+    "png_large": "https://flagcdn.com/w320/st.png",
+    "svg": "https://flagcdn.com/st.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "tw",
+   "iso3": "TWN",
+   "wikidata": "Q865",
+   "names": {
+    "en": "Taiwan",
+    "ar": "تايوان",
+    "fr": "Taïwan",
+    "es": "República de China"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/tw.png",
+    "png_large": "https://flagcdn.com/w320/tw.png",
+    "svg": "https://flagcdn.com/tw.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "tj",
+   "iso3": "TJK",
+   "wikidata": "Q863",
+   "names": {
+    "en": "Tajikistan",
+    "ar": "طاجيكستان",
+    "fr": "Tadjikistan",
+    "es": "Tayikistán"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/tj.png",
+    "png_large": "https://flagcdn.com/w320/tj.png",
+    "svg": "https://flagcdn.com/tj.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "tz",
+   "iso3": "TZA",
+   "wikidata": "Q924",
+   "names": {
+    "en": "Tanzania",
+    "ar": "تنزانيا",
+    "fr": "Tanzanie",
+    "es": "Tanzania"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/tz.png",
+    "png_large": "https://flagcdn.com/w320/tz.png",
+    "svg": "https://flagcdn.com/tz.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "th",
+   "iso3": "THA",
+   "wikidata": "Q869",
+   "names": {
+    "en": "Thailand",
+    "ar": "تايلاند",
+    "fr": "Thaïlande",
+    "es": "Tailandia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/th.png",
+    "png_large": "https://flagcdn.com/w320/th.png",
+    "svg": "https://flagcdn.com/th.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "bs",
+   "iso3": "BHS",
+   "wikidata": "Q778",
+   "names": {
+    "en": "The Bahamas",
+    "ar": "جزر البهاما",
+    "fr": "Bahamas",
+    "es": "Bahamas"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/bs.png",
+    "png_large": "https://flagcdn.com/w320/bs.png",
+    "svg": "https://flagcdn.com/bs.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gm",
+   "iso3": "GMB",
+   "wikidata": "Q1005",
+   "names": {
+    "en": "The Gambia",
+    "ar": "غامبيا",
+    "fr": "Gambie",
+    "es": "Gambia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gm.png",
+    "png_large": "https://flagcdn.com/w320/gm.png",
+    "svg": "https://flagcdn.com/gm.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "tl",
+   "iso3": "TLS",
+   "wikidata": "Q574",
+   "names": {
+    "en": "Timor-Leste",
+    "ar": "تيمور الشرقية",
+    "fr": "Timor oriental",
+    "es": "Timor Oriental"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/tl.png",
+    "png_large": "https://flagcdn.com/w320/tl.png",
+    "svg": "https://flagcdn.com/tl.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "tg",
+   "iso3": "TGO",
+   "wikidata": "Q945",
+   "names": {
+    "en": "Togo",
+    "ar": "توغو",
+    "fr": "Togo",
+    "es": "Togo"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/tg.png",
+    "png_large": "https://flagcdn.com/w320/tg.png",
+    "svg": "https://flagcdn.com/tg.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "tk",
+   "iso3": "TKL",
+   "wikidata": "Q36823",
+   "names": {
+    "en": "Tokelau",
+    "ar": "توكيلاو",
+    "fr": "Tokelau",
+    "es": "Tokelau"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/tk.png",
+    "png_large": "https://flagcdn.com/w320/tk.png",
+    "svg": "https://flagcdn.com/tk.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "to",
+   "iso3": "TON",
+   "wikidata": "Q678",
+   "names": {
+    "en": "Tonga",
+    "ar": "تونغا",
+    "fr": "Tonga",
+    "es": "Tonga"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/to.png",
+    "png_large": "https://flagcdn.com/w320/to.png",
+    "svg": "https://flagcdn.com/to.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "tt",
+   "iso3": "TTO",
+   "wikidata": "Q754",
+   "names": {
+    "en": "Trinidad and Tobago",
+    "ar": "ترينيداد وتوباغو",
+    "fr": "Trinité-et-Tobago",
+    "es": "Trinidad y Tobago"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/tt.png",
+    "png_large": "https://flagcdn.com/w320/tt.png",
+    "svg": "https://flagcdn.com/tt.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ta",
+   "iso3": null,
+   "wikidata": "Q34625512",
+   "names": {
+    "en": "Tristan da Cunha",
+    "ar": null,
+    "fr": "Île Tristan da Cunha",
+    "es": null
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ta.png",
+    "png_large": "https://flagcdn.com/w320/ta.png",
+    "svg": "https://flagcdn.com/ta.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "tn",
+   "iso3": "TUN",
+   "wikidata": "Q948",
+   "names": {
+    "en": "Tunisia",
+    "ar": "تونس",
+    "fr": "Tunisie",
+    "es": "Túnez"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/tn.png",
+    "png_large": "https://flagcdn.com/w320/tn.png",
+    "svg": "https://flagcdn.com/tn.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "tr",
+   "iso3": "TUR",
+   "wikidata": "Q43",
+   "names": {
+    "en": "Turkey",
+    "ar": "تركيا",
+    "fr": "Turquie",
+    "es": "Turquía"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/tr.png",
+    "png_large": "https://flagcdn.com/w320/tr.png",
+    "svg": "https://flagcdn.com/tr.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "tm",
+   "iso3": "TKM",
+   "wikidata": "Q874",
+   "names": {
+    "en": "Turkmenistan",
+    "ar": "تركمانستان",
+    "fr": "Turkménistan",
+    "es": "Turkmenistán"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/tm.png",
+    "png_large": "https://flagcdn.com/w320/tm.png",
+    "svg": "https://flagcdn.com/tm.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "tc",
+   "iso3": "TCA",
+   "wikidata": "Q18221",
+   "names": {
+    "en": "Turks and Caicos Islands",
+    "ar": "جزر توركس وكيكوس",
+    "fr": "Îles Turques et Caïques",
+    "es": "Islas Turcas y Caicos"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/tc.png",
+    "png_large": "https://flagcdn.com/w320/tc.png",
+    "svg": "https://flagcdn.com/tc.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "tv",
+   "iso3": "TUV",
+   "wikidata": "Q672",
+   "names": {
+    "en": "Tuvalu",
+    "ar": "توفالو",
+    "fr": "Tuvalu",
+    "es": "Tuvalu"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/tv.png",
+    "png_large": "https://flagcdn.com/w320/tv.png",
+    "svg": "https://flagcdn.com/tv.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ug",
+   "iso3": "UGA",
+   "wikidata": "Q1036",
+   "names": {
+    "en": "Uganda",
+    "ar": "أوغندا",
+    "fr": "Ouganda",
+    "es": "Uganda"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ug.png",
+    "png_large": "https://flagcdn.com/w320/ug.png",
+    "svg": "https://flagcdn.com/ug.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ua",
+   "iso3": "UKR",
+   "wikidata": "Q212",
+   "names": {
+    "en": "Ukraine",
+    "ar": "أوكرانيا",
+    "fr": "Ukraine",
+    "es": "Ucrania"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ua.png",
+    "png_large": "https://flagcdn.com/w320/ua.png",
+    "svg": "https://flagcdn.com/ua.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ae",
+   "iso3": "ARE",
+   "wikidata": "Q878",
+   "names": {
+    "en": "United Arab Emirates",
+    "ar": "الإمارات العربية المتحدة",
+    "fr": "Émirats arabes unis",
+    "es": "Emiratos Árabes Unidos"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ae.png",
+    "png_large": "https://flagcdn.com/w320/ae.png",
+    "svg": "https://flagcdn.com/ae.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gb",
+   "iso3": "GBR",
+   "wikidata": "Q145",
+   "names": {
+    "en": "United Kingdom",
+    "ar": "المملكة المتحدة",
+    "fr": "Royaume-Uni",
+    "es": "Reino Unido"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/gb.png",
+    "png_large": "https://flagcdn.com/w320/gb.png",
+    "svg": "https://flagcdn.com/gb.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "us",
+   "iso3": "USA",
+   "wikidata": "Q30",
+   "names": {
+    "en": "United States",
+    "ar": "الولايات المتحدة",
+    "fr": "États-Unis",
+    "es": "Estados Unidos"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/us.png",
+    "png_large": "https://flagcdn.com/w320/us.png",
+    "svg": "https://flagcdn.com/us.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "um",
+   "iso3": "UMI",
+   "wikidata": "Q16645",
+   "names": {
+    "en": "United States Minor Outlying Islands",
+    "ar": "جزر الولايات المتحدة الصغيرة النائية",
+    "fr": "îles mineures éloignées des États-Unis",
+    "es": "Islas ultramarinas de Estados Unidos"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/um.png",
+    "png_large": "https://flagcdn.com/w320/um.png",
+    "svg": "https://flagcdn.com/um.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "vi",
+   "iso3": "VIR",
+   "wikidata": "Q11703",
+   "names": {
+    "en": "United States Virgin Islands",
+    "ar": "جزر العذراء الولايات المتحدة",
+    "fr": "îles Vierges des États-Unis",
+    "es": "Islas Vírgenes de los Estados Unidos"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/vi.png",
+    "png_large": "https://flagcdn.com/w320/vi.png",
+    "svg": "https://flagcdn.com/vi.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "uy",
+   "iso3": "URY",
+   "wikidata": "Q77",
+   "names": {
+    "en": "Uruguay",
+    "ar": "الأوروغواي",
+    "fr": "Uruguay",
+    "es": "Uruguay"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/uy.png",
+    "png_large": "https://flagcdn.com/w320/uy.png",
+    "svg": "https://flagcdn.com/uy.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "uz",
+   "iso3": "UZB",
+   "wikidata": "Q265",
+   "names": {
+    "en": "Uzbekistan",
+    "ar": "أوزبكستان",
+    "fr": "Ouzbékistan",
+    "es": "Uzbekistán"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/uz.png",
+    "png_large": "https://flagcdn.com/w320/uz.png",
+    "svg": "https://flagcdn.com/uz.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "vu",
+   "iso3": "VUT",
+   "wikidata": "Q686",
+   "names": {
+    "en": "Vanuatu",
+    "ar": "فانواتو",
+    "fr": "Vanuatu",
+    "es": "Vanuatu"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/vu.png",
+    "png_large": "https://flagcdn.com/w320/vu.png",
+    "svg": "https://flagcdn.com/vu.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "va",
+   "iso3": "VAT",
+   "wikidata": "Q237",
+   "names": {
+    "en": "Vatican City",
+    "ar": "الفاتيكان",
+    "fr": "Vatican",
+    "es": "Ciudad del Vaticano"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/va.png",
+    "png_large": "https://flagcdn.com/w320/va.png",
+    "svg": "https://flagcdn.com/va.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ve",
+   "iso3": "VEN",
+   "wikidata": "Q717",
+   "names": {
+    "en": "Venezuela",
+    "ar": "فنزويلا",
+    "fr": "Venezuela",
+    "es": "Venezuela"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ve.png",
+    "png_large": "https://flagcdn.com/w320/ve.png",
+    "svg": "https://flagcdn.com/ve.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "vn",
+   "iso3": "VNM",
+   "wikidata": "Q881",
+   "names": {
+    "en": "Vietnam",
+    "ar": "فيتنام",
+    "fr": "Vietnam",
+    "es": "Vietnam"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/vn.png",
+    "png_large": "https://flagcdn.com/w320/vn.png",
+    "svg": "https://flagcdn.com/vn.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "gb-wls",
+   "iso3": null,
+   "wikidata": null,
+   "names": {
+    "en": "Wales",
+    "ar": "ويلز",
+    "fr": "Pays de Galles",
+    "es": "Gales"
+   },
+   "kind": "football-nation",
+   "flag": {
+    "png": "https://flagcdn.com/w80/gb-wls.png",
+    "png_large": "https://flagcdn.com/w320/gb-wls.png",
+    "svg": "https://flagcdn.com/gb-wls.svg"
+   }
+  },
+  {
+   "code": "wf",
+   "iso3": "WLF",
+   "wikidata": "Q35555",
+   "names": {
+    "en": "Wallis and Futuna",
+    "ar": "واليس وفوتونا",
+    "fr": "Wallis-et-Futuna",
+    "es": "Wallis y Futuna"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/wf.png",
+    "png_large": "https://flagcdn.com/w320/wf.png",
+    "svg": "https://flagcdn.com/wf.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "eh",
+   "iso3": "ESH",
+   "wikidata": "Q6250",
+   "names": {
+    "en": "Western Sahara",
+    "ar": "الصحراء الغربية",
+    "fr": "Sahara occidental",
+    "es": "Sahara Occidental"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/eh.png",
+    "png_large": "https://flagcdn.com/w320/eh.png",
+    "svg": "https://flagcdn.com/eh.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ye",
+   "iso3": "YEM",
+   "wikidata": "Q805",
+   "names": {
+    "en": "Yemen",
+    "ar": "اليمن",
+    "fr": "Yémen",
+    "es": "Yemen"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ye.png",
+    "png_large": "https://flagcdn.com/w320/ye.png",
+    "svg": "https://flagcdn.com/ye.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "zm",
+   "iso3": "ZMB",
+   "wikidata": "Q953",
+   "names": {
+    "en": "Zambia",
+    "ar": "زامبيا",
+    "fr": "Zambie",
+    "es": "Zambia"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/zm.png",
+    "png_large": "https://flagcdn.com/w320/zm.png",
+    "svg": "https://flagcdn.com/zm.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "zw",
+   "iso3": "ZWE",
+   "wikidata": "Q954",
+   "names": {
+    "en": "Zimbabwe",
+    "ar": "زيمبابوي",
+    "fr": "Zimbabwe",
+    "es": "Zimbabue"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/zw.png",
+    "png_large": "https://flagcdn.com/w320/zw.png",
+    "svg": "https://flagcdn.com/zw.svg"
+   },
+   "kind": "country"
+  },
+  {
+   "code": "ax",
+   "iso3": "ALA",
+   "wikidata": "Q5689",
+   "names": {
+    "en": "Åland",
+    "ar": "جزر أولاند",
+    "fr": "Åland",
+    "es": "Åland"
+   },
+   "flag": {
+    "png": "https://flagcdn.com/w80/ax.png",
+    "png_large": "https://flagcdn.com/w320/ax.png",
+    "svg": "https://flagcdn.com/ax.svg"
+   },
+   "kind": "country"
+  }
+ ]
+}
