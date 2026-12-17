@@ -1,0 +1,7 @@
+{
+  "_help": "أضف هنا ما ينقصنا. countries: رمز flagcdn + الأسماء. aliases: اسم بديل -> رمز الدولة. اليدوي يتقدّم دائمًا.",
+  "countries": [
+    {"code": "xk", "names": {"en": "Kosovo", "ar": "كوسوفو", "fr": "Kosovo", "es": "Kosovo"}}
+  ],
+  "aliases": {}
+}
