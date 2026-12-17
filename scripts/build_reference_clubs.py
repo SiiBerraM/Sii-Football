@@ -23,22 +23,24 @@ FD_COMP_COUNTRY = {"Premier League": "gb-eng", "Championship": "gb-eng", "Primer
                    "Bundesliga": "de", "Ligue 1": "fr", "Eredivisie": "nl", "Primeira Liga": "pt", "Campeonato Brasileiro Série A": "br",
                    "UEFA Champions League": None, "European Championship": None, "FIFA World Cup": None}
 
-Q_CLUB = """SELECT DISTINCT ?q ?c ?iso2 ?en ?ar ?fr ?es WHERE {
+Q_CLUB = """SELECT DISTINCT ?q ?c ?iso2 ?sl ?en ?ar ?fr ?es WHERE {
   VALUES ?q { %s }
   ?c (rdfs:label|skos:altLabel) ?q .
   ?c wdt:P31/wdt:P279* wd:Q476028 .
   OPTIONAL { ?c wdt:P17 ?k . ?k wdt:P297 ?iso2 . }
+  ?c wikibase:sitelinks ?sl .
   ?c rdfs:label ?en . FILTER(LANG(?en) = "en")
   OPTIONAL { ?c rdfs:label ?ar . FILTER(LANG(?ar) = "ar") }
   OPTIONAL { ?c rdfs:label ?fr . FILTER(LANG(?fr) = "fr") }
   OPTIONAL { ?c rdfs:label ?es . FILTER(LANG(?es) = "es") }
 }"""
-Q_COMP = """SELECT DISTINCT ?q ?c ?iso2 ?en ?ar ?fr ?es WHERE {
+Q_COMP = """SELECT DISTINCT ?q ?c ?iso2 ?sl ?en ?ar ?fr ?es WHERE {
   VALUES ?q { %s }
   ?c (rdfs:label|skos:altLabel) ?q .
   ?c wdt:P641 wd:Q2736 .
-  ?c wdt:P31/wdt:P279* wd:Q13406554 .
+  { ?c wdt:P31/wdt:P279* wd:Q13406554 } UNION { ?c wdt:P31/wdt:P279* wd:Q623109 }
   OPTIONAL { ?c wdt:P17 ?k . ?k wdt:P297 ?iso2 . }
+  ?c wikibase:sitelinks ?sl .
   ?c rdfs:label ?en . FILTER(LANG(?en) = "en")
   OPTIONAL { ?c rdfs:label ?ar . FILTER(LANG(?ar) = "ar") }
   OPTIONAL { ?c rdfs:label ?fr . FILTER(LANG(?fr) = "fr") }
@@ -63,6 +65,29 @@ def sparql(query):
 
 def lit(s):
     return json.dumps(s, ensure_ascii=False) + "@en"
+
+
+COMP_VARIANTS = {"Primera Division": ["Primera División", "La Liga"], "Championship": ["EFL Championship"],
+                 "European Championship": ["UEFA European Championship"]}
+STOP = {"fc", "cf", "afc", "sk", "fk"}
+
+
+def variants(name, cc):
+    """صيغ كتابة محتملة للاسم نفسه (بلا تخمين هوية): الأصل، بلا FC/CF، بنقاط F.C.، وبلا الكلمة الأولى (English Premier League)."""
+    v = [name]
+    toks = name.split()
+    low = [t.lower() for t in toks]
+    if len(toks) > 1 and any(t in STOP for t in low):
+        v.append(" ".join(t for t, l in zip(toks, low) if l not in STOP))
+    v.append(" ".join({"FC": "F.C.", "CF": "C.F.", "AFC": "A.F.C."}.get(t, t) for t in toks))
+    if cc and len(toks) >= 3:
+        v.append(" ".join(toks[1:]))
+    v += COMP_VARIANTS.get(name, [])
+    out = []
+    for x in v:
+        if x and x not in out:
+            out.append(x)
+    return out
 
 
 def collect(lib):
@@ -100,30 +125,38 @@ def collect(lib):
 
 def resolve(items, query, lib, cache, label):
     """يحلّ العناصر غير الموجودة في الذاكرة. يعيد (resolved, ambiguous, unresolved)."""
-    done = {(norm(x["source_name"]), x.get("cc")): x for x in cache}
+    done = {(norm(x["source_name"]), x.get("cc")) for x in cache}
     todo = [i for i in items if (norm(i["name"]), i["cc"]) not in done]
+    allv = sorted({v for i in todo for v in variants(i["name"], i["cc"])})
     found = {}
-    for k in range(0, len(todo), CHUNK):
-        part = todo[k:k + CHUNK]
-        values = " ".join(sorted({lit(i["name"]) for i in part}))
+    for k in range(0, len(allv), CHUNK):
+        values = " ".join(lit(v) for v in allv[k:k + CHUNK])
         try:
             doc = sparql(query % values)
         except Exception as e:
             print(label, "chunk failed:", str(e)[:120])
             continue
         for b in doc["results"]["bindings"]:
-            v = lambda key: (b.get(key) or {}).get("value")
-            found.setdefault(norm(v("q")), {}).setdefault(v("c"), {
-                "wikidata": v("c").rsplit("/", 1)[-1], "iso2": (v("iso2") or "").lower() or None,
-                "names": {"en": v("en"), "ar": v("ar"), "fr": v("fr"), "es": v("es")}})
+            g = lambda key: (b.get(key) or {}).get("value")
+            found.setdefault(norm(g("q")), {}).setdefault(g("c"), {
+                "wikidata": g("c").rsplit("/", 1)[-1], "iso2": (g("iso2") or "").lower() or None, "sl": int(g("sl") or 0),
+                "names": {"en": g("en"), "ar": g("ar"), "fr": g("fr"), "es": g("es")}})
         time.sleep(1.5)
     resolved, ambiguous, unresolved = list(cache), [], []
     for i in todo:
-        cands = list((found.get(norm(i["name"])) or {}).values())
+        cands = {}
+        for v in variants(i["name"], i["cc"]):
+            cands.update(found.get(norm(v)) or {})
+        cands = list(cands.values())
         want = HOME_BASE.get(i["cc"], i["cc"]) if i["cc"] else None
         if want:
             cands = [c for c in cands if c["iso2"] == want]
         mode = "exact+country" if want else "unique"
+        if len(cands) > 1:
+            # الأول يُقبل فقط إذا طغى بوضوح على غيره (النادي الرئيسي مقابل فريق السيدات/الشباب): ≥10 مقالات و≥3 أضعاف الثاني
+            cands.sort(key=lambda c: -c["sl"])
+            if cands[0]["sl"] >= 10 and cands[0]["sl"] >= 3 * cands[1]["sl"]:
+                cands, mode = cands[:1], mode + "+dominant"
         if len(cands) == 1:
             c = cands[0]
             resolved.append({"source_name": i["name"], "cc": i["cc"], "wikidata": c["wikidata"], "country_code": c["iso2"],
