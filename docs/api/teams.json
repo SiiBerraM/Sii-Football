@@ -2,7 +2,7 @@
   "project": "Sii-Football",
   "attribution": "Club data and crests: football-data.org",
   "consumer_app": "SiiMatchMind",
-  "updated_at": "2026-12-16T22:52:37Z",
+  "updated_at": "2026-12-17T00:04:11Z",
   "teams_count": 312,
   "teams": [
     {
@@ -258,7 +258,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ejx5za1788198941.png"
     },
     {
-      "id": "blind-football-germany",
+      "id": "tm-310",
       "name": "Germany",
       "category": "blind-football",
       "code": "GER",
@@ -272,7 +272,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/1xysi51726167152.png"
     },
     {
-      "id": "blind-football-greece",
+      "id": "tm-309",
       "name": "Greece",
       "category": "blind-football",
       "code": null,
@@ -300,7 +300,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/uttpvw1455465617.png"
     },
     {
-      "id": "blind-football-italy",
+      "id": "tm-312",
       "name": "Italy",
       "category": "blind-football",
       "code": "ITA",
@@ -356,7 +356,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/hbmwkj1731791275.png"
     },
     {
-      "id": "blind-football-romania",
+      "id": "tm-311",
       "name": "Romania",
       "category": "blind-football",
       "code": null,
@@ -440,7 +440,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/vhi9951794738535.png"
     },
     {
-      "id": "tm-51",
+      "id": "tm-297",
       "name": "Argentina",
       "category": "cp-football",
       "code": "ARG",
@@ -454,7 +454,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/3zplhu1726167477.png"
     },
     {
-      "id": "tm-31",
+      "id": "tm-277",
       "name": "Australia",
       "category": "cp-football",
       "code": "AUS",
@@ -468,7 +468,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/eylq8x1781926138.png"
     },
     {
-      "id": "tm-37",
+      "id": "tm-283",
       "name": "Brazil",
       "category": "cp-football",
       "code": "BRA",
@@ -482,7 +482,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/jl6dip1726167280.png"
     },
     {
-      "id": "tm-43",
+      "id": "tm-289",
       "name": "CP Soccer US",
       "category": "cp-football",
       "code": null,
@@ -496,7 +496,7 @@
       "badge": null
     },
     {
-      "id": "tm-35",
+      "id": "tm-281",
       "name": "Canada",
       "category": "cp-football",
       "code": "CAN",
@@ -510,7 +510,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/2t631f1595154867.png"
     },
     {
-      "id": "tm-61",
+      "id": "tm-307",
       "name": "Catalonia",
       "category": "cp-football",
       "code": null,
@@ -524,7 +524,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/532x2g1586778262.png"
     },
     {
-      "id": "tm-39",
+      "id": "tm-285",
       "name": "Chile",
       "category": "cp-football",
       "code": null,
@@ -538,7 +538,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/5xjsy41591988732.png"
     },
     {
-      "id": "tm-34",
+      "id": "tm-280",
       "name": "Colombia",
       "category": "cp-football",
       "code": "COL",
@@ -552,7 +552,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/4ymyku1691180081.png"
     },
     {
-      "id": "tm-53",
+      "id": "tm-299",
       "name": "Denmark",
       "category": "cp-football",
       "code": null,
@@ -566,7 +566,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/e13arj1717365623.png"
     },
     {
-      "id": "tm-40",
+      "id": "tm-286",
       "name": "England",
       "category": "cp-football",
       "code": "ENG",
@@ -580,7 +580,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/vf5ttc1726166739.png"
     },
     {
-      "id": "tm-59",
+      "id": "tm-305",
       "name": "FC Storebælt",
       "category": "cp-football",
       "code": null,
@@ -594,7 +594,7 @@
       "badge": null
     },
     {
-      "id": "tm-62",
+      "id": "tm-308",
       "name": "FECPC",
       "category": "cp-football",
       "code": null,
@@ -608,7 +608,7 @@
       "badge": null
     },
     {
-      "id": "tm-29",
+      "id": "tm-275",
       "name": "Finland",
       "category": "cp-football",
       "code": "FIN",
@@ -622,7 +622,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/wgvfd21730303889.png"
     },
     {
-      "id": "tm-57",
+      "id": "tm-303",
       "name": "Germany",
       "category": "cp-football",
       "code": "GER",
@@ -636,7 +636,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/1xysi51726167152.png"
     },
     {
-      "id": "tm-41",
+      "id": "tm-287",
       "name": "Indonesia",
       "category": "cp-football",
       "code": "IDN",
@@ -650,7 +650,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/hkg0st1656933330.png"
     },
     {
-      "id": "tm-47",
+      "id": "tm-293",
       "name": "Iran",
       "category": "cp-football",
       "code": "IRN",
@@ -664,7 +664,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/uttpvw1455465617.png"
     },
     {
-      "id": "tm-32",
+      "id": "tm-278",
       "name": "Ireland",
       "category": "cp-football",
       "code": "IRL",
@@ -678,7 +678,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/3vq2cl1679073105.png"
     },
     {
-      "id": "tm-44",
+      "id": "tm-290",
       "name": "Italy",
       "category": "cp-football",
       "code": "ITA",
@@ -692,7 +692,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/fxijcp1726167035.png"
     },
     {
-      "id": "tm-30",
+      "id": "tm-276",
       "name": "Japan",
       "category": "cp-football",
       "code": "JPN",
@@ -706,7 +706,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ffsyxz1591989843.png"
     },
     {
-      "id": "tm-42",
+      "id": "tm-288",
       "name": "Kazakhstan",
       "category": "cp-football",
       "code": null,
@@ -720,7 +720,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/h3wfj01552944956.png"
     },
     {
-      "id": "tm-45",
+      "id": "tm-291",
       "name": "Loughborough Para Football",
       "category": "cp-football",
       "code": null,
@@ -734,7 +734,7 @@
       "badge": null
     },
     {
-      "id": "tm-46",
+      "id": "tm-292",
       "name": "Malaysia",
       "category": "cp-football",
       "code": null,
@@ -748,7 +748,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/opqzci1597866541.png"
     },
     {
-      "id": "tm-50",
+      "id": "tm-296",
       "name": "Mexico",
       "category": "cp-football",
       "code": "MEX",
@@ -762,7 +762,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/3rmosi1748525208.png"
     },
     {
-      "id": "tm-54",
+      "id": "tm-300",
       "name": "Nepal",
       "category": "cp-football",
       "code": null,
@@ -776,7 +776,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ns8ezg1597934556.png"
     },
     {
-      "id": "tm-33",
+      "id": "tm-279",
       "name": "Netherlands",
       "category": "cp-football",
       "code": "NED",
@@ -790,7 +790,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/1p0hr41593787110.png"
     },
     {
-      "id": "tm-55",
+      "id": "tm-301",
       "name": "Northern Ireland",
       "category": "cp-football",
       "code": null,
@@ -804,7 +804,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/pratdm1515531815.png"
     },
     {
-      "id": "tm-60",
+      "id": "tm-306",
       "name": "SJK",
       "category": "cp-football",
       "code": null,
@@ -818,7 +818,7 @@
       "badge": null
     },
     {
-      "id": "tm-36",
+      "id": "tm-282",
       "name": "Scotland",
       "category": "cp-football",
       "code": "SCO",
@@ -832,7 +832,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/3691i11552945146.png"
     },
     {
-      "id": "tm-49",
+      "id": "tm-295",
       "name": "South Korea",
       "category": "cp-football",
       "code": "KOR",
@@ -846,7 +846,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/a8nqfs1589564916.png"
     },
     {
-      "id": "tm-38",
+      "id": "tm-284",
       "name": "Spain",
       "category": "cp-football",
       "code": "ESP",
@@ -860,7 +860,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ncgqyr1726166942.png"
     },
     {
-      "id": "tm-48",
+      "id": "tm-294",
       "name": "Thailand",
       "category": "cp-football",
       "code": "THA",
@@ -874,7 +874,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/mx57ux1597937566.png"
     },
     {
-      "id": "tm-28",
+      "id": "tm-274",
       "name": "USA",
       "category": "cp-football",
       "code": "USA",
@@ -888,7 +888,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/21f0oi1597948195.png"
     },
     {
-      "id": "tm-56",
+      "id": "tm-302",
       "name": "Ukraine",
       "category": "cp-football",
       "code": "UKR",
@@ -902,7 +902,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/k36g2e1591982718.png"
     },
     {
-      "id": "tm-52",
+      "id": "tm-298",
       "name": "Uruguay",
       "category": "cp-football",
       "code": null,
@@ -916,7 +916,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/6vjbr11726167756.png"
     },
     {
-      "id": "tm-58",
+      "id": "tm-304",
       "name": "Venezuela",
       "category": "cp-football",
       "code": null,
@@ -930,7 +930,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/x167yg1690791367.png"
     },
     {
-      "id": "tm-290",
+      "id": "tm-255",
       "name": "1. FC Köln",
       "category": "football",
       "code": null,
@@ -944,7 +944,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/2j1sc91566049407.png"
     },
     {
-      "id": "tm-286",
+      "id": "tm-251",
       "name": "1. FC Union Berlin",
       "category": "football",
       "code": null,
@@ -958,7 +958,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/q0o5001599679795.png"
     },
     {
-      "id": "tm-284",
+      "id": "tm-249",
       "name": "1. FSV Mainz 05",
       "category": "football",
       "code": null,
@@ -972,7 +972,7 @@
       "badge": null
     },
     {
-      "id": "tm-269",
+      "id": "tm-234",
       "name": "AC Milan",
       "category": "football",
       "code": null,
@@ -986,7 +986,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png"
     },
     {
-      "id": "tm-236",
+      "id": "tm-201",
       "name": "AC Monza",
       "category": "football",
       "code": null,
@@ -1000,7 +1000,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/bxearg1603170113.png"
     },
     {
-      "id": "tm-277",
+      "id": "tm-242",
       "name": "ACF Fiorentina",
       "category": "football",
       "code": null,
@@ -1014,7 +1014,7 @@
       "badge": null
     },
     {
-      "id": "tm-157",
+      "id": "tm-122",
       "name": "ADO Den Haag",
       "category": "football",
       "code": null,
@@ -1028,7 +1028,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/vpvtqt1473534732.png"
     },
     {
-      "id": "tm-165",
+      "id": "tm-130",
       "name": "AFC Ajax",
       "category": "football",
       "code": null,
@@ -1042,7 +1042,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/zg9tii1755495289.png"
     },
     {
-      "id": "tm-253",
+      "id": "tm-218",
       "name": "AFC Bournemouth",
       "category": "football",
       "code": null,
@@ -1056,7 +1056,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png"
     },
     {
-      "id": "tm-230",
+      "id": "tm-195",
       "name": "AJ Auxerre",
       "category": "football",
       "code": null,
@@ -1070,7 +1070,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/lzdtbf1658753355.png"
     },
     {
-      "id": "tm-259",
+      "id": "tm-224",
       "name": "AS Monaco FC",
       "category": "football",
       "code": null,
@@ -1084,7 +1084,7 @@
       "badge": null
     },
     {
-      "id": "tm-276",
+      "id": "tm-241",
       "name": "AS Roma",
       "category": "football",
       "code": null,
@@ -1098,7 +1098,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/jwro2s1760820674.png"
     },
     {
-      "id": "tm-156",
+      "id": "tm-121",
       "name": "AZ",
       "category": "football",
       "code": null,
@@ -1112,7 +1112,7 @@
       "badge": null
     },
     {
-      "id": "tm-175",
+      "id": "tm-140",
       "name": "Académico de Viseu FC",
       "category": "football",
       "code": null,
@@ -1126,7 +1126,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/l9okbc1593020122.png"
     },
     {
-      "id": "tm-70",
+      "id": "tm-35",
       "name": "Albania",
       "category": "football",
       "code": null,
@@ -1140,7 +1140,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/b8t4241794971838.png"
     },
     {
-      "id": "tm-135",
+      "id": "tm-100",
       "name": "Algeria",
       "category": "football",
       "code": null,
@@ -1154,7 +1154,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/rrwpry1455460218.png"
     },
     {
-      "id": "tm-256",
+      "id": "tm-221",
       "name": "Angers SCO",
       "category": "football",
       "code": null,
@@ -1168,7 +1168,7 @@
       "badge": null
     },
     {
-      "id": "tm-134",
+      "id": "tm-99",
       "name": "Argentina",
       "category": "football",
       "code": "ARG",
@@ -1182,7 +1182,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/3zplhu1726167477.png"
     },
     {
-      "id": "tm-216",
+      "id": "tm-181",
       "name": "Arsenal FC",
       "category": "football",
       "code": null,
@@ -1196,7 +1196,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
     },
     {
-      "id": "tm-255",
+      "id": "tm-220",
       "name": "Aston Villa FC",
       "category": "football",
       "code": null,
@@ -1210,7 +1210,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png"
     },
     {
-      "id": "tm-266",
+      "id": "tm-231",
       "name": "Atalanta BC",
       "category": "football",
       "code": null,
@@ -1224,7 +1224,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/qix5ku1780561327.png"
     },
     {
-      "id": "tm-228",
+      "id": "tm-193",
       "name": "Athletic Club",
       "category": "football",
       "code": null,
@@ -1238,7 +1238,7 @@
       "badge": null
     },
     {
-      "id": "tm-118",
+      "id": "tm-83",
       "name": "Australia",
       "category": "football",
       "code": "AUS",
@@ -1252,7 +1252,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/eylq8x1781926138.png"
     },
     {
-      "id": "tm-81",
+      "id": "tm-46",
       "name": "Austria",
       "category": "football",
       "code": null,
@@ -1266,7 +1266,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/874p631628721400.png"
     },
     {
-      "id": "tm-289",
+      "id": "tm-254",
       "name": "Bayer 04 Leverkusen",
       "category": "football",
       "code": null,
@@ -1280,7 +1280,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/3x9k851726760113.png"
     },
     {
-      "id": "tm-79",
+      "id": "tm-44",
       "name": "Belgium",
       "category": "football",
       "code": null,
@@ -1294,7 +1294,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/8xlvxv1592062265.png"
     },
     {
-      "id": "tm-195",
+      "id": "tm-160",
       "name": "Birmingham City FC",
       "category": "football",
       "code": null,
@@ -1308,7 +1308,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/wufs551672950865.png"
     },
     {
-      "id": "tm-179",
+      "id": "tm-144",
       "name": "Blackburn Rovers FC",
       "category": "football",
       "code": null,
@@ -1322,7 +1322,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/rvryut1448810814.png"
     },
     {
-      "id": "tm-273",
+      "id": "tm-238",
       "name": "Bologna FC 1909",
       "category": "football",
       "code": null,
@@ -1336,7 +1336,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/2qi1u31655592366.png"
     },
     {
-      "id": "tm-180",
+      "id": "tm-145",
       "name": "Bolton Wanderers FC",
       "category": "football",
       "code": null,
@@ -1350,7 +1350,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/yvxxrv1448808301.png"
     },
     {
-      "id": "tm-292",
+      "id": "tm-257",
       "name": "Borussia Dortmund",
       "category": "football",
       "code": null,
@@ -1364,7 +1364,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/tqo8ge1716960353.png"
     },
     {
-      "id": "tm-283",
+      "id": "tm-248",
       "name": "Borussia Mönchengladbach",
       "category": "football",
       "code": null,
@@ -1378,7 +1378,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/sysurw1473453380.png"
     },
     {
-      "id": "tm-111",
+      "id": "tm-76",
       "name": "Bosnia-Herzegovina",
       "category": "football",
       "code": null,
@@ -1392,7 +1392,7 @@
       "badge": null
     },
     {
-      "id": "tm-105",
+      "id": "tm-70",
       "name": "Botafogo FR",
       "category": "football",
       "code": null,
@@ -1406,7 +1406,7 @@
       "badge": null
     },
     {
-      "id": "tm-115",
+      "id": "tm-80",
       "name": "Brazil",
       "category": "football",
       "code": "BRA",
@@ -1420,7 +1420,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/jl6dip1726167280.png"
     },
     {
-      "id": "tm-231",
+      "id": "tm-196",
       "name": "Brentford FC",
       "category": "football",
       "code": null,
@@ -1434,7 +1434,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/grv1aw1546453779.png"
     },
     {
-      "id": "tm-254",
+      "id": "tm-219",
       "name": "Brighton & Hove Albion FC",
       "category": "football",
       "code": null,
@@ -1448,7 +1448,7 @@
       "badge": null
     },
     {
-      "id": "tm-184",
+      "id": "tm-149",
       "name": "Bristol City FC",
       "category": "football",
       "code": null,
@@ -1462,7 +1462,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/0ejxwz1601721013.png"
     },
     {
-      "id": "tm-204",
+      "id": "tm-169",
       "name": "Burnley FC",
       "category": "football",
       "code": null,
@@ -1476,7 +1476,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ql7nl31686893820.png"
     },
     {
-      "id": "tm-87",
+      "id": "tm-52",
       "name": "CA Mineiro",
       "category": "football",
       "code": null,
@@ -1490,7 +1490,7 @@
       "badge": null
     },
     {
-      "id": "tm-275",
+      "id": "tm-240",
       "name": "CA Osasuna",
       "category": "football",
       "code": null,
@@ -1504,7 +1504,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/rvspvt1473502960.png"
     },
     {
-      "id": "tm-92",
+      "id": "tm-57",
       "name": "CA Paranaense",
       "category": "football",
       "code": null,
@@ -1518,7 +1518,7 @@
       "badge": null
     },
     {
-      "id": "tm-177",
+      "id": "tm-142",
       "name": "CD Nacional",
       "category": "football",
       "code": null,
@@ -1532,7 +1532,7 @@
       "badge": null
     },
     {
-      "id": "tm-176",
+      "id": "tm-141",
       "name": "CD Santa Clara",
       "category": "football",
       "code": null,
@@ -1546,7 +1546,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/7337a61724860742.png"
     },
     {
-      "id": "tm-158",
+      "id": "tm-123",
       "name": "CF Estrela da Amadora",
       "category": "football",
       "code": null,
@@ -1560,7 +1560,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/2tx5621626095555.png"
     },
     {
-      "id": "tm-102",
+      "id": "tm-67",
       "name": "CR Flamengo",
       "category": "football",
       "code": null,
@@ -1574,7 +1574,7 @@
       "badge": null
     },
     {
-      "id": "tm-104",
+      "id": "tm-69",
       "name": "CR Vasco da Gama",
       "category": "football",
       "code": null,
@@ -1588,7 +1588,7 @@
       "badge": null
     },
     {
-      "id": "tm-148",
+      "id": "tm-113",
       "name": "CS Marítimo",
       "category": "football",
       "code": null,
@@ -1602,7 +1602,7 @@
       "badge": null
     },
     {
-      "id": "tm-242",
+      "id": "tm-207",
       "name": "Cagliari Calcio",
       "category": "football",
       "code": null,
@@ -1616,7 +1616,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/wvsvxt1447534471.png"
     },
     {
-      "id": "tm-110",
+      "id": "tm-75",
       "name": "Canada",
       "category": "football",
       "code": "CAN",
@@ -1630,7 +1630,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/2t631f1595154867.png"
     },
     {
-      "id": "tm-125",
+      "id": "tm-90",
       "name": "Cape Verde Islands",
       "category": "football",
       "code": null,
@@ -1644,7 +1644,7 @@
       "badge": null
     },
     {
-      "id": "tm-210",
+      "id": "tm-175",
       "name": "Cardiff City FC",
       "category": "football",
       "code": null,
@@ -1658,7 +1658,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/xtytpt1448808285.png"
     },
     {
-      "id": "tm-149",
+      "id": "tm-114",
       "name": "Casa Pia AC",
       "category": "football",
       "code": null,
@@ -1672,7 +1672,7 @@
       "badge": null
     },
     {
-      "id": "tm-97",
+      "id": "tm-62",
       "name": "Chapecoense AF",
       "category": "football",
       "code": null,
@@ -1686,7 +1686,7 @@
       "badge": null
     },
     {
-      "id": "tm-190",
+      "id": "tm-155",
       "name": "Charlton Athletic FC",
       "category": "football",
       "code": null,
@@ -1700,7 +1700,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/o08wvi1635872307.png"
     },
     {
-      "id": "tm-279",
+      "id": "tm-244",
       "name": "Chelsea FC",
       "category": "football",
       "code": null,
@@ -1714,7 +1714,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png"
     },
     {
-      "id": "tm-212",
+      "id": "tm-177",
       "name": "Club Atlético de Madrid",
       "category": "football",
       "code": null,
@@ -1728,7 +1728,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png"
     },
     {
-      "id": "tm-298",
+      "id": "tm-263",
       "name": "Club Brugge KV",
       "category": "football",
       "code": null,
@@ -1742,7 +1742,7 @@
       "badge": null
     },
     {
-      "id": "tm-94",
+      "id": "tm-59",
       "name": "Clube do Remo",
       "category": "football",
       "code": null,
@@ -1756,7 +1756,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/u36jfy1579341655.png"
     },
     {
-      "id": "tm-141",
+      "id": "tm-106",
       "name": "Colombia",
       "category": "football",
       "code": "COL",
@@ -1770,7 +1770,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/4ymyku1691180081.png"
     },
     {
-      "id": "tm-234",
+      "id": "tm-199",
       "name": "Como 1907",
       "category": "football",
       "code": null,
@@ -1784,7 +1784,7 @@
       "badge": null
     },
     {
-      "id": "tm-137",
+      "id": "tm-102",
       "name": "Congo DR",
       "category": "football",
       "code": null,
@@ -1798,7 +1798,7 @@
       "badge": null
     },
     {
-      "id": "tm-89",
+      "id": "tm-54",
       "name": "Coritiba FBC",
       "category": "football",
       "code": null,
@@ -1812,7 +1812,7 @@
       "badge": null
     },
     {
-      "id": "tm-217",
+      "id": "tm-182",
       "name": "Coventry City FC",
       "category": "football",
       "code": null,
@@ -1826,7 +1826,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png"
     },
     {
-      "id": "tm-68",
+      "id": "tm-33",
       "name": "Croatia",
       "category": "football",
       "code": null,
@@ -1840,7 +1840,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/84cfeg1789271106.png"
     },
     {
-      "id": "tm-106",
+      "id": "tm-71",
       "name": "Cruzeiro EC",
       "category": "football",
       "code": null,
@@ -1854,7 +1854,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/upsvvu1473538059.png"
     },
     {
-      "id": "tm-227",
+      "id": "tm-192",
       "name": "Crystal Palace FC",
       "category": "football",
       "code": null,
@@ -1868,7 +1868,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png"
     },
     {
-      "id": "tm-119",
+      "id": "tm-84",
       "name": "Curaçao",
       "category": "football",
       "code": null,
@@ -1882,7 +1882,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/itygvb1600955363.png"
     },
     {
-      "id": "tm-86",
+      "id": "tm-51",
       "name": "Czechia",
       "category": "football",
       "code": null,
@@ -1896,7 +1896,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/1o0cx31654205806.png"
     },
     {
-      "id": "tm-74",
+      "id": "tm-39",
       "name": "Denmark",
       "category": "football",
       "code": null,
@@ -1910,7 +1910,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/e13arj1717365623.png"
     },
     {
-      "id": "tm-196",
+      "id": "tm-161",
       "name": "Deportivo Alavés",
       "category": "football",
       "code": null,
@@ -1924,7 +1924,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/mfn99h1734673842.png"
     },
     {
-      "id": "tm-191",
+      "id": "tm-156",
       "name": "Derby County FC",
       "category": "football",
       "code": null,
@@ -1938,7 +1938,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/jioo4z1557155744.png"
     },
     {
-      "id": "tm-100",
+      "id": "tm-65",
       "name": "EC Bahia",
       "category": "football",
       "code": null,
@@ -1952,7 +1952,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/xuvtsv1473539308.png"
     },
     {
-      "id": "tm-93",
+      "id": "tm-58",
       "name": "EC Vitória",
       "category": "football",
       "code": null,
@@ -1966,7 +1966,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/tysrrx1473538156.png"
     },
     {
-      "id": "tm-245",
+      "id": "tm-210",
       "name": "ES Troyes AC",
       "category": "football",
       "code": null,
@@ -1980,7 +1980,7 @@
       "badge": null
     },
     {
-      "id": "tm-122",
+      "id": "tm-87",
       "name": "Ecuador",
       "category": "football",
       "code": null,
@@ -1994,7 +1994,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/47wv2y1591989301.png"
     },
     {
-      "id": "tm-126",
+      "id": "tm-91",
       "name": "Egypt",
       "category": "football",
       "code": "EGY",
@@ -2008,7 +2008,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/uheyzo1742102234.png"
     },
     {
-      "id": "tm-287",
+      "id": "tm-252",
       "name": "Eintracht Frankfurt",
       "category": "football",
       "code": null,
@@ -2022,7 +2022,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/rurwpy1473453269.png"
     },
     {
-      "id": "tm-209",
+      "id": "tm-174",
       "name": "Elche CF",
       "category": "football",
       "code": null,
@@ -2036,7 +2036,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/e4vaw51655594332.png"
     },
     {
-      "id": "tm-76",
+      "id": "tm-41",
       "name": "England",
       "category": "football",
       "code": "ENG",
@@ -2050,7 +2050,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/vf5ttc1726166739.png"
     },
     {
-      "id": "tm-226",
+      "id": "tm-191",
       "name": "Everton FC",
       "category": "football",
       "code": null,
@@ -2064,7 +2064,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
     },
     {
-      "id": "tm-169",
+      "id": "tm-134",
       "name": "FC Alverca",
       "category": "football",
       "code": null,
@@ -2078,7 +2078,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/6ljryf1691990098.png"
     },
     {
-      "id": "tm-153",
+      "id": "tm-118",
       "name": "FC Arouca",
       "category": "football",
       "code": null,
@@ -2092,7 +2092,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/vgbzjq1628853833.png"
     },
     {
-      "id": "tm-296",
+      "id": "tm-261",
       "name": "FC Augsburg",
       "category": "football",
       "code": null,
@@ -2106,7 +2106,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/xqyyvq1473453233.png"
     },
     {
-      "id": "tm-272",
+      "id": "tm-237",
       "name": "FC Barcelona",
       "category": "football",
       "code": null,
@@ -2120,7 +2120,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png"
     },
     {
-      "id": "tm-280",
+      "id": "tm-245",
       "name": "FC Bayern München",
       "category": "football",
       "code": null,
@@ -2134,7 +2134,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/01ogkh1716960412.png"
     },
     {
-      "id": "tm-145",
+      "id": "tm-110",
       "name": "FC Famalicão",
       "category": "football",
       "code": null,
@@ -2148,7 +2148,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/a3f4er1563653256.png"
     },
     {
-      "id": "tm-162",
+      "id": "tm-127",
       "name": "FC Groningen",
       "category": "football",
       "code": null,
@@ -2162,7 +2162,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/f36qnp1666107447.png"
     },
     {
-      "id": "tm-235",
+      "id": "tm-200",
       "name": "FC Internazionale Milano",
       "category": "football",
       "code": null,
@@ -2176,7 +2176,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ryhu6d1617113103.png"
     },
     {
-      "id": "tm-248",
+      "id": "tm-213",
       "name": "FC Lorient",
       "category": "football",
       "code": null,
@@ -2190,7 +2190,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/sxsttw1473504748.png"
     },
     {
-      "id": "tm-168",
+      "id": "tm-133",
       "name": "FC Porto",
       "category": "football",
       "code": null,
@@ -2204,7 +2204,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png"
     },
     {
-      "id": "tm-297",
+      "id": "tm-262",
       "name": "FC Schalke 04",
       "category": "football",
       "code": null,
@@ -2218,7 +2218,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/hnci291621593978.png"
     },
     {
-      "id": "tm-167",
+      "id": "tm-132",
       "name": "FC Twente '65",
       "category": "football",
       "code": null,
@@ -2232,7 +2232,7 @@
       "badge": null
     },
     {
-      "id": "tm-163",
+      "id": "tm-128",
       "name": "FC Utrecht",
       "category": "football",
       "code": null,
@@ -2246,7 +2246,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/yuhha71625167104.png"
     },
     {
-      "id": "tm-306",
+      "id": "tm-271",
       "name": "FK Bodø/Glimt",
       "category": "football",
       "code": null,
@@ -2260,7 +2260,7 @@
       "badge": null
     },
     {
-      "id": "tm-305",
+      "id": "tm-270",
       "name": "FK Shakhtar Donetsk",
       "category": "football",
       "code": null,
@@ -2274,7 +2274,7 @@
       "badge": null
     },
     {
-      "id": "tm-304",
+      "id": "tm-269",
       "name": "Fenerbahçe SK",
       "category": "football",
       "code": null,
@@ -2288,7 +2288,7 @@
       "badge": null
     },
     {
-      "id": "tm-161",
+      "id": "tm-126",
       "name": "Feyenoord Rotterdam",
       "category": "football",
       "code": null,
@@ -2302,7 +2302,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/uturtx1473534803.png"
     },
     {
-      "id": "tm-95",
+      "id": "tm-60",
       "name": "Fluminense FC",
       "category": "football",
       "code": null,
@@ -2316,7 +2316,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/stvvwp1473538082.png"
     },
     {
-      "id": "tm-155",
+      "id": "tm-120",
       "name": "Fortuna Sittard",
       "category": "football",
       "code": null,
@@ -2330,7 +2330,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/aqr7it1685596947.png"
     },
     {
-      "id": "tm-82",
+      "id": "tm-47",
       "name": "France",
       "category": "football",
       "code": "FRA",
@@ -2344,7 +2344,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ejx5za1788198941.png"
     },
     {
-      "id": "tm-262",
+      "id": "tm-227",
       "name": "Frosinone Calcio",
       "category": "football",
       "code": null,
@@ -2358,7 +2358,7 @@
       "badge": null
     },
     {
-      "id": "tm-278",
+      "id": "tm-243",
       "name": "Fulham FC",
       "category": "football",
       "code": null,
@@ -2372,7 +2372,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png"
     },
     {
-      "id": "tm-144",
+      "id": "tm-109",
       "name": "GD Estoril Praia",
       "category": "football",
       "code": null,
@@ -2386,7 +2386,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/lq9h8m1628854051.png"
     },
     {
-      "id": "tm-303",
+      "id": "tm-268",
       "name": "Galatasaray SK",
       "category": "football",
       "code": null,
@@ -2400,7 +2400,7 @@
       "badge": null
     },
     {
-      "id": "tm-239",
+      "id": "tm-204",
       "name": "Genoa CFC",
       "category": "football",
       "code": null,
@@ -2414,7 +2414,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/52s8dn1655553600.png"
     },
     {
-      "id": "tm-84",
+      "id": "tm-49",
       "name": "Georgia",
       "category": "football",
       "code": null,
@@ -2428,7 +2428,7 @@
       "badge": null
     },
     {
-      "id": "tm-63",
+      "id": "tm-28",
       "name": "Germany",
       "category": "football",
       "code": "GER",
@@ -2442,7 +2442,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/1xysi51726167152.png"
     },
     {
-      "id": "tm-197",
+      "id": "tm-162",
       "name": "Getafe CF",
       "category": "football",
       "code": null,
@@ -2456,7 +2456,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/eyh2891655594452.png"
     },
     {
-      "id": "tm-138",
+      "id": "tm-103",
       "name": "Ghana",
       "category": "football",
       "code": "GHA",
@@ -2470,7 +2470,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/j589xw1751526124.png"
     },
     {
-      "id": "tm-172",
+      "id": "tm-137",
       "name": "Gil Vicente FC",
       "category": "football",
       "code": null,
@@ -2484,7 +2484,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/88bsg41626201503.png"
     },
     {
-      "id": "tm-150",
+      "id": "tm-115",
       "name": "Go Ahead Eagles",
       "category": "football",
       "code": null,
@@ -2498,7 +2498,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/3hq2cy1685597026.png"
     },
     {
-      "id": "tm-96",
+      "id": "tm-61",
       "name": "Grêmio FBPA",
       "category": "football",
       "code": null,
@@ -2512,7 +2512,7 @@
       "badge": null
     },
     {
-      "id": "tm-117",
+      "id": "tm-82",
       "name": "Haiti",
       "category": "football",
       "code": null,
@@ -2526,7 +2526,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/gml8wx1598135302.png"
     },
     {
-      "id": "tm-293",
+      "id": "tm-258",
       "name": "Hamburger SV",
       "category": "football",
       "code": null,
@@ -2540,7 +2540,7 @@
       "badge": null
     },
     {
-      "id": "tm-220",
+      "id": "tm-185",
       "name": "Hull City AFC",
       "category": "football",
       "code": null,
@@ -2554,7 +2554,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png"
     },
     {
-      "id": "tm-65",
+      "id": "tm-30",
       "name": "Hungary",
       "category": "football",
       "code": null,
@@ -2568,7 +2568,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/czo4md1794972600.png"
     },
     {
-      "id": "tm-222",
+      "id": "tm-187",
       "name": "Ipswich Town FC",
       "category": "football",
       "code": null,
@@ -2582,7 +2582,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/mdj1ey1634670785.png"
     },
     {
-      "id": "tm-129",
+      "id": "tm-94",
       "name": "Iran",
       "category": "football",
       "code": "IRN",
@@ -2596,7 +2596,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/uttpvw1455465617.png"
     },
     {
-      "id": "tm-132",
+      "id": "tm-97",
       "name": "Iraq",
       "category": "football",
       "code": "IRQ",
@@ -2610,7 +2610,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/aqidfn1742100110.png"
     },
     {
-      "id": "tm-69",
+      "id": "tm-34",
       "name": "Italy",
       "category": "football",
       "code": "ITA",
@@ -2624,7 +2624,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/fxijcp1726167035.png"
     },
     {
-      "id": "tm-121",
+      "id": "tm-86",
       "name": "Ivory Coast",
       "category": "football",
       "code": null,
@@ -2638,7 +2638,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/rwxuuu1455465643.png"
     },
     {
-      "id": "tm-120",
+      "id": "tm-85",
       "name": "Japan",
       "category": "football",
       "code": "JPN",
@@ -2652,7 +2652,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ffsyxz1591989843.png"
     },
     {
-      "id": "tm-136",
+      "id": "tm-101",
       "name": "Jordan",
       "category": "football",
       "code": null,
@@ -2666,7 +2666,7 @@
       "badge": null
     },
     {
-      "id": "tm-263",
+      "id": "tm-228",
       "name": "Juventus FC",
       "category": "football",
       "code": null,
@@ -2680,7 +2680,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/uxf0gr1742983727.png"
     },
     {
-      "id": "tm-300",
+      "id": "tm-265",
       "name": "LASK Linz",
       "category": "football",
       "code": null,
@@ -2694,7 +2694,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/oox26l1683556395.png"
     },
     {
-      "id": "tm-258",
+      "id": "tm-223",
       "name": "Le Havre AC",
       "category": "football",
       "code": null,
@@ -2708,7 +2708,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/aikowk1546475003.png"
     },
     {
-      "id": "tm-243",
+      "id": "tm-208",
       "name": "Le Mans FC",
       "category": "football",
       "code": null,
@@ -2722,7 +2722,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/wjhziv1700145026.png"
     },
     {
-      "id": "tm-225",
+      "id": "tm-190",
       "name": "Leeds United FC",
       "category": "football",
       "code": null,
@@ -2736,7 +2736,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png"
     },
     {
-      "id": "tm-207",
+      "id": "tm-172",
       "name": "Levante UD",
       "category": "football",
       "code": null,
@@ -2750,7 +2750,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/xwtxsx1473503739.png"
     },
     {
-      "id": "tm-257",
+      "id": "tm-222",
       "name": "Lille OSC",
       "category": "football",
       "code": null,
@@ -2764,7 +2764,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/2giize1534005340.png"
     },
     {
-      "id": "tm-187",
+      "id": "tm-152",
       "name": "Lincoln City FC",
       "category": "football",
       "code": null,
@@ -2778,7 +2778,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/x46tji1719860130.png"
     },
     {
-      "id": "tm-261",
+      "id": "tm-226",
       "name": "Liverpool FC",
       "category": "football",
       "code": null,
@@ -2792,7 +2792,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png"
     },
     {
-      "id": "tm-252",
+      "id": "tm-217",
       "name": "Manchester City FC",
       "category": "football",
       "code": null,
@@ -2806,7 +2806,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
     },
     {
-      "id": "tm-221",
+      "id": "tm-186",
       "name": "Manchester United FC",
       "category": "football",
       "code": null,
@@ -2820,7 +2820,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
     },
     {
-      "id": "tm-107",
+      "id": "tm-72",
       "name": "Mexico",
       "category": "football",
       "code": "MEX",
@@ -2834,7 +2834,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/3rmosi1748525208.png"
     },
     {
-      "id": "tm-186",
+      "id": "tm-151",
       "name": "Middlesbrough FC",
       "category": "football",
       "code": null,
@@ -2848,7 +2848,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/advjg71780068902.png"
     },
     {
-      "id": "tm-185",
+      "id": "tm-150",
       "name": "Millwall FC",
       "category": "football",
       "code": null,
@@ -2862,7 +2862,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/5p1z5k1537208888.png"
     },
     {
-      "id": "tm-103",
+      "id": "tm-68",
       "name": "Mirassol FC",
       "category": "football",
       "code": null,
@@ -2876,7 +2876,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/pw8uo11765900737.png"
     },
     {
-      "id": "tm-170",
+      "id": "tm-135",
       "name": "Moreirense FC",
       "category": "football",
       "code": null,
@@ -2890,7 +2890,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/yrquxu1471878153.png"
     },
     {
-      "id": "tm-116",
+      "id": "tm-81",
       "name": "Morocco",
       "category": "football",
       "code": "MAR",
@@ -2904,7 +2904,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/hbmwkj1731791275.png"
     },
     {
-      "id": "tm-213",
+      "id": "tm-178",
       "name": "Málaga CF",
       "category": "football",
       "code": null,
@@ -2918,7 +2918,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/upqyvr1473502952.png"
     },
     {
-      "id": "tm-146",
+      "id": "tm-111",
       "name": "NEC",
       "category": "football",
       "code": null,
@@ -2932,7 +2932,7 @@
       "badge": null
     },
     {
-      "id": "tm-72",
+      "id": "tm-37",
       "name": "Netherlands",
       "category": "football",
       "code": "NED",
@@ -2946,7 +2946,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/1p0hr41593787110.png"
     },
     {
-      "id": "tm-130",
+      "id": "tm-95",
       "name": "New Zealand",
       "category": "football",
       "code": null,
@@ -2960,7 +2960,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/91xpk81742982935.png"
     },
     {
-      "id": "tm-260",
+      "id": "tm-225",
       "name": "Newcastle United FC",
       "category": "football",
       "code": null,
@@ -2974,7 +2974,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png"
     },
     {
-      "id": "tm-133",
+      "id": "tm-98",
       "name": "Norway",
       "category": "football",
       "code": null,
@@ -2988,7 +2988,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/gyfn811591973155.png"
     },
     {
-      "id": "tm-182",
+      "id": "tm-147",
       "name": "Norwich City FC",
       "category": "football",
       "code": null,
@@ -3002,7 +3002,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/pabczm1679951464.png"
     },
     {
-      "id": "tm-224",
+      "id": "tm-189",
       "name": "Nottingham Forest FC",
       "category": "football",
       "code": null,
@@ -3016,7 +3016,7 @@
       "badge": null
     },
     {
-      "id": "tm-247",
+      "id": "tm-212",
       "name": "OGC Nice",
       "category": "football",
       "code": null,
@@ -3030,7 +3030,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/msy7ly1621593859.png"
     },
     {
-      "id": "tm-250",
+      "id": "tm-215",
       "name": "Olympique Lyonnais",
       "category": "football",
       "code": null,
@@ -3044,7 +3044,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/blk9771656932845.png"
     },
     {
-      "id": "tm-214",
+      "id": "tm-179",
       "name": "Olympique de Marseille",
       "category": "football",
       "code": null,
@@ -3058,7 +3058,7 @@
       "badge": null
     },
     {
-      "id": "tm-299",
+      "id": "tm-264",
       "name": "PAE AEK",
       "category": "football",
       "code": null,
@@ -3072,7 +3072,7 @@
       "badge": null
     },
     {
-      "id": "tm-164",
+      "id": "tm-129",
       "name": "PEC Zwolle",
       "category": "football",
       "code": null,
@@ -3086,7 +3086,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/qpvqwy1473534822.png"
     },
     {
-      "id": "tm-154",
+      "id": "tm-119",
       "name": "PSV",
       "category": "football",
       "code": null,
@@ -3100,7 +3100,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/xfsz6i1721297428.png"
     },
     {
-      "id": "tm-139",
+      "id": "tm-104",
       "name": "Panama",
       "category": "football",
       "code": null,
@@ -3114,7 +3114,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/asp2ck1715849700.png"
     },
     {
-      "id": "tm-113",
+      "id": "tm-78",
       "name": "Paraguay",
       "category": "football",
       "code": null,
@@ -3128,7 +3128,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/khgav41553419195.png"
     },
     {
-      "id": "tm-246",
+      "id": "tm-211",
       "name": "Paris FC",
       "category": "football",
       "code": null,
@@ -3142,7 +3142,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/yuvtsy1447594254.png"
     },
     {
-      "id": "tm-271",
+      "id": "tm-236",
       "name": "Paris Saint-Germain FC",
       "category": "football",
       "code": null,
@@ -3156,7 +3156,7 @@
       "badge": null
     },
     {
-      "id": "tm-241",
+      "id": "tm-206",
       "name": "Parma Calcio 1913",
       "category": "football",
       "code": null,
@@ -3170,7 +3170,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/6yiaxs1627406063.png"
     },
     {
-      "id": "tm-71",
+      "id": "tm-36",
       "name": "Poland",
       "category": "football",
       "code": "POL",
@@ -3184,7 +3184,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ttvrxy1455466076.png"
     },
     {
-      "id": "tm-192",
+      "id": "tm-157",
       "name": "Portsmouth FC",
       "category": "football",
       "code": null,
@@ -3198,7 +3198,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/j13pfe1601726274.png"
     },
     {
-      "id": "tm-85",
+      "id": "tm-50",
       "name": "Portugal",
       "category": "football",
       "code": null,
@@ -3212,7 +3212,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/swqvpy1455466083.png"
     },
     {
-      "id": "tm-181",
+      "id": "tm-146",
       "name": "Preston North End FC",
       "category": "football",
       "code": null,
@@ -3226,7 +3226,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/wqtwvw1448811512.png"
     },
     {
-      "id": "tm-114",
+      "id": "tm-79",
       "name": "Qatar",
       "category": "football",
       "code": null,
@@ -3240,7 +3240,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/rs3ir31642708685.png"
     },
     {
-      "id": "tm-193",
+      "id": "tm-158",
       "name": "Queens Park Rangers FC",
       "category": "football",
       "code": null,
@@ -3254,7 +3254,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/l4qscx1601721022.png"
     },
     {
-      "id": "tm-90",
+      "id": "tm-55",
       "name": "RB Bragantino",
       "category": "football",
       "code": null,
@@ -3268,7 +3268,7 @@
       "badge": null
     },
     {
-      "id": "tm-282",
+      "id": "tm-247",
       "name": "RB Leipzig",
       "category": "football",
       "code": null,
@@ -3282,7 +3282,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/zjgapo1594244951.png"
     },
     {
-      "id": "tm-238",
+      "id": "tm-203",
       "name": "RC Celta de Vigo",
       "category": "football",
       "code": null,
@@ -3296,7 +3296,7 @@
       "badge": null
     },
     {
-      "id": "tm-208",
+      "id": "tm-173",
       "name": "RC Deportivo La Coruña",
       "category": "football",
       "code": null,
@@ -3310,7 +3310,7 @@
       "badge": null
     },
     {
-      "id": "tm-215",
+      "id": "tm-180",
       "name": "RC Strasbourg Alsace",
       "category": "football",
       "code": null,
@@ -3324,7 +3324,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/b8k77w1766625501.png"
     },
     {
-      "id": "tm-206",
+      "id": "tm-171",
       "name": "RCD Espanyol de Barcelona",
       "category": "football",
       "code": null,
@@ -3338,7 +3338,7 @@
       "badge": null
     },
     {
-      "id": "tm-229",
+      "id": "tm-194",
       "name": "Racing Club de Lens",
       "category": "football",
       "code": null,
@@ -3352,7 +3352,7 @@
       "badge": null
     },
     {
-      "id": "tm-199",
+      "id": "tm-164",
       "name": "Rayo Vallecano de Madrid",
       "category": "football",
       "code": null,
@@ -3366,7 +3366,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/nzhu941655595465.png"
     },
     {
-      "id": "tm-218",
+      "id": "tm-183",
       "name": "Real Betis Balompié",
       "category": "football",
       "code": null,
@@ -3380,7 +3380,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/blblqw1786161527.png"
     },
     {
-      "id": "tm-251",
+      "id": "tm-216",
       "name": "Real Madrid CF",
       "category": "football",
       "code": null,
@@ -3394,7 +3394,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png"
     },
     {
-      "id": "tm-202",
+      "id": "tm-167",
       "name": "Real Racing Club de Santander",
       "category": "football",
       "code": null,
@@ -3408,7 +3408,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/97kkiq1536575158.png"
     },
     {
-      "id": "tm-219",
+      "id": "tm-184",
       "name": "Real Sociedad de Fútbol",
       "category": "football",
       "code": null,
@@ -3422,7 +3422,7 @@
       "badge": null
     },
     {
-      "id": "tm-173",
+      "id": "tm-138",
       "name": "Rio Ave FC",
       "category": "football",
       "code": null,
@@ -3436,7 +3436,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ngbklq1628851239.png"
     },
     {
-      "id": "tm-77",
+      "id": "tm-42",
       "name": "Romania",
       "category": "football",
       "code": null,
@@ -3450,7 +3450,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/w903wb1689198300.png"
     },
     {
-      "id": "tm-143",
+      "id": "tm-108",
       "name": "SBV Excelsior",
       "category": "football",
       "code": null,
@@ -3464,7 +3464,7 @@
       "badge": null
     },
     {
-      "id": "tm-142",
+      "id": "tm-107",
       "name": "SC Cambuur-Leeuwarden",
       "category": "football",
       "code": null,
@@ -3478,7 +3478,7 @@
       "badge": null
     },
     {
-      "id": "tm-99",
+      "id": "tm-64",
       "name": "SC Corinthians Paulista",
       "category": "football",
       "code": null,
@@ -3492,7 +3492,7 @@
       "badge": null
     },
     {
-      "id": "tm-294",
+      "id": "tm-259",
       "name": "SC Freiburg",
       "category": "football",
       "code": null,
@@ -3506,7 +3506,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/urwtup1473453288.png"
     },
     {
-      "id": "tm-166",
+      "id": "tm-131",
       "name": "SC Heerenveen",
       "category": "football",
       "code": null,
@@ -3520,7 +3520,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/hsa6pb1795957031.png"
     },
     {
-      "id": "tm-91",
+      "id": "tm-56",
       "name": "SC Internacional",
       "category": "football",
       "code": null,
@@ -3534,7 +3534,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/c3b8wq1795669610.png"
     },
     {
-      "id": "tm-285",
+      "id": "tm-250",
       "name": "SC Paderborn 07",
       "category": "football",
       "code": null,
@@ -3548,7 +3548,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/kddvva1566048058.png"
     },
     {
-      "id": "tm-88",
+      "id": "tm-53",
       "name": "SE Palmeiras",
       "category": "football",
       "code": null,
@@ -3562,7 +3562,7 @@
       "badge": null
     },
     {
-      "id": "tm-308",
+      "id": "tm-273",
       "name": "SK Slavia Praha",
       "category": "football",
       "code": null,
@@ -3576,7 +3576,7 @@
       "badge": null
     },
     {
-      "id": "tm-274",
+      "id": "tm-239",
       "name": "SS Lazio",
       "category": "football",
       "code": null,
@@ -3590,7 +3590,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/rwqyvs1448806608.png"
     },
     {
-      "id": "tm-240",
+      "id": "tm-205",
       "name": "SSC Napoli",
       "category": "football",
       "code": null,
@@ -3604,7 +3604,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/l8qyxv1742982541.png"
     },
     {
-      "id": "tm-288",
+      "id": "tm-253",
       "name": "SV 07 Elversberg",
       "category": "football",
       "code": null,
@@ -3618,7 +3618,7 @@
       "badge": null
     },
     {
-      "id": "tm-295",
+      "id": "tm-260",
       "name": "SV Werder Bremen",
       "category": "football",
       "code": null,
@@ -3632,7 +3632,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/tkvqan1716960454.png"
     },
     {
-      "id": "tm-307",
+      "id": "tm-272",
       "name": "Sabah FK",
       "category": "football",
       "code": null,
@@ -3646,7 +3646,7 @@
       "badge": null
     },
     {
-      "id": "tm-98",
+      "id": "tm-63",
       "name": "Santos FC",
       "category": "football",
       "code": null,
@@ -3660,7 +3660,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/j8xk9g1679447486.png"
     },
     {
-      "id": "tm-127",
+      "id": "tm-92",
       "name": "Saudi Arabia",
       "category": "football",
       "code": null,
@@ -3674,7 +3674,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/24xwpq1594125742.png"
     },
     {
-      "id": "tm-64",
+      "id": "tm-29",
       "name": "Scotland",
       "category": "football",
       "code": "SCO",
@@ -3688,7 +3688,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/3691i11552945146.png"
     },
     {
-      "id": "tm-131",
+      "id": "tm-96",
       "name": "Senegal",
       "category": "football",
       "code": null,
@@ -3702,7 +3702,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/slayb01780546342.png"
     },
     {
-      "id": "tm-75",
+      "id": "tm-40",
       "name": "Serbia",
       "category": "football",
       "code": null,
@@ -3716,7 +3716,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/3b178f1794971718.png"
     },
     {
-      "id": "tm-198",
+      "id": "tm-163",
       "name": "Sevilla FC",
       "category": "football",
       "code": null,
@@ -3730,7 +3730,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/vpsqqx1473502977.png"
     },
     {
-      "id": "tm-194",
+      "id": "tm-159",
       "name": "Sheffield United FC",
       "category": "football",
       "code": null,
@@ -3744,7 +3744,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/w7f8pj1672950689.png"
     },
     {
-      "id": "tm-80",
+      "id": "tm-45",
       "name": "Slovakia",
       "category": "football",
       "code": null,
@@ -3758,7 +3758,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/lcf7is1794971603.png"
     },
     {
-      "id": "tm-73",
+      "id": "tm-38",
       "name": "Slovenia",
       "category": "football",
       "code": null,
@@ -3772,7 +3772,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/qb3msw1794971363.png"
     },
     {
-      "id": "tm-108",
+      "id": "tm-73",
       "name": "South Africa",
       "category": "football",
       "code": null,
@@ -3786,7 +3786,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/xjz9j91553368824.png"
     },
     {
-      "id": "tm-109",
+      "id": "tm-74",
       "name": "South Korea",
       "category": "football",
       "code": "KOR",
@@ -3800,7 +3800,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/a8nqfs1589564916.png"
     },
     {
-      "id": "tm-201",
+      "id": "tm-166",
       "name": "Southampton FC",
       "category": "football",
       "code": null,
@@ -3814,7 +3814,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ggqtd01621593274.png"
     },
     {
-      "id": "tm-67",
+      "id": "tm-32",
       "name": "Spain",
       "category": "football",
       "code": "ESP",
@@ -3828,7 +3828,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ncgqyr1726166942.png"
     },
     {
-      "id": "tm-160",
+      "id": "tm-125",
       "name": "Sparta Rotterdam",
       "category": "football",
       "code": null,
@@ -3842,7 +3842,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/upluv31586362224.png"
     },
     {
-      "id": "tm-174",
+      "id": "tm-139",
       "name": "Sport Lisboa e Benfica",
       "category": "football",
       "code": null,
@@ -3856,7 +3856,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/s5kxf01794325225.png"
     },
     {
-      "id": "tm-171",
+      "id": "tm-136",
       "name": "Sporting Clube de Braga",
       "category": "football",
       "code": null,
@@ -3870,7 +3870,7 @@
       "badge": null
     },
     {
-      "id": "tm-159",
+      "id": "tm-124",
       "name": "Sporting Clube de Portugal",
       "category": "football",
       "code": null,
@@ -3884,7 +3884,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/5hiuk71783137875.png"
     },
     {
-      "id": "tm-244",
+      "id": "tm-209",
       "name": "Stade Brestois 29",
       "category": "football",
       "code": null,
@@ -3898,7 +3898,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/z69be41598797026.png"
     },
     {
-      "id": "tm-270",
+      "id": "tm-235",
       "name": "Stade Rennais FC 1901",
       "category": "football",
       "code": null,
@@ -3912,7 +3912,7 @@
       "badge": null
     },
     {
-      "id": "tm-188",
+      "id": "tm-153",
       "name": "Stoke City FC",
       "category": "football",
       "code": null,
@@ -3926,7 +3926,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/lz89v21781718914.png"
     },
     {
-      "id": "tm-223",
+      "id": "tm-188",
       "name": "Sunderland AFC",
       "category": "football",
       "code": null,
@@ -3940,7 +3940,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
     },
     {
-      "id": "tm-189",
+      "id": "tm-154",
       "name": "Swansea City AFC",
       "category": "football",
       "code": null,
@@ -3954,7 +3954,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/474rco1686920744.png"
     },
     {
-      "id": "tm-123",
+      "id": "tm-88",
       "name": "Sweden",
       "category": "football",
       "code": null,
@@ -3968,7 +3968,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/vz05091794973140.png"
     },
     {
-      "id": "tm-66",
+      "id": "tm-31",
       "name": "Switzerland",
       "category": "football",
       "code": null,
@@ -3982,7 +3982,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/z1l3ww1794973212.png"
     },
     {
-      "id": "tm-101",
+      "id": "tm-66",
       "name": "São Paulo FC",
       "category": "football",
       "code": null,
@@ -3996,7 +3996,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/sxpupx1473538135.png"
     },
     {
-      "id": "tm-291",
+      "id": "tm-256",
       "name": "TSG 1899 Hoffenheim",
       "category": "football",
       "code": null,
@@ -4010,7 +4010,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/9hwvb21621593919.png"
     },
     {
-      "id": "tm-147",
+      "id": "tm-112",
       "name": "Telstar 1963",
       "category": "football",
       "code": null,
@@ -4024,7 +4024,7 @@
       "badge": null
     },
     {
-      "id": "tm-268",
+      "id": "tm-233",
       "name": "Torino FC",
       "category": "football",
       "code": null,
@@ -4038,7 +4038,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/xxprty1448806802.png"
     },
     {
-      "id": "tm-232",
+      "id": "tm-197",
       "name": "Tottenham Hotspur FC",
       "category": "football",
       "code": null,
@@ -4052,7 +4052,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png"
     },
     {
-      "id": "tm-249",
+      "id": "tm-214",
       "name": "Toulouse FC",
       "category": "football",
       "code": null,
@@ -4066,7 +4066,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/17eqox1688449282.png"
     },
     {
-      "id": "tm-124",
+      "id": "tm-89",
       "name": "Tunisia",
       "category": "football",
       "code": null,
@@ -4080,7 +4080,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/7r89rg1526727277.png"
     },
     {
-      "id": "tm-83",
+      "id": "tm-48",
       "name": "Turkey",
       "category": "football",
       "code": "TUR",
@@ -4094,7 +4094,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/vhi9951794738535.png"
     },
     {
-      "id": "tm-265",
+      "id": "tm-230",
       "name": "US Lecce",
       "category": "football",
       "code": null,
@@ -4108,7 +4108,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/j4vznr1567365249.png"
     },
     {
-      "id": "tm-267",
+      "id": "tm-232",
       "name": "US Sassuolo Calcio",
       "category": "football",
       "code": null,
@@ -4122,7 +4122,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/xystvp1448806138.png"
     },
     {
-      "id": "tm-233",
+      "id": "tm-198",
       "name": "Udinese Calcio",
       "category": "football",
       "code": null,
@@ -4136,7 +4136,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/vwvstr1448806811.png"
     },
     {
-      "id": "tm-78",
+      "id": "tm-43",
       "name": "Ukraine",
       "category": "football",
       "code": "UKR",
@@ -4150,7 +4150,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/k36g2e1591982718.png"
     },
     {
-      "id": "tm-112",
+      "id": "tm-77",
       "name": "United States",
       "category": "football",
       "code": null,
@@ -4164,7 +4164,7 @@
       "badge": null
     },
     {
-      "id": "tm-128",
+      "id": "tm-93",
       "name": "Uruguay",
       "category": "football",
       "code": null,
@@ -4178,7 +4178,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/6vjbr11726167756.png"
     },
     {
-      "id": "tm-140",
+      "id": "tm-105",
       "name": "Uzbekistan",
       "category": "football",
       "code": null,
@@ -4192,7 +4192,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/u5bgze1597943605.png"
     },
     {
-      "id": "tm-237",
+      "id": "tm-202",
       "name": "Valencia CF",
       "category": "football",
       "code": null,
@@ -4206,7 +4206,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
     },
     {
-      "id": "tm-264",
+      "id": "tm-229",
       "name": "Venezia FC",
       "category": "football",
       "code": null,
@@ -4220,7 +4220,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/vbiget1781026964.png"
     },
     {
-      "id": "tm-281",
+      "id": "tm-246",
       "name": "VfB Stuttgart",
       "category": "football",
       "code": null,
@@ -4234,7 +4234,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/yppyux1473454085.png"
     },
     {
-      "id": "tm-301",
+      "id": "tm-266",
       "name": "Viking FK",
       "category": "football",
       "code": null,
@@ -4248,7 +4248,7 @@
       "badge": null
     },
     {
-      "id": "tm-203",
+      "id": "tm-168",
       "name": "Villarreal CF",
       "category": "football",
       "code": null,
@@ -4262,7 +4262,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/vrypqy1473503073.png"
     },
     {
-      "id": "tm-152",
+      "id": "tm-117",
       "name": "Vitória SC",
       "category": "football",
       "code": null,
@@ -4276,7 +4276,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/tysrrx1473538156.png"
     },
     {
-      "id": "tm-200",
+      "id": "tm-165",
       "name": "Watford FC",
       "category": "football",
       "code": null,
@@ -4290,7 +4290,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/rsuswy1448813519.png"
     },
     {
-      "id": "tm-183",
+      "id": "tm-148",
       "name": "West Bromwich Albion FC",
       "category": "football",
       "code": null,
@@ -4304,7 +4304,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/rsvuxw1448813527.png"
     },
     {
-      "id": "tm-205",
+      "id": "tm-170",
       "name": "West Ham United FC",
       "category": "football",
       "code": null,
@@ -4318,7 +4318,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/yutyxs1467459956.png"
     },
     {
-      "id": "tm-151",
+      "id": "tm-116",
       "name": "Willem II Tilburg",
       "category": "football",
       "code": null,
@@ -4332,7 +4332,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ushlnc1666107465.png"
     },
     {
-      "id": "tm-178",
+      "id": "tm-143",
       "name": "Wolverhampton Wanderers FC",
       "category": "football",
       "code": null,
@@ -4346,7 +4346,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/u9qr031621593327.png"
     },
     {
-      "id": "tm-211",
+      "id": "tm-176",
       "name": "Wrexham AFC",
       "category": "football",
       "code": null,
@@ -4360,7 +4360,7 @@
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/ezpymt1675092551.png"
     },
     {
-      "id": "tm-302",
+      "id": "tm-267",
       "name": "ŠK Slovan Bratislava",
       "category": "football",
       "code": null,
