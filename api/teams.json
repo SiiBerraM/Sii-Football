@@ -2,8 +2,8 @@
   "project": "Sii-Football",
   "attribution": "Club data and crests: football-data.org",
   "consumer_app": "SiiMatchMind",
-  "updated_at": "2026-12-17T00:12:20Z",
-  "teams_count": 312,
+  "updated_at": "2026-12-17T02:58:38Z",
+  "teams_count": 308,
   "teams": [
     {
       "id": "tm-1",
@@ -16,6 +16,12 @@
       "goals_for": 6,
       "goals_against": 3,
       "country_code": "ar",
+      "names": {
+        "en": "Argentina",
+        "ar": "الأرجنتين",
+        "fr": "Argentine",
+        "es": "Argentina"
+      },
       "logo": "https://flagcdn.com/w80/ar.png",
       "logo_source": "flagcdn"
     },
@@ -30,6 +36,12 @@
       "goals_for": 29,
       "goals_against": 2,
       "country_code": "br",
+      "names": {
+        "en": "Brazil",
+        "ar": "البرازيل",
+        "fr": "Brésil",
+        "es": "Brasil"
+      },
       "logo": "https://flagcdn.com/w80/br.png",
       "logo_source": "flagcdn"
     },
@@ -44,6 +56,12 @@
       "goals_for": 6,
       "goals_against": 5,
       "country_code": "ru",
+      "names": {
+        "en": "Russia",
+        "ar": "روسيا",
+        "fr": "Russie",
+        "es": "Rusia"
+      },
       "logo": "https://flagcdn.com/w80/ru.png",
       "logo_source": "flagcdn"
     },
@@ -58,6 +76,12 @@
       "goals_for": 7,
       "goals_against": 2,
       "country_code": "cn",
+      "names": {
+        "en": "People's Republic of China",
+        "ar": "الصين",
+        "fr": "République populaire de Chine",
+        "es": "República Popular China"
+      },
       "logo": "https://flagcdn.com/w80/cn.png",
       "logo_source": "flagcdn"
     },
@@ -65,13 +89,19 @@
       "id": "tm-5",
       "name": "Spain",
       "category": "blind-football",
-      "matches_played": 11,
-      "wins": 5,
-      "draws": 2,
-      "losses": 4,
-      "goals_for": 16,
-      "goals_against": 7,
+      "matches_played": 6,
+      "wins": 3,
+      "draws": 1,
+      "losses": 2,
+      "goals_for": 9,
+      "goals_against": 4,
       "country_code": "es",
+      "names": {
+        "en": "Spain",
+        "ar": "إسبانيا",
+        "fr": "Espagne",
+        "es": "España"
+      },
       "logo": "https://flagcdn.com/w80/es.png",
       "logo_source": "flagcdn"
     },
@@ -86,6 +116,12 @@
       "goals_for": 9,
       "goals_against": 10,
       "country_code": "co",
+      "names": {
+        "en": "Colombia",
+        "ar": "كولومبيا",
+        "fr": "Colombie",
+        "es": "Colombia"
+      },
       "logo": "https://flagcdn.com/w80/co.png",
       "logo_source": "flagcdn"
     },
@@ -93,13 +129,19 @@
       "id": "tm-7",
       "name": "England",
       "category": "blind-football",
-      "matches_played": 11,
-      "wins": 4,
-      "draws": 4,
-      "losses": 3,
-      "goals_for": 24,
-      "goals_against": 12,
+      "matches_played": 6,
+      "wins": 2,
+      "draws": 3,
+      "losses": 1,
+      "goals_for": 13,
+      "goals_against": 6,
       "country_code": "gb-eng",
+      "names": {
+        "en": "England",
+        "ar": "إنجلترا",
+        "fr": "Angleterre",
+        "es": "Inglaterra"
+      },
       "logo": "https://flagcdn.com/w80/gb-eng.png",
       "logo_source": "flagcdn"
     },
@@ -114,6 +156,12 @@
       "goals_for": 7,
       "goals_against": 9,
       "country_code": "ma",
+      "names": {
+        "en": "Morocco",
+        "ar": "المغرب",
+        "fr": "Maroc",
+        "es": "Marruecos"
+      },
       "logo": "https://flagcdn.com/w80/ma.png",
       "logo_source": "flagcdn"
     },
@@ -128,6 +176,12 @@
       "goals_for": 14,
       "goals_against": 5,
       "country_code": "ir",
+      "names": {
+        "en": "Iran",
+        "ar": "إيران",
+        "fr": "Iran",
+        "es": "Irán"
+      },
       "logo": "https://flagcdn.com/w80/ir.png",
       "logo_source": "flagcdn"
     },
@@ -142,6 +196,12 @@
       "goals_for": 6,
       "goals_against": 13,
       "country_code": "ml",
+      "names": {
+        "en": "Mali",
+        "ar": "مالي",
+        "fr": "Mali",
+        "es": "Mali"
+      },
       "logo": "https://flagcdn.com/w80/ml.png",
       "logo_source": "flagcdn"
     },
@@ -156,6 +216,12 @@
       "goals_for": 5,
       "goals_against": 11,
       "country_code": "th",
+      "names": {
+        "en": "Thailand",
+        "ar": "تايلاند",
+        "fr": "Thaïlande",
+        "es": "Tailandia"
+      },
       "logo": "https://flagcdn.com/w80/th.png",
       "logo_source": "flagcdn"
     },
@@ -170,6 +236,12 @@
       "goals_for": 5,
       "goals_against": 6,
       "country_code": "mx",
+      "names": {
+        "en": "Mexico",
+        "ar": "المكسيك",
+        "fr": "Mexique",
+        "es": "México"
+      },
       "logo": "https://flagcdn.com/w80/mx.png",
       "logo_source": "flagcdn"
     },
@@ -177,13 +249,19 @@
       "id": "tm-13",
       "name": "Turkey",
       "category": "blind-football",
-      "matches_played": 10,
-      "wins": 5,
-      "draws": 1,
-      "losses": 4,
-      "goals_for": 18,
-      "goals_against": 12,
+      "matches_played": 5,
+      "wins": 3,
+      "draws": 0,
+      "losses": 2,
+      "goals_for": 13,
+      "goals_against": 6,
       "country_code": "tr",
+      "names": {
+        "en": "Turkey",
+        "ar": "تركيا",
+        "fr": "Turquie",
+        "es": "Turquía"
+      },
       "logo": "https://flagcdn.com/w80/tr.png",
       "logo_source": "flagcdn"
     },
@@ -198,6 +276,12 @@
       "goals_for": 4,
       "goals_against": 30,
       "country_code": "cr",
+      "names": {
+        "en": "Costa Rica",
+        "ar": "كوستاريكا",
+        "fr": "Costa Rica",
+        "es": "Costa Rica"
+      },
       "logo": "https://flagcdn.com/w80/cr.png",
       "logo_source": "flagcdn"
     },
@@ -205,13 +289,19 @@
       "id": "tm-15",
       "name": "France",
       "category": "blind-football",
-      "matches_played": 10,
-      "wins": 6,
+      "matches_played": 5,
+      "wins": 1,
       "draws": 0,
       "losses": 4,
-      "goals_for": 15,
-      "goals_against": 18,
+      "goals_for": 5,
+      "goals_against": 17,
       "country_code": "fr",
+      "names": {
+        "en": "France",
+        "ar": "فرنسا",
+        "fr": "France",
+        "es": "Francia"
+      },
       "logo": "https://flagcdn.com/w80/fr.png",
       "logo_source": "flagcdn"
     },
@@ -226,6 +316,12 @@
       "goals_for": 2,
       "goals_against": 11,
       "country_code": "kr",
+      "names": {
+        "en": "South Korea",
+        "ar": "كوريا الجنوبية",
+        "fr": "Corée du Sud",
+        "es": "Corea del Sur"
+      },
       "logo": "https://flagcdn.com/w80/kr.png",
       "logo_source": "flagcdn"
     },
@@ -240,6 +336,12 @@
       "goals_for": 13,
       "goals_against": 2,
       "country_code": "gh",
+      "names": {
+        "en": "Ghana",
+        "ar": "غانا",
+        "fr": "Ghana",
+        "es": "Ghana"
+      },
       "logo": "https://flagcdn.com/w80/gh.png",
       "logo_source": "flagcdn"
     },
@@ -254,6 +356,12 @@
       "goals_for": 10,
       "goals_against": 4,
       "country_code": "ma",
+      "names": {
+        "en": "Morocco",
+        "ar": "المغرب",
+        "fr": "Maroc",
+        "es": "Marruecos"
+      },
       "logo": "https://flagcdn.com/w80/ma.png",
       "logo_source": "flagcdn"
     },
@@ -268,6 +376,12 @@
       "goals_for": 1,
       "goals_against": 2,
       "country_code": "br",
+      "names": {
+        "en": "Brazil",
+        "ar": "البرازيل",
+        "fr": "Brésil",
+        "es": "Brasil"
+      },
       "logo": "https://flagcdn.com/w80/br.png",
       "logo_source": "flagcdn"
     },
@@ -282,6 +396,12 @@
       "goals_for": 1,
       "goals_against": 1,
       "country_code": "tr",
+      "names": {
+        "en": "Turkey",
+        "ar": "تركيا",
+        "fr": "Turquie",
+        "es": "Turquía"
+      },
       "logo": "https://flagcdn.com/w80/tr.png",
       "logo_source": "flagcdn"
     },
@@ -296,6 +416,12 @@
       "goals_for": 2,
       "goals_against": 3,
       "country_code": "eg",
+      "names": {
+        "en": "Egypt",
+        "ar": "مصر",
+        "fr": "Égypte",
+        "es": "Egipto"
+      },
       "logo": "https://flagcdn.com/w80/eg.png",
       "logo_source": "flagcdn"
     },
@@ -310,6 +436,12 @@
       "goals_for": 3,
       "goals_against": 5,
       "country_code": "ao",
+      "names": {
+        "en": "Angola",
+        "ar": "أنغولا",
+        "fr": "Angola",
+        "es": "Angola"
+      },
       "logo": "https://flagcdn.com/w80/ao.png",
       "logo_source": "flagcdn"
     },
@@ -324,6 +456,12 @@
       "goals_for": 1,
       "goals_against": 4,
       "country_code": "it",
+      "names": {
+        "en": "Italy",
+        "ar": "إيطاليا",
+        "fr": "Italie",
+        "es": "Italia"
+      },
       "logo": "https://flagcdn.com/w80/it.png",
       "logo_source": "flagcdn"
     },
@@ -338,6 +476,12 @@
       "goals_for": 1,
       "goals_against": 3,
       "country_code": "us",
+      "names": {
+        "en": "United States",
+        "ar": "الولايات المتحدة",
+        "fr": "États-Unis",
+        "es": "Estados Unidos"
+      },
       "logo": "https://flagcdn.com/w80/us.png",
       "logo_source": "flagcdn"
     },
@@ -352,6 +496,12 @@
       "goals_for": 1,
       "goals_against": 2,
       "country_code": "pl",
+      "names": {
+        "en": "Poland",
+        "ar": "بولندا",
+        "fr": "Pologne",
+        "es": "Polonia"
+      },
       "logo": "https://flagcdn.com/w80/pl.png",
       "logo_source": "flagcdn"
     },
@@ -366,6 +516,12 @@
       "goals_for": 1,
       "goals_against": 2,
       "country_code": "gb-eng",
+      "names": {
+        "en": "England",
+        "ar": "إنجلترا",
+        "fr": "Angleterre",
+        "es": "Inglaterra"
+      },
       "logo": "https://flagcdn.com/w80/gb-eng.png",
       "logo_source": "flagcdn"
     },
@@ -380,11 +536,666 @@
       "goals_for": 0,
       "goals_against": 6,
       "country_code": "iq",
+      "names": {
+        "en": "Iraq",
+        "ar": "العراق",
+        "fr": "Irak",
+        "es": "Irak"
+      },
       "logo": "https://flagcdn.com/w80/iq.png",
       "logo_source": "flagcdn"
     },
     {
       "id": "tm-28",
+      "name": "USA",
+      "category": "cp-football",
+      "matches_played": 30,
+      "wins": 23,
+      "draws": 1,
+      "losses": 6,
+      "goals_for": 174,
+      "goals_against": 40,
+      "country_code": "us",
+      "names": {
+        "en": "United States",
+        "ar": "الولايات المتحدة",
+        "fr": "États-Unis",
+        "es": "Estados Unidos"
+      },
+      "logo": "https://flagcdn.com/w80/us.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-29",
+      "name": "Finland",
+      "category": "cp-football",
+      "matches_played": 4,
+      "wins": 2,
+      "draws": 0,
+      "losses": 2,
+      "goals_for": 8,
+      "goals_against": 20,
+      "country_code": "fi",
+      "names": {
+        "en": "Finland",
+        "ar": "فنلندا",
+        "fr": "Finlande",
+        "es": "Finlandia"
+      },
+      "logo": "https://flagcdn.com/w80/fi.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-30",
+      "name": "Japan",
+      "category": "cp-football",
+      "matches_played": 25,
+      "wins": 5,
+      "draws": 2,
+      "losses": 18,
+      "goals_for": 39,
+      "goals_against": 74,
+      "country_code": "jp",
+      "names": {
+        "en": "Japan",
+        "ar": "اليابان",
+        "fr": "Japon",
+        "es": "Japón"
+      },
+      "logo": "https://flagcdn.com/w80/jp.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-31",
+      "name": "Australia",
+      "category": "cp-football",
+      "matches_played": 31,
+      "wins": 15,
+      "draws": 4,
+      "losses": 12,
+      "goals_for": 124,
+      "goals_against": 57,
+      "country_code": "au",
+      "names": {
+        "en": "Australia",
+        "ar": "أستراليا",
+        "fr": "Australie",
+        "es": "Australia"
+      },
+      "logo": "https://flagcdn.com/w80/au.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-32",
+      "name": "Ireland",
+      "category": "cp-football",
+      "matches_played": 27,
+      "wins": 11,
+      "draws": 2,
+      "losses": 14,
+      "goals_for": 79,
+      "goals_against": 120,
+      "country_code": "ie",
+      "names": {
+        "en": "Ireland",
+        "ar": "أيرلندا",
+        "fr": "Irlande",
+        "es": "Irlanda"
+      },
+      "logo": "https://flagcdn.com/w80/ie.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-33",
+      "name": "Netherlands",
+      "category": "cp-football",
+      "matches_played": 27,
+      "wins": 17,
+      "draws": 0,
+      "losses": 10,
+      "goals_for": 119,
+      "goals_against": 68,
+      "country_code": "nl",
+      "logo": "https://flagcdn.com/w80/nl.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-34",
+      "name": "Colombia",
+      "category": "cp-football",
+      "matches_played": 10,
+      "wins": 3,
+      "draws": 0,
+      "losses": 7,
+      "goals_for": 20,
+      "goals_against": 47,
+      "country_code": "co",
+      "names": {
+        "en": "Colombia",
+        "ar": "كولومبيا",
+        "fr": "Colombie",
+        "es": "Colombia"
+      },
+      "logo": "https://flagcdn.com/w80/co.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-35",
+      "name": "Canada",
+      "category": "cp-football",
+      "matches_played": 16,
+      "wins": 6,
+      "draws": 0,
+      "losses": 10,
+      "goals_for": 30,
+      "goals_against": 64,
+      "country_code": "ca",
+      "names": {
+        "en": "Canada",
+        "ar": "كندا",
+        "fr": "Canada",
+        "es": "Canadá"
+      },
+      "logo": "https://flagcdn.com/w80/ca.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-36",
+      "name": "Scotland",
+      "category": "cp-football",
+      "matches_played": 15,
+      "wins": 6,
+      "draws": 1,
+      "losses": 8,
+      "goals_for": 35,
+      "goals_against": 47,
+      "country_code": "gb-sct",
+      "names": {
+        "en": "Scotland",
+        "ar": "اسكتلندا",
+        "fr": "Écosse",
+        "es": "Escocia"
+      },
+      "logo": "https://flagcdn.com/w80/gb-sct.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-37",
+      "name": "Brazil",
+      "category": "cp-football",
+      "matches_played": 22,
+      "wins": 13,
+      "draws": 1,
+      "losses": 8,
+      "goals_for": 73,
+      "goals_against": 32,
+      "country_code": "br",
+      "names": {
+        "en": "Brazil",
+        "ar": "البرازيل",
+        "fr": "Brésil",
+        "es": "Brasil"
+      },
+      "logo": "https://flagcdn.com/w80/br.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-38",
+      "name": "Spain",
+      "category": "cp-football",
+      "matches_played": 16,
+      "wins": 9,
+      "draws": 3,
+      "losses": 4,
+      "goals_for": 37,
+      "goals_against": 18,
+      "country_code": "es",
+      "names": {
+        "en": "Spain",
+        "ar": "إسبانيا",
+        "fr": "Espagne",
+        "es": "España"
+      },
+      "logo": "https://flagcdn.com/w80/es.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-39",
+      "name": "Chile",
+      "category": "cp-football",
+      "matches_played": 21,
+      "wins": 10,
+      "draws": 2,
+      "losses": 9,
+      "goals_for": 90,
+      "goals_against": 56,
+      "country_code": "cl",
+      "names": {
+        "en": "Chile",
+        "ar": "تشيلي",
+        "fr": "Chili",
+        "es": "Chile"
+      },
+      "logo": "https://flagcdn.com/w80/cl.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-40",
+      "name": "England",
+      "category": "cp-football",
+      "matches_played": 17,
+      "wins": 12,
+      "draws": 2,
+      "losses": 3,
+      "goals_for": 56,
+      "goals_against": 10,
+      "country_code": "gb-eng",
+      "names": {
+        "en": "England",
+        "ar": "إنجلترا",
+        "fr": "Angleterre",
+        "es": "Inglaterra"
+      },
+      "logo": "https://flagcdn.com/w80/gb-eng.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-41",
+      "name": "Indonesia",
+      "category": "cp-football",
+      "matches_played": 12,
+      "wins": 7,
+      "draws": 0,
+      "losses": 5,
+      "goals_for": 32,
+      "goals_against": 25,
+      "country_code": "id",
+      "names": {
+        "en": "Indonesia",
+        "ar": "إندونيسيا",
+        "fr": "Indonésie",
+        "es": "Indonesia"
+      },
+      "logo": "https://flagcdn.com/w80/id.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-42",
+      "name": "Kazakhstan",
+      "category": "cp-football",
+      "matches_played": 5,
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "goals_for": 16,
+      "goals_against": 26,
+      "country_code": "kz",
+      "names": {
+        "en": "Kazakhstan",
+        "ar": "كازاخستان",
+        "fr": "Kazakhstan",
+        "es": "Kazajistán"
+      },
+      "logo": "https://flagcdn.com/w80/kz.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-43",
+      "name": "CP Soccer US",
+      "category": "cp-football",
+      "matches_played": 10,
+      "wins": 4,
+      "draws": 0,
+      "losses": 6,
+      "goals_for": 31,
+      "goals_against": 31
+    },
+    {
+      "id": "tm-44",
+      "name": "Italy",
+      "category": "cp-football",
+      "matches_played": 10,
+      "wins": 6,
+      "draws": 1,
+      "losses": 3,
+      "goals_for": 39,
+      "goals_against": 14,
+      "country_code": "it",
+      "names": {
+        "en": "Italy",
+        "ar": "إيطاليا",
+        "fr": "Italie",
+        "es": "Italia"
+      },
+      "logo": "https://flagcdn.com/w80/it.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-45",
+      "name": "Loughborough Para Football",
+      "category": "cp-football",
+      "matches_played": 5,
+      "wins": 0,
+      "draws": 0,
+      "losses": 5,
+      "goals_for": 6,
+      "goals_against": 43
+    },
+    {
+      "id": "tm-46",
+      "name": "Malaysia",
+      "category": "cp-football",
+      "matches_played": 7,
+      "wins": 1,
+      "draws": 0,
+      "losses": 6,
+      "goals_for": 3,
+      "goals_against": 31,
+      "country_code": "my",
+      "names": {
+        "en": "Malaysia",
+        "ar": "ماليزيا",
+        "fr": "Malaisie",
+        "es": "Malasia"
+      },
+      "logo": "https://flagcdn.com/w80/my.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-47",
+      "name": "Iran",
+      "category": "cp-football",
+      "matches_played": 11,
+      "wins": 11,
+      "draws": 0,
+      "losses": 0,
+      "goals_for": 43,
+      "goals_against": 2,
+      "country_code": "ir",
+      "names": {
+        "en": "Iran",
+        "ar": "إيران",
+        "fr": "Iran",
+        "es": "Irán"
+      },
+      "logo": "https://flagcdn.com/w80/ir.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-48",
+      "name": "Thailand",
+      "category": "cp-football",
+      "matches_played": 11,
+      "wins": 3,
+      "draws": 1,
+      "losses": 7,
+      "goals_for": 14,
+      "goals_against": 33,
+      "country_code": "th",
+      "names": {
+        "en": "Thailand",
+        "ar": "تايلاند",
+        "fr": "Thaïlande",
+        "es": "Tailandia"
+      },
+      "logo": "https://flagcdn.com/w80/th.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-49",
+      "name": "South Korea",
+      "category": "cp-football",
+      "matches_played": 9,
+      "wins": 2,
+      "draws": 0,
+      "losses": 7,
+      "goals_for": 8,
+      "goals_against": 34,
+      "country_code": "kr",
+      "names": {
+        "en": "South Korea",
+        "ar": "كوريا الجنوبية",
+        "fr": "Corée du Sud",
+        "es": "Corea del Sur"
+      },
+      "logo": "https://flagcdn.com/w80/kr.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-50",
+      "name": "Mexico",
+      "category": "cp-football",
+      "matches_played": 4,
+      "wins": 0,
+      "draws": 0,
+      "losses": 4,
+      "goals_for": 1,
+      "goals_against": 47,
+      "country_code": "mx",
+      "names": {
+        "en": "Mexico",
+        "ar": "المكسيك",
+        "fr": "Mexique",
+        "es": "México"
+      },
+      "logo": "https://flagcdn.com/w80/mx.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-51",
+      "name": "Argentina",
+      "category": "cp-football",
+      "matches_played": 14,
+      "wins": 8,
+      "draws": 3,
+      "losses": 3,
+      "goals_for": 54,
+      "goals_against": 16,
+      "country_code": "ar",
+      "names": {
+        "en": "Argentina",
+        "ar": "الأرجنتين",
+        "fr": "Argentine",
+        "es": "Argentina"
+      },
+      "logo": "https://flagcdn.com/w80/ar.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-52",
+      "name": "Uruguay",
+      "category": "cp-football",
+      "matches_played": 4,
+      "wins": 0,
+      "draws": 0,
+      "losses": 4,
+      "goals_for": 0,
+      "goals_against": 57,
+      "country_code": "uy",
+      "names": {
+        "en": "Uruguay",
+        "ar": "الأوروغواي",
+        "fr": "Uruguay",
+        "es": "Uruguay"
+      },
+      "logo": "https://flagcdn.com/w80/uy.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-53",
+      "name": "Denmark",
+      "category": "cp-football",
+      "matches_played": 10,
+      "wins": 3,
+      "draws": 0,
+      "losses": 7,
+      "goals_for": 22,
+      "goals_against": 76,
+      "country_code": "dk",
+      "names": {
+        "en": "Denmark",
+        "ar": "الدنمارك",
+        "fr": "Danemark",
+        "es": "Dinamarca"
+      },
+      "logo": "https://flagcdn.com/w80/dk.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-54",
+      "name": "Nepal",
+      "category": "cp-football",
+      "matches_played": 4,
+      "wins": 0,
+      "draws": 0,
+      "losses": 4,
+      "goals_for": 2,
+      "goals_against": 31,
+      "country_code": "np",
+      "names": {
+        "en": "Nepal",
+        "ar": "نيبال",
+        "fr": "Népal",
+        "es": "Nepal"
+      },
+      "logo": "https://flagcdn.com/w80/np.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-55",
+      "name": "Northern Ireland",
+      "category": "cp-football",
+      "matches_played": 9,
+      "wins": 3,
+      "draws": 0,
+      "losses": 6,
+      "goals_for": 14,
+      "goals_against": 44,
+      "country_code": "gb-nir",
+      "names": {
+        "en": "Northern Ireland",
+        "ar": "أيرلندا الشمالية",
+        "fr": "Irlande du Nord",
+        "es": "Irlanda del Norte"
+      },
+      "logo": "https://flagcdn.com/w80/gb-nir.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-56",
+      "name": "Ukraine",
+      "category": "cp-football",
+      "matches_played": 10,
+      "wins": 7,
+      "draws": 2,
+      "losses": 1,
+      "goals_for": 27,
+      "goals_against": 11,
+      "country_code": "ua",
+      "names": {
+        "en": "Ukraine",
+        "ar": "أوكرانيا",
+        "fr": "Ukraine",
+        "es": "Ucrania"
+      },
+      "logo": "https://flagcdn.com/w80/ua.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-57",
+      "name": "Germany",
+      "category": "cp-football",
+      "matches_played": 11,
+      "wins": 3,
+      "draws": 1,
+      "losses": 7,
+      "goals_for": 19,
+      "goals_against": 33,
+      "country_code": "de",
+      "names": {
+        "en": "Germany",
+        "ar": "ألمانيا",
+        "fr": "Allemagne",
+        "es": "Alemania"
+      },
+      "logo": "https://flagcdn.com/w80/de.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-58",
+      "name": "Venezuela",
+      "category": "cp-football",
+      "matches_played": 6,
+      "wins": 2,
+      "draws": 0,
+      "losses": 4,
+      "goals_for": 10,
+      "goals_against": 15,
+      "country_code": "ve",
+      "names": {
+        "en": "Venezuela",
+        "ar": "فنزويلا",
+        "fr": "Venezuela",
+        "es": "Venezuela"
+      },
+      "logo": "https://flagcdn.com/w80/ve.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-59",
+      "name": "FC Storebælt",
+      "category": "cp-football",
+      "matches_played": 3,
+      "wins": 0,
+      "draws": 1,
+      "losses": 2,
+      "goals_for": 6,
+      "goals_against": 16
+    },
+    {
+      "id": "tm-60",
+      "name": "SJK",
+      "category": "cp-football",
+      "matches_played": 3,
+      "wins": 1,
+      "draws": 1,
+      "losses": 1,
+      "goals_for": 6,
+      "goals_against": 10
+    },
+    {
+      "id": "tm-61",
+      "name": "Catalonia",
+      "category": "cp-football",
+      "matches_played": 1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "goals_for": 2,
+      "goals_against": 5,
+      "country_code": "es-ct",
+      "names": {
+        "en": "Catalonia",
+        "ar": "كاتالونيا",
+        "fr": "Catalogne",
+        "es": "Cataluña"
+      },
+      "logo": "https://flagcdn.com/w80/es-ct.png",
+      "logo_source": "flagcdn"
+    },
+    {
+      "id": "tm-62",
+      "name": "FECPC",
+      "category": "cp-football",
+      "matches_played": 2,
+      "wins": 2,
+      "draws": 0,
+      "losses": 0,
+      "goals_for": 17,
+      "goals_against": 3
+    },
+    {
+      "id": "tm-63",
       "name": "Germany",
       "category": "football",
       "matches_played": 9,
@@ -408,7 +1219,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-29",
+      "id": "tm-64",
       "name": "Scotland",
       "category": "football",
       "matches_played": 6,
@@ -432,7 +1243,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-30",
+      "id": "tm-65",
       "name": "Hungary",
       "category": "football",
       "matches_played": 3,
@@ -455,7 +1266,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-31",
+      "id": "tm-66",
       "name": "Switzerland",
       "category": "football",
       "matches_played": 11,
@@ -479,7 +1290,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-32",
+      "id": "tm-67",
       "name": "Spain",
       "category": "football",
       "matches_played": 15,
@@ -503,7 +1314,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-33",
+      "id": "tm-68",
       "name": "Croatia",
       "category": "football",
       "matches_played": 7,
@@ -527,7 +1338,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-34",
+      "id": "tm-69",
       "name": "Italy",
       "category": "football",
       "matches_played": 4,
@@ -550,7 +1361,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-35",
+      "id": "tm-70",
       "name": "Albania",
       "category": "football",
       "matches_played": 3,
@@ -573,7 +1384,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-36",
+      "id": "tm-71",
       "name": "Poland",
       "category": "football",
       "matches_played": 3,
@@ -596,7 +1407,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-37",
+      "id": "tm-72",
       "name": "Netherlands",
       "category": "football",
       "matches_played": 10,
@@ -620,7 +1431,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-38",
+      "id": "tm-73",
       "name": "Slovenia",
       "category": "football",
       "matches_played": 4,
@@ -643,7 +1454,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-39",
+      "id": "tm-74",
       "name": "Denmark",
       "category": "football",
       "matches_played": 4,
@@ -666,7 +1477,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-40",
+      "id": "tm-75",
       "name": "Serbia",
       "category": "football",
       "matches_played": 3,
@@ -689,7 +1500,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-41",
+      "id": "tm-76",
       "name": "England",
       "category": "football",
       "matches_played": 15,
@@ -713,7 +1524,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-42",
+      "id": "tm-77",
       "name": "Romania",
       "category": "football",
       "matches_played": 4,
@@ -736,7 +1547,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-43",
+      "id": "tm-78",
       "name": "Ukraine",
       "category": "football",
       "matches_played": 3,
@@ -759,7 +1570,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-44",
+      "id": "tm-79",
       "name": "Belgium",
       "category": "football",
       "matches_played": 10,
@@ -783,7 +1594,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-45",
+      "id": "tm-80",
       "name": "Slovakia",
       "category": "football",
       "matches_played": 4,
@@ -806,7 +1617,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-46",
+      "id": "tm-81",
       "name": "Austria",
       "category": "football",
       "matches_played": 8,
@@ -830,7 +1641,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-47",
+      "id": "tm-82",
       "name": "France",
       "category": "football",
       "matches_played": 14,
@@ -854,7 +1665,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-48",
+      "id": "tm-83",
       "name": "Turkey",
       "category": "football",
       "matches_played": 8,
@@ -878,7 +1689,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-49",
+      "id": "tm-84",
       "name": "Georgia",
       "category": "football",
       "matches_played": 4,
@@ -901,7 +1712,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-50",
+      "id": "tm-85",
       "name": "Portugal",
       "category": "football",
       "matches_played": 10,
@@ -925,7 +1736,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-51",
+      "id": "tm-86",
       "name": "Czechia",
       "category": "football",
       "matches_played": 6,
@@ -949,7 +1760,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-52",
+      "id": "tm-87",
       "name": "CA Mineiro",
       "category": "football",
       "matches_played": 38,
@@ -969,10 +1780,18 @@
       "website": "http://www.atletico.com.br",
       "crest": "https://crests.football-data.org/1766.png",
       "logo": "https://crests.football-data.org/1766.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Clube Atlético Mineiro",
+        "ar": "أتلتيكو مينيرو",
+        "fr": "Atlético Mineiro",
+        "es": "Clube Atlético Mineiro"
+      },
+      "wikidata": "Q270995",
+      "country_code": "br"
     },
     {
-      "id": "tm-53",
+      "id": "tm-88",
       "name": "SE Palmeiras",
       "category": "football",
       "matches_played": 38,
@@ -992,10 +1811,18 @@
       "website": "http://www.palmeiras.com.br",
       "crest": "https://crests.football-data.org/1769.png",
       "logo": "https://crests.football-data.org/1769.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Sociedade Esportiva Palmeiras",
+        "ar": "بالميراس",
+        "fr": "SE Palmeiras",
+        "es": "Sociedade Esportiva Palmeiras"
+      },
+      "wikidata": "Q80964",
+      "country_code": "br"
     },
     {
-      "id": "tm-54",
+      "id": "tm-89",
       "name": "Coritiba FBC",
       "category": "football",
       "matches_played": 38,
@@ -1018,7 +1845,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-55",
+      "id": "tm-90",
       "name": "RB Bragantino",
       "category": "football",
       "matches_played": 38,
@@ -1038,10 +1865,18 @@
       "website": "http://www.bragantino.net",
       "crest": "https://crests.football-data.org/4286.png",
       "logo": "https://crests.football-data.org/4286.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Red Bull Bragantino",
+        "ar": "ريد بول براغانتينو",
+        "fr": "RB Bragantino",
+        "es": "Red Bull Bragantino"
+      },
+      "wikidata": "Q541744",
+      "country_code": "br"
     },
     {
-      "id": "tm-56",
+      "id": "tm-91",
       "name": "SC Internacional",
       "category": "football",
       "matches_played": 38,
@@ -1061,10 +1896,18 @@
       "website": "http://www.internacional.com.br",
       "crest": "https://crests.football-data.org/6684.png",
       "logo": "https://crests.football-data.org/6684.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "S.C. Internacional",
+        "ar": "نادي إنترناسيونال",
+        "fr": "SC Internacional",
+        "es": "Sport Club Internacional"
+      },
+      "wikidata": "Q80845",
+      "country_code": "br"
     },
     {
-      "id": "tm-57",
+      "id": "tm-92",
       "name": "CA Paranaense",
       "category": "football",
       "matches_played": 38,
@@ -1087,7 +1930,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-58",
+      "id": "tm-93",
       "name": "EC Vitória",
       "category": "football",
       "matches_played": 38,
@@ -1110,7 +1953,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-59",
+      "id": "tm-94",
       "name": "Clube do Remo",
       "category": "football",
       "matches_played": 38,
@@ -1130,10 +1973,18 @@
       "website": "http://www.clubedoremo.com.br",
       "crest": "https://crests.football-data.org/4287.png",
       "logo": "https://crests.football-data.org/4287.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Clube do Remo",
+        "ar": "نادي ريمو",
+        "fr": "Clube do Remo",
+        "es": "Clube do Remo"
+      },
+      "wikidata": "Q2552872",
+      "country_code": "br"
     },
     {
-      "id": "tm-60",
+      "id": "tm-95",
       "name": "Fluminense FC",
       "category": "football",
       "matches_played": 38,
@@ -1153,10 +2004,18 @@
       "website": "http://www.fluminense.com.br",
       "crest": "https://crests.football-data.org/1765.png",
       "logo": "https://crests.football-data.org/1765.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Fluminense F.C.",
+        "ar": "نادي فلومينينسي",
+        "fr": "Fluminense FC",
+        "es": "Fluminense Football Club"
+      },
+      "wikidata": "Q80987",
+      "country_code": "br"
     },
     {
-      "id": "tm-61",
+      "id": "tm-96",
       "name": "Grêmio FBPA",
       "category": "football",
       "matches_played": 38,
@@ -1176,10 +2035,18 @@
       "website": "http://www.gremio.net",
       "crest": "https://crests.football-data.org/1767.png",
       "logo": "https://crests.football-data.org/1767.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Grêmio FBPA",
+        "ar": "نادي غريميو",
+        "fr": "Gremio Foot-Ball Porto Alegrense",
+        "es": "Grêmio Foot-Ball Porto Alegrense"
+      },
+      "wikidata": "Q221695",
+      "country_code": "br"
     },
     {
-      "id": "tm-62",
+      "id": "tm-97",
       "name": "Chapecoense AF",
       "category": "football",
       "matches_played": 38,
@@ -1202,7 +2069,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-63",
+      "id": "tm-98",
       "name": "Santos FC",
       "category": "football",
       "matches_played": 38,
@@ -1225,7 +2092,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-64",
+      "id": "tm-99",
       "name": "SC Corinthians Paulista",
       "category": "football",
       "matches_played": 38,
@@ -1248,7 +2115,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-65",
+      "id": "tm-100",
       "name": "EC Bahia",
       "category": "football",
       "matches_played": 38,
@@ -1271,7 +2138,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-66",
+      "id": "tm-101",
       "name": "São Paulo FC",
       "category": "football",
       "matches_played": 38,
@@ -1294,7 +2161,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-67",
+      "id": "tm-102",
       "name": "CR Flamengo",
       "category": "football",
       "matches_played": 38,
@@ -1314,10 +2181,18 @@
       "website": "https://www.flamengo.com.br/pagina-inicial-basquete",
       "crest": "https://crests.football-data.org/1783.png",
       "logo": "https://crests.football-data.org/1783.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Clube de Regatas do Flamengo",
+        "ar": "نادي فلامينغو",
+        "fr": "Clube de Regatas do Flamengo",
+        "es": "Clube de Regatas do Flamengo"
+      },
+      "wikidata": "Q17479",
+      "country_code": "br"
     },
     {
-      "id": "tm-68",
+      "id": "tm-103",
       "name": "Mirassol FC",
       "category": "football",
       "matches_played": 38,
@@ -1340,7 +2215,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-69",
+      "id": "tm-104",
       "name": "CR Vasco da Gama",
       "category": "football",
       "matches_played": 38,
@@ -1360,10 +2235,18 @@
       "website": "http://www.vasco.com.br",
       "crest": "https://crests.football-data.org/1780.png",
       "logo": "https://crests.football-data.org/1780.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "CR Vasco da Gama",
+        "ar": "نادي فاسكو دا غاما",
+        "fr": "CR Vasco da Gama",
+        "es": "Club de Regatas Vasco da Gama"
+      },
+      "wikidata": "Q5014111",
+      "country_code": "br"
     },
     {
-      "id": "tm-70",
+      "id": "tm-105",
       "name": "Botafogo FR",
       "category": "football",
       "matches_played": 38,
@@ -1386,7 +2269,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-71",
+      "id": "tm-106",
       "name": "Cruzeiro EC",
       "category": "football",
       "matches_played": 38,
@@ -1409,7 +2292,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-72",
+      "id": "tm-107",
       "name": "Mexico",
       "category": "football",
       "matches_played": 5,
@@ -1432,7 +2315,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-73",
+      "id": "tm-108",
       "name": "South Africa",
       "category": "football",
       "matches_played": 4,
@@ -1455,7 +2338,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-74",
+      "id": "tm-109",
       "name": "South Korea",
       "category": "football",
       "matches_played": 3,
@@ -1478,7 +2361,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-75",
+      "id": "tm-110",
       "name": "Canada",
       "category": "football",
       "matches_played": 5,
@@ -1501,7 +2384,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-76",
+      "id": "tm-111",
       "name": "Bosnia-Herzegovina",
       "category": "football",
       "matches_played": 4,
@@ -1524,7 +2407,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-77",
+      "id": "tm-112",
       "name": "United States",
       "category": "football",
       "matches_played": 5,
@@ -1547,7 +2430,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-78",
+      "id": "tm-113",
       "name": "Paraguay",
       "category": "football",
       "matches_played": 5,
@@ -1570,7 +2453,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-79",
+      "id": "tm-114",
       "name": "Qatar",
       "category": "football",
       "matches_played": 3,
@@ -1593,7 +2476,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-80",
+      "id": "tm-115",
       "name": "Brazil",
       "category": "football",
       "matches_played": 5,
@@ -1616,7 +2499,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-81",
+      "id": "tm-116",
       "name": "Morocco",
       "category": "football",
       "matches_played": 6,
@@ -1639,7 +2522,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-82",
+      "id": "tm-117",
       "name": "Haiti",
       "category": "football",
       "matches_played": 3,
@@ -1662,7 +2545,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-83",
+      "id": "tm-118",
       "name": "Australia",
       "category": "football",
       "matches_played": 4,
@@ -1685,7 +2568,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-84",
+      "id": "tm-119",
       "name": "Curaçao",
       "category": "football",
       "matches_played": 3,
@@ -1708,7 +2591,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-85",
+      "id": "tm-120",
       "name": "Japan",
       "category": "football",
       "matches_played": 4,
@@ -1731,7 +2614,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-86",
+      "id": "tm-121",
       "name": "Ivory Coast",
       "category": "football",
       "matches_played": 4,
@@ -1754,7 +2637,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-87",
+      "id": "tm-122",
       "name": "Ecuador",
       "category": "football",
       "matches_played": 4,
@@ -1777,7 +2660,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-88",
+      "id": "tm-123",
       "name": "Sweden",
       "category": "football",
       "matches_played": 4,
@@ -1800,7 +2683,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-89",
+      "id": "tm-124",
       "name": "Tunisia",
       "category": "football",
       "matches_played": 3,
@@ -1823,7 +2706,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-90",
+      "id": "tm-125",
       "name": "Cape Verde Islands",
       "category": "football",
       "matches_played": 4,
@@ -1846,7 +2729,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-91",
+      "id": "tm-126",
       "name": "Egypt",
       "category": "football",
       "matches_played": 5,
@@ -1869,7 +2752,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-92",
+      "id": "tm-127",
       "name": "Saudi Arabia",
       "category": "football",
       "matches_played": 3,
@@ -1892,7 +2775,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-93",
+      "id": "tm-128",
       "name": "Uruguay",
       "category": "football",
       "matches_played": 3,
@@ -1915,7 +2798,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-94",
+      "id": "tm-129",
       "name": "Iran",
       "category": "football",
       "matches_played": 3,
@@ -1938,7 +2821,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-95",
+      "id": "tm-130",
       "name": "New Zealand",
       "category": "football",
       "matches_played": 3,
@@ -1961,7 +2844,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-96",
+      "id": "tm-131",
       "name": "Senegal",
       "category": "football",
       "matches_played": 4,
@@ -1984,7 +2867,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-97",
+      "id": "tm-132",
       "name": "Iraq",
       "category": "football",
       "matches_played": 3,
@@ -2007,7 +2890,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-98",
+      "id": "tm-133",
       "name": "Norway",
       "category": "football",
       "matches_played": 6,
@@ -2030,7 +2913,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-99",
+      "id": "tm-134",
       "name": "Argentina",
       "category": "football",
       "matches_played": 8,
@@ -2053,7 +2936,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-100",
+      "id": "tm-135",
       "name": "Algeria",
       "category": "football",
       "matches_played": 4,
@@ -2076,7 +2959,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-101",
+      "id": "tm-136",
       "name": "Jordan",
       "category": "football",
       "matches_played": 3,
@@ -2099,7 +2982,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-102",
+      "id": "tm-137",
       "name": "Congo DR",
       "category": "football",
       "matches_played": 4,
@@ -2122,7 +3005,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-103",
+      "id": "tm-138",
       "name": "Ghana",
       "category": "football",
       "matches_played": 4,
@@ -2145,7 +3028,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-104",
+      "id": "tm-139",
       "name": "Panama",
       "category": "football",
       "matches_played": 3,
@@ -2168,7 +3051,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-105",
+      "id": "tm-140",
       "name": "Uzbekistan",
       "category": "football",
       "matches_played": 3,
@@ -2191,7 +3074,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-106",
+      "id": "tm-141",
       "name": "Colombia",
       "category": "football",
       "matches_played": 5,
@@ -2214,7 +3097,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-107",
+      "id": "tm-142",
       "name": "SC Cambuur-Leeuwarden",
       "category": "football",
       "matches_played": 16,
@@ -2237,7 +3120,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-108",
+      "id": "tm-143",
       "name": "SBV Excelsior",
       "category": "football",
       "matches_played": 15,
@@ -2257,10 +3140,17 @@
       "website": "http://www.sbvexcelsior.nl",
       "crest": "https://crests.football-data.org/670.png",
       "logo": "https://crests.football-data.org/670.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Excelsior Rotterdam",
+        "ar": "نادي إكسلسيور",
+        "fr": "Excelsior Rotterdam",
+        "es": "Excelsior Rotterdam"
+      },
+      "wikidata": "Q370712"
     },
     {
-      "id": "tm-109",
+      "id": "tm-144",
       "name": "GD Estoril Praia",
       "category": "football",
       "matches_played": 13,
@@ -2280,10 +3170,18 @@
       "website": "http://www.estorilpraia.pt",
       "crest": "https://crests.football-data.org/582.png",
       "logo": "https://crests.football-data.org/582.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "G.D. Estoril Praia",
+        "ar": "إشتوريل برايا",
+        "fr": "Grupo Desportivo Estoril Praia",
+        "es": "Grupo Desportivo Estoril Praia"
+      },
+      "wikidata": "Q634829",
+      "country_code": "pt"
     },
     {
-      "id": "tm-110",
+      "id": "tm-145",
       "name": "FC Famalicão",
       "category": "football",
       "matches_played": 14,
@@ -2303,10 +3201,18 @@
       "website": "http://www.fcfamalicao.pt",
       "crest": "https://crests.football-data.org/5531.png",
       "logo": "https://crests.football-data.org/5531.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "FC Famalicão",
+        "ar": "نادي فاماليكاو",
+        "fr": "Futebol Clube Famalicão",
+        "es": "F.C. Famalicão"
+      },
+      "wikidata": "Q1387105",
+      "country_code": "pt"
     },
     {
-      "id": "tm-111",
+      "id": "tm-146",
       "name": "NEC",
       "category": "football",
       "matches_played": 16,
@@ -2326,10 +3232,17 @@
       "website": "http://www.nec-nijmegen.nl",
       "crest": "https://crests.football-data.org/1915.png",
       "logo": "https://crests.football-data.org/1915.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "N.E.C.",
+        "ar": "إن إي سي نيميخن",
+        "fr": "NEC Nimègue",
+        "es": "NEC Nijmegen"
+      },
+      "wikidata": "Q318348"
     },
     {
-      "id": "tm-112",
+      "id": "tm-147",
       "name": "Telstar 1963",
       "category": "football",
       "matches_played": 16,
@@ -2349,10 +3262,14 @@
       "website": "http://www.sctelstar.nl",
       "crest": "https://crests.football-data.org/1912.png",
       "logo": "https://crests.football-data.org/1912.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "VVK/Telstar"
+      },
+      "wikidata": "Q62023048"
     },
     {
-      "id": "tm-113",
+      "id": "tm-148",
       "name": "CS Marítimo",
       "category": "football",
       "matches_played": 13,
@@ -2372,10 +3289,18 @@
       "website": "http://www.csmaritimo.org.pt",
       "crest": "https://crests.football-data.org/5575.png",
       "logo": "https://crests.football-data.org/5575.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "C.S. Marítimo",
+        "ar": "نادي ماريتيمو",
+        "fr": "Club Sport Marítimo",
+        "es": "Club Sport Marítimo"
+      },
+      "wikidata": "Q216503",
+      "country_code": "pt"
     },
     {
-      "id": "tm-114",
+      "id": "tm-149",
       "name": "Casa Pia AC",
       "category": "football",
       "matches_played": 14,
@@ -2395,10 +3320,18 @@
       "website": "http://www.casapia-ac.pt",
       "crest": "https://crests.football-data.org/6618.png",
       "logo": "https://crests.football-data.org/6618.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Casa Pia A.C.",
+        "ar": "نادي كاسا بيا",
+        "fr": "Casa Pia Atlético Clube",
+        "es": "Casa Pia Atlético Clube"
+      },
+      "wikidata": "Q1046440",
+      "country_code": "pt"
     },
     {
-      "id": "tm-115",
+      "id": "tm-150",
       "name": "Go Ahead Eagles",
       "category": "football",
       "matches_played": 16,
@@ -2418,10 +3351,17 @@
       "website": "http://www.ga-eagles.nl",
       "crest": "https://crests.football-data.org/718.png",
       "logo": "https://crests.football-data.org/718.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Go Ahead Eagles",
+        "ar": "غو أهد إيغلز",
+        "fr": "Go Ahead Eagles",
+        "es": "Go Ahead Eagles"
+      },
+      "wikidata": "Q749589"
     },
     {
-      "id": "tm-116",
+      "id": "tm-151",
       "name": "Willem II Tilburg",
       "category": "football",
       "matches_played": 16,
@@ -2441,10 +3381,17 @@
       "website": "http://www.willem-II.nl",
       "crest": "https://crests.football-data.org/672.png",
       "logo": "https://crests.football-data.org/672.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Willem II",
+        "ar": "فلم 2 تيلبورخ",
+        "fr": "Willem II Tilburg",
+        "es": "Willem II Tilburg"
+      },
+      "wikidata": "Q332664"
     },
     {
-      "id": "tm-117",
+      "id": "tm-152",
       "name": "Vitória SC",
       "category": "football",
       "matches_played": 14,
@@ -2464,10 +3411,18 @@
       "website": "http://www.vitoriasc.pt",
       "crest": "https://crests.football-data.org/5543.png",
       "logo": "https://crests.football-data.org/5543.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Vitória S.C.",
+        "ar": "فيتوريا غيماريش",
+        "fr": "Vitória Sport Clube",
+        "es": "Vitória Sport Clube"
+      },
+      "wikidata": "Q223450",
+      "country_code": "pt"
     },
     {
-      "id": "tm-118",
+      "id": "tm-153",
       "name": "FC Arouca",
       "category": "football",
       "matches_played": 14,
@@ -2487,10 +3442,18 @@
       "website": "http://www.fcarouca.eu",
       "crest": "https://crests.football-data.org/712.png",
       "logo": "https://crests.football-data.org/712.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "F.C. Arouca",
+        "ar": "نادي أروكا",
+        "fr": "Futebol Clube de Arouca",
+        "es": "F.C. Arouca"
+      },
+      "wikidata": "Q1386869",
+      "country_code": "pt"
     },
     {
-      "id": "tm-119",
+      "id": "tm-154",
       "name": "PSV",
       "category": "football",
       "matches_played": 22,
@@ -2514,7 +3477,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-120",
+      "id": "tm-155",
       "name": "Fortuna Sittard",
       "category": "football",
       "matches_played": 16,
@@ -2537,7 +3500,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-121",
+      "id": "tm-156",
       "name": "AZ",
       "category": "football",
       "matches_played": 16,
@@ -2557,10 +3520,17 @@
       "website": "http://www.az.nl",
       "crest": "https://crests.football-data.org/682.png",
       "logo": "https://crests.football-data.org/682.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "AZ Alkmaar",
+        "ar": "إي زد ألكمار",
+        "fr": "AZ Alkmaar",
+        "es": "AZ Alkmaar"
+      },
+      "wikidata": "Q191264"
     },
     {
-      "id": "tm-122",
+      "id": "tm-157",
       "name": "ADO Den Haag",
       "category": "football",
       "matches_played": 15,
@@ -2580,10 +3550,17 @@
       "website": "http://www.adodenhaag.nl",
       "crest": "https://crests.football-data.org/680.png",
       "logo": "https://crests.football-data.org/680.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "ADO Den Haag",
+        "ar": "أدو دين هاغ",
+        "fr": "ADO La Haye",
+        "es": "ADO Den Haag"
+      },
+      "wikidata": "Q24904"
     },
     {
-      "id": "tm-123",
+      "id": "tm-158",
       "name": "CF Estrela da Amadora",
       "category": "football",
       "matches_played": 14,
@@ -2603,10 +3580,18 @@
       "website": null,
       "crest": "https://crests.football-data.org/9136.png",
       "logo": "https://crests.football-data.org/9136.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "C.F. Estrela da Amadora",
+        "ar": "نادي إستريلا دا أمادورا",
+        "fr": "Clube de Futebol Estrela da Amadora",
+        "es": "Clube de Futebol Estrela da Amadora"
+      },
+      "wikidata": "Q838134",
+      "country_code": "pt"
     },
     {
-      "id": "tm-124",
+      "id": "tm-159",
       "name": "Sporting Clube de Portugal",
       "category": "football",
       "matches_played": 20,
@@ -2627,10 +3612,18 @@
       "website": "http://www.sporting.pt",
       "crest": "https://crests.football-data.org/498.png",
       "logo": "https://crests.football-data.org/498.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Sporting CP",
+        "ar": "سبورتينغ لشبونة",
+        "fr": "Sporting Clube de Portugal",
+        "es": "Sporting Clube de Portugal"
+      },
+      "wikidata": "Q75729",
+      "country_code": "pt"
     },
     {
-      "id": "tm-125",
+      "id": "tm-160",
       "name": "Sparta Rotterdam",
       "category": "football",
       "matches_played": 15,
@@ -2650,10 +3643,17 @@
       "website": "http://www.sparta-rotterdam.nl",
       "crest": "https://crests.football-data.org/6806.png",
       "logo": "https://crests.football-data.org/6806.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Sparta Rotterdam",
+        "ar": "سبارتا روتردام",
+        "fr": "Sparta Rotterdam",
+        "es": "Sparta Rotterdam"
+      },
+      "wikidata": "Q209895"
     },
     {
-      "id": "tm-126",
+      "id": "tm-161",
       "name": "Feyenoord Rotterdam",
       "category": "football",
       "matches_played": 22,
@@ -2674,10 +3674,17 @@
       "website": "http://www.feyenoord.nl",
       "crest": "https://crests.football-data.org/675.png",
       "logo": "https://crests.football-data.org/675.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Feyenoord Rotterdam",
+        "ar": "فاينورد",
+        "fr": "Feyenoord Rotterdam",
+        "es": "Feyenoord Rotterdam"
+      },
+      "wikidata": "Q134241"
     },
     {
-      "id": "tm-127",
+      "id": "tm-162",
       "name": "FC Groningen",
       "category": "football",
       "matches_played": 16,
@@ -2697,10 +3704,17 @@
       "website": "http://www.fcgroningen.nl",
       "crest": "https://crests.football-data.org/677.png",
       "logo": "https://crests.football-data.org/677.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "FC Groningen",
+        "ar": "نادي غرونينغن",
+        "fr": "FC Groningue",
+        "es": "FC Groningen"
+      },
+      "wikidata": "Q24711"
     },
     {
-      "id": "tm-128",
+      "id": "tm-163",
       "name": "FC Utrecht",
       "category": "football",
       "matches_played": 16,
@@ -2720,10 +3734,17 @@
       "website": "http://www.fc-utrecht.nl",
       "crest": "https://crests.football-data.org/676.png",
       "logo": "https://crests.football-data.org/676.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "FC Utrecht",
+        "ar": "نادي أوترخت",
+        "fr": "FC Utrecht",
+        "es": "FC Utrecht"
+      },
+      "wikidata": "Q24680"
     },
     {
-      "id": "tm-129",
+      "id": "tm-164",
       "name": "PEC Zwolle",
       "category": "football",
       "matches_played": 16,
@@ -2746,7 +3767,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-130",
+      "id": "tm-165",
       "name": "AFC Ajax",
       "category": "football",
       "matches_played": 16,
@@ -2766,10 +3787,17 @@
       "website": "http://www.ajax.nl",
       "crest": "https://crests.football-data.org/678.png",
       "logo": "https://crests.football-data.org/678.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "AFC Ajax",
+        "ar": "أياكس أمستردام",
+        "fr": "Ajax Amsterdam",
+        "es": "Ajax de Ámsterdam"
+      },
+      "wikidata": "Q81888"
     },
     {
-      "id": "tm-131",
+      "id": "tm-166",
       "name": "SC Heerenveen",
       "category": "football",
       "matches_played": 16,
@@ -2792,7 +3820,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-132",
+      "id": "tm-167",
       "name": "FC Twente '65",
       "category": "football",
       "matches_played": 15,
@@ -2815,7 +3843,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-133",
+      "id": "tm-168",
       "name": "FC Porto",
       "category": "football",
       "matches_played": 20,
@@ -2836,10 +3864,18 @@
       "website": "http://www.fcporto.pt",
       "crest": "https://crests.football-data.org/503.png",
       "logo": "https://crests.football-data.org/503.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "FC Porto",
+        "ar": "نادي بورتو",
+        "fr": "Futebol Clube do Porto",
+        "es": "Fútbol Club Oporto"
+      },
+      "wikidata": "Q128446",
+      "country_code": "pt"
     },
     {
-      "id": "tm-134",
+      "id": "tm-169",
       "name": "FC Alverca",
       "category": "football",
       "matches_played": 14,
@@ -2862,7 +3898,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-135",
+      "id": "tm-170",
       "name": "Moreirense FC",
       "category": "football",
       "matches_played": 14,
@@ -2882,10 +3918,18 @@
       "website": "http://www.moreirensefc.pt",
       "crest": "https://crests.football-data.org/583.png",
       "logo": "https://crests.football-data.org/583.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Moreirense F.C.",
+        "ar": "موريرينسي",
+        "fr": "Moreirense Futebol Clube",
+        "es": "Moreirense F.C."
+      },
+      "wikidata": "Q1346314",
+      "country_code": "pt"
     },
     {
-      "id": "tm-136",
+      "id": "tm-171",
       "name": "Sporting Clube de Braga",
       "category": "football",
       "matches_played": 14,
@@ -2905,10 +3949,17 @@
       "website": "http://www.scbraga.pt",
       "crest": "https://crests.football-data.org/5613.png",
       "logo": "https://crests.football-data.org/5613.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "S.C. Braga",
+        "fr": "Sporting Clube de Braga (féminines)",
+        "es": "Sporting Clube de Braga"
+      },
+      "wikidata": "Q25212205",
+      "country_code": "pt"
     },
     {
-      "id": "tm-137",
+      "id": "tm-172",
       "name": "Gil Vicente FC",
       "category": "football",
       "matches_played": 14,
@@ -2928,10 +3979,18 @@
       "website": "http://www.gilvicentefc.pt",
       "crest": "https://crests.football-data.org/5533.png",
       "logo": "https://crests.football-data.org/5533.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Gil Vicente F.C.",
+        "ar": "نادي جل فيسنتي",
+        "fr": "Gil Vicente FC",
+        "es": "Gil Vicente Futebol Clube"
+      },
+      "wikidata": "Q926438",
+      "country_code": "pt"
     },
     {
-      "id": "tm-138",
+      "id": "tm-173",
       "name": "Rio Ave FC",
       "category": "football",
       "matches_played": 14,
@@ -2951,10 +4010,18 @@
       "website": "http://www.rioave-fc.pt",
       "crest": "https://crests.football-data.org/496.png",
       "logo": "https://crests.football-data.org/496.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Rio Ave F.C.",
+        "ar": "نادي ريو أفي",
+        "fr": "Rio Ave FC",
+        "es": "Rio Ave Futebol Clube"
+      },
+      "wikidata": "Q622432",
+      "country_code": "pt"
     },
     {
-      "id": "tm-139",
+      "id": "tm-174",
       "name": "Sport Lisboa e Benfica",
       "category": "football",
       "matches_played": 14,
@@ -2974,10 +4041,18 @@
       "website": "https://www.slbenfica.pt",
       "crest": "https://crests.football-data.org/1903.png",
       "logo": "https://crests.football-data.org/1903.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "S.L. Benfica",
+        "ar": "نادي بنفيكا",
+        "fr": "SL Benfica",
+        "es": "Sport Lisboa e Benfica"
+      },
+      "wikidata": "Q131499",
+      "country_code": "pt"
     },
     {
-      "id": "tm-140",
+      "id": "tm-175",
       "name": "Académico de Viseu FC",
       "category": "football",
       "matches_played": 14,
@@ -2997,10 +4072,18 @@
       "website": "http://www.academicodeviseufc.com",
       "crest": "https://crests.football-data.org/5527.png",
       "logo": "https://crests.football-data.org/5527.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Académico de Viseu FC",
+        "ar": "أكادميكو دي بازو",
+        "fr": "Académico de Viseu Futebol Clube",
+        "es": "Académico de Viseu FC"
+      },
+      "wikidata": "Q2410944",
+      "country_code": "pt"
     },
     {
-      "id": "tm-141",
+      "id": "tm-176",
       "name": "CD Santa Clara",
       "category": "football",
       "matches_played": 14,
@@ -3020,10 +4103,18 @@
       "website": "http://www.cdsantaclara.pt",
       "crest": "https://crests.football-data.org/5530.png",
       "logo": "https://crests.football-data.org/5530.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "C.D. Santa Clara",
+        "ar": "نادي سانتا كلارا",
+        "fr": "Clube Desportivo Santa Clara",
+        "es": "Clube Desportivo Santa Clara"
+      },
+      "wikidata": "Q740637",
+      "country_code": "pt"
     },
     {
-      "id": "tm-142",
+      "id": "tm-177",
       "name": "CD Nacional",
       "category": "football",
       "matches_played": 14,
@@ -3043,10 +4134,18 @@
       "website": "http://www.cdnacional.pt",
       "crest": "https://crests.football-data.org/5529.png",
       "logo": "https://crests.football-data.org/5529.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "C.D. Nacional",
+        "ar": "ناسيونال ماديرا",
+        "fr": "Clube Desportivo Nacional",
+        "es": "Clube Desportivo Nacional"
+      },
+      "wikidata": "Q216459",
+      "country_code": "pt"
     },
     {
-      "id": "tm-143",
+      "id": "tm-178",
       "name": "Wolverhampton Wanderers FC",
       "category": "football",
       "matches_played": 21,
@@ -3066,10 +4165,18 @@
       "website": "http://www.wolves.co.uk",
       "crest": "https://crests.football-data.org/76.png",
       "logo": "https://crests.football-data.org/76.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Wolverhampton Wanderers F.C.",
+        "ar": "وولفرهامبتون واندررز",
+        "fr": "Wolverhampton Wanderers F.C.",
+        "es": "Wolverhampton Wanderers F.C."
+      },
+      "wikidata": "Q19500",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-144",
+      "id": "tm-179",
       "name": "Blackburn Rovers FC",
       "category": "football",
       "matches_played": 21,
@@ -3089,10 +4196,18 @@
       "website": "http://www.rovers.co.uk",
       "crest": "https://crests.football-data.org/59.png",
       "logo": "https://crests.football-data.org/59.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Blackburn Rovers F.C.",
+        "ar": "بلاكبيرن روفرز",
+        "fr": "Blackburn Rovers FC",
+        "es": "Blackburn Rovers Football Club"
+      },
+      "wikidata": "Q19446",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-145",
+      "id": "tm-180",
       "name": "Bolton Wanderers FC",
       "category": "football",
       "matches_played": 21,
@@ -3112,10 +4227,18 @@
       "website": "http://www.bwfc.co.uk",
       "crest": "https://crests.football-data.org/60.png",
       "logo": "https://crests.football-data.org/60.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Bolton Wanderers F.C.",
+        "ar": "بولتون واندررز",
+        "fr": "Bolton Wanderers FC",
+        "es": "Bolton Wanderers Football Club"
+      },
+      "wikidata": "Q19451",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-146",
+      "id": "tm-181",
       "name": "Preston North End FC",
       "category": "football",
       "matches_played": 21,
@@ -3135,10 +4258,18 @@
       "website": "http://www.pnefc.net",
       "crest": "https://crests.football-data.org/1081.png",
       "logo": "https://crests.football-data.org/1081.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Preston North End F.C.",
+        "ar": "بريستون نورث إيند",
+        "fr": "Preston North End FC",
+        "es": "Preston North End Football Club"
+      },
+      "wikidata": "Q19612",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-147",
+      "id": "tm-182",
       "name": "Norwich City FC",
       "category": "football",
       "matches_played": 21,
@@ -3158,10 +4289,18 @@
       "website": "http://www.canaries.co.uk",
       "crest": "https://crests.football-data.org/68.png",
       "logo": "https://crests.football-data.org/68.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Norwich City F.C.",
+        "ar": "نورويتش سيتي",
+        "fr": "Norwich City FC",
+        "es": "Norwich City Football Club"
+      },
+      "wikidata": "Q18721",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-148",
+      "id": "tm-183",
       "name": "West Bromwich Albion FC",
       "category": "football",
       "matches_played": 21,
@@ -3181,10 +4320,18 @@
       "website": "http://www.wba.co.uk",
       "crest": "https://crests.football-data.org/74.png",
       "logo": "https://crests.football-data.org/74.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "West Bromwich Albion F.C.",
+        "ar": "وست بروميتش ألبيون",
+        "fr": "West Bromwich Albion",
+        "es": "West Bromwich Albion Football Club"
+      },
+      "wikidata": "Q18744",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-149",
+      "id": "tm-184",
       "name": "Bristol City FC",
       "category": "football",
       "matches_played": 21,
@@ -3204,10 +4351,18 @@
       "website": "http://www.bcfc.co.uk",
       "crest": "https://crests.football-data.org/387.png",
       "logo": "https://crests.football-data.org/387.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Bristol City F.C.",
+        "ar": "نادي بريستول سيتي",
+        "fr": "Bristol City Football Club",
+        "es": "Bristol City Football Club"
+      },
+      "wikidata": "Q19456",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-150",
+      "id": "tm-185",
       "name": "Millwall FC",
       "category": "football",
       "matches_played": 21,
@@ -3227,10 +4382,18 @@
       "website": "http://www.millwallfc.co.uk",
       "crest": "https://crests.football-data.org/384.png",
       "logo": "https://crests.football-data.org/384.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Millwall F.C.",
+        "ar": "نادي ميلوول",
+        "fr": "Millwall FC",
+        "es": "Millwall Football Club"
+      },
+      "wikidata": "Q19487",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-151",
+      "id": "tm-186",
       "name": "Middlesbrough FC",
       "category": "football",
       "matches_played": 21,
@@ -3250,10 +4413,18 @@
       "website": "http://www.mfc.co.uk",
       "crest": "https://crests.football-data.org/343.png",
       "logo": "https://crests.football-data.org/343.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Middlesbrough F.C.",
+        "ar": "نادي ميدلزبره",
+        "fr": "Middlesbrough FC",
+        "es": "Middlesbrough Football Club"
+      },
+      "wikidata": "Q18661",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-152",
+      "id": "tm-187",
       "name": "Lincoln City FC",
       "category": "football",
       "matches_played": 21,
@@ -3273,10 +4444,18 @@
       "website": "http://www.redimps.com",
       "crest": "https://crests.football-data.org/1126.png",
       "logo": "https://crests.football-data.org/1126.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Lincoln City F.C.",
+        "ar": "نادي لينكولن سيتي",
+        "fr": "Lincoln City Football Club",
+        "es": "Lincoln City Football Club"
+      },
+      "wikidata": "Q18519",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-153",
+      "id": "tm-188",
       "name": "Stoke City FC",
       "category": "football",
       "matches_played": 21,
@@ -3296,10 +4475,18 @@
       "website": "http://www.stokecityfc.com",
       "crest": "https://crests.football-data.org/70.png",
       "logo": "https://crests.football-data.org/70.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Stoke City F.C.",
+        "ar": "ستوك سيتي",
+        "fr": "Stoke City FC",
+        "es": "Stoke City Football Club"
+      },
+      "wikidata": "Q18736",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-154",
+      "id": "tm-189",
       "name": "Swansea City AFC",
       "category": "football",
       "matches_played": 21,
@@ -3319,10 +4506,18 @@
       "website": "http://www.swanseacity.net",
       "crest": "https://crests.football-data.org/72.png",
       "logo": "https://crests.football-data.org/72.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Swansea City A.F.C.",
+        "ar": "سوانزي سيتي",
+        "fr": "Swansea City AFC",
+        "es": "Swansea City Association Football Club"
+      },
+      "wikidata": "Q18659",
+      "country_code": "gb-wls"
     },
     {
-      "id": "tm-155",
+      "id": "tm-190",
       "name": "Charlton Athletic FC",
       "category": "football",
       "matches_played": 21,
@@ -3342,10 +4537,18 @@
       "website": "http://www.cafc.co.uk",
       "crest": "https://crests.football-data.org/348.png",
       "logo": "https://crests.football-data.org/348.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Charlton Athletic F.C.",
+        "ar": "تشارلتون أثلتيك",
+        "fr": "Charlton Athletic FC",
+        "es": "Charlton Athletic Football Club"
+      },
+      "wikidata": "Q19462",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-156",
+      "id": "tm-191",
       "name": "Derby County FC",
       "category": "football",
       "matches_played": 21,
@@ -3365,10 +4568,18 @@
       "website": "http://www.dcfc.co.uk",
       "crest": "https://crests.football-data.org/342.png",
       "logo": "https://crests.football-data.org/342.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Derby County F.C.",
+        "ar": "ديربي كاونتي",
+        "fr": "Derby County FC",
+        "es": "Derby County Football Club"
+      },
+      "wikidata": "Q19470",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-157",
+      "id": "tm-192",
       "name": "Portsmouth FC",
       "category": "football",
       "matches_played": 21,
@@ -3388,10 +4599,18 @@
       "website": "http://www.portsmouthfc.co.uk",
       "crest": "https://crests.football-data.org/325.png",
       "logo": "https://crests.football-data.org/325.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Portsmouth F.C.",
+        "ar": "نادي بورتسموث",
+        "fr": "Portsmouth FC",
+        "es": "Portsmouth Football Club"
+      },
+      "wikidata": "Q19604",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-158",
+      "id": "tm-193",
       "name": "Queens Park Rangers FC",
       "category": "football",
       "matches_played": 21,
@@ -3411,10 +4630,18 @@
       "website": "http://www.qpr.co.uk",
       "crest": "https://crests.football-data.org/69.png",
       "logo": "https://crests.football-data.org/69.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Queens Park Rangers F.C.",
+        "ar": "كوينز بارك رينجرز",
+        "fr": "QP Rangers",
+        "es": "Queens Park Rangers Football Club"
+      },
+      "wikidata": "Q18723",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-159",
+      "id": "tm-194",
       "name": "Sheffield United FC",
       "category": "football",
       "matches_played": 21,
@@ -3434,10 +4661,18 @@
       "website": "http://www.sufc.co.uk",
       "crest": "https://crests.football-data.org/356.png",
       "logo": "https://crests.football-data.org/356.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Sheffield United F.C.",
+        "ar": "شيفيلد يونايتد",
+        "fr": "Sheffield United FC",
+        "es": "Sheffield United Football Club"
+      },
+      "wikidata": "Q19607",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-160",
+      "id": "tm-195",
       "name": "Birmingham City FC",
       "category": "football",
       "matches_played": 21,
@@ -3457,10 +4692,18 @@
       "website": "http://www.bcfc.com",
       "crest": "https://crests.football-data.org/332.png",
       "logo": "https://crests.football-data.org/332.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Birmingham City F.C.",
+        "ar": "برمنغهام سيتي",
+        "fr": "Birmingham City FC",
+        "es": "Birmingham City FC"
+      },
+      "wikidata": "Q19444",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-161",
+      "id": "tm-196",
       "name": "Deportivo Alavés",
       "category": "football",
       "matches_played": 16,
@@ -3480,10 +4723,18 @@
       "website": "http://www.alaves.com",
       "crest": "https://crests.football-data.org/263.png",
       "logo": "https://crests.football-data.org/263.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Deportivo Alavés",
+        "ar": "ديبورتيفو ألافيس",
+        "fr": "Deportivo Alavés",
+        "es": "Deportivo Alavés"
+      },
+      "wikidata": "Q223620",
+      "country_code": "es"
     },
     {
-      "id": "tm-162",
+      "id": "tm-197",
       "name": "Getafe CF",
       "category": "football",
       "matches_played": 16,
@@ -3503,10 +4754,18 @@
       "website": "http://www.getafecf.com",
       "crest": "https://crests.football-data.org/82.png",
       "logo": "https://crests.football-data.org/82.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Getafe CF",
+        "ar": "نادي خيتافي",
+        "fr": "Getafe CF",
+        "es": "Getafe Club de Fútbol"
+      },
+      "wikidata": "Q8806",
+      "country_code": "es"
     },
     {
-      "id": "tm-163",
+      "id": "tm-198",
       "name": "Sevilla FC",
       "category": "football",
       "matches_played": 16,
@@ -3526,10 +4785,18 @@
       "website": "http://www.sevillafc.es",
       "crest": "https://crests.football-data.org/559.png",
       "logo": "https://crests.football-data.org/559.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Sevilla FC",
+        "ar": "نادي إشبيلية",
+        "fr": "Sevilla Fútbol Club",
+        "es": "Sevilla Fútbol Club"
+      },
+      "wikidata": "Q10329",
+      "country_code": "es"
     },
     {
-      "id": "tm-164",
+      "id": "tm-199",
       "name": "Rayo Vallecano de Madrid",
       "category": "football",
       "matches_played": 16,
@@ -3549,10 +4816,18 @@
       "website": "http://www.rayovallecano.es",
       "crest": "https://crests.football-data.org/87.png",
       "logo": "https://crests.football-data.org/87.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Rayo Vallecano",
+        "ar": "رايو فايكانو",
+        "fr": "Rayo Vallecano",
+        "es": "Rayo Vallecano"
+      },
+      "wikidata": "Q10300",
+      "country_code": "es"
     },
     {
-      "id": "tm-165",
+      "id": "tm-200",
       "name": "Watford FC",
       "category": "football",
       "matches_played": 21,
@@ -3572,10 +4847,18 @@
       "website": "http://www.watfordfc.com",
       "crest": "https://crests.football-data.org/346.png",
       "logo": "https://crests.football-data.org/346.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Watford F.C.",
+        "ar": "نادي واتفورد",
+        "fr": "Watford Football Club",
+        "es": "Watford Football Club"
+      },
+      "wikidata": "Q2714",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-166",
+      "id": "tm-201",
       "name": "Southampton FC",
       "category": "football",
       "matches_played": 21,
@@ -3595,10 +4878,18 @@
       "website": "http://www.saintsfc.co.uk",
       "crest": "https://crests.football-data.org/340.png",
       "logo": "https://crests.football-data.org/340.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Southampton F.C.",
+        "ar": "نادي ساوثهامبتون",
+        "fr": "Southampton FC",
+        "es": "Southampton Football Club"
+      },
+      "wikidata": "Q18732",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-167",
+      "id": "tm-202",
       "name": "Real Racing Club de Santander",
       "category": "football",
       "matches_played": 16,
@@ -3618,10 +4909,18 @@
       "website": "http://www.realracingclub.com",
       "crest": "https://crests.football-data.org/5335.png",
       "logo": "https://crests.football-data.org/5335.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Racing de Santander",
+        "ar": "راسينغ سانتاندير",
+        "fr": "Racing de Santander",
+        "es": "Racing de Santander"
+      },
+      "wikidata": "Q12236",
+      "country_code": "es"
     },
     {
-      "id": "tm-168",
+      "id": "tm-203",
       "name": "Villarreal CF",
       "category": "football",
       "matches_played": 22,
@@ -3642,10 +4941,18 @@
       "website": "http://www.villarrealcf.es",
       "crest": "https://crests.football-data.org/94.png",
       "logo": "https://crests.football-data.org/94.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Villarreal CF",
+        "ar": "نادي فياريال",
+        "fr": "Villarreal Club de Fútbol",
+        "es": "Villarreal Club de Fútbol"
+      },
+      "wikidata": "Q12297",
+      "country_code": "es"
     },
     {
-      "id": "tm-169",
+      "id": "tm-204",
       "name": "Burnley FC",
       "category": "football",
       "matches_played": 21,
@@ -3665,10 +4972,18 @@
       "website": "http://www.burnleyfootballclub.com",
       "crest": "https://crests.football-data.org/328.png",
       "logo": "https://crests.football-data.org/328.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Burnley F.C.",
+        "ar": "نادي بيرنلي",
+        "fr": "Burnley FC",
+        "es": "Burnley Football Club"
+      },
+      "wikidata": "Q19458",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-170",
+      "id": "tm-205",
       "name": "West Ham United FC",
       "category": "football",
       "matches_played": 21,
@@ -3688,10 +5003,18 @@
       "website": "http://www.whufc.com",
       "crest": "https://crests.football-data.org/563.png",
       "logo": "https://crests.football-data.org/563.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "West Ham United F.C.",
+        "ar": "وست هام يونايتد",
+        "fr": "West Ham United FC",
+        "es": "West Ham United Football Club"
+      },
+      "wikidata": "Q18747",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-171",
+      "id": "tm-206",
       "name": "RCD Espanyol de Barcelona",
       "category": "football",
       "matches_played": 16,
@@ -3711,10 +5034,18 @@
       "website": "http://www.rcdespanyol.com",
       "crest": "https://crests.football-data.org/80.png",
       "logo": "https://crests.football-data.org/80.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "RCD Espanyol de Barcelona",
+        "ar": "إسبانيول",
+        "fr": "RCD Espanyol",
+        "es": "Real Club Deportivo Espanyol de Barcelona"
+      },
+      "wikidata": "Q8780",
+      "country_code": "es"
     },
     {
-      "id": "tm-172",
+      "id": "tm-207",
       "name": "Levante UD",
       "category": "football",
       "matches_played": 16,
@@ -3734,10 +5065,18 @@
       "website": "http://www.levanteud.com",
       "crest": "https://crests.football-data.org/88.png",
       "logo": "https://crests.football-data.org/88.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Levante UD",
+        "ar": "نادي ليفانتي",
+        "fr": "Levante UD",
+        "es": "Levante Unión Deportiva"
+      },
+      "wikidata": "Q8823",
+      "country_code": "es"
     },
     {
-      "id": "tm-173",
+      "id": "tm-208",
       "name": "RC Deportivo La Coruña",
       "category": "football",
       "matches_played": 16,
@@ -3757,10 +5096,18 @@
       "website": "http://www.rcdeportivo.es",
       "crest": "https://crests.football-data.org/560.png",
       "logo": "https://crests.football-data.org/560.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Deportivo de A Coruña",
+        "ar": "ديبورتيفو لاكورونيا",
+        "fr": "Deportivo LC",
+        "es": "Real Club Deportivo de A Coruña"
+      },
+      "wikidata": "Q8760",
+      "country_code": "es"
     },
     {
-      "id": "tm-174",
+      "id": "tm-209",
       "name": "Elche CF",
       "category": "football",
       "matches_played": 16,
@@ -3780,10 +5127,18 @@
       "website": "http://www.elchecf.es",
       "crest": "https://crests.football-data.org/285.png",
       "logo": "https://crests.football-data.org/285.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Elche CF",
+        "ar": "نادي إلتشي",
+        "fr": "Elche CF",
+        "es": "Elche Club de Fútbol"
+      },
+      "wikidata": "Q10512",
+      "country_code": "es"
     },
     {
-      "id": "tm-175",
+      "id": "tm-210",
       "name": "Cardiff City FC",
       "category": "football",
       "matches_played": 21,
@@ -3803,10 +5158,18 @@
       "website": "http://www.cardiffcityfc.co.uk",
       "crest": "https://crests.football-data.org/715.png",
       "logo": "https://crests.football-data.org/715.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Cardiff City F.C.",
+        "ar": "كارديف سيتي",
+        "fr": "Cardiff City F.C.",
+        "es": "Cardiff City F.C."
+      },
+      "wikidata": "Q18662",
+      "country_code": "gb-wls"
     },
     {
-      "id": "tm-176",
+      "id": "tm-211",
       "name": "Wrexham AFC",
       "category": "football",
       "matches_played": 21,
@@ -3826,10 +5189,18 @@
       "website": "http://www.wrexhamafc.co.uk",
       "crest": "https://crests.football-data.org/404.png",
       "logo": "https://crests.football-data.org/404.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Wrexham A.F.C.",
+        "ar": "نادي ريكسهام",
+        "fr": "Wrexham FC",
+        "es": "Wrexham Football Club"
+      },
+      "wikidata": "Q18529",
+      "country_code": "gb-wls"
     },
     {
-      "id": "tm-177",
+      "id": "tm-212",
       "name": "Club Atlético de Madrid",
       "category": "football",
       "matches_played": 23,
@@ -3850,10 +5221,18 @@
       "website": "http://www.clubatleticodemadrid.com",
       "crest": "https://crests.football-data.org/78.png",
       "logo": "https://crests.football-data.org/78.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Atlético Madrid",
+        "ar": "أتلتيكو مدريد",
+        "fr": "Club Atlético de Madrid",
+        "es": "Atlético de Madrid"
+      },
+      "wikidata": "Q8701",
+      "country_code": "es"
     },
     {
-      "id": "tm-178",
+      "id": "tm-213",
       "name": "Málaga CF",
       "category": "football",
       "matches_played": 16,
@@ -3873,10 +5252,18 @@
       "website": "http://www.malagacf.es",
       "crest": "https://crests.football-data.org/84.png",
       "logo": "https://crests.football-data.org/84.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Málaga CF",
+        "ar": "نادي ملقا",
+        "fr": "Málaga CF",
+        "es": "Málaga Club de Fútbol"
+      },
+      "wikidata": "Q8857",
+      "country_code": "es"
     },
     {
-      "id": "tm-179",
+      "id": "tm-214",
       "name": "Olympique de Marseille",
       "category": "football",
       "matches_played": 14,
@@ -3896,10 +5283,18 @@
       "website": "http://www.om.net",
       "crest": "https://crests.football-data.org/516.png",
       "logo": "https://crests.football-data.org/516.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Olympique de Marseille",
+        "ar": "أولمبيك مرسيليا",
+        "fr": "Olympique de Marseille",
+        "es": "Olympique de Marsella"
+      },
+      "wikidata": "Q132885",
+      "country_code": "fr"
     },
     {
-      "id": "tm-180",
+      "id": "tm-215",
       "name": "RC Strasbourg Alsace",
       "category": "football",
       "matches_played": 14,
@@ -3919,10 +5314,18 @@
       "website": "http://www.rcstrasbourgalsace.fr",
       "crest": "https://crests.football-data.org/576.png",
       "logo": "https://crests.football-data.org/576.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "RC Strasbourg Alsace",
+        "ar": "نادي ستراسبورغ",
+        "fr": "RC Strasbourg Alsace",
+        "es": "Racing Estrasburgo"
+      },
+      "wikidata": "Q126334",
+      "country_code": "fr"
     },
     {
-      "id": "tm-181",
+      "id": "tm-216",
       "name": "Arsenal FC",
       "category": "football",
       "matches_played": 21,
@@ -3946,7 +5349,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-182",
+      "id": "tm-217",
       "name": "Coventry City FC",
       "category": "football",
       "matches_played": 15,
@@ -3966,10 +5369,18 @@
       "website": "http://www.ccfc.co.uk",
       "crest": "https://crests.football-data.org/1076.png",
       "logo": "https://crests.football-data.org/1076.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Coventry City F.C.",
+        "ar": "كوفنتري سيتي",
+        "fr": "Coventry City FC",
+        "es": "Coventry City Football Club"
+      },
+      "wikidata": "Q19580",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-183",
+      "id": "tm-218",
       "name": "Real Betis Balompié",
       "category": "football",
       "matches_played": 22,
@@ -3990,10 +5401,18 @@
       "website": "http://www.realbetisbalompie.es",
       "crest": "https://crests.football-data.org/90.png",
       "logo": "https://crests.football-data.org/90.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Real Betis Balompié",
+        "ar": "ريال بيتيس",
+        "fr": "Betis Balompié",
+        "es": "Real Betis Balompié"
+      },
+      "wikidata": "Q8723",
+      "country_code": "es"
     },
     {
-      "id": "tm-184",
+      "id": "tm-219",
       "name": "Real Sociedad de Fútbol",
       "category": "football",
       "matches_played": 17,
@@ -4013,10 +5432,18 @@
       "website": "http://www.realsociedad.com",
       "crest": "https://crests.football-data.org/92.png",
       "logo": "https://crests.football-data.org/92.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Real Sociedad",
+        "ar": "ريال سوسيداد",
+        "fr": "Real Sociedad",
+        "es": "Real Sociedad de Fútbol"
+      },
+      "wikidata": "Q10315",
+      "country_code": "es"
     },
     {
-      "id": "tm-185",
+      "id": "tm-220",
       "name": "Hull City AFC",
       "category": "football",
       "matches_played": 15,
@@ -4036,10 +5463,18 @@
       "website": "http://www.hullcitytigers.com",
       "crest": "https://crests.football-data.org/322.png",
       "logo": "https://crests.football-data.org/322.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Hull City A.F.C.",
+        "ar": "هال سيتي",
+        "fr": "Hull City AFC",
+        "es": "Hull City Association Football Club"
+      },
+      "wikidata": "Q19477",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-186",
+      "id": "tm-221",
       "name": "Manchester United FC",
       "category": "football",
       "matches_played": 21,
@@ -4060,10 +5495,18 @@
       "website": "http://www.manutd.com",
       "crest": "https://crests.football-data.org/66.png",
       "logo": "https://crests.football-data.org/66.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Manchester United F.C.",
+        "ar": "مانشستر يونايتد",
+        "fr": "Manchester United FC",
+        "es": "Manchester United Football Club"
+      },
+      "wikidata": "Q18656",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-187",
+      "id": "tm-222",
       "name": "Ipswich Town FC",
       "category": "football",
       "matches_played": 15,
@@ -4083,10 +5526,18 @@
       "website": "http://www.itfc.co.uk",
       "crest": "https://crests.football-data.org/349.png",
       "logo": "https://crests.football-data.org/349.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Ipswich Town F.C.",
+        "ar": "إيبسويتش تاون",
+        "fr": "Ipswich Town FC",
+        "es": "Ipswich Town Football Club"
+      },
+      "wikidata": "Q9653",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-188",
+      "id": "tm-223",
       "name": "Sunderland AFC",
       "category": "football",
       "matches_played": 15,
@@ -4106,10 +5557,18 @@
       "website": "http://www.safc.com",
       "crest": "https://crests.football-data.org/71.png",
       "logo": "https://crests.football-data.org/71.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Sunderland A.F.C.",
+        "ar": "نادي سندرلاند",
+        "fr": "Sunderland AFC",
+        "es": "Sunderland Association Football Club"
+      },
+      "wikidata": "Q18739",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-189",
+      "id": "tm-224",
       "name": "Nottingham Forest FC",
       "category": "football",
       "matches_played": 15,
@@ -4129,10 +5588,18 @@
       "website": "http://www.nottinghamforest.co.uk",
       "crest": "https://crests.football-data.org/351.png",
       "logo": "https://crests.football-data.org/351.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Nottingham Forest F.C.",
+        "ar": "نوتينغهام فورست",
+        "fr": "Nottingham Forest FC",
+        "es": "Nottingham Forest Football Club"
+      },
+      "wikidata": "Q19490",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-190",
+      "id": "tm-225",
       "name": "Leeds United FC",
       "category": "football",
       "matches_played": 15,
@@ -4152,10 +5619,18 @@
       "website": "http://www.leedsunited.com",
       "crest": "https://crests.football-data.org/341.png",
       "logo": "https://crests.football-data.org/341.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Leeds United F.C.",
+        "ar": "ليدز يونايتد",
+        "fr": "Leeds United",
+        "es": "Leeds United Association Football Club"
+      },
+      "wikidata": "Q1128631",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-191",
+      "id": "tm-226",
       "name": "Everton FC",
       "category": "football",
       "matches_played": 15,
@@ -4175,10 +5650,18 @@
       "website": "http://www.evertonfc.com",
       "crest": "https://crests.football-data.org/62.png",
       "logo": "https://crests.football-data.org/62.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Everton F.C.",
+        "ar": "نادي إيفرتون",
+        "fr": "Everton FC",
+        "es": "Everton F.C."
+      },
+      "wikidata": "Q5794",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-192",
+      "id": "tm-227",
       "name": "Crystal Palace FC",
       "category": "football",
       "matches_played": 15,
@@ -4198,10 +5681,18 @@
       "website": "http://www.cpfc.co.uk",
       "crest": "https://crests.football-data.org/354.png",
       "logo": "https://crests.football-data.org/354.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Crystal Palace F.C.",
+        "ar": "كريستال بالاس",
+        "fr": "Crystal Palace FC",
+        "es": "Crystal Palace Football Club"
+      },
+      "wikidata": "Q19467",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-193",
+      "id": "tm-228",
       "name": "Athletic Club",
       "category": "football",
       "matches_played": 16,
@@ -4221,10 +5712,18 @@
       "website": "http://www.athletic-club.eus",
       "crest": "https://crests.football-data.org/77.png",
       "logo": "https://crests.football-data.org/77.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Athletic Club",
+        "ar": "أثلتيك بلباو",
+        "fr": "Athletic Bilbao",
+        "es": "Athletic Club"
+      },
+      "wikidata": "Q8687",
+      "country_code": "es"
     },
     {
-      "id": "tm-194",
+      "id": "tm-229",
       "name": "Racing Club de Lens",
       "category": "football",
       "matches_played": 20,
@@ -4245,10 +5744,18 @@
       "website": "http://www.rclens.fr",
       "crest": "https://crests.football-data.org/546.png",
       "logo": "https://crests.football-data.org/546.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "R.C. Lens",
+        "ar": "نادي لانس",
+        "fr": "RC Lens",
+        "es": "Racing Club de Lens"
+      },
+      "wikidata": "Q191843",
+      "country_code": "fr"
     },
     {
-      "id": "tm-195",
+      "id": "tm-230",
       "name": "AJ Auxerre",
       "category": "football",
       "matches_played": 14,
@@ -4268,10 +5775,18 @@
       "website": "http://www.aja.fr",
       "crest": "https://crests.football-data.org/519.png",
       "logo": "https://crests.football-data.org/519.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "AJ Auxerre",
+        "ar": "نادي أوكسير",
+        "fr": "AJ Auxerre",
+        "es": "Association de la Jeunesse Auxerroise"
+      },
+      "wikidata": "Q182876",
+      "country_code": "fr"
     },
     {
-      "id": "tm-196",
+      "id": "tm-231",
       "name": "Brentford FC",
       "category": "football",
       "matches_played": 15,
@@ -4291,10 +5806,18 @@
       "website": "http://www.brentfordfc.co.uk",
       "crest": "https://crests.football-data.org/402.png",
       "logo": "https://crests.football-data.org/402.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Brentford F.C.",
+        "ar": "نادي برينتفورد",
+        "fr": "Brentford FC",
+        "es": "Brentford Football Club"
+      },
+      "wikidata": "Q19571",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-197",
+      "id": "tm-232",
       "name": "Tottenham Hotspur FC",
       "category": "football",
       "matches_played": 15,
@@ -4314,10 +5837,18 @@
       "website": "http://www.tottenhamhotspur.com",
       "crest": "https://crests.football-data.org/73.png",
       "logo": "https://crests.football-data.org/73.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Tottenham Hotspur F.C.",
+        "ar": "توتنهام هوتسبير",
+        "fr": "Tottenham Hotspur",
+        "es": "Tottenham Hotspur Football Club"
+      },
+      "wikidata": "Q18741",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-198",
+      "id": "tm-233",
       "name": "Udinese Calcio",
       "category": "football",
       "matches_played": 15,
@@ -4337,10 +5868,18 @@
       "website": "http://www.udinese.it",
       "crest": "https://crests.football-data.org/115.png",
       "logo": "https://crests.football-data.org/115.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Udinese Calcio",
+        "ar": "نادي أودينيزي",
+        "fr": "Udinese Calcio",
+        "es": "Udinese Calcio"
+      },
+      "wikidata": "Q2798",
+      "country_code": "it"
     },
     {
-      "id": "tm-199",
+      "id": "tm-234",
       "name": "Como 1907",
       "category": "football",
       "matches_played": 21,
@@ -4361,10 +5900,18 @@
       "website": "http://www.como1907.net/",
       "crest": "https://crests.football-data.org/7397.png",
       "logo": "https://crests.football-data.org/7397.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Como 1907",
+        "ar": "نادي كومو",
+        "fr": "Côme 1907",
+        "es": "Calcio Como 1907"
+      },
+      "wikidata": "Q1120838",
+      "country_code": "it"
     },
     {
-      "id": "tm-200",
+      "id": "tm-235",
       "name": "FC Internazionale Milano",
       "category": "football",
       "matches_played": 21,
@@ -4385,10 +5932,18 @@
       "website": "http://www.inter.it",
       "crest": "https://crests.football-data.org/108.png",
       "logo": "https://crests.football-data.org/108.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Inter Milan",
+        "ar": "نادي إنتر ميلان",
+        "fr": "FC Internazionale Milano",
+        "es": "Inter de Milán"
+      },
+      "wikidata": "Q631",
+      "country_code": "it"
     },
     {
-      "id": "tm-201",
+      "id": "tm-236",
       "name": "AC Monza",
       "category": "football",
       "matches_played": 15,
@@ -4408,10 +5963,18 @@
       "website": "http://www.monza1912.it",
       "crest": "https://crests.football-data.org/5911.png",
       "logo": "https://crests.football-data.org/5911.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "AC Monza",
+        "ar": "نادي مونزا",
+        "fr": "AC Monza",
+        "es": "A.C. Monza"
+      },
+      "wikidata": "Q289482",
+      "country_code": "it"
     },
     {
-      "id": "tm-202",
+      "id": "tm-237",
       "name": "Valencia CF",
       "category": "football",
       "matches_played": 16,
@@ -4431,10 +5994,18 @@
       "website": "http://www.valenciacf.com",
       "crest": "https://crests.football-data.org/95.png",
       "logo": "https://crests.football-data.org/95.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Valencia CF",
+        "ar": "نادي فالنسيا",
+        "fr": "Valence CF",
+        "es": "Valencia Club de Fútbol"
+      },
+      "wikidata": "Q10333",
+      "country_code": "es"
     },
     {
-      "id": "tm-203",
+      "id": "tm-238",
       "name": "RC Celta de Vigo",
       "category": "football",
       "matches_played": 16,
@@ -4454,10 +6025,18 @@
       "website": "http://www.celtavigo.net",
       "crest": "https://crests.football-data.org/558.png",
       "logo": "https://crests.football-data.org/558.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "RC Celta de Vigo",
+        "ar": "سيلتا فيغو",
+        "fr": "Celta de Vigo",
+        "es": "Real Club Celta de Vigo"
+      },
+      "wikidata": "Q8749",
+      "country_code": "es"
     },
     {
-      "id": "tm-204",
+      "id": "tm-239",
       "name": "Genoa CFC",
       "category": "football",
       "matches_played": 15,
@@ -4477,10 +6056,18 @@
       "website": "http://www.genoacfc.it",
       "crest": "https://crests.football-data.org/107.png",
       "logo": "https://crests.football-data.org/107.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Genoa CFC",
+        "ar": "نادي جنوى",
+        "fr": "Genoa CFC",
+        "es": "Genoa Cricket & Football Club"
+      },
+      "wikidata": "Q2074",
+      "country_code": "it"
     },
     {
-      "id": "tm-205",
+      "id": "tm-240",
       "name": "SSC Napoli",
       "category": "football",
       "matches_played": 21,
@@ -4501,10 +6088,18 @@
       "website": "http://www.sscnapoli.it",
       "crest": "https://crests.football-data.org/113.png",
       "logo": "https://crests.football-data.org/113.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "SSC Napoli",
+        "ar": "نادي نابولي",
+        "fr": "Società Sportiva Calcio Napoli",
+        "es": "Società Sportiva Calcio Napoli"
+      },
+      "wikidata": "Q2641",
+      "country_code": "it"
     },
     {
-      "id": "tm-206",
+      "id": "tm-241",
       "name": "Parma Calcio 1913",
       "category": "football",
       "matches_played": 15,
@@ -4524,10 +6119,18 @@
       "website": "http://www.parmacalcio1913.com",
       "crest": "https://crests.football-data.org/112.png",
       "logo": "https://crests.football-data.org/112.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Parma Calcio 1913",
+        "ar": "نادي بارما",
+        "fr": "Parme Calcio 1913",
+        "es": "Parma Calcio 1913"
+      },
+      "wikidata": "Q2693",
+      "country_code": "it"
     },
     {
-      "id": "tm-207",
+      "id": "tm-242",
       "name": "Cagliari Calcio",
       "category": "football",
       "matches_played": 15,
@@ -4547,10 +6150,18 @@
       "website": "http://www.cagliaricalcio.net",
       "crest": "https://crests.football-data.org/104.png",
       "logo": "https://crests.football-data.org/104.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Cagliari Calcio",
+        "ar": "نادي كلياري",
+        "fr": "Cagliari Calcio",
+        "es": "Cagliari Calcio"
+      },
+      "wikidata": "Q1900",
+      "country_code": "it"
     },
     {
-      "id": "tm-208",
+      "id": "tm-243",
       "name": "Le Mans FC",
       "category": "football",
       "matches_played": 14,
@@ -4570,10 +6181,18 @@
       "website": "http://www.lemansfc.fr/",
       "crest": "https://crests.football-data.org/535.png",
       "logo": "https://crests.football-data.org/535.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Le Mans F.C.",
+        "ar": "نادي لومان",
+        "fr": "Le Mans Football Club",
+        "es": "Le Mans Football Club"
+      },
+      "wikidata": "Q210864",
+      "country_code": "fr"
     },
     {
-      "id": "tm-209",
+      "id": "tm-244",
       "name": "Stade Brestois 29",
       "category": "football",
       "matches_played": 14,
@@ -4593,10 +6212,18 @@
       "website": "http://www.stade-brestois.com",
       "crest": "https://crests.football-data.org/512.png",
       "logo": "https://crests.football-data.org/512.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Stade Brestois 29",
+        "ar": "نادي بريست",
+        "fr": "Stade brestois 29",
+        "es": "Stade Brestois 29"
+      },
+      "wikidata": "Q218372",
+      "country_code": "fr"
     },
     {
-      "id": "tm-210",
+      "id": "tm-245",
       "name": "ES Troyes AC",
       "category": "football",
       "matches_played": 14,
@@ -4616,10 +6243,18 @@
       "website": "http://www.estac.fr",
       "crest": "https://crests.football-data.org/531.png",
       "logo": "https://crests.football-data.org/531.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "ES Troyes AC",
+        "ar": "نادي تروا",
+        "fr": "ES Troyes AC",
+        "es": "Espérance Sportive Troyes Aube Champagne"
+      },
+      "wikidata": "Q501693",
+      "country_code": "fr"
     },
     {
-      "id": "tm-211",
+      "id": "tm-246",
       "name": "Paris FC",
       "category": "football",
       "matches_played": 14,
@@ -4642,7 +6277,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-212",
+      "id": "tm-247",
       "name": "OGC Nice",
       "category": "football",
       "matches_played": 14,
@@ -4662,10 +6297,18 @@
       "website": "http://www.ogcnice.com",
       "crest": "https://crests.football-data.org/522.png",
       "logo": "https://crests.football-data.org/522.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "OGC Nice",
+        "ar": "نادي نيس",
+        "fr": "OGC Nice",
+        "es": "OGC Niza"
+      },
+      "wikidata": "Q185163",
+      "country_code": "fr"
     },
     {
-      "id": "tm-213",
+      "id": "tm-248",
       "name": "FC Lorient",
       "category": "football",
       "matches_played": 14,
@@ -4688,7 +6331,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-214",
+      "id": "tm-249",
       "name": "Toulouse FC",
       "category": "football",
       "matches_played": 14,
@@ -4708,10 +6351,18 @@
       "website": "http://www.tfc.info",
       "crest": "https://crests.football-data.org/511.png",
       "logo": "https://crests.football-data.org/511.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Toulouse FC",
+        "ar": "نادي تولوز",
+        "fr": "Toulouse FC",
+        "es": "Toulouse Football Club"
+      },
+      "wikidata": "Q19518",
+      "country_code": "fr"
     },
     {
-      "id": "tm-215",
+      "id": "tm-250",
       "name": "Olympique Lyonnais",
       "category": "football",
       "matches_played": 14,
@@ -4731,10 +6382,18 @@
       "website": "http://www.olweb.fr",
       "crest": "https://crests.football-data.org/523.png",
       "logo": "https://crests.football-data.org/523.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Olympique Lyonnais",
+        "ar": "أولمبيك ليون",
+        "fr": "Olympique lyonnais",
+        "es": "Olympique de Lyon"
+      },
+      "wikidata": "Q704",
+      "country_code": "fr"
     },
     {
-      "id": "tm-216",
+      "id": "tm-251",
       "name": "Real Madrid CF",
       "category": "football",
       "matches_played": 23,
@@ -4755,10 +6414,18 @@
       "website": "http://www.realmadrid.com",
       "crest": "https://crests.football-data.org/86.png",
       "logo": "https://crests.football-data.org/86.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Real Madrid Club de Fútbol",
+        "ar": "ريال مدريد",
+        "fr": "Real Madrid CF",
+        "es": "Real Madrid Club de Fútbol"
+      },
+      "wikidata": "Q8682",
+      "country_code": "es"
     },
     {
-      "id": "tm-217",
+      "id": "tm-252",
       "name": "Manchester City FC",
       "category": "football",
       "matches_played": 21,
@@ -4779,10 +6446,18 @@
       "website": "https://www.mancity.com",
       "crest": "https://crests.football-data.org/65.png",
       "logo": "https://crests.football-data.org/65.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Manchester City F.C.",
+        "ar": "مانشستر سيتي",
+        "fr": "Manchester City FC",
+        "es": "Manchester City Football Club"
+      },
+      "wikidata": "Q50602",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-218",
+      "id": "tm-253",
       "name": "AFC Bournemouth",
       "category": "football",
       "matches_played": 15,
@@ -4802,10 +6477,18 @@
       "website": "http://www.afcb.co.uk",
       "crest": "https://crests.football-data.org/bournemouth.png",
       "logo": "https://crests.football-data.org/bournemouth.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "AFC Bournemouth",
+        "ar": "نادي بورنموث",
+        "fr": "AFC Bournemouth",
+        "es": "AFC Bournemouth"
+      },
+      "wikidata": "Q19568",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-219",
+      "id": "tm-254",
       "name": "Brighton & Hove Albion FC",
       "category": "football",
       "matches_played": 15,
@@ -4825,10 +6508,18 @@
       "website": "http://www.seagulls.co.uk",
       "crest": "https://crests.football-data.org/397.png",
       "logo": "https://crests.football-data.org/397.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Brighton & Hove Albion F.C.",
+        "ar": "برايتون أند هوف ألبيون",
+        "fr": "Brighton & Hove",
+        "es": "Brighton & Hove Albion Football Club"
+      },
+      "wikidata": "Q19453",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-220",
+      "id": "tm-255",
       "name": "Aston Villa FC",
       "category": "football",
       "matches_played": 21,
@@ -4849,10 +6540,18 @@
       "website": "http://www.avfc.co.uk",
       "crest": "https://crests.football-data.org/58.png",
       "logo": "https://crests.football-data.org/58.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Aston Villa F.C.",
+        "ar": "أستون فيلا",
+        "fr": "Aston Villa FC",
+        "es": "Aston Villa Football Club"
+      },
+      "wikidata": "Q18711",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-221",
+      "id": "tm-256",
       "name": "Angers SCO",
       "category": "football",
       "matches_played": 14,
@@ -4872,10 +6571,18 @@
       "website": "http://www.angers-sco.fr",
       "crest": "https://crests.football-data.org/532.png",
       "logo": "https://crests.football-data.org/532.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Angers SCO",
+        "ar": "نادي أنجيه",
+        "fr": "Angers SCO",
+        "es": "Angers SCO"
+      },
+      "wikidata": "Q845137",
+      "country_code": "fr"
     },
     {
-      "id": "tm-222",
+      "id": "tm-257",
       "name": "Lille OSC",
       "category": "football",
       "matches_played": 20,
@@ -4896,10 +6603,18 @@
       "website": "http://www.losc.fr",
       "crest": "https://crests.football-data.org/521.png",
       "logo": "https://crests.football-data.org/521.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Lille OSC",
+        "ar": "نادي ليل",
+        "fr": "Lille OSC",
+        "es": "Lille Olympique Sporting Club"
+      },
+      "wikidata": "Q19516",
+      "country_code": "fr"
     },
     {
-      "id": "tm-223",
+      "id": "tm-258",
       "name": "Le Havre AC",
       "category": "football",
       "matches_played": 14,
@@ -4919,10 +6634,18 @@
       "website": "http://www.hac-foot.com",
       "crest": "https://crests.football-data.org/533.png",
       "logo": "https://crests.football-data.org/533.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Le Havre AC",
+        "ar": "نادي لوهافر",
+        "fr": "Le Havre AC",
+        "es": "Le Havre Athletic Club Football Association"
+      },
+      "wikidata": "Q328658",
+      "country_code": "fr"
     },
     {
-      "id": "tm-224",
+      "id": "tm-259",
       "name": "AS Monaco FC",
       "category": "football",
       "matches_played": 14,
@@ -4942,10 +6665,18 @@
       "website": "http://www.asmonaco.com",
       "crest": "https://crests.football-data.org/548.png",
       "logo": "https://crests.football-data.org/548.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "AS Monaco FC",
+        "ar": "نادي موناكو",
+        "fr": "AS Monaco FC",
+        "es": "A.S. Monaco F.C."
+      },
+      "wikidata": "Q180305",
+      "country_code": "mc"
     },
     {
-      "id": "tm-225",
+      "id": "tm-260",
       "name": "Newcastle United FC",
       "category": "football",
       "matches_played": 15,
@@ -4965,10 +6696,18 @@
       "website": "http://www.nufc.co.uk",
       "crest": "https://crests.football-data.org/67.png",
       "logo": "https://crests.football-data.org/67.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Newcastle United F.C.",
+        "ar": "نيوكاسل يونايتد",
+        "fr": "Newcastle United FC",
+        "es": "Newcastle United Football Club"
+      },
+      "wikidata": "Q18716",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-226",
+      "id": "tm-261",
       "name": "Liverpool FC",
       "category": "football",
       "matches_played": 21,
@@ -4989,10 +6728,18 @@
       "website": "http://www.liverpoolfc.tv",
       "crest": "https://crests.football-data.org/64.png",
       "logo": "https://crests.football-data.org/64.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Liverpool F.C.",
+        "ar": "نادي ليفربول",
+        "fr": "Liverpool FC",
+        "es": "Liverpool Fútbol Club"
+      },
+      "wikidata": "Q1130849",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-227",
+      "id": "tm-262",
       "name": "Frosinone Calcio",
       "category": "football",
       "matches_played": 15,
@@ -5012,10 +6759,15 @@
       "website": "http://www.frosinonecalcio.com",
       "crest": "https://crests.football-data.org/470.png",
       "logo": "https://crests.football-data.org/470.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Frosinone Calcio (women)"
+      },
+      "wikidata": "Q137425174",
+      "country_code": "it"
     },
     {
-      "id": "tm-228",
+      "id": "tm-263",
       "name": "Juventus FC",
       "category": "football",
       "matches_played": 15,
@@ -5035,10 +6787,18 @@
       "website": "http://www.juventus.com",
       "crest": "https://crests.football-data.org/109.png",
       "logo": "https://crests.football-data.org/109.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Juventus FC",
+        "ar": "يوفنتوس",
+        "fr": "Juventus FC",
+        "es": "Juventus"
+      },
+      "wikidata": "Q1422",
+      "country_code": "it"
     },
     {
-      "id": "tm-229",
+      "id": "tm-264",
       "name": "Venezia FC",
       "category": "football",
       "matches_played": 15,
@@ -5061,7 +6821,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-230",
+      "id": "tm-265",
       "name": "US Lecce",
       "category": "football",
       "matches_played": 15,
@@ -5081,10 +6841,18 @@
       "website": "http://www.uslecce.it",
       "crest": "https://crests.football-data.org/5890.png",
       "logo": "https://crests.football-data.org/5890.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "US Lecce",
+        "ar": "نادي ليتشي",
+        "fr": "Unione Sportiva Lecce",
+        "es": "U.S. Lecce"
+      },
+      "wikidata": "Q13391",
+      "country_code": "it"
     },
     {
-      "id": "tm-231",
+      "id": "tm-266",
       "name": "Atalanta BC",
       "category": "football",
       "matches_played": 15,
@@ -5104,10 +6872,18 @@
       "website": "http://www.atalanta.it",
       "crest": "https://crests.football-data.org/102.png",
       "logo": "https://crests.football-data.org/102.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Atalanta BC",
+        "ar": "أتالانتا",
+        "fr": "Atalanta Bergame",
+        "es": "Atalanta Bergamasca Calcio"
+      },
+      "wikidata": "Q1886",
+      "country_code": "it"
     },
     {
-      "id": "tm-232",
+      "id": "tm-267",
       "name": "US Sassuolo Calcio",
       "category": "football",
       "matches_played": 15,
@@ -5127,10 +6903,18 @@
       "website": "http://www.sassuolocalcio.it",
       "crest": "https://crests.football-data.org/471.png",
       "logo": "https://crests.football-data.org/471.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "US Sassuolo Calcio",
+        "ar": "نادي ساسولو",
+        "fr": "Unione Sportiva Sassuolo Calcio",
+        "es": "Unione Sportiva Sassuolo Calcio"
+      },
+      "wikidata": "Q8603",
+      "country_code": "it"
     },
     {
-      "id": "tm-233",
+      "id": "tm-268",
       "name": "Torino FC",
       "category": "football",
       "matches_played": 15,
@@ -5150,10 +6934,18 @@
       "website": "http://www.torinofc.it",
       "crest": "https://crests.football-data.org/586.png",
       "logo": "https://crests.football-data.org/586.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Torino FC",
+        "ar": "نادي تورينو",
+        "fr": "Torino Football Club",
+        "es": "Torino Football Club"
+      },
+      "wikidata": "Q2768",
+      "country_code": "it"
     },
     {
-      "id": "tm-234",
+      "id": "tm-269",
       "name": "AC Milan",
       "category": "football",
       "matches_played": 15,
@@ -5173,10 +6965,18 @@
       "website": "http://www.acmilan.com",
       "crest": "https://crests.football-data.org/98.png",
       "logo": "https://crests.football-data.org/98.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "AC Milan",
+        "ar": "إيه سي ميلان",
+        "fr": "AC Milan",
+        "es": "A.C. Milan"
+      },
+      "wikidata": "Q1543",
+      "country_code": "it"
     },
     {
-      "id": "tm-235",
+      "id": "tm-270",
       "name": "Stade Rennais FC 1901",
       "category": "football",
       "matches_played": 14,
@@ -5196,10 +6996,18 @@
       "website": "http://www.staderennais.com",
       "crest": "https://crests.football-data.org/529.png",
       "logo": "https://crests.football-data.org/529.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Stade Rennais F.C.",
+        "ar": "ستاد رين",
+        "fr": "Stade rennais FC",
+        "es": "Stade Rennais Football Club"
+      },
+      "wikidata": "Q19509",
+      "country_code": "fr"
     },
     {
-      "id": "tm-236",
+      "id": "tm-271",
       "name": "Paris Saint-Germain FC",
       "category": "football",
       "matches_played": 20,
@@ -5220,10 +7028,18 @@
       "website": "http://www.psg.fr",
       "crest": "https://crests.football-data.org/524.png",
       "logo": "https://crests.football-data.org/524.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Paris Saint-Germain FC",
+        "ar": "باريس سان جيرمان",
+        "fr": "Paris Saint-Germain FC",
+        "es": "Paris Saint-Germain FC"
+      },
+      "wikidata": "Q483020",
+      "country_code": "fr"
     },
     {
-      "id": "tm-237",
+      "id": "tm-272",
       "name": "FC Barcelona",
       "category": "football",
       "matches_played": 23,
@@ -5247,7 +7063,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-238",
+      "id": "tm-273",
       "name": "Bologna FC 1909",
       "category": "football",
       "matches_played": 15,
@@ -5267,10 +7083,18 @@
       "website": "http://www.bolognafc.it",
       "crest": "https://crests.football-data.org/103.png",
       "logo": "https://crests.football-data.org/103.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Bologna F.C. 1909",
+        "ar": "نادي بولونيا 1909",
+        "fr": "Bologne FC 1909",
+        "es": "Bologna Football Club 1909"
+      },
+      "wikidata": "Q1893",
+      "country_code": "it"
     },
     {
-      "id": "tm-239",
+      "id": "tm-274",
       "name": "SS Lazio",
       "category": "football",
       "matches_played": 15,
@@ -5290,10 +7114,18 @@
       "website": "http://www.sslazio.it",
       "crest": "https://crests.football-data.org/110.png",
       "logo": "https://crests.football-data.org/110.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "SS Lazio",
+        "ar": "نادي لاتسيو",
+        "fr": "Società Sportiva Lazio",
+        "es": "Società Sportiva Lazio"
+      },
+      "wikidata": "Q2609",
+      "country_code": "it"
     },
     {
-      "id": "tm-240",
+      "id": "tm-275",
       "name": "CA Osasuna",
       "category": "football",
       "matches_played": 16,
@@ -5313,10 +7145,18 @@
       "website": "http://www.osasuna.es",
       "crest": "https://crests.football-data.org/79.png",
       "logo": "https://crests.football-data.org/79.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Club Atlético Osasuna",
+        "ar": "أوساسونا",
+        "fr": "Club Atlético Osasuna",
+        "es": "Club Atlético Osasuna"
+      },
+      "wikidata": "Q10286",
+      "country_code": "es"
     },
     {
-      "id": "tm-241",
+      "id": "tm-276",
       "name": "AS Roma",
       "category": "football",
       "matches_played": 21,
@@ -5340,7 +7180,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-242",
+      "id": "tm-277",
       "name": "ACF Fiorentina",
       "category": "football",
       "matches_played": 15,
@@ -5360,10 +7200,18 @@
       "website": "http://www.acffiorentina.it",
       "crest": "https://crests.football-data.org/99.png",
       "logo": "https://crests.football-data.org/99.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "ACF Fiorentina",
+        "ar": "نادي فيورنتينا",
+        "fr": "ACF Fiorentina",
+        "es": "ACF Fiorentina"
+      },
+      "wikidata": "Q2052",
+      "country_code": "it"
     },
     {
-      "id": "tm-243",
+      "id": "tm-278",
       "name": "Fulham FC",
       "category": "football",
       "matches_played": 15,
@@ -5383,10 +7231,18 @@
       "website": "http://www.fulhamfc.com",
       "crest": "https://crests.football-data.org/63.png",
       "logo": "https://crests.football-data.org/63.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Fulham F.C.",
+        "ar": "نادي فولهام",
+        "fr": "Fulham FC",
+        "es": "Fulham Football Club"
+      },
+      "wikidata": "Q18708",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-244",
+      "id": "tm-279",
       "name": "Chelsea FC",
       "category": "football",
       "matches_played": 15,
@@ -5406,10 +7262,18 @@
       "website": "http://www.chelseafc.com",
       "crest": "https://crests.football-data.org/61.png",
       "logo": "https://crests.football-data.org/61.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Chelsea F.C.",
+        "ar": "نادي تشيلسي",
+        "fr": "Chelsea FC",
+        "es": "Chelsea Football Club"
+      },
+      "wikidata": "Q9616",
+      "country_code": "gb-eng"
     },
     {
-      "id": "tm-245",
+      "id": "tm-280",
       "name": "FC Bayern München",
       "category": "football",
       "matches_played": 19,
@@ -5430,10 +7294,18 @@
       "website": "http://www.fcbayern.de",
       "crest": "https://crests.football-data.org/5.png",
       "logo": "https://crests.football-data.org/5.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "FC Bayern Munich",
+        "ar": "بايرن ميونخ",
+        "fr": "Bayern Munich",
+        "es": "F. C. Bayern Múnich"
+      },
+      "wikidata": "Q15789",
+      "country_code": "de"
     },
     {
-      "id": "tm-246",
+      "id": "tm-281",
       "name": "VfB Stuttgart",
       "category": "football",
       "matches_played": 19,
@@ -5457,7 +7329,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-247",
+      "id": "tm-282",
       "name": "RB Leipzig",
       "category": "football",
       "matches_played": 19,
@@ -5481,7 +7353,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-248",
+      "id": "tm-283",
       "name": "Borussia Mönchengladbach",
       "category": "football",
       "matches_played": 13,
@@ -5504,7 +7376,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-249",
+      "id": "tm-284",
       "name": "1. FSV Mainz 05",
       "category": "football",
       "matches_played": 13,
@@ -5524,10 +7396,18 @@
       "website": "http://www.mainz05.de",
       "crest": "https://crests.football-data.org/15.png",
       "logo": "https://crests.football-data.org/15.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "1. FSV Mainz 05",
+        "ar": "ماينتس 05",
+        "fr": "1. FSV Mayence 05",
+        "es": "1. FSV Mainz 05"
+      },
+      "wikidata": "Q105254",
+      "country_code": "de"
     },
     {
-      "id": "tm-250",
+      "id": "tm-285",
       "name": "SC Paderborn 07",
       "category": "football",
       "matches_played": 13,
@@ -5550,7 +7430,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-251",
+      "id": "tm-286",
       "name": "1. FC Union Berlin",
       "category": "football",
       "matches_played": 13,
@@ -5570,10 +7450,18 @@
       "website": "http://www.fc-union-berlin.de",
       "crest": "https://crests.football-data.org/28.png",
       "logo": "https://crests.football-data.org/28.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "1. FC Union Berlin",
+        "ar": "يونيون برلين",
+        "fr": "1. FC Union Berlin",
+        "es": "F. C. Unión Berlín"
+      },
+      "wikidata": "Q141971",
+      "country_code": "de"
     },
     {
-      "id": "tm-252",
+      "id": "tm-287",
       "name": "Eintracht Frankfurt",
       "category": "football",
       "matches_played": 13,
@@ -5593,10 +7481,18 @@
       "website": "http://www.eintracht.de",
       "crest": "https://crests.football-data.org/19.png",
       "logo": "https://crests.football-data.org/19.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Eintracht Frankfurt",
+        "ar": "آينتراخت فرانكفورت",
+        "fr": "Eintracht Francfort",
+        "es": "Eintracht Frankfurt"
+      },
+      "wikidata": "Q38245",
+      "country_code": "de"
     },
     {
-      "id": "tm-253",
+      "id": "tm-288",
       "name": "SV 07 Elversberg",
       "category": "football",
       "matches_played": 13,
@@ -5616,10 +7512,18 @@
       "website": "http://www.sv07elversberg.de",
       "crest": "https://crests.football-data.org/719.png",
       "logo": "https://crests.football-data.org/719.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "SV Elversberg",
+        "ar": "نادي إلفرسبيرغ",
+        "fr": "SV Elversberg",
+        "es": "SV Elversberg"
+      },
+      "wikidata": "Q692691",
+      "country_code": "de"
     },
     {
-      "id": "tm-254",
+      "id": "tm-289",
       "name": "Bayer 04 Leverkusen",
       "category": "football",
       "matches_played": 13,
@@ -5639,10 +7543,18 @@
       "website": "http://www.bayer04.de",
       "crest": "https://crests.football-data.org/3.png",
       "logo": "https://crests.football-data.org/3.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Bayer 04 Leverkusen",
+        "ar": "باير 04 ليفركوزن",
+        "fr": "Bayer Leverkusen",
+        "es": "Bayer 04 Leverkusen"
+      },
+      "wikidata": "Q104761",
+      "country_code": "de"
     },
     {
-      "id": "tm-255",
+      "id": "tm-290",
       "name": "1. FC Köln",
       "category": "football",
       "matches_played": 13,
@@ -5665,7 +7577,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-256",
+      "id": "tm-291",
       "name": "TSG 1899 Hoffenheim",
       "category": "football",
       "matches_played": 13,
@@ -5685,10 +7597,18 @@
       "website": "http://www.achtzehn99.de",
       "crest": "https://crests.football-data.org/2.png",
       "logo": "https://crests.football-data.org/2.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "TSG 1899 Hoffenheim",
+        "ar": "نادي هوفنهايم",
+        "fr": "TSG 1899 Hoffenheim",
+        "es": "TSG 1899 Hoffenheim"
+      },
+      "wikidata": "Q22707",
+      "country_code": "de"
     },
     {
-      "id": "tm-257",
+      "id": "tm-292",
       "name": "Borussia Dortmund",
       "category": "football",
       "matches_played": 19,
@@ -5709,10 +7629,18 @@
       "website": "http://www.bvb.de",
       "crest": "https://crests.football-data.org/4.png",
       "logo": "https://crests.football-data.org/4.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Borussia Dortmund",
+        "ar": "بوروسيا دورتموند",
+        "fr": "BV 09 Borussia Dortmund",
+        "es": "Borussia Dortmund"
+      },
+      "wikidata": "Q41420",
+      "country_code": "de"
     },
     {
-      "id": "tm-258",
+      "id": "tm-293",
       "name": "Hamburger SV",
       "category": "football",
       "matches_played": 13,
@@ -5735,7 +7663,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-259",
+      "id": "tm-294",
       "name": "SC Freiburg",
       "category": "football",
       "matches_played": 13,
@@ -5758,7 +7686,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-260",
+      "id": "tm-295",
       "name": "SV Werder Bremen",
       "category": "football",
       "matches_played": 13,
@@ -5781,7 +7709,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-261",
+      "id": "tm-296",
       "name": "FC Augsburg",
       "category": "football",
       "matches_played": 13,
@@ -5801,10 +7729,18 @@
       "website": "http://www.fcaugsburg.de",
       "crest": "https://crests.football-data.org/16.png",
       "logo": "https://crests.football-data.org/16.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "FC Augsburg",
+        "ar": "نادي آوغسبورغ",
+        "fr": "FC Augsbourg",
+        "es": "F. C. Augsburgo"
+      },
+      "wikidata": "Q15755",
+      "country_code": "de"
     },
     {
-      "id": "tm-262",
+      "id": "tm-297",
       "name": "FC Schalke 04",
       "category": "football",
       "matches_played": 13,
@@ -5827,7 +7763,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-263",
+      "id": "tm-298",
       "name": "Club Brugge KV",
       "category": "football",
       "matches_played": 6,
@@ -5847,10 +7783,18 @@
       "website": "http://www.clubbrugge.be",
       "crest": "https://crests.football-data.org/851.png",
       "logo": "https://crests.football-data.org/851.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Club Brugge K.V.",
+        "ar": "نادي كلوب بروج",
+        "fr": "Club Bruges KV",
+        "es": "Club Brujas"
+      },
+      "wikidata": "Q190916",
+      "country_code": "be"
     },
     {
-      "id": "tm-264",
+      "id": "tm-299",
       "name": "PAE AEK",
       "category": "football",
       "matches_played": 6,
@@ -5870,10 +7814,18 @@
       "website": "http://www.aekfc.gr",
       "crest": "https://crests.football-data.org/1899.png",
       "logo": "https://crests.football-data.org/1899.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "AEK Athens F.C.",
+        "ar": "أيك أثينا",
+        "fr": "AEK Athènes FC",
+        "es": "AEK Atenas Fútbol Club"
+      },
+      "wikidata": "Q201584",
+      "country_code": "gr"
     },
     {
-      "id": "tm-265",
+      "id": "tm-300",
       "name": "LASK Linz",
       "category": "football",
       "matches_played": 6,
@@ -5893,10 +7845,18 @@
       "website": "http://www.lask.at",
       "crest": "https://crests.football-data.org/2016.png",
       "logo": "https://crests.football-data.org/2016.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "LASK Linz",
+        "ar": "لاسك لينتس",
+        "fr": "LASK",
+        "es": "LASK"
+      },
+      "wikidata": "Q392310",
+      "country_code": "at"
     },
     {
-      "id": "tm-266",
+      "id": "tm-301",
       "name": "Viking FK",
       "category": "football",
       "matches_played": 6,
@@ -5916,10 +7876,18 @@
       "website": "http://www.viking-fk.no",
       "crest": "https://crests.football-data.org/5720.png",
       "logo": "https://crests.football-data.org/5720.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Viking FK",
+        "ar": "نادي فيكينغ",
+        "fr": "Viking FK",
+        "es": "Viking FK"
+      },
+      "wikidata": "Q211177",
+      "country_code": "no"
     },
     {
-      "id": "tm-267",
+      "id": "tm-302",
       "name": "ŠK Slovan Bratislava",
       "category": "football",
       "matches_played": 6,
@@ -5939,10 +7907,18 @@
       "website": "http://www.skslovan.com",
       "crest": "https://crests.football-data.org/7509.png",
       "logo": "https://crests.football-data.org/7509.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "ŠK Slovan Bratislava",
+        "ar": "نادي سلوفان براتيسلافا",
+        "fr": "ŠK Slovan Bratislava",
+        "es": "Slovan Bratislava"
+      },
+      "wikidata": "Q192253",
+      "country_code": "sk"
     },
     {
-      "id": "tm-268",
+      "id": "tm-303",
       "name": "Galatasaray SK",
       "category": "football",
       "matches_played": 6,
@@ -5962,10 +7938,18 @@
       "website": "http://www.galatasaray.org",
       "crest": "https://crests.football-data.org/610.png",
       "logo": "https://crests.football-data.org/610.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Galatasaray S.K.",
+        "ar": "غلطة سراي",
+        "fr": "Galatasaray SK",
+        "es": "Galatasaray Spor Kulübü"
+      },
+      "wikidata": "Q495299",
+      "country_code": "tr"
     },
     {
-      "id": "tm-269",
+      "id": "tm-304",
       "name": "Fenerbahçe SK",
       "category": "football",
       "matches_played": 6,
@@ -5988,7 +7972,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-270",
+      "id": "tm-305",
       "name": "FK Shakhtar Donetsk",
       "category": "football",
       "matches_played": 6,
@@ -6011,7 +7995,7 @@
       "logo_source": "football-data.org"
     },
     {
-      "id": "tm-271",
+      "id": "tm-306",
       "name": "FK Bodø/Glimt",
       "category": "football",
       "matches_played": 6,
@@ -6031,10 +8015,18 @@
       "website": "http://www.glimt.no",
       "crest": "https://crests.football-data.org/5721.png",
       "logo": "https://crests.football-data.org/5721.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "FK Bodø/Glimt",
+        "ar": "نادي بودو/غليمت",
+        "fr": "FK Bodø/Glimt",
+        "es": "F.K. Bodø/Glimt"
+      },
+      "wikidata": "Q478167",
+      "country_code": "no"
     },
     {
-      "id": "tm-272",
+      "id": "tm-307",
       "name": "Sabah FK",
       "category": "football",
       "matches_played": 6,
@@ -6054,10 +8046,18 @@
       "website": null,
       "crest": "https://crests.football-data.org/10233.png",
       "logo": "https://crests.football-data.org/10233.png",
-      "logo_source": "football-data.org"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "Sabah Football Club",
+        "ar": "نادي صباح",
+        "fr": "Sabah Football Club",
+        "es": "Sabah Fútbol Club"
+      },
+      "wikidata": "Q43082535",
+      "country_code": "az"
     },
     {
-      "id": "tm-273",
+      "id": "tm-308",
       "name": "SK Slavia Praha",
       "category": "football",
       "matches_played": 6,
@@ -6077,532 +8077,15 @@
       "website": "http://www.slavia.cz",
       "crest": "https://crests.football-data.org/930.png",
       "logo": "https://crests.football-data.org/930.png",
-      "logo_source": "football-data.org"
-    },
-    {
-      "id": "tm-274",
-      "name": "USA",
-      "category": "cp-football",
-      "matches_played": 30,
-      "wins": 23,
-      "draws": 1,
-      "losses": 6,
-      "goals_for": 174,
-      "goals_against": 40,
-      "country_code": "us",
-      "logo": "https://flagcdn.com/w80/us.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-275",
-      "name": "Finland",
-      "category": "cp-football",
-      "matches_played": 4,
-      "wins": 2,
-      "draws": 0,
-      "losses": 2,
-      "goals_for": 8,
-      "goals_against": 20,
-      "country_code": "fi",
-      "logo": "https://flagcdn.com/w80/fi.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-276",
-      "name": "Japan",
-      "category": "cp-football",
-      "matches_played": 25,
-      "wins": 5,
-      "draws": 2,
-      "losses": 18,
-      "goals_for": 39,
-      "goals_against": 74,
-      "country_code": "jp",
-      "logo": "https://flagcdn.com/w80/jp.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-277",
-      "name": "Australia",
-      "category": "cp-football",
-      "matches_played": 31,
-      "wins": 15,
-      "draws": 4,
-      "losses": 12,
-      "goals_for": 124,
-      "goals_against": 57,
-      "country_code": "au",
-      "logo": "https://flagcdn.com/w80/au.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-278",
-      "name": "Ireland",
-      "category": "cp-football",
-      "matches_played": 27,
-      "wins": 11,
-      "draws": 2,
-      "losses": 14,
-      "goals_for": 79,
-      "goals_against": 120,
-      "country_code": "ie",
-      "logo": "https://flagcdn.com/w80/ie.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-279",
-      "name": "Netherlands",
-      "category": "cp-football",
-      "matches_played": 27,
-      "wins": 17,
-      "draws": 0,
-      "losses": 10,
-      "goals_for": 119,
-      "goals_against": 68,
-      "country_code": "nl",
-      "logo": "https://flagcdn.com/w80/nl.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-280",
-      "name": "Colombia",
-      "category": "cp-football",
-      "matches_played": 10,
-      "wins": 3,
-      "draws": 0,
-      "losses": 7,
-      "goals_for": 20,
-      "goals_against": 47,
-      "country_code": "co",
-      "logo": "https://flagcdn.com/w80/co.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-281",
-      "name": "Canada",
-      "category": "cp-football",
-      "matches_played": 16,
-      "wins": 6,
-      "draws": 0,
-      "losses": 10,
-      "goals_for": 30,
-      "goals_against": 64,
-      "country_code": "ca",
-      "logo": "https://flagcdn.com/w80/ca.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-282",
-      "name": "Scotland",
-      "category": "cp-football",
-      "matches_played": 15,
-      "wins": 6,
-      "draws": 1,
-      "losses": 8,
-      "goals_for": 35,
-      "goals_against": 47,
-      "country_code": "gb-sct",
-      "logo": "https://flagcdn.com/w80/gb-sct.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-283",
-      "name": "Brazil",
-      "category": "cp-football",
-      "matches_played": 22,
-      "wins": 13,
-      "draws": 1,
-      "losses": 8,
-      "goals_for": 73,
-      "goals_against": 32,
-      "country_code": "br",
-      "logo": "https://flagcdn.com/w80/br.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-284",
-      "name": "Spain",
-      "category": "cp-football",
-      "matches_played": 16,
-      "wins": 9,
-      "draws": 3,
-      "losses": 4,
-      "goals_for": 37,
-      "goals_against": 18,
-      "country_code": "es",
-      "logo": "https://flagcdn.com/w80/es.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-285",
-      "name": "Chile",
-      "category": "cp-football",
-      "matches_played": 21,
-      "wins": 10,
-      "draws": 2,
-      "losses": 9,
-      "goals_for": 90,
-      "goals_against": 56,
-      "country_code": "cl",
-      "logo": "https://flagcdn.com/w80/cl.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-286",
-      "name": "England",
-      "category": "cp-football",
-      "matches_played": 17,
-      "wins": 12,
-      "draws": 2,
-      "losses": 3,
-      "goals_for": 56,
-      "goals_against": 10,
-      "country_code": "gb-eng",
-      "logo": "https://flagcdn.com/w80/gb-eng.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-287",
-      "name": "Indonesia",
-      "category": "cp-football",
-      "matches_played": 12,
-      "wins": 7,
-      "draws": 0,
-      "losses": 5,
-      "goals_for": 32,
-      "goals_against": 25,
-      "country_code": "id",
-      "logo": "https://flagcdn.com/w80/id.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-288",
-      "name": "Kazakhstan",
-      "category": "cp-football",
-      "matches_played": 5,
-      "wins": 2,
-      "draws": 0,
-      "losses": 3,
-      "goals_for": 16,
-      "goals_against": 26,
-      "country_code": "kz",
-      "logo": "https://flagcdn.com/w80/kz.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-289",
-      "name": "CP Soccer US",
-      "category": "cp-football",
-      "matches_played": 10,
-      "wins": 4,
-      "draws": 0,
-      "losses": 6,
-      "goals_for": 31,
-      "goals_against": 31
-    },
-    {
-      "id": "tm-290",
-      "name": "Italy",
-      "category": "cp-football",
-      "matches_played": 10,
-      "wins": 6,
-      "draws": 1,
-      "losses": 3,
-      "goals_for": 39,
-      "goals_against": 14,
-      "country_code": "it",
-      "logo": "https://flagcdn.com/w80/it.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-291",
-      "name": "Loughborough Para Football",
-      "category": "cp-football",
-      "matches_played": 5,
-      "wins": 0,
-      "draws": 0,
-      "losses": 5,
-      "goals_for": 6,
-      "goals_against": 43
-    },
-    {
-      "id": "tm-292",
-      "name": "Malaysia",
-      "category": "cp-football",
-      "matches_played": 7,
-      "wins": 1,
-      "draws": 0,
-      "losses": 6,
-      "goals_for": 3,
-      "goals_against": 31,
-      "country_code": "my",
-      "logo": "https://flagcdn.com/w80/my.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-293",
-      "name": "Iran",
-      "category": "cp-football",
-      "matches_played": 11,
-      "wins": 11,
-      "draws": 0,
-      "losses": 0,
-      "goals_for": 43,
-      "goals_against": 2,
-      "country_code": "ir",
-      "logo": "https://flagcdn.com/w80/ir.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-294",
-      "name": "Thailand",
-      "category": "cp-football",
-      "matches_played": 11,
-      "wins": 3,
-      "draws": 1,
-      "losses": 7,
-      "goals_for": 14,
-      "goals_against": 33,
-      "country_code": "th",
-      "logo": "https://flagcdn.com/w80/th.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-295",
-      "name": "South Korea",
-      "category": "cp-football",
-      "matches_played": 9,
-      "wins": 2,
-      "draws": 0,
-      "losses": 7,
-      "goals_for": 8,
-      "goals_against": 34,
-      "country_code": "kr",
-      "logo": "https://flagcdn.com/w80/kr.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-296",
-      "name": "Mexico",
-      "category": "cp-football",
-      "matches_played": 4,
-      "wins": 0,
-      "draws": 0,
-      "losses": 4,
-      "goals_for": 1,
-      "goals_against": 47,
-      "country_code": "mx",
-      "logo": "https://flagcdn.com/w80/mx.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-297",
-      "name": "Argentina",
-      "category": "cp-football",
-      "matches_played": 14,
-      "wins": 8,
-      "draws": 3,
-      "losses": 3,
-      "goals_for": 54,
-      "goals_against": 16,
-      "country_code": "ar",
-      "logo": "https://flagcdn.com/w80/ar.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-298",
-      "name": "Uruguay",
-      "category": "cp-football",
-      "matches_played": 4,
-      "wins": 0,
-      "draws": 0,
-      "losses": 4,
-      "goals_for": 0,
-      "goals_against": 57,
-      "country_code": "uy",
-      "logo": "https://flagcdn.com/w80/uy.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-299",
-      "name": "Denmark",
-      "category": "cp-football",
-      "matches_played": 10,
-      "wins": 3,
-      "draws": 0,
-      "losses": 7,
-      "goals_for": 22,
-      "goals_against": 76,
-      "country_code": "dk",
-      "logo": "https://flagcdn.com/w80/dk.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-300",
-      "name": "Nepal",
-      "category": "cp-football",
-      "matches_played": 4,
-      "wins": 0,
-      "draws": 0,
-      "losses": 4,
-      "goals_for": 2,
-      "goals_against": 31,
-      "country_code": "np",
-      "logo": "https://flagcdn.com/w80/np.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-301",
-      "name": "Northern Ireland",
-      "category": "cp-football",
-      "matches_played": 9,
-      "wins": 3,
-      "draws": 0,
-      "losses": 6,
-      "goals_for": 14,
-      "goals_against": 44,
-      "country_code": "gb-nir",
-      "logo": "https://flagcdn.com/w80/gb-nir.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-302",
-      "name": "Ukraine",
-      "category": "cp-football",
-      "matches_played": 10,
-      "wins": 7,
-      "draws": 2,
-      "losses": 1,
-      "goals_for": 27,
-      "goals_against": 11,
-      "country_code": "ua",
-      "logo": "https://flagcdn.com/w80/ua.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-303",
-      "name": "Germany",
-      "category": "cp-football",
-      "matches_played": 11,
-      "wins": 3,
-      "draws": 1,
-      "losses": 7,
-      "goals_for": 19,
-      "goals_against": 33,
-      "country_code": "de",
-      "logo": "https://flagcdn.com/w80/de.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-304",
-      "name": "Venezuela",
-      "category": "cp-football",
-      "matches_played": 6,
-      "wins": 2,
-      "draws": 0,
-      "losses": 4,
-      "goals_for": 10,
-      "goals_against": 15,
-      "country_code": "ve",
-      "logo": "https://flagcdn.com/w80/ve.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-305",
-      "name": "FC Storebælt",
-      "category": "cp-football",
-      "matches_played": 3,
-      "wins": 0,
-      "draws": 1,
-      "losses": 2,
-      "goals_for": 6,
-      "goals_against": 16
-    },
-    {
-      "id": "tm-306",
-      "name": "SJK",
-      "category": "cp-football",
-      "matches_played": 3,
-      "wins": 1,
-      "draws": 1,
-      "losses": 1,
-      "goals_for": 6,
-      "goals_against": 10
-    },
-    {
-      "id": "tm-307",
-      "name": "Catalonia",
-      "category": "cp-football",
-      "matches_played": 1,
-      "wins": 0,
-      "draws": 0,
-      "losses": 1,
-      "goals_for": 2,
-      "goals_against": 5,
-      "country_code": "es-ct",
-      "logo": "https://flagcdn.com/w80/es-ct.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-308",
-      "name": "FECPC",
-      "category": "cp-football",
-      "matches_played": 2,
-      "wins": 2,
-      "draws": 0,
-      "losses": 0,
-      "goals_for": 17,
-      "goals_against": 3
-    },
-    {
-      "id": "tm-309",
-      "name": "Greece",
-      "category": "blind-football",
-      "matches_played": 5,
-      "wins": 0,
-      "draws": 0,
-      "losses": 5,
-      "goals_for": 2,
-      "goals_against": 23
-    },
-    {
-      "id": "tm-310",
-      "name": "Germany",
-      "category": "blind-football",
-      "matches_played": 5,
-      "wins": 3,
-      "draws": 1,
-      "losses": 1,
-      "goals_for": 10,
-      "goals_against": 3,
-      "country_code": "de",
-      "logo": "https://flagcdn.com/w80/de.png",
-      "logo_source": "flagcdn"
-    },
-    {
-      "id": "tm-311",
-      "name": "Romania",
-      "category": "blind-football",
-      "matches_played": 5,
-      "wins": 1,
-      "draws": 0,
-      "losses": 4,
-      "goals_for": 6,
-      "goals_against": 13
-    },
-    {
-      "id": "tm-312",
-      "name": "Italy",
-      "category": "blind-football",
-      "matches_played": 5,
-      "wins": 3,
-      "draws": 0,
-      "losses": 2,
-      "goals_for": 9,
-      "goals_against": 5,
-      "country_code": "it",
-      "logo": "https://flagcdn.com/w80/it.png",
-      "logo_source": "flagcdn"
+      "logo_source": "football-data.org",
+      "names": {
+        "en": "SK Slavia Prague",
+        "ar": "سلافيا براغ",
+        "fr": "SK Slavia Prague",
+        "es": "SK Slavia Praga"
+      },
+      "wikidata": "Q194393",
+      "country_code": "cz"
     }
   ]
 }

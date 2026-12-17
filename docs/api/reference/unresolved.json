@@ -1,6 +1,6 @@
 {
  "note": "أسماء لم تطابق مكتبتنا بيقين (غالبًا أندية). لا تُخمَّن.",
- "count": 7,
+ "count": 5,
  "teams": [
   {
    "name": "CP Soccer US",
@@ -21,14 +21,6 @@
   {
    "name": "FECPC",
    "category": "cp-football"
-  },
-  {
-   "name": "Greece",
-   "category": "blind-football"
-  },
-  {
-   "name": "Romania",
-   "category": "blind-football"
   }
  ]
 }
