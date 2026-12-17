@@ -43,12 +43,37 @@ FLAGS = {"Angola": "ao", "Argentina": "ar", "Australia": "au", "Brazil": "br", "
 PARA = ("blind-football", "amputee-football", "cp-football")
 
 
-def add_flags(teams: dict) -> None:
-    """منتخبات كرة القدم للمعاقين: علم الدولة من flagcdn.com. الأندية (CP Soccer US وSJK ...) تبقى بلا شعار لعدم وجود مصدر رسمي لها."""
+def add_flags(teams: dict, root: str = None) -> None:
+    """يكمّل منتخبات كرة القدم للمعاقين من مكتبتنا (docs/api/reference): أسماء بأربع لغات + علم + رمز الدولة.
+    مطابقة دقيقة فقط. الأندية وما لا يطابق لا يُخمَّن ويُكتب في reference/unresolved.json. إن لم توجد المكتبة بعد: خريطة FLAGS الاحتياطية."""
+    try:
+        import library
+        lib = library.load()
+    except Exception:
+        lib = None
+    unresolved = []
     for t in teams.values():
+        if t["category"] not in PARA:
+            continue
+        c = lib.resolve(t["name"]) if lib else None
+        if c:
+            t["country_code"] = c["code"]
+            t["names"] = {k: v for k, v in c["names"].items() if v}
+            if not t.get("logo"):
+                t.update({"logo": c["flag"]["png"], "logo_source": "flagcdn"})
+            continue
         iso = FLAGS.get(t["name"])
-        if t["category"] in PARA and iso and not t.get("logo"):
-            t.update({"logo": "https://flagcdn.com/w80/%s.png" % iso, "logo_source": "flagcdn"})
+        if iso:
+            t["country_code"] = iso
+            if not t.get("logo"):
+                t.update({"logo": "https://flagcdn.com/w80/%s.png" % iso, "logo_source": "flagcdn"})
+        else:
+            unresolved.append({"name": t["name"], "category": t["category"]})
+    if root:
+        d = os.path.join(root, "docs", "api", "reference")
+        if os.path.isdir(d):
+            with open(os.path.join(d, "unresolved.json"), "w", encoding="utf-8") as f:
+                json.dump({"note": "أسماء لم تطابق مكتبتنا بيقين (غالبًا أندية). لا تُخمَّن.", "count": len(unresolved), "teams": unresolved}, f, ensure_ascii=False, indent=1)
 
 
 def build_teams(api_dir: str) -> dict:
@@ -93,7 +118,7 @@ def build_teams(api_dir: str) -> dict:
                     t["losses"] += 1
 
     enrich(teams, api_dir)
-    add_flags(teams)
+    add_flags(teams, os.path.dirname(os.path.abspath(api_dir)))
     tdata = {
         "project": "Sii-Football",
         "attribution": "Club data and crests: football-data.org",

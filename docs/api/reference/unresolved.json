@@ -1,0 +1,34 @@
+{
+ "note": "أسماء لم تطابق مكتبتنا بيقين (غالبًا أندية). لا تُخمَّن.",
+ "count": 7,
+ "teams": [
+  {
+   "name": "CP Soccer US",
+   "category": "cp-football"
+  },
+  {
+   "name": "Loughborough Para Football",
+   "category": "cp-football"
+  },
+  {
+   "name": "FC Storebælt",
+   "category": "cp-football"
+  },
+  {
+   "name": "SJK",
+   "category": "cp-football"
+  },
+  {
+   "name": "FECPC",
+   "category": "cp-football"
+  },
+  {
+   "name": "Greece",
+   "category": "blind-football"
+  },
+  {
+   "name": "Romania",
+   "category": "blind-football"
+  }
+ ]
+}
