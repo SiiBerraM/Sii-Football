@@ -1,0 +1,120 @@
+{
+ "project": "Sii-Football",
+ "updated_at": "2026-12-17T00:18:38Z",
+ "attribution": "Names: Wikidata (CC0).",
+ "count": 9,
+ "items": [
+  {
+   "source_name": "Premier League",
+   "cc": "gb-eng",
+   "wikidata": "Q9448",
+   "country_code": "gb",
+   "names": {
+    "en": "Premier League",
+    "ar": "الدوري الإنجليزي الممتاز",
+    "fr": "championnat d'Angleterre de football"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Bundesliga",
+   "cc": "de",
+   "wikidata": "Q82595",
+   "country_code": "de",
+   "names": {
+    "en": "Bundesliga",
+    "ar": "الدوري الألماني",
+    "fr": "championnat d'Allemagne de football"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Ligue 1",
+   "cc": "fr",
+   "wikidata": "Q13394",
+   "country_code": "fr",
+   "names": {
+    "en": "Ligue 1",
+    "ar": "الدوري الفرنسي الدرجة الأولى",
+    "fr": "championnat de France de football"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "UEFA Champions League",
+   "cc": null,
+   "wikidata": "Q18756",
+   "country_code": null,
+   "names": {
+    "en": "UEFA Champions League",
+    "ar": "دوري أبطال أوروبا",
+    "fr": "Ligue des champions de l'UEFA",
+    "es": "Liga de Campeones de la UEFA"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "Campeonato Brasileiro Série A",
+   "cc": "br",
+   "wikidata": "Q206813",
+   "country_code": "br",
+   "names": {
+    "en": "Campeonato Brasileiro Série A",
+    "ar": "الدوري البرازيلي الدرجة الأولى",
+    "fr": "championnat du Brésil de football",
+    "es": "Campeonato Brasileño de Serie A"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Primeira Liga",
+   "cc": "pt",
+   "wikidata": "Q182994",
+   "country_code": "pt",
+   "names": {
+    "en": "Primeira Liga",
+    "ar": "الدوري البرتغالي الممتاز",
+    "fr": "championnat du Portugal de football",
+    "es": "Liga Portugal"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "FIFA World Cup",
+   "cc": null,
+   "wikidata": "Q19317",
+   "country_code": null,
+   "names": {
+    "en": "FIFA World Cup",
+    "ar": "كأس العالم",
+    "fr": "Coupe du monde de football",
+    "es": "Copa Mundial de Fútbol"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "English Premier League",
+   "cc": "gb-eng",
+   "wikidata": "Q9448",
+   "country_code": "gb",
+   "names": {
+    "en": "Premier League",
+    "ar": "الدوري الإنجليزي الممتاز",
+    "fr": "championnat d'Angleterre de football"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "French Ligue 1",
+   "cc": "fr",
+   "wikidata": "Q13394",
+   "country_code": "fr",
+   "names": {
+    "en": "Ligue 1",
+    "ar": "الدوري الفرنسي الدرجة الأولى",
+    "fr": "championnat de France de football"
+   },
+   "match": "exact+country"
+  }
+ ]
+}

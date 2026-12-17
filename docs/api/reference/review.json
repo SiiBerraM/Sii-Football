@@ -1,0 +1,797 @@
+{
+ "note": "لم تُدخل: غامضة (أكثر من مرشح) أو غير موجودة. لا تُخمَّن.",
+ "clubs": {
+  "ambiguous": [
+   {
+    "name": "Newcastle",
+    "cc": "gb-eng",
+    "candidates": [
+     "Q18716",
+     "Q8992228"
+    ]
+   },
+   {
+    "name": "Athletic Club",
+    "cc": "es",
+    "candidates": [
+     "Q8687",
+     "Q794970"
+    ]
+   },
+   {
+    "name": "FC Barcelona",
+    "cc": "es",
+    "candidates": [
+     "Q7156",
+     "Q5424838"
+    ]
+   },
+   {
+    "name": "Levante UD",
+    "cc": "es",
+    "candidates": [
+     "Q8823",
+     "Q61001608"
+    ]
+   },
+   {
+    "name": "AC Milan",
+    "cc": "it",
+    "candidates": [
+     "Q1543",
+     "Q55602896"
+    ]
+   },
+   {
+    "name": "AS Roma",
+    "cc": "it",
+    "candidates": [
+     "Q2739",
+     "Q56084793"
+    ]
+   },
+   {
+    "name": "Inter",
+    "cc": "it",
+    "candidates": [
+     "Q631",
+     "Q3626866"
+    ]
+   },
+   {
+    "name": "Venezia FC",
+    "cc": "it",
+    "candidates": [
+     "Q501245",
+     "Q137425169"
+    ]
+   },
+   {
+    "name": "Frosinone Calcio",
+    "cc": "it",
+    "candidates": [
+     "Q845043",
+     "Q137425174"
+    ]
+   },
+   {
+    "name": "1. FC Köln",
+    "cc": "de",
+    "candidates": [
+     "Q104770",
+     "Q97905877"
+    ]
+   },
+   {
+    "name": "TSG 1899 Hoffenheim",
+    "cc": "de",
+    "candidates": [
+     "Q22707",
+     "Q15849946",
+     "Q97905997"
+    ]
+   },
+   {
+    "name": "Bayer 04 Leverkusen",
+    "cc": "de",
+    "candidates": [
+     "Q104761",
+     "Q97905892"
+    ]
+   },
+   {
+    "name": "FC Bayern München",
+    "cc": "de",
+    "candidates": [
+     "Q15789",
+     "Q97905919"
+    ]
+   },
+   {
+    "name": "FC Schalke 04",
+    "cc": "de",
+    "candidates": [
+     "Q32494",
+     "Q97905923"
+    ]
+   },
+   {
+    "name": "Hamburger SV",
+    "cc": "de",
+    "candidates": [
+     "Q51974",
+     "Q97905930"
+    ]
+   },
+   {
+    "name": "HSV",
+    "cc": "de",
+    "candidates": [
+     "Q51974",
+     "Q97905930"
+    ]
+   },
+   {
+    "name": "VfB Stuttgart",
+    "cc": "de",
+    "candidates": [
+     "Q4512",
+     "Q97906005"
+    ]
+   },
+   {
+    "name": "SV Werder Bremen",
+    "cc": "de",
+    "candidates": [
+     "Q51976",
+     "Q2560150",
+     "Q97906014"
+    ]
+   },
+   {
+    "name": "1. FSV Mainz 05",
+    "cc": "de",
+    "candidates": [
+     "Q105254",
+     "Q97905884"
+    ]
+   },
+   {
+    "name": "FC Augsburg",
+    "cc": "de",
+    "candidates": [
+     "Q15755",
+     "Q97905916"
+    ]
+   },
+   {
+    "name": "SC Freiburg",
+    "cc": "de",
+    "candidates": [
+     "Q106394",
+     "Q820739",
+     "Q97905964"
+    ]
+   },
+   {
+    "name": "Borussia Mönchengladbach",
+    "cc": "de",
+    "candidates": [
+     "Q101959",
+     "Q19962426"
+    ]
+   },
+   {
+    "name": "Eintracht Frankfurt",
+    "cc": "de",
+    "candidates": [
+     "Q38245",
+     "Q97905908"
+    ]
+   },
+   {
+    "name": "1. FC Union Berlin",
+    "cc": "de",
+    "candidates": [
+     "Q141971",
+     "Q97927360"
+    ]
+   },
+   {
+    "name": "SC Paderborn 07",
+    "cc": "de",
+    "candidates": [
+     "Q160532",
+     "Q97905966"
+    ]
+   },
+   {
+    "name": "RB Leipzig",
+    "cc": "de",
+    "candidates": [
+     "Q30033219",
+     "Q702455",
+     "Q97905954"
+    ]
+   },
+   {
+    "name": "Toulouse FC",
+    "cc": "fr",
+    "candidates": [
+     "Q19518",
+     "Q2422417",
+     "Q7828889"
+    ]
+   },
+   {
+    "name": "Olympique de Marseille",
+    "cc": "fr",
+    "candidates": [
+     "Q132885",
+     "Q2378143"
+    ]
+   },
+   {
+    "name": "AJ Auxerre",
+    "cc": "fr",
+    "candidates": [
+     "Q182876",
+     "Q134693288"
+    ]
+   },
+   {
+    "name": "FC Lorient",
+    "cc": "fr",
+    "candidates": [
+     "Q48911",
+     "Q104531607"
+    ]
+   },
+   {
+    "name": "Le Havre AC",
+    "cc": "fr",
+    "candidates": [
+     "Q328658",
+     "Q90842662"
+    ]
+   },
+   {
+    "name": "Racing Club de Lens",
+    "cc": "fr",
+    "candidates": [
+     "Q191843",
+     "Q2863575"
+    ]
+   },
+   {
+    "name": "RC Strasbourg Alsace",
+    "cc": "fr",
+    "candidates": [
+     "Q126334",
+     "Q108839634"
+    ]
+   },
+   {
+    "name": "Paris FC",
+    "cc": "fr",
+    "candidates": [
+     "Q1051013",
+     "Q48834322"
+    ]
+   },
+   {
+    "name": "FC Porto",
+    "cc": "pt",
+    "candidates": [
+     "Q128446",
+     "Q132456015"
+    ]
+   },
+   {
+    "name": "Club Brugge KV",
+    "cc": "be",
+    "candidates": [
+     "Q60214",
+     "Q190916"
+    ]
+   },
+   {
+    "name": "Cruzeiro",
+    "cc": "br",
+    "candidates": [
+     "Q5190344",
+     "Q10261905"
+    ]
+   },
+   {
+    "name": "São Paulo FC",
+    "cc": "br",
+    "candidates": [
+     "Q38568",
+     "Q118966935"
+    ]
+   },
+   {
+    "name": "Corinthians",
+    "cc": "br",
+    "candidates": [
+     "Q35933",
+     "Q5399092"
+    ]
+   },
+   {
+    "name": "CR Vasco da Gama",
+    "cc": "br",
+    "candidates": [
+     "Q65170522",
+     "Q5014000",
+     "Q5014111"
+    ]
+   },
+   {
+    "name": "Santos FC",
+    "cc": "br",
+    "candidates": [
+     "Q80955",
+     "Q7420610",
+     "Q1321034"
+    ]
+   },
+   {
+    "name": "Willem II Tilburg",
+    "cc": null,
+    "candidates": [
+     "Q332664",
+     "Q6167529"
+    ]
+   },
+   {
+    "name": "SC Heerenveen",
+    "cc": null,
+    "candidates": [
+     "Q200321",
+     "Q276848"
+    ]
+   },
+   {
+    "name": "PEC Zwolle",
+    "cc": null,
+    "candidates": [
+     "Q269151",
+     "Q2091765"
+    ]
+   },
+   {
+    "name": "Fortuna Sittard",
+    "cc": null,
+    "candidates": [
+     "Q854167",
+     "Q110721316"
+    ]
+   },
+   {
+    "name": "Sporting Clube de Braga",
+    "cc": "pt",
+    "candidates": [
+     "Q75684",
+     "Q25212205"
+    ]
+   }
+  ],
+  "unresolved": [
+   {
+    "name": "Arsenal FC",
+    "cc": "gb-eng"
+   },
+   {
+    "name": "Arsenal",
+    "cc": "gb-eng"
+   },
+   {
+    "name": "Liverpool FC",
+    "cc": "gb-eng"
+   },
+   {
+    "name": "Nottingham",
+    "cc": "gb-eng"
+   },
+   {
+    "name": "Brighton Hove",
+    "cc": "gb-eng"
+   },
+   {
+    "name": "Atleti",
+    "cc": "es"
+   },
+   {
+    "name": "Osasuna",
+    "cc": "es"
+   },
+   {
+    "name": "Barça",
+    "cc": "es"
+   },
+   {
+    "name": "Málaga",
+    "cc": "es"
+   },
+   {
+    "name": "Real Madrid CF",
+    "cc": "es"
+   },
+   {
+    "name": "Elche",
+    "cc": "es"
+   },
+   {
+    "name": "RC Deportivo La Coruña",
+    "cc": "es"
+   },
+   {
+    "name": "Santander",
+    "cc": "es"
+   },
+   {
+    "name": "Roma",
+    "cc": "it"
+   },
+   {
+    "name": "Juventus",
+    "cc": "it"
+   },
+   {
+    "name": "Lazio",
+    "cc": "it"
+   },
+   {
+    "name": "Udinese",
+    "cc": "it"
+   },
+   {
+    "name": "Schalke",
+    "cc": "de"
+   },
+   {
+    "name": "Stuttgart",
+    "cc": "de"
+   },
+   {
+    "name": "Bremen",
+    "cc": "de"
+   },
+   {
+    "name": "Freiburg",
+    "cc": "de"
+   },
+   {
+    "name": "M'gladbach",
+    "cc": "de"
+   },
+   {
+    "name": "SC Paderborn",
+    "cc": "de"
+   },
+   {
+    "name": "Brest",
+    "cc": "fr"
+   },
+   {
+    "name": "Nice",
+    "cc": "fr"
+   },
+   {
+    "name": "Olympique Lyon",
+    "cc": "fr"
+   },
+   {
+    "name": "PSG",
+    "cc": "fr"
+   },
+   {
+    "name": "Lorient",
+    "cc": "fr"
+   },
+   {
+    "name": "Stade Rennais FC 1901",
+    "cc": "fr"
+   },
+   {
+    "name": "Troyes",
+    "cc": "fr"
+   },
+   {
+    "name": "Le Mans",
+    "cc": "fr"
+   },
+   {
+    "name": "Sporting Clube de Portugal",
+    "cc": "pt"
+   },
+   {
+    "name": "Galatasaray SK",
+    "cc": "tr"
+   },
+   {
+    "name": "Fenerbahçe SK",
+    "cc": "tr"
+   },
+   {
+    "name": "Fenerbahçe",
+    "cc": "tr"
+   },
+   {
+    "name": "PSV",
+    "cc": null
+   },
+   {
+    "name": "SK Slavia Praha",
+    "cc": "cz"
+   },
+   {
+    "name": "FK Shakhtar Donetsk",
+    "cc": "ua"
+   },
+   {
+    "name": "Shaktar",
+    "cc": "ua"
+   },
+   {
+    "name": "Viking",
+    "cc": "no"
+   },
+   {
+    "name": "Sl. Bratislava",
+    "cc": "sk"
+   },
+   {
+    "name": "Fluminense",
+    "cc": "br"
+   },
+   {
+    "name": "Mineiro",
+    "cc": "br"
+   },
+   {
+    "name": "Grêmio",
+    "cc": "br"
+   },
+   {
+    "name": "CA Paranaense",
+    "cc": "br"
+   },
+   {
+    "name": "Paranaense",
+    "cc": "br"
+   },
+   {
+    "name": "Palmeiras",
+    "cc": "br"
+   },
+   {
+    "name": "Botafogo FR",
+    "cc": "br"
+   },
+   {
+    "name": "Botafogo",
+    "cc": "br"
+   },
+   {
+    "name": "Cruzeiro EC",
+    "cc": "br"
+   },
+   {
+    "name": "Chapecoense AF",
+    "cc": "br"
+   },
+   {
+    "name": "Chapecoense",
+    "cc": "br"
+   },
+   {
+    "name": "São Paulo",
+    "cc": "br"
+   },
+   {
+    "name": "EC Bahia",
+    "cc": "br"
+   },
+   {
+    "name": "Bahia",
+    "cc": "br"
+   },
+   {
+    "name": "SC Corinthians Paulista",
+    "cc": "br"
+   },
+   {
+    "name": "EC Vitória",
+    "cc": "br"
+   },
+   {
+    "name": "Vitória",
+    "cc": "br"
+   },
+   {
+    "name": "Coritiba FBC",
+    "cc": "br"
+   },
+   {
+    "name": "Coritiba",
+    "cc": "br"
+   },
+   {
+    "name": "Mirassol FC",
+    "cc": "br"
+   },
+   {
+    "name": "Mirassol",
+    "cc": "br"
+   },
+   {
+    "name": "Santos",
+    "cc": "br"
+   },
+   {
+    "name": "Sheffield Utd",
+    "cc": "gb-eng"
+   },
+   {
+    "name": "Preston NE",
+    "cc": "gb-eng"
+   },
+   {
+    "name": "FC Twente '65",
+    "cc": null
+   },
+   {
+    "name": "Twente",
+    "cc": null
+   },
+   {
+    "name": "Excelsior",
+    "cc": null
+   },
+   {
+    "name": "Heerenveen",
+    "cc": null
+   },
+   {
+    "name": "Utrecht",
+    "cc": null
+   },
+   {
+    "name": "Groningen",
+    "cc": null
+   },
+   {
+    "name": "Den Haag",
+    "cc": null
+   },
+   {
+    "name": "Zwolle",
+    "cc": null
+   },
+   {
+    "name": "Go Ahead",
+    "cc": null
+   },
+   {
+    "name": "SC Cambuur-Leeuwarden",
+    "cc": null
+   },
+   {
+    "name": "Cambuur",
+    "cc": null
+   },
+   {
+    "name": "Telstar 1963",
+    "cc": null
+   },
+   {
+    "name": "Sittard",
+    "cc": null
+   },
+   {
+    "name": "GD Estoril Praia",
+    "cc": "pt"
+   },
+   {
+    "name": "Arouca",
+    "cc": "pt"
+   },
+   {
+    "name": "Acad. Viseu",
+    "cc": "pt"
+   },
+   {
+    "name": "Santa Clara",
+    "cc": "pt"
+   },
+   {
+    "name": "Famalicão",
+    "cc": "pt"
+   },
+   {
+    "name": "Gil Vicente",
+    "cc": "pt"
+   },
+   {
+    "name": "Casa Pia",
+    "cc": "pt"
+   },
+   {
+    "name": "FC Alverca",
+    "cc": "pt"
+   },
+   {
+    "name": "Alverca",
+    "cc": "pt"
+   },
+   {
+    "name": "Amadora",
+    "cc": "pt"
+   },
+   {
+    "name": "AS Monaco FC",
+    "cc": "fr"
+   },
+   {
+    "name": "Vitória Guimarães",
+    "cc": "pt"
+   }
+  ]
+ },
+ "competitions": {
+  "ambiguous": [],
+  "unresolved": [
+   {
+    "name": "Primera Division",
+    "cc": "es"
+   },
+   {
+    "name": "Serie A",
+    "cc": "it"
+   },
+   {
+    "name": "Championship",
+    "cc": "gb-eng"
+   },
+   {
+    "name": "European Championship",
+    "cc": null
+   },
+   {
+    "name": "Eredivisie",
+    "cc": "nl"
+   },
+   {
+    "name": "English Championship",
+    "cc": "gb-eng"
+   },
+   {
+    "name": "Deutsche Bundesliga",
+    "cc": "de"
+   },
+   {
+    "name": "Spain Primera División",
+    "cc": "es"
+   },
+   {
+    "name": "Italian Serie A",
+    "cc": "it"
+   },
+   {
+    "name": "Netherlands Eredivisie",
+    "cc": null
+   },
+   {
+    "name": "Portuguese Primeira Liga",
+    "cc": "pt"
+   },
+   {
+    "name": "Brasileiro Série A",
+    "cc": "br"
+   }
+  ]
+ }
+}

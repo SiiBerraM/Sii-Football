@@ -1,0 +1,2960 @@
+{
+ "project": "Sii-Football",
+ "updated_at": "2026-12-17T00:18:33Z",
+ "attribution": "Names: Wikidata (CC0).",
+ "count": 228,
+ "items": [
+  {
+   "source_name": "Aston Villa FC",
+   "cc": "gb-eng",
+   "wikidata": "Q18711",
+   "country_code": "gb",
+   "names": {
+    "en": "Aston Villa F.C.",
+    "ar": "أستون فيلا",
+    "fr": "Aston Villa FC",
+    "es": "Aston Villa Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Aston Villa",
+   "cc": "gb-eng",
+   "wikidata": "Q18711",
+   "country_code": "gb",
+   "names": {
+    "en": "Aston Villa F.C.",
+    "ar": "أستون فيلا",
+    "fr": "Aston Villa FC",
+    "es": "Aston Villa Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Chelsea FC",
+   "cc": "gb-eng",
+   "wikidata": "Q9616",
+   "country_code": "gb",
+   "names": {
+    "en": "Chelsea F.C.",
+    "ar": "نادي تشيلسي",
+    "fr": "Chelsea FC",
+    "es": "Chelsea Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Chelsea",
+   "cc": "gb-eng",
+   "wikidata": "Q9616",
+   "country_code": "gb",
+   "names": {
+    "en": "Chelsea F.C.",
+    "ar": "نادي تشيلسي",
+    "fr": "Chelsea FC",
+    "es": "Chelsea Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Everton FC",
+   "cc": "gb-eng",
+   "wikidata": "Q5794",
+   "country_code": "gb",
+   "names": {
+    "en": "Everton F.C.",
+    "ar": "نادي إيفرتون",
+    "fr": "Everton FC",
+    "es": "Everton F.C."
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Everton",
+   "cc": "gb-eng",
+   "wikidata": "Q5794",
+   "country_code": "gb",
+   "names": {
+    "en": "Everton F.C.",
+    "ar": "نادي إيفرتون",
+    "fr": "Everton FC",
+    "es": "Everton F.C."
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Fulham FC",
+   "cc": "gb-eng",
+   "wikidata": "Q18708",
+   "country_code": "gb",
+   "names": {
+    "en": "Fulham F.C.",
+    "ar": "نادي فولهام",
+    "fr": "Fulham FC",
+    "es": "Fulham Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Fulham",
+   "cc": "gb-eng",
+   "wikidata": "Q18708",
+   "country_code": "gb",
+   "names": {
+    "en": "Fulham F.C.",
+    "ar": "نادي فولهام",
+    "fr": "Fulham FC",
+    "es": "Fulham Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Liverpool",
+   "cc": "gb-eng",
+   "wikidata": "Q1130849",
+   "country_code": "gb",
+   "names": {
+    "en": "Liverpool F.C.",
+    "ar": "نادي ليفربول",
+    "fr": "Liverpool FC",
+    "es": "Liverpool Fútbol Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Manchester City FC",
+   "cc": "gb-eng",
+   "wikidata": "Q50602",
+   "country_code": "gb",
+   "names": {
+    "en": "Manchester City F.C.",
+    "ar": "مانشستر سيتي",
+    "fr": "Manchester City FC",
+    "es": "Manchester City Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Man City",
+   "cc": "gb-eng",
+   "wikidata": "Q50602",
+   "country_code": "gb",
+   "names": {
+    "en": "Manchester City F.C.",
+    "ar": "مانشستر سيتي",
+    "fr": "Manchester City FC",
+    "es": "Manchester City Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Manchester United FC",
+   "cc": "gb-eng",
+   "wikidata": "Q18656",
+   "country_code": "gb",
+   "names": {
+    "en": "Manchester United F.C.",
+    "ar": "مانشستر يونايتد",
+    "fr": "Manchester United FC",
+    "es": "Manchester United Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Man United",
+   "cc": "gb-eng",
+   "wikidata": "Q18656",
+   "country_code": "gb",
+   "names": {
+    "en": "Manchester United F.C.",
+    "ar": "مانشستر يونايتد",
+    "fr": "Manchester United FC",
+    "es": "Manchester United Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Newcastle United FC",
+   "cc": "gb-eng",
+   "wikidata": "Q18716",
+   "country_code": "gb",
+   "names": {
+    "en": "Newcastle United F.C.",
+    "ar": "نيوكاسل يونايتد",
+    "fr": "Newcastle United FC",
+    "es": "Newcastle United Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Sunderland AFC",
+   "cc": "gb-eng",
+   "wikidata": "Q18739",
+   "country_code": "gb",
+   "names": {
+    "en": "Sunderland A.F.C.",
+    "ar": "نادي سندرلاند",
+    "fr": "Sunderland AFC",
+    "es": "Sunderland Association Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Sunderland",
+   "cc": "gb-eng",
+   "wikidata": "Q18739",
+   "country_code": "gb",
+   "names": {
+    "en": "Sunderland A.F.C.",
+    "ar": "نادي سندرلاند",
+    "fr": "Sunderland AFC",
+    "es": "Sunderland Association Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Tottenham Hotspur FC",
+   "cc": "gb-eng",
+   "wikidata": "Q18741",
+   "country_code": "gb",
+   "names": {
+    "en": "Tottenham Hotspur F.C.",
+    "ar": "توتنهام هوتسبير",
+    "fr": "Tottenham Hotspur",
+    "es": "Tottenham Hotspur Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Tottenham",
+   "cc": "gb-eng",
+   "wikidata": "Q18741",
+   "country_code": "gb",
+   "names": {
+    "en": "Tottenham Hotspur F.C.",
+    "ar": "توتنهام هوتسبير",
+    "fr": "Tottenham Hotspur",
+    "es": "Tottenham Hotspur Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Hull City AFC",
+   "cc": "gb-eng",
+   "wikidata": "Q19477",
+   "country_code": "gb",
+   "names": {
+    "en": "Hull City A.F.C.",
+    "ar": "هال سيتي",
+    "fr": "Hull City AFC",
+    "es": "Hull City Association Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Hull City",
+   "cc": "gb-eng",
+   "wikidata": "Q19477",
+   "country_code": "gb",
+   "names": {
+    "en": "Hull City A.F.C.",
+    "ar": "هال سيتي",
+    "fr": "Hull City AFC",
+    "es": "Hull City Association Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Leeds United FC",
+   "cc": "gb-eng",
+   "wikidata": "Q1128631",
+   "country_code": "gb",
+   "names": {
+    "en": "Leeds United F.C.",
+    "ar": "ليدز يونايتد",
+    "fr": "Leeds United",
+    "es": "Leeds United Association Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Leeds United",
+   "cc": "gb-eng",
+   "wikidata": "Q1128631",
+   "country_code": "gb",
+   "names": {
+    "en": "Leeds United F.C.",
+    "ar": "ليدز يونايتد",
+    "fr": "Leeds United",
+    "es": "Leeds United Association Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Ipswich Town FC",
+   "cc": "gb-eng",
+   "wikidata": "Q9653",
+   "country_code": "gb",
+   "names": {
+    "en": "Ipswich Town F.C.",
+    "ar": "إيبسويتش تاون",
+    "fr": "Ipswich Town FC",
+    "es": "Ipswich Town Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Ipswich Town",
+   "cc": "gb-eng",
+   "wikidata": "Q9653",
+   "country_code": "gb",
+   "names": {
+    "en": "Ipswich Town F.C.",
+    "ar": "إيبسويتش تاون",
+    "fr": "Ipswich Town FC",
+    "es": "Ipswich Town Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Nottingham Forest FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19490",
+   "country_code": "gb",
+   "names": {
+    "en": "Nottingham Forest F.C.",
+    "ar": "نوتينغهام فورست",
+    "fr": "Nottingham Forest FC",
+    "es": "Nottingham Forest Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Crystal Palace FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19467",
+   "country_code": "gb",
+   "names": {
+    "en": "Crystal Palace F.C.",
+    "ar": "كريستال بالاس",
+    "fr": "Crystal Palace FC",
+    "es": "Crystal Palace Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Crystal Palace",
+   "cc": "gb-eng",
+   "wikidata": "Q19467",
+   "country_code": "gb",
+   "names": {
+    "en": "Crystal Palace F.C.",
+    "ar": "كريستال بالاس",
+    "fr": "Crystal Palace FC",
+    "es": "Crystal Palace Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Brighton & Hove Albion FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19453",
+   "country_code": "gb",
+   "names": {
+    "en": "Brighton & Hove Albion F.C.",
+    "ar": "برايتون أند هوف ألبيون",
+    "fr": "Brighton & Hove",
+    "es": "Brighton & Hove Albion Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Brentford FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19571",
+   "country_code": "gb",
+   "names": {
+    "en": "Brentford F.C.",
+    "ar": "نادي برينتفورد",
+    "fr": "Brentford FC",
+    "es": "Brentford Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Brentford",
+   "cc": "gb-eng",
+   "wikidata": "Q19571",
+   "country_code": "gb",
+   "names": {
+    "en": "Brentford F.C.",
+    "ar": "نادي برينتفورد",
+    "fr": "Brentford FC",
+    "es": "Brentford Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "AFC Bournemouth",
+   "cc": "gb-eng",
+   "wikidata": "Q19568",
+   "country_code": "gb",
+   "names": {
+    "en": "AFC Bournemouth",
+    "ar": "نادي بورنموث",
+    "fr": "AFC Bournemouth",
+    "es": "AFC Bournemouth"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Bournemouth",
+   "cc": "gb-eng",
+   "wikidata": "Q19568",
+   "country_code": "gb",
+   "names": {
+    "en": "AFC Bournemouth",
+    "ar": "نادي بورنموث",
+    "fr": "AFC Bournemouth",
+    "es": "AFC Bournemouth"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Coventry City FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19580",
+   "country_code": "gb",
+   "names": {
+    "en": "Coventry City F.C.",
+    "ar": "كوفنتري سيتي",
+    "fr": "Coventry City FC",
+    "es": "Coventry City Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Coventry City",
+   "cc": "gb-eng",
+   "wikidata": "Q19580",
+   "country_code": "gb",
+   "names": {
+    "en": "Coventry City F.C.",
+    "ar": "كوفنتري سيتي",
+    "fr": "Coventry City FC",
+    "es": "Coventry City Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Athletic",
+   "cc": "es",
+   "wikidata": "Q8687",
+   "country_code": "es",
+   "names": {
+    "en": "Athletic Club",
+    "ar": "أثلتيك بلباو",
+    "fr": "Athletic Bilbao",
+    "es": "Athletic Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Club Atlético de Madrid",
+   "cc": "es",
+   "wikidata": "Q8701",
+   "country_code": "es",
+   "names": {
+    "en": "Atlético Madrid",
+    "ar": "أتلتيكو مدريد",
+    "fr": "Club Atlético de Madrid",
+    "es": "Atlético de Madrid"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "CA Osasuna",
+   "cc": "es",
+   "wikidata": "Q10286",
+   "country_code": "es",
+   "names": {
+    "en": "Club Atlético Osasuna",
+    "ar": "أوساسونا",
+    "fr": "Club Atlético Osasuna",
+    "es": "Club Atlético Osasuna"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "RCD Espanyol de Barcelona",
+   "cc": "es",
+   "wikidata": "Q8780",
+   "country_code": "es",
+   "names": {
+    "en": "RCD Espanyol de Barcelona",
+    "ar": "إسبانيول",
+    "fr": "RCD Espanyol",
+    "es": "Real Club Deportivo Espanyol de Barcelona"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Espanyol",
+   "cc": "es",
+   "wikidata": "Q8780",
+   "country_code": "es",
+   "names": {
+    "en": "RCD Espanyol de Barcelona",
+    "ar": "إسبانيول",
+    "fr": "RCD Espanyol",
+    "es": "Real Club Deportivo Espanyol de Barcelona"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Getafe CF",
+   "cc": "es",
+   "wikidata": "Q8806",
+   "country_code": "es",
+   "names": {
+    "en": "Getafe CF",
+    "ar": "نادي خيتافي",
+    "fr": "Getafe CF",
+    "es": "Getafe Club de Fútbol"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Getafe",
+   "cc": "es",
+   "wikidata": "Q8806",
+   "country_code": "es",
+   "names": {
+    "en": "Getafe CF",
+    "ar": "نادي خيتافي",
+    "fr": "Getafe CF",
+    "es": "Getafe Club de Fútbol"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Málaga CF",
+   "cc": "es",
+   "wikidata": "Q8857",
+   "country_code": "es",
+   "names": {
+    "en": "Málaga CF",
+    "ar": "نادي ملقا",
+    "fr": "Málaga CF",
+    "es": "Málaga Club de Fútbol"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Real Madrid",
+   "cc": "es",
+   "wikidata": "Q8682",
+   "country_code": "es",
+   "names": {
+    "en": "Real Madrid Club de Fútbol",
+    "ar": "ريال مدريد",
+    "fr": "Real Madrid CF",
+    "es": "Real Madrid Club de Fútbol"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Rayo Vallecano de Madrid",
+   "cc": "es",
+   "wikidata": "Q10300",
+   "country_code": "es",
+   "names": {
+    "en": "Rayo Vallecano",
+    "ar": "رايو فايكانو",
+    "fr": "Rayo Vallecano",
+    "es": "Rayo Vallecano"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Rayo Vallecano",
+   "cc": "es",
+   "wikidata": "Q10300",
+   "country_code": "es",
+   "names": {
+    "en": "Rayo Vallecano",
+    "ar": "رايو فايكانو",
+    "fr": "Rayo Vallecano",
+    "es": "Rayo Vallecano"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Levante",
+   "cc": "es",
+   "wikidata": "Q8823",
+   "country_code": "es",
+   "names": {
+    "en": "Levante UD",
+    "ar": "نادي ليفانتي",
+    "fr": "Levante UD",
+    "es": "Levante Unión Deportiva"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Real Betis Balompié",
+   "cc": "es",
+   "wikidata": "Q8723",
+   "country_code": "es",
+   "names": {
+    "en": "Real Betis Balompié",
+    "ar": "ريال بيتيس",
+    "fr": "Betis Balompié",
+    "es": "Real Betis Balompié"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Real Betis",
+   "cc": "es",
+   "wikidata": "Q8723",
+   "country_code": "es",
+   "names": {
+    "en": "Real Betis Balompié",
+    "ar": "ريال بيتيس",
+    "fr": "Betis Balompié",
+    "es": "Real Betis Balompié"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Real Sociedad de Fútbol",
+   "cc": "es",
+   "wikidata": "Q10315",
+   "country_code": "es",
+   "names": {
+    "en": "Real Sociedad",
+    "ar": "ريال سوسيداد",
+    "fr": "Real Sociedad",
+    "es": "Real Sociedad de Fútbol"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Real Sociedad",
+   "cc": "es",
+   "wikidata": "Q10315",
+   "country_code": "es",
+   "names": {
+    "en": "Real Sociedad",
+    "ar": "ريال سوسيداد",
+    "fr": "Real Sociedad",
+    "es": "Real Sociedad de Fútbol"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Villarreal CF",
+   "cc": "es",
+   "wikidata": "Q12297",
+   "country_code": "es",
+   "names": {
+    "en": "Villarreal CF",
+    "ar": "نادي فياريال",
+    "fr": "Villarreal Club de Fútbol",
+    "es": "Villarreal Club de Fútbol"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Villarreal",
+   "cc": "es",
+   "wikidata": "Q12297",
+   "country_code": "es",
+   "names": {
+    "en": "Villarreal CF",
+    "ar": "نادي فياريال",
+    "fr": "Villarreal Club de Fútbol",
+    "es": "Villarreal Club de Fútbol"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Valencia CF",
+   "cc": "es",
+   "wikidata": "Q10333",
+   "country_code": "es",
+   "names": {
+    "en": "Valencia CF",
+    "ar": "نادي فالنسيا",
+    "fr": "Valence CF",
+    "es": "Valencia Club de Fútbol"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Valencia",
+   "cc": "es",
+   "wikidata": "Q10333",
+   "country_code": "es",
+   "names": {
+    "en": "Valencia CF",
+    "ar": "نادي فالنسيا",
+    "fr": "Valence CF",
+    "es": "Valencia Club de Fútbol"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Deportivo Alavés",
+   "cc": "es",
+   "wikidata": "Q223620",
+   "country_code": "es",
+   "names": {
+    "en": "Deportivo Alavés",
+    "ar": "ديبورتيفو ألافيس",
+    "fr": "Deportivo Alavés",
+    "es": "Deportivo Alavés"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Alavés",
+   "cc": "es",
+   "wikidata": "Q223620",
+   "country_code": "es",
+   "names": {
+    "en": "Deportivo Alavés",
+    "ar": "ديبورتيفو ألافيس",
+    "fr": "Deportivo Alavés",
+    "es": "Deportivo Alavés"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Elche CF",
+   "cc": "es",
+   "wikidata": "Q10512",
+   "country_code": "es",
+   "names": {
+    "en": "Elche CF",
+    "ar": "نادي إلتشي",
+    "fr": "Elche CF",
+    "es": "Elche Club de Fútbol"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "RC Celta de Vigo",
+   "cc": "es",
+   "wikidata": "Q8749",
+   "country_code": "es",
+   "names": {
+    "en": "RC Celta de Vigo",
+    "ar": "سيلتا فيغو",
+    "fr": "Celta de Vigo",
+    "es": "Real Club Celta de Vigo"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Celta",
+   "cc": "es",
+   "wikidata": "Q8749",
+   "country_code": "es",
+   "names": {
+    "en": "RC Celta de Vigo",
+    "ar": "سيلتا فيغو",
+    "fr": "Celta de Vigo",
+    "es": "Real Club Celta de Vigo"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Sevilla FC",
+   "cc": "es",
+   "wikidata": "Q10329",
+   "country_code": "es",
+   "names": {
+    "en": "Sevilla FC",
+    "ar": "نادي إشبيلية",
+    "fr": "Sevilla Fútbol Club",
+    "es": "Sevilla Fútbol Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Deportivo",
+   "cc": "es",
+   "wikidata": "Q8760",
+   "country_code": "es",
+   "names": {
+    "en": "Deportivo de A Coruña",
+    "ar": "ديبورتيفو لاكورونيا",
+    "fr": "Deportivo LC",
+    "es": "Real Club Deportivo de A Coruña"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Real Racing Club de Santander",
+   "cc": "es",
+   "wikidata": "Q12236",
+   "country_code": "es",
+   "names": {
+    "en": "Racing de Santander",
+    "ar": "راسينغ سانتاندير",
+    "fr": "Racing de Santander",
+    "es": "Racing de Santander"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Milan",
+   "cc": "it",
+   "wikidata": "Q1543",
+   "country_code": "it",
+   "names": {
+    "en": "AC Milan",
+    "ar": "إيه سي ميلان",
+    "fr": "AC Milan",
+    "es": "A.C. Milan"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "ACF Fiorentina",
+   "cc": "it",
+   "wikidata": "Q2052",
+   "country_code": "it",
+   "names": {
+    "en": "ACF Fiorentina",
+    "ar": "نادي فيورنتينا",
+    "fr": "ACF Fiorentina",
+    "es": "ACF Fiorentina"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Fiorentina",
+   "cc": "it",
+   "wikidata": "Q2052",
+   "country_code": "it",
+   "names": {
+    "en": "ACF Fiorentina",
+    "ar": "نادي فيورنتينا",
+    "fr": "ACF Fiorentina",
+    "es": "ACF Fiorentina"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Atalanta BC",
+   "cc": "it",
+   "wikidata": "Q1886",
+   "country_code": "it",
+   "names": {
+    "en": "Atalanta BC",
+    "ar": "أتالانتا",
+    "fr": "Atalanta Bergame",
+    "es": "Atalanta Bergamasca Calcio"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Atalanta",
+   "cc": "it",
+   "wikidata": "Q1886",
+   "country_code": "it",
+   "names": {
+    "en": "Atalanta BC",
+    "ar": "أتالانتا",
+    "fr": "Atalanta Bergame",
+    "es": "Atalanta Bergamasca Calcio"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Bologna FC 1909",
+   "cc": "it",
+   "wikidata": "Q1893",
+   "country_code": "it",
+   "names": {
+    "en": "Bologna F.C. 1909",
+    "ar": "نادي بولونيا 1909",
+    "fr": "Bologne FC 1909",
+    "es": "Bologna Football Club 1909"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Bologna",
+   "cc": "it",
+   "wikidata": "Q1893",
+   "country_code": "it",
+   "names": {
+    "en": "Bologna F.C. 1909",
+    "ar": "نادي بولونيا 1909",
+    "fr": "Bologne FC 1909",
+    "es": "Bologna Football Club 1909"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Cagliari Calcio",
+   "cc": "it",
+   "wikidata": "Q1900",
+   "country_code": "it",
+   "names": {
+    "en": "Cagliari Calcio",
+    "ar": "نادي كلياري",
+    "fr": "Cagliari Calcio",
+    "es": "Cagliari Calcio"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Cagliari",
+   "cc": "it",
+   "wikidata": "Q1900",
+   "country_code": "it",
+   "names": {
+    "en": "Cagliari Calcio",
+    "ar": "نادي كلياري",
+    "fr": "Cagliari Calcio",
+    "es": "Cagliari Calcio"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Genoa CFC",
+   "cc": "it",
+   "wikidata": "Q2074",
+   "country_code": "it",
+   "names": {
+    "en": "Genoa CFC",
+    "ar": "نادي جنوى",
+    "fr": "Genoa CFC",
+    "es": "Genoa Cricket & Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Genoa",
+   "cc": "it",
+   "wikidata": "Q2074",
+   "country_code": "it",
+   "names": {
+    "en": "Genoa CFC",
+    "ar": "نادي جنوى",
+    "fr": "Genoa CFC",
+    "es": "Genoa Cricket & Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "FC Internazionale Milano",
+   "cc": "it",
+   "wikidata": "Q631",
+   "country_code": "it",
+   "names": {
+    "en": "Inter Milan",
+    "ar": "نادي إنتر ميلان",
+    "fr": "FC Internazionale Milano",
+    "es": "Inter de Milán"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Juventus FC",
+   "cc": "it",
+   "wikidata": "Q1422",
+   "country_code": "it",
+   "names": {
+    "en": "Juventus FC",
+    "ar": "يوفنتوس",
+    "fr": "Juventus FC",
+    "es": "Juventus"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "SS Lazio",
+   "cc": "it",
+   "wikidata": "Q2609",
+   "country_code": "it",
+   "names": {
+    "en": "SS Lazio",
+    "ar": "نادي لاتسيو",
+    "fr": "Società Sportiva Lazio",
+    "es": "Società Sportiva Lazio"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Parma Calcio 1913",
+   "cc": "it",
+   "wikidata": "Q2693",
+   "country_code": "it",
+   "names": {
+    "en": "Parma Calcio 1913",
+    "ar": "نادي بارما",
+    "fr": "Parme Calcio 1913",
+    "es": "Parma Calcio 1913"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Parma",
+   "cc": "it",
+   "wikidata": "Q2693",
+   "country_code": "it",
+   "names": {
+    "en": "Parma Calcio 1913",
+    "ar": "نادي بارما",
+    "fr": "Parme Calcio 1913",
+    "es": "Parma Calcio 1913"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "SSC Napoli",
+   "cc": "it",
+   "wikidata": "Q2641",
+   "country_code": "it",
+   "names": {
+    "en": "SSC Napoli",
+    "ar": "نادي نابولي",
+    "fr": "Società Sportiva Calcio Napoli",
+    "es": "Società Sportiva Calcio Napoli"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Napoli",
+   "cc": "it",
+   "wikidata": "Q2641",
+   "country_code": "it",
+   "names": {
+    "en": "SSC Napoli",
+    "ar": "نادي نابولي",
+    "fr": "Società Sportiva Calcio Napoli",
+    "es": "Società Sportiva Calcio Napoli"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Udinese Calcio",
+   "cc": "it",
+   "wikidata": "Q2798",
+   "country_code": "it",
+   "names": {
+    "en": "Udinese Calcio",
+    "ar": "نادي أودينيزي",
+    "fr": "Udinese Calcio",
+    "es": "Udinese Calcio"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Frosinone",
+   "cc": "it",
+   "wikidata": "Q137425174",
+   "country_code": "it",
+   "names": {
+    "en": "Frosinone Calcio (women)"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "US Sassuolo Calcio",
+   "cc": "it",
+   "wikidata": "Q8603",
+   "country_code": "it",
+   "names": {
+    "en": "US Sassuolo Calcio",
+    "ar": "نادي ساسولو",
+    "fr": "Unione Sportiva Sassuolo Calcio",
+    "es": "Unione Sportiva Sassuolo Calcio"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Sassuolo",
+   "cc": "it",
+   "wikidata": "Q8603",
+   "country_code": "it",
+   "names": {
+    "en": "US Sassuolo Calcio",
+    "ar": "نادي ساسولو",
+    "fr": "Unione Sportiva Sassuolo Calcio",
+    "es": "Unione Sportiva Sassuolo Calcio"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Torino FC",
+   "cc": "it",
+   "wikidata": "Q2768",
+   "country_code": "it",
+   "names": {
+    "en": "Torino FC",
+    "ar": "نادي تورينو",
+    "fr": "Torino Football Club",
+    "es": "Torino Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Torino",
+   "cc": "it",
+   "wikidata": "Q2768",
+   "country_code": "it",
+   "names": {
+    "en": "Torino FC",
+    "ar": "نادي تورينو",
+    "fr": "Torino Football Club",
+    "es": "Torino Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "US Lecce",
+   "cc": "it",
+   "wikidata": "Q13391",
+   "country_code": "it",
+   "names": {
+    "en": "US Lecce",
+    "ar": "نادي ليتشي",
+    "fr": "Unione Sportiva Lecce",
+    "es": "U.S. Lecce"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Lecce",
+   "cc": "it",
+   "wikidata": "Q13391",
+   "country_code": "it",
+   "names": {
+    "en": "US Lecce",
+    "ar": "نادي ليتشي",
+    "fr": "Unione Sportiva Lecce",
+    "es": "U.S. Lecce"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "AC Monza",
+   "cc": "it",
+   "wikidata": "Q289482",
+   "country_code": "it",
+   "names": {
+    "en": "AC Monza",
+    "ar": "نادي مونزا",
+    "fr": "AC Monza",
+    "es": "A.C. Monza"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Monza",
+   "cc": "it",
+   "wikidata": "Q289482",
+   "country_code": "it",
+   "names": {
+    "en": "AC Monza",
+    "ar": "نادي مونزا",
+    "fr": "AC Monza",
+    "es": "A.C. Monza"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Como 1907",
+   "cc": "it",
+   "wikidata": "Q1120838",
+   "country_code": "it",
+   "names": {
+    "en": "Como 1907",
+    "ar": "نادي كومو",
+    "fr": "Côme 1907",
+    "es": "Calcio Como 1907"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Hoffenheim",
+   "cc": "de",
+   "wikidata": "Q22707",
+   "country_code": "de",
+   "names": {
+    "en": "TSG 1899 Hoffenheim",
+    "ar": "نادي هوفنهايم",
+    "fr": "TSG 1899 Hoffenheim",
+    "es": "TSG 1899 Hoffenheim"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Leverkusen",
+   "cc": "de",
+   "wikidata": "Q104761",
+   "country_code": "de",
+   "names": {
+    "en": "Bayer 04 Leverkusen",
+    "ar": "باير 04 ليفركوزن",
+    "fr": "Bayer Leverkusen",
+    "es": "Bayer 04 Leverkusen"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Borussia Dortmund",
+   "cc": "de",
+   "wikidata": "Q41420",
+   "country_code": "de",
+   "names": {
+    "en": "Borussia Dortmund",
+    "ar": "بوروسيا دورتموند",
+    "fr": "BV 09 Borussia Dortmund",
+    "es": "Borussia Dortmund"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Dortmund",
+   "cc": "de",
+   "wikidata": "Q41420",
+   "country_code": "de",
+   "names": {
+    "en": "Borussia Dortmund",
+    "ar": "بوروسيا دورتموند",
+    "fr": "BV 09 Borussia Dortmund",
+    "es": "Borussia Dortmund"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Bayern",
+   "cc": "de",
+   "wikidata": "Q15789",
+   "country_code": "de",
+   "names": {
+    "en": "FC Bayern Munich",
+    "ar": "بايرن ميونخ",
+    "fr": "Bayern Munich",
+    "es": "F. C. Bayern Múnich"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Mainz",
+   "cc": "de",
+   "wikidata": "Q105254",
+   "country_code": "de",
+   "names": {
+    "en": "1. FSV Mainz 05",
+    "ar": "ماينتس 05",
+    "fr": "1. FSV Mayence 05",
+    "es": "1. FSV Mainz 05"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Augsburg",
+   "cc": "de",
+   "wikidata": "Q15755",
+   "country_code": "de",
+   "names": {
+    "en": "FC Augsburg",
+    "ar": "نادي آوغسبورغ",
+    "fr": "FC Augsbourg",
+    "es": "F. C. Augsburgo"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Frankfurt",
+   "cc": "de",
+   "wikidata": "Q38245",
+   "country_code": "de",
+   "names": {
+    "en": "Eintracht Frankfurt",
+    "ar": "آينتراخت فرانكفورت",
+    "fr": "Eintracht Francfort",
+    "es": "Eintracht Frankfurt"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Union Berlin",
+   "cc": "de",
+   "wikidata": "Q141971",
+   "country_code": "de",
+   "names": {
+    "en": "1. FC Union Berlin",
+    "ar": "يونيون برلين",
+    "fr": "1. FC Union Berlin",
+    "es": "F. C. Unión Berlín"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "SV 07 Elversberg",
+   "cc": "de",
+   "wikidata": "Q692691",
+   "country_code": "de",
+   "names": {
+    "en": "SV Elversberg",
+    "ar": "نادي إلفرسبيرغ",
+    "fr": "SV Elversberg",
+    "es": "SV Elversberg"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Elversberg",
+   "cc": "de",
+   "wikidata": "Q692691",
+   "country_code": "de",
+   "names": {
+    "en": "SV Elversberg",
+    "ar": "نادي إلفرسبيرغ",
+    "fr": "SV Elversberg",
+    "es": "SV Elversberg"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Toulouse",
+   "cc": "fr",
+   "wikidata": "Q19518",
+   "country_code": "fr",
+   "names": {
+    "en": "Toulouse FC",
+    "ar": "نادي تولوز",
+    "fr": "Toulouse FC",
+    "es": "Toulouse Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Stade Brestois 29",
+   "cc": "fr",
+   "wikidata": "Q218372",
+   "country_code": "fr",
+   "names": {
+    "en": "Stade Brestois 29",
+    "ar": "نادي بريست",
+    "fr": "Stade brestois 29",
+    "es": "Stade Brestois 29"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Marseille",
+   "cc": "fr",
+   "wikidata": "Q132885",
+   "country_code": "fr",
+   "names": {
+    "en": "Olympique de Marseille",
+    "ar": "أولمبيك مرسيليا",
+    "fr": "Olympique de Marseille",
+    "es": "Olympique de Marsella"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Auxerre",
+   "cc": "fr",
+   "wikidata": "Q182876",
+   "country_code": "fr",
+   "names": {
+    "en": "AJ Auxerre",
+    "ar": "نادي أوكسير",
+    "fr": "AJ Auxerre",
+    "es": "Association de la Jeunesse Auxerroise"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Lille OSC",
+   "cc": "fr",
+   "wikidata": "Q19516",
+   "country_code": "fr",
+   "names": {
+    "en": "Lille OSC",
+    "ar": "نادي ليل",
+    "fr": "Lille OSC",
+    "es": "Lille Olympique Sporting Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Lille",
+   "cc": "fr",
+   "wikidata": "Q19516",
+   "country_code": "fr",
+   "names": {
+    "en": "Lille OSC",
+    "ar": "نادي ليل",
+    "fr": "Lille OSC",
+    "es": "Lille Olympique Sporting Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "OGC Nice",
+   "cc": "fr",
+   "wikidata": "Q185163",
+   "country_code": "fr",
+   "names": {
+    "en": "OGC Nice",
+    "ar": "نادي نيس",
+    "fr": "OGC Nice",
+    "es": "OGC Niza"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Olympique Lyonnais",
+   "cc": "fr",
+   "wikidata": "Q704",
+   "country_code": "fr",
+   "names": {
+    "en": "Olympique Lyonnais",
+    "ar": "أولمبيك ليون",
+    "fr": "Olympique lyonnais",
+    "es": "Olympique de Lyon"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Paris Saint-Germain FC",
+   "cc": "fr",
+   "wikidata": "Q483020",
+   "country_code": "fr",
+   "names": {
+    "en": "Paris Saint-Germain FC",
+    "ar": "باريس سان جيرمان",
+    "fr": "Paris Saint-Germain FC",
+    "es": "Paris Saint-Germain FC"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Stade Rennais",
+   "cc": "fr",
+   "wikidata": "Q19509",
+   "country_code": "fr",
+   "names": {
+    "en": "Stade Rennais F.C.",
+    "ar": "ستاد رين",
+    "fr": "Stade rennais FC",
+    "es": "Stade Rennais Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "ES Troyes AC",
+   "cc": "fr",
+   "wikidata": "Q501693",
+   "country_code": "fr",
+   "names": {
+    "en": "ES Troyes AC",
+    "ar": "نادي تروا",
+    "fr": "ES Troyes AC",
+    "es": "Espérance Sportive Troyes Aube Champagne"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Angers SCO",
+   "cc": "fr",
+   "wikidata": "Q845137",
+   "country_code": "fr",
+   "names": {
+    "en": "Angers SCO",
+    "ar": "نادي أنجيه",
+    "fr": "Angers SCO",
+    "es": "Angers SCO"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Le Havre",
+   "cc": "fr",
+   "wikidata": "Q328658",
+   "country_code": "fr",
+   "names": {
+    "en": "Le Havre AC",
+    "ar": "نادي لوهافر",
+    "fr": "Le Havre AC",
+    "es": "Le Havre Athletic Club Football Association"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Le Mans FC",
+   "cc": "fr",
+   "wikidata": "Q210864",
+   "country_code": "fr",
+   "names": {
+    "en": "Le Mans F.C.",
+    "ar": "نادي لومان",
+    "fr": "Le Mans Football Club",
+    "es": "Le Mans Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "RC Lens",
+   "cc": "fr",
+   "wikidata": "Q191843",
+   "country_code": "fr",
+   "names": {
+    "en": "R.C. Lens",
+    "ar": "نادي لانس",
+    "fr": "RC Lens",
+    "es": "Racing Club de Lens"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "AS Monaco FC",
+   "cc": "mc",
+   "wikidata": "Q180305",
+   "country_code": "mc",
+   "names": {
+    "en": "AS Monaco FC",
+    "ar": "نادي موناكو",
+    "fr": "AS Monaco FC",
+    "es": "A.S. Monaco F.C."
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Monaco",
+   "cc": "mc",
+   "wikidata": "Q180305",
+   "country_code": "mc",
+   "names": {
+    "en": "AS Monaco FC",
+    "ar": "نادي موناكو",
+    "fr": "AS Monaco FC",
+    "es": "A.S. Monaco F.C."
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Strasbourg",
+   "cc": "fr",
+   "wikidata": "Q126334",
+   "country_code": "fr",
+   "names": {
+    "en": "RC Strasbourg Alsace",
+    "ar": "نادي ستراسبورغ",
+    "fr": "RC Strasbourg Alsace",
+    "es": "Racing Estrasburgo"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Sporting CP",
+   "cc": "pt",
+   "wikidata": "Q75729",
+   "country_code": "pt",
+   "names": {
+    "en": "Sporting CP",
+    "ar": "سبورتينغ لشبونة",
+    "fr": "Sporting Clube de Portugal",
+    "es": "Sporting Clube de Portugal"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Porto",
+   "cc": "pt",
+   "wikidata": "Q128446",
+   "country_code": "pt",
+   "names": {
+    "en": "FC Porto",
+    "ar": "نادي بورتو",
+    "fr": "Futebol Clube do Porto",
+    "es": "Fútbol Club Oporto"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Galatasaray",
+   "cc": "tr",
+   "wikidata": "Q495299",
+   "country_code": "tr",
+   "names": {
+    "en": "Galatasaray S.K.",
+    "ar": "غلطة سراي",
+    "fr": "Galatasaray SK",
+    "es": "Galatasaray Spor Kulübü"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Feyenoord Rotterdam",
+   "cc": null,
+   "wikidata": "Q134241",
+   "country_code": null,
+   "names": {
+    "en": "Feyenoord Rotterdam",
+    "ar": "فاينورد",
+    "fr": "Feyenoord Rotterdam",
+    "es": "Feyenoord Rotterdam"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "Feyenoord",
+   "cc": null,
+   "wikidata": "Q134241",
+   "country_code": null,
+   "names": {
+    "en": "Feyenoord Rotterdam",
+    "ar": "فاينورد",
+    "fr": "Feyenoord Rotterdam",
+    "es": "Feyenoord Rotterdam"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "Club Brugge",
+   "cc": "be",
+   "wikidata": "Q190916",
+   "country_code": "be",
+   "names": {
+    "en": "Club Brugge K.V.",
+    "ar": "نادي كلوب بروج",
+    "fr": "Club Bruges KV",
+    "es": "Club Brujas"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Slavia Praha",
+   "cc": "cz",
+   "wikidata": "Q194393",
+   "country_code": "cz",
+   "names": {
+    "en": "SK Slavia Prague",
+    "ar": "سلافيا براغ",
+    "fr": "SK Slavia Prague",
+    "es": "SK Slavia Praga"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "PAE AEK",
+   "cc": "gr",
+   "wikidata": "Q201584",
+   "country_code": "gr",
+   "names": {
+    "en": "AEK Athens F.C.",
+    "ar": "أيك أثينا",
+    "fr": "AEK Athènes FC",
+    "es": "AEK Atenas Fútbol Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "LASK Linz",
+   "cc": "at",
+   "wikidata": "Q392310",
+   "country_code": "at",
+   "names": {
+    "en": "LASK Linz",
+    "ar": "لاسك لينتس",
+    "fr": "LASK",
+    "es": "LASK"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "LASK",
+   "cc": "at",
+   "wikidata": "Q392310",
+   "country_code": "at",
+   "names": {
+    "en": "LASK Linz",
+    "ar": "لاسك لينتس",
+    "fr": "LASK",
+    "es": "LASK"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Viking FK",
+   "cc": "no",
+   "wikidata": "Q211177",
+   "country_code": "no",
+   "names": {
+    "en": "Viking FK",
+    "ar": "نادي فيكينغ",
+    "fr": "Viking FK",
+    "es": "Viking FK"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "FK Bodø/Glimt",
+   "cc": "no",
+   "wikidata": "Q478167",
+   "country_code": "no",
+   "names": {
+    "en": "FK Bodø/Glimt",
+    "ar": "نادي بودو/غليمت",
+    "fr": "FK Bodø/Glimt",
+    "es": "F.K. Bodø/Glimt"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Bodø/Glimt",
+   "cc": "no",
+   "wikidata": "Q478167",
+   "country_code": "no",
+   "names": {
+    "en": "FK Bodø/Glimt",
+    "ar": "نادي بودو/غليمت",
+    "fr": "FK Bodø/Glimt",
+    "es": "F.K. Bodø/Glimt"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "ŠK Slovan Bratislava",
+   "cc": "sk",
+   "wikidata": "Q192253",
+   "country_code": "sk",
+   "names": {
+    "en": "ŠK Slovan Bratislava",
+    "ar": "نادي سلوفان براتيسلافا",
+    "fr": "ŠK Slovan Bratislava",
+    "es": "Slovan Bratislava"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Sabah FK",
+   "cc": "az",
+   "wikidata": "Q43082535",
+   "country_code": "az",
+   "names": {
+    "en": "Sabah Football Club",
+    "ar": "نادي صباح",
+    "fr": "Sabah Football Club",
+    "es": "Sabah Fútbol Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Fluminense FC",
+   "cc": "br",
+   "wikidata": "Q80987",
+   "country_code": "br",
+   "names": {
+    "en": "Fluminense F.C.",
+    "ar": "نادي فلومينينسي",
+    "fr": "Fluminense FC",
+    "es": "Fluminense Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "CA Mineiro",
+   "cc": "br",
+   "wikidata": "Q270995",
+   "country_code": "br",
+   "names": {
+    "en": "Clube Atlético Mineiro",
+    "ar": "أتلتيكو مينيرو",
+    "fr": "Atlético Mineiro",
+    "es": "Clube Atlético Mineiro"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Grêmio FBPA",
+   "cc": "br",
+   "wikidata": "Q221695",
+   "country_code": "br",
+   "names": {
+    "en": "Grêmio FBPA",
+    "ar": "نادي غريميو",
+    "fr": "Gremio Foot-Ball Porto Alegrense",
+    "es": "Grêmio Foot-Ball Porto Alegrense"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "SE Palmeiras",
+   "cc": "br",
+   "wikidata": "Q80964",
+   "country_code": "br",
+   "names": {
+    "en": "Sociedade Esportiva Palmeiras",
+    "ar": "بالميراس",
+    "fr": "SE Palmeiras",
+    "es": "Sociedade Esportiva Palmeiras"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Vasco da Gama",
+   "cc": "br",
+   "wikidata": "Q5014111",
+   "country_code": "br",
+   "names": {
+    "en": "CR Vasco da Gama",
+    "ar": "نادي فاسكو دا غاما",
+    "fr": "CR Vasco da Gama",
+    "es": "Club de Regatas Vasco da Gama"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "CR Flamengo",
+   "cc": "br",
+   "wikidata": "Q17479",
+   "country_code": "br",
+   "names": {
+    "en": "Clube de Regatas do Flamengo",
+    "ar": "نادي فلامينغو",
+    "fr": "Clube de Regatas do Flamengo",
+    "es": "Clube de Regatas do Flamengo"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Flamengo",
+   "cc": "br",
+   "wikidata": "Q17479",
+   "country_code": "br",
+   "names": {
+    "en": "Clube de Regatas do Flamengo",
+    "ar": "نادي فلامينغو",
+    "fr": "Clube de Regatas do Flamengo",
+    "es": "Clube de Regatas do Flamengo"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "RB Bragantino",
+   "cc": "br",
+   "wikidata": "Q541744",
+   "country_code": "br",
+   "names": {
+    "en": "Red Bull Bragantino",
+    "ar": "ريد بول براغانتينو",
+    "fr": "RB Bragantino",
+    "es": "Red Bull Bragantino"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Bragantino",
+   "cc": "br",
+   "wikidata": "Q541744",
+   "country_code": "br",
+   "names": {
+    "en": "Red Bull Bragantino",
+    "ar": "ريد بول براغانتينو",
+    "fr": "RB Bragantino",
+    "es": "Red Bull Bragantino"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Clube do Remo",
+   "cc": "br",
+   "wikidata": "Q2552872",
+   "country_code": "br",
+   "names": {
+    "en": "Clube do Remo",
+    "ar": "نادي ريمو",
+    "fr": "Clube do Remo",
+    "es": "Clube do Remo"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "SC Internacional",
+   "cc": "br",
+   "wikidata": "Q80845",
+   "country_code": "br",
+   "names": {
+    "en": "S.C. Internacional",
+    "ar": "نادي إنترناسيونال",
+    "fr": "SC Internacional",
+    "es": "Sport Club Internacional"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Internacional",
+   "cc": "br",
+   "wikidata": "Q80845",
+   "country_code": "br",
+   "names": {
+    "en": "S.C. Internacional",
+    "ar": "نادي إنترناسيونال",
+    "fr": "SC Internacional",
+    "es": "Sport Club Internacional"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Blackburn Rovers FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19446",
+   "country_code": "gb",
+   "names": {
+    "en": "Blackburn Rovers F.C.",
+    "ar": "بلاكبيرن روفرز",
+    "fr": "Blackburn Rovers FC",
+    "es": "Blackburn Rovers Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Blackburn",
+   "cc": "gb-eng",
+   "wikidata": "Q19446",
+   "country_code": "gb",
+   "names": {
+    "en": "Blackburn Rovers F.C.",
+    "ar": "بلاكبيرن روفرز",
+    "fr": "Blackburn Rovers FC",
+    "es": "Blackburn Rovers Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Bolton Wanderers FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19451",
+   "country_code": "gb",
+   "names": {
+    "en": "Bolton Wanderers F.C.",
+    "ar": "بولتون واندررز",
+    "fr": "Bolton Wanderers FC",
+    "es": "Bolton Wanderers Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Bolton",
+   "cc": "gb-eng",
+   "wikidata": "Q19451",
+   "country_code": "gb",
+   "names": {
+    "en": "Bolton Wanderers F.C.",
+    "ar": "بولتون واندررز",
+    "fr": "Bolton Wanderers FC",
+    "es": "Bolton Wanderers Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Norwich City FC",
+   "cc": "gb-eng",
+   "wikidata": "Q18721",
+   "country_code": "gb",
+   "names": {
+    "en": "Norwich City F.C.",
+    "ar": "نورويتش سيتي",
+    "fr": "Norwich City FC",
+    "es": "Norwich City Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Norwich",
+   "cc": "gb-eng",
+   "wikidata": "Q18721",
+   "country_code": "gb",
+   "names": {
+    "en": "Norwich City F.C.",
+    "ar": "نورويتش سيتي",
+    "fr": "Norwich City FC",
+    "es": "Norwich City Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Queens Park Rangers FC",
+   "cc": "gb-eng",
+   "wikidata": "Q18723",
+   "country_code": "gb",
+   "names": {
+    "en": "Queens Park Rangers F.C.",
+    "ar": "كوينز بارك رينجرز",
+    "fr": "QP Rangers",
+    "es": "Queens Park Rangers Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "QPR",
+   "cc": "gb-eng",
+   "wikidata": "Q35876883",
+   "country_code": "gb",
+   "names": {
+    "en": "Queens Park Rangers L.F.C.",
+    "fr": "Queens Park Rangers"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Stoke City FC",
+   "cc": "gb-eng",
+   "wikidata": "Q18736",
+   "country_code": "gb",
+   "names": {
+    "en": "Stoke City F.C.",
+    "ar": "ستوك سيتي",
+    "fr": "Stoke City FC",
+    "es": "Stoke City Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Stoke",
+   "cc": "gb-eng",
+   "wikidata": "Q18736",
+   "country_code": "gb",
+   "names": {
+    "en": "Stoke City F.C.",
+    "ar": "ستوك سيتي",
+    "fr": "Stoke City FC",
+    "es": "Stoke City Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Swansea City AFC",
+   "cc": "gb-wls",
+   "wikidata": "Q18659",
+   "country_code": "gb",
+   "names": {
+    "en": "Swansea City A.F.C.",
+    "ar": "سوانزي سيتي",
+    "fr": "Swansea City AFC",
+    "es": "Swansea City Association Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Swansea",
+   "cc": "gb-wls",
+   "wikidata": "Q18659",
+   "country_code": "gb",
+   "names": {
+    "en": "Swansea City A.F.C.",
+    "ar": "سوانزي سيتي",
+    "fr": "Swansea City AFC",
+    "es": "Swansea City Association Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "West Bromwich Albion FC",
+   "cc": "gb-eng",
+   "wikidata": "Q18744",
+   "country_code": "gb",
+   "names": {
+    "en": "West Bromwich Albion F.C.",
+    "ar": "وست بروميتش ألبيون",
+    "fr": "West Bromwich Albion",
+    "es": "West Bromwich Albion Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "West Brom",
+   "cc": "gb-eng",
+   "wikidata": "Q18744",
+   "country_code": "gb",
+   "names": {
+    "en": "West Bromwich Albion F.C.",
+    "ar": "وست بروميتش ألبيون",
+    "fr": "West Bromwich Albion",
+    "es": "West Bromwich Albion Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Wolverhampton Wanderers FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19500",
+   "country_code": "gb",
+   "names": {
+    "en": "Wolverhampton Wanderers F.C.",
+    "ar": "وولفرهامبتون واندررز",
+    "fr": "Wolverhampton Wanderers F.C.",
+    "es": "Wolverhampton Wanderers F.C."
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Wolverhampton",
+   "cc": "gb-eng",
+   "wikidata": "Q19500",
+   "country_code": "gb",
+   "names": {
+    "en": "Wolverhampton Wanderers F.C.",
+    "ar": "وولفرهامبتون واندررز",
+    "fr": "Wolverhampton Wanderers F.C.",
+    "es": "Wolverhampton Wanderers F.C."
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Portsmouth FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19604",
+   "country_code": "gb",
+   "names": {
+    "en": "Portsmouth F.C.",
+    "ar": "نادي بورتسموث",
+    "fr": "Portsmouth FC",
+    "es": "Portsmouth Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Portsmouth",
+   "cc": "gb-eng",
+   "wikidata": "Q19604",
+   "country_code": "gb",
+   "names": {
+    "en": "Portsmouth F.C.",
+    "ar": "نادي بورتسموث",
+    "fr": "Portsmouth FC",
+    "es": "Portsmouth Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Burnley FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19458",
+   "country_code": "gb",
+   "names": {
+    "en": "Burnley F.C.",
+    "ar": "نادي بيرنلي",
+    "fr": "Burnley FC",
+    "es": "Burnley Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Burnley",
+   "cc": "gb-eng",
+   "wikidata": "Q19458",
+   "country_code": "gb",
+   "names": {
+    "en": "Burnley F.C.",
+    "ar": "نادي بيرنلي",
+    "fr": "Burnley FC",
+    "es": "Burnley Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Birmingham City FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19444",
+   "country_code": "gb",
+   "names": {
+    "en": "Birmingham City F.C.",
+    "ar": "برمنغهام سيتي",
+    "fr": "Birmingham City FC",
+    "es": "Birmingham City FC"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Birmingham",
+   "cc": "gb-eng",
+   "wikidata": "Q19444",
+   "country_code": "gb",
+   "names": {
+    "en": "Birmingham City F.C.",
+    "ar": "برمنغهام سيتي",
+    "fr": "Birmingham City FC",
+    "es": "Birmingham City FC"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Southampton FC",
+   "cc": "gb-eng",
+   "wikidata": "Q18732",
+   "country_code": "gb",
+   "names": {
+    "en": "Southampton F.C.",
+    "ar": "نادي ساوثهامبتون",
+    "fr": "Southampton FC",
+    "es": "Southampton Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Southampton",
+   "cc": "gb-eng",
+   "wikidata": "Q18732",
+   "country_code": "gb",
+   "names": {
+    "en": "Southampton F.C.",
+    "ar": "نادي ساوثهامبتون",
+    "fr": "Southampton FC",
+    "es": "Southampton Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Derby County FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19470",
+   "country_code": "gb",
+   "names": {
+    "en": "Derby County F.C.",
+    "ar": "ديربي كاونتي",
+    "fr": "Derby County FC",
+    "es": "Derby County Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Derby County",
+   "cc": "gb-eng",
+   "wikidata": "Q19470",
+   "country_code": "gb",
+   "names": {
+    "en": "Derby County F.C.",
+    "ar": "ديربي كاونتي",
+    "fr": "Derby County FC",
+    "es": "Derby County Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Middlesbrough FC",
+   "cc": "gb-eng",
+   "wikidata": "Q18661",
+   "country_code": "gb",
+   "names": {
+    "en": "Middlesbrough F.C.",
+    "ar": "نادي ميدلزبره",
+    "fr": "Middlesbrough FC",
+    "es": "Middlesbrough Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Middlesbrough",
+   "cc": "gb-eng",
+   "wikidata": "Q18661",
+   "country_code": "gb",
+   "names": {
+    "en": "Middlesbrough F.C.",
+    "ar": "نادي ميدلزبره",
+    "fr": "Middlesbrough FC",
+    "es": "Middlesbrough Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Watford FC",
+   "cc": "gb-eng",
+   "wikidata": "Q2714",
+   "country_code": "gb",
+   "names": {
+    "en": "Watford F.C.",
+    "ar": "نادي واتفورد",
+    "fr": "Watford Football Club",
+    "es": "Watford Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Watford",
+   "cc": "gb-eng",
+   "wikidata": "Q2714",
+   "country_code": "gb",
+   "names": {
+    "en": "Watford F.C.",
+    "ar": "نادي واتفورد",
+    "fr": "Watford Football Club",
+    "es": "Watford Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Charlton Athletic FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19462",
+   "country_code": "gb",
+   "names": {
+    "en": "Charlton Athletic F.C.",
+    "ar": "تشارلتون أثلتيك",
+    "fr": "Charlton Athletic FC",
+    "es": "Charlton Athletic Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Charlton",
+   "cc": "gb-eng",
+   "wikidata": "Q19462",
+   "country_code": "gb",
+   "names": {
+    "en": "Charlton Athletic F.C.",
+    "ar": "تشارلتون أثلتيك",
+    "fr": "Charlton Athletic FC",
+    "es": "Charlton Athletic Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Sheffield United FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19607",
+   "country_code": "gb",
+   "names": {
+    "en": "Sheffield United F.C.",
+    "ar": "شيفيلد يونايتد",
+    "fr": "Sheffield United FC",
+    "es": "Sheffield United Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Millwall FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19487",
+   "country_code": "gb",
+   "names": {
+    "en": "Millwall F.C.",
+    "ar": "نادي ميلوول",
+    "fr": "Millwall FC",
+    "es": "Millwall Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Millwall",
+   "cc": "gb-eng",
+   "wikidata": "Q19487",
+   "country_code": "gb",
+   "names": {
+    "en": "Millwall F.C.",
+    "ar": "نادي ميلوول",
+    "fr": "Millwall FC",
+    "es": "Millwall Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Bristol City FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19456",
+   "country_code": "gb",
+   "names": {
+    "en": "Bristol City F.C.",
+    "ar": "نادي بريستول سيتي",
+    "fr": "Bristol City Football Club",
+    "es": "Bristol City Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Bristol City",
+   "cc": "gb-eng",
+   "wikidata": "Q19456",
+   "country_code": "gb",
+   "names": {
+    "en": "Bristol City F.C.",
+    "ar": "نادي بريستول سيتي",
+    "fr": "Bristol City Football Club",
+    "es": "Bristol City Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Wrexham AFC",
+   "cc": "gb-wls",
+   "wikidata": "Q18529",
+   "country_code": "gb",
+   "names": {
+    "en": "Wrexham A.F.C.",
+    "ar": "نادي ريكسهام",
+    "fr": "Wrexham FC",
+    "es": "Wrexham Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Wrexham",
+   "cc": "gb-wls",
+   "wikidata": "Q18529",
+   "country_code": "gb",
+   "names": {
+    "en": "Wrexham A.F.C.",
+    "ar": "نادي ريكسهام",
+    "fr": "Wrexham FC",
+    "es": "Wrexham Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "West Ham United FC",
+   "cc": "gb-eng",
+   "wikidata": "Q18747",
+   "country_code": "gb",
+   "names": {
+    "en": "West Ham United F.C.",
+    "ar": "وست هام يونايتد",
+    "fr": "West Ham United FC",
+    "es": "West Ham United Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "West Ham",
+   "cc": "gb-eng",
+   "wikidata": "Q18747",
+   "country_code": "gb",
+   "names": {
+    "en": "West Ham United F.C.",
+    "ar": "وست هام يونايتد",
+    "fr": "West Ham United FC",
+    "es": "West Ham United Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Cardiff City FC",
+   "cc": "gb-wls",
+   "wikidata": "Q18662",
+   "country_code": "gb",
+   "names": {
+    "en": "Cardiff City F.C.",
+    "ar": "كارديف سيتي",
+    "fr": "Cardiff City F.C.",
+    "es": "Cardiff City F.C."
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Cardiff",
+   "cc": "gb-wls",
+   "wikidata": "Q18662",
+   "country_code": "gb",
+   "names": {
+    "en": "Cardiff City F.C.",
+    "ar": "كارديف سيتي",
+    "fr": "Cardiff City F.C.",
+    "es": "Cardiff City F.C."
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Preston North End FC",
+   "cc": "gb-eng",
+   "wikidata": "Q19612",
+   "country_code": "gb",
+   "names": {
+    "en": "Preston North End F.C.",
+    "ar": "بريستون نورث إيند",
+    "fr": "Preston North End FC",
+    "es": "Preston North End Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Lincoln City FC",
+   "cc": "gb-eng",
+   "wikidata": "Q18519",
+   "country_code": "gb",
+   "names": {
+    "en": "Lincoln City F.C.",
+    "ar": "نادي لينكولن سيتي",
+    "fr": "Lincoln City Football Club",
+    "es": "Lincoln City Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Lincoln City",
+   "cc": "gb-eng",
+   "wikidata": "Q18519",
+   "country_code": "gb",
+   "names": {
+    "en": "Lincoln City F.C.",
+    "ar": "نادي لينكولن سيتي",
+    "fr": "Lincoln City Football Club",
+    "es": "Lincoln City Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "SBV Excelsior",
+   "cc": null,
+   "wikidata": "Q370712",
+   "country_code": null,
+   "names": {
+    "en": "Excelsior Rotterdam",
+    "ar": "نادي إكسلسيور",
+    "fr": "Excelsior Rotterdam",
+    "es": "Excelsior Rotterdam"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "Willem II",
+   "cc": null,
+   "wikidata": "Q332664",
+   "country_code": null,
+   "names": {
+    "en": "Willem II",
+    "ar": "فلم 2 تيلبورخ",
+    "fr": "Willem II Tilburg",
+    "es": "Willem II Tilburg"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "FC Utrecht",
+   "cc": null,
+   "wikidata": "Q24680",
+   "country_code": null,
+   "names": {
+    "en": "FC Utrecht",
+    "ar": "نادي أوترخت",
+    "fr": "FC Utrecht",
+    "es": "FC Utrecht"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "FC Groningen",
+   "cc": null,
+   "wikidata": "Q24711",
+   "country_code": null,
+   "names": {
+    "en": "FC Groningen",
+    "ar": "نادي غرونينغن",
+    "fr": "FC Groningue",
+    "es": "FC Groningen"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "AFC Ajax",
+   "cc": null,
+   "wikidata": "Q81888",
+   "country_code": null,
+   "names": {
+    "en": "AFC Ajax",
+    "ar": "أياكس أمستردام",
+    "fr": "Ajax Amsterdam",
+    "es": "Ajax de Ámsterdam"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "Ajax",
+   "cc": null,
+   "wikidata": "Q81888",
+   "country_code": null,
+   "names": {
+    "en": "AFC Ajax",
+    "ar": "أياكس أمستردام",
+    "fr": "Ajax Amsterdam",
+    "es": "Ajax de Ámsterdam"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "ADO Den Haag",
+   "cc": null,
+   "wikidata": "Q24904",
+   "country_code": null,
+   "names": {
+    "en": "ADO Den Haag",
+    "ar": "أدو دين هاغ",
+    "fr": "ADO La Haye",
+    "es": "ADO Den Haag"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "AZ",
+   "cc": null,
+   "wikidata": "Q191264",
+   "country_code": null,
+   "names": {
+    "en": "AZ Alkmaar",
+    "ar": "إي زد ألكمار",
+    "fr": "AZ Alkmaar",
+    "es": "AZ Alkmaar"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "Go Ahead Eagles",
+   "cc": null,
+   "wikidata": "Q749589",
+   "country_code": null,
+   "names": {
+    "en": "Go Ahead Eagles",
+    "ar": "غو أهد إيغلز",
+    "fr": "Go Ahead Eagles",
+    "es": "Go Ahead Eagles"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "Telstar",
+   "cc": null,
+   "wikidata": "Q62023048",
+   "country_code": null,
+   "names": {
+    "en": "VVK/Telstar"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "NEC",
+   "cc": null,
+   "wikidata": "Q318348",
+   "country_code": null,
+   "names": {
+    "en": "N.E.C.",
+    "ar": "إن إي سي نيميخن",
+    "fr": "NEC Nimègue",
+    "es": "NEC Nijmegen"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "Sparta Rotterdam",
+   "cc": null,
+   "wikidata": "Q209895",
+   "country_code": null,
+   "names": {
+    "en": "Sparta Rotterdam",
+    "ar": "سبارتا روتردام",
+    "fr": "Sparta Rotterdam",
+    "es": "Sparta Rotterdam"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "Sparta",
+   "cc": null,
+   "wikidata": "Q209895",
+   "country_code": null,
+   "names": {
+    "en": "Sparta Rotterdam",
+    "ar": "سبارتا روتردام",
+    "fr": "Sparta Rotterdam",
+    "es": "Sparta Rotterdam"
+   },
+   "match": "unique"
+  },
+  {
+   "source_name": "Rio Ave FC",
+   "cc": "pt",
+   "wikidata": "Q622432",
+   "country_code": "pt",
+   "names": {
+    "en": "Rio Ave F.C.",
+    "ar": "نادي ريو أفي",
+    "fr": "Rio Ave FC",
+    "es": "Rio Ave Futebol Clube"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Rio Ave",
+   "cc": "pt",
+   "wikidata": "Q136320163",
+   "country_code": "pt",
+   "names": {
+    "en": "Rio Ave F.C."
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Estoril Praia",
+   "cc": "pt",
+   "wikidata": "Q634829",
+   "country_code": "pt",
+   "names": {
+    "en": "G.D. Estoril Praia",
+    "ar": "إشتوريل برايا",
+    "fr": "Grupo Desportivo Estoril Praia",
+    "es": "Grupo Desportivo Estoril Praia"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Moreirense FC",
+   "cc": "pt",
+   "wikidata": "Q1346314",
+   "country_code": "pt",
+   "names": {
+    "en": "Moreirense F.C.",
+    "ar": "موريرينسي",
+    "fr": "Moreirense Futebol Clube",
+    "es": "Moreirense F.C."
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Moreirense",
+   "cc": "pt",
+   "wikidata": "Q1346314",
+   "country_code": "pt",
+   "names": {
+    "en": "Moreirense F.C.",
+    "ar": "موريرينسي",
+    "fr": "Moreirense Futebol Clube",
+    "es": "Moreirense F.C."
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "FC Arouca",
+   "cc": "pt",
+   "wikidata": "Q1386869",
+   "country_code": "pt",
+   "names": {
+    "en": "F.C. Arouca",
+    "ar": "نادي أروكا",
+    "fr": "Futebol Clube de Arouca",
+    "es": "F.C. Arouca"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Sport Lisboa e Benfica",
+   "cc": "pt",
+   "wikidata": "Q131499",
+   "country_code": "pt",
+   "names": {
+    "en": "S.L. Benfica",
+    "ar": "نادي بنفيكا",
+    "fr": "SL Benfica",
+    "es": "Sport Lisboa e Benfica"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "SL Benfica",
+   "cc": "pt",
+   "wikidata": "Q131499",
+   "country_code": "pt",
+   "names": {
+    "en": "S.L. Benfica",
+    "ar": "نادي بنفيكا",
+    "fr": "SL Benfica",
+    "es": "Sport Lisboa e Benfica"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Académico de Viseu FC",
+   "cc": "pt",
+   "wikidata": "Q2410944",
+   "country_code": "pt",
+   "names": {
+    "en": "Académico de Viseu FC",
+    "ar": "أكادميكو دي بازو",
+    "fr": "Académico de Viseu Futebol Clube",
+    "es": "Académico de Viseu FC"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "CD Nacional",
+   "cc": "pt",
+   "wikidata": "Q216459",
+   "country_code": "pt",
+   "names": {
+    "en": "C.D. Nacional",
+    "ar": "ناسيونال ماديرا",
+    "fr": "Clube Desportivo Nacional",
+    "es": "Clube Desportivo Nacional"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "CD Santa Clara",
+   "cc": "pt",
+   "wikidata": "Q740637",
+   "country_code": "pt",
+   "names": {
+    "en": "C.D. Santa Clara",
+    "ar": "نادي سانتا كلارا",
+    "fr": "Clube Desportivo Santa Clara",
+    "es": "Clube Desportivo Santa Clara"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "FC Famalicão",
+   "cc": "pt",
+   "wikidata": "Q1387105",
+   "country_code": "pt",
+   "names": {
+    "en": "FC Famalicão",
+    "ar": "نادي فاماليكاو",
+    "fr": "Futebol Clube Famalicão",
+    "es": "F.C. Famalicão"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Gil Vicente FC",
+   "cc": "pt",
+   "wikidata": "Q926438",
+   "country_code": "pt",
+   "names": {
+    "en": "Gil Vicente F.C.",
+    "ar": "نادي جل فيسنتي",
+    "fr": "Gil Vicente FC",
+    "es": "Gil Vicente Futebol Clube"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Vitória SC",
+   "cc": "pt",
+   "wikidata": "Q223450",
+   "country_code": "pt",
+   "names": {
+    "en": "Vitória S.C.",
+    "ar": "فيتوريا غيماريش",
+    "fr": "Vitória Sport Clube",
+    "es": "Vitória Sport Clube"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "CS Marítimo",
+   "cc": "pt",
+   "wikidata": "Q216503",
+   "country_code": "pt",
+   "names": {
+    "en": "C.S. Marítimo",
+    "ar": "نادي ماريتيمو",
+    "fr": "Club Sport Marítimo",
+    "es": "Club Sport Marítimo"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Marítimo",
+   "cc": "pt",
+   "wikidata": "Q216503",
+   "country_code": "pt",
+   "names": {
+    "en": "C.S. Marítimo",
+    "ar": "نادي ماريتيمو",
+    "fr": "Club Sport Marítimo",
+    "es": "Club Sport Marítimo"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Braga",
+   "cc": "pt",
+   "wikidata": "Q25212205",
+   "country_code": "pt",
+   "names": {
+    "en": "S.C. Braga",
+    "fr": "Sporting Clube de Braga (féminines)",
+    "es": "Sporting Clube de Braga"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Casa Pia AC",
+   "cc": "pt",
+   "wikidata": "Q1046440",
+   "country_code": "pt",
+   "names": {
+    "en": "Casa Pia A.C.",
+    "ar": "نادي كاسا بيا",
+    "fr": "Casa Pia Atlético Clube",
+    "es": "Casa Pia Atlético Clube"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "CF Estrela da Amadora",
+   "cc": "pt",
+   "wikidata": "Q838134",
+   "country_code": "pt",
+   "names": {
+    "en": "C.F. Estrela da Amadora",
+    "ar": "نادي إستريلا دا أمادورا",
+    "fr": "Clube de Futebol Estrela da Amadora",
+    "es": "Clube de Futebol Estrela da Amadora"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Swansea City AFC",
+   "cc": "gb-eng",
+   "wikidata": "Q18659",
+   "country_code": "gb",
+   "names": {
+    "en": "Swansea City A.F.C.",
+    "ar": "سوانزي سيتي",
+    "fr": "Swansea City AFC",
+    "es": "Swansea City Association Football Club"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Cardiff City FC",
+   "cc": "gb-eng",
+   "wikidata": "Q18662",
+   "country_code": "gb",
+   "names": {
+    "en": "Cardiff City F.C.",
+    "ar": "كارديف سيتي",
+    "fr": "Cardiff City F.C.",
+    "es": "Cardiff City F.C."
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Wrexham AFC",
+   "cc": "gb-eng",
+   "wikidata": "Q18529",
+   "country_code": "gb",
+   "names": {
+    "en": "Wrexham A.F.C.",
+    "ar": "نادي ريكسهام",
+    "fr": "Wrexham FC",
+    "es": "Wrexham Football Club"
+   },
+   "match": "exact+country"
+  }
+ ]
+}
