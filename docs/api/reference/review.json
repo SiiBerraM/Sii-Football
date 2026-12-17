@@ -147,7 +147,15 @@
    },
    {
     "name": "PSV",
-    "cc": null
+    "cc": "nl"
+   },
+   {
+    "name": "Feyenoord Rotterdam",
+    "cc": "nl"
+   },
+   {
+    "name": "Feyenoord",
+    "cc": "nl"
    },
    {
     "name": "Shaktar",
@@ -255,55 +263,123 @@
    },
    {
     "name": "FC Twente '65",
-    "cc": null
+    "cc": "nl"
    },
    {
     "name": "Twente",
-    "cc": null
+    "cc": "nl"
+   },
+   {
+    "name": "SBV Excelsior",
+    "cc": "nl"
    },
    {
     "name": "Excelsior",
-    "cc": null
+    "cc": "nl"
+   },
+   {
+    "name": "Willem II Tilburg",
+    "cc": "nl"
+   },
+   {
+    "name": "Willem II",
+    "cc": "nl"
+   },
+   {
+    "name": "SC Heerenveen",
+    "cc": "nl"
    },
    {
     "name": "Heerenveen",
-    "cc": null
+    "cc": "nl"
+   },
+   {
+    "name": "FC Utrecht",
+    "cc": "nl"
    },
    {
     "name": "Utrecht",
-    "cc": null
+    "cc": "nl"
+   },
+   {
+    "name": "FC Groningen",
+    "cc": "nl"
    },
    {
     "name": "Groningen",
-    "cc": null
+    "cc": "nl"
+   },
+   {
+    "name": "AFC Ajax",
+    "cc": "nl"
+   },
+   {
+    "name": "Ajax",
+    "cc": "nl"
+   },
+   {
+    "name": "ADO Den Haag",
+    "cc": "nl"
    },
    {
     "name": "Den Haag",
-    "cc": null
+    "cc": "nl"
+   },
+   {
+    "name": "AZ",
+    "cc": "nl"
+   },
+   {
+    "name": "PEC Zwolle",
+    "cc": "nl"
    },
    {
     "name": "Zwolle",
-    "cc": null
+    "cc": "nl"
+   },
+   {
+    "name": "Go Ahead Eagles",
+    "cc": "nl"
    },
    {
     "name": "Go Ahead",
-    "cc": null
+    "cc": "nl"
    },
    {
     "name": "SC Cambuur-Leeuwarden",
-    "cc": null
+    "cc": "nl"
    },
    {
     "name": "Cambuur",
-    "cc": null
+    "cc": "nl"
    },
    {
     "name": "Telstar 1963",
-    "cc": null
+    "cc": "nl"
+   },
+   {
+    "name": "Telstar",
+    "cc": "nl"
+   },
+   {
+    "name": "NEC",
+    "cc": "nl"
+   },
+   {
+    "name": "Fortuna Sittard",
+    "cc": "nl"
    },
    {
     "name": "Sittard",
-    "cc": null
+    "cc": "nl"
+   },
+   {
+    "name": "Sparta Rotterdam",
+    "cc": "nl"
+   },
+   {
+    "name": "Sparta",
+    "cc": "nl"
    },
    {
     "name": "Arouca",
@@ -363,10 +439,6 @@
     "cc": "gb-eng"
    },
    {
-    "name": "Deutsche Bundesliga",
-    "cc": "de"
-   },
-   {
     "name": "Spain Primera División",
     "cc": "es"
    },
@@ -376,11 +448,7 @@
    },
    {
     "name": "Netherlands Eredivisie",
-    "cc": null
-   },
-   {
-    "name": "Brasileiro Série A",
-    "cc": "br"
+    "cc": "nl"
    }
   ]
  }

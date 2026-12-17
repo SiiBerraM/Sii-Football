@@ -1,8 +1,8 @@
 {
  "project": "Sii-Football",
- "updated_at": "2026-12-17T21:56:46Z",
+ "updated_at": "2026-12-17T21:59:44Z",
  "attribution": "Names: Wikidata (CC0).",
- "count": 13,
+ "count": 15,
  "items": [
   {
    "source_name": "Premier League",
@@ -165,6 +165,31 @@
     "ar": "الدوري البرتغالي الممتاز",
     "fr": "championnat du Portugal de football",
     "es": "Liga Portugal"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Deutsche Bundesliga",
+   "cc": "de",
+   "wikidata": "Q82595",
+   "country_code": "de",
+   "names": {
+    "en": "Bundesliga",
+    "ar": "الدوري الألماني",
+    "fr": "championnat d'Allemagne de football"
+   },
+   "match": "exact+country"
+  },
+  {
+   "source_name": "Brasileiro Série A",
+   "cc": "br",
+   "wikidata": "Q206813",
+   "country_code": "br",
+   "names": {
+    "en": "Campeonato Brasileiro Série A",
+    "ar": "الدوري البرازيلي الدرجة الأولى",
+    "fr": "championnat du Brésil de football",
+    "es": "Campeonato Brasileño de Serie A"
    },
    "match": "exact+country"
   }
