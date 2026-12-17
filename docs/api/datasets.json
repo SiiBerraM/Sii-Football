@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-17T21:55:29Z",
+ "updated_at": "2026-12-17T22:31:50Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -17,8 +17,8 @@
    "status": "live",
    "updated_at": "2026-12-17T20:16:42Z",
    "counts": {
-    "matches": 3888,
-    "teams": 308
+    "matches": 3908,
+    "teams": 312
    },
    "endpoints": {
     "index": "/api/index.json",
@@ -144,6 +144,31 @@
     "index": "/api/ifcpf/index.json",
     "tournament": "/api/ifcpf/tournaments/{id}.json",
     "page": "/ifcpf.html"
+   }
+  },
+  {
+   "id": "reference",
+   "name": "Reference library - countries, clubs, competitions",
+   "name_ar": "مكتبة المراجع - دول وأندية وبطولات",
+   "description": "Names in Arabic, English, French and Spanish, flags, crests and Wikidata ids for countries, clubs and competitions. Exact matching only; unresolved names are listed, never guessed.",
+   "description_ar": "أسماء بالعربية والإنجليزية والفرنسية والإسبانية مع الأعلام والشعارات ومعرّفات Wikidata للدول والأندية والبطولات. مطابقة دقيقة فقط، وما لا يطابق يُسجَّل ولا يُخمَّن.",
+   "license": "Names: CC0 (Wikidata). Flags: flagcdn.com. Crests: football-data.org",
+   "attribution": "Names: Wikidata; flags: flagcdn.com; crests: football-data.org",
+   "update": "weekly",
+   "status": "live",
+   "updated_at": "2026-12-17T22:11:25Z",
+   "counts": {
+    "countries": 259,
+    "lookup_keys": 1371,
+    "without_arabic_name": 2
+   },
+   "endpoints": {
+    "index": "/api/reference/index.json",
+    "countries": "/api/reference/countries.json",
+    "clubs": "/api/reference/clubs.json",
+    "competitions": "/api/reference/competitions.json",
+    "lookup": "/api/reference/lookup.json",
+    "page": "/reference.html"
    }
   }
  ],

@@ -27,6 +27,7 @@ def main():
     ofw = load("openfootball-world/leagues.json")
     ifc = load("ifcpf/index.json")
     wc = load("worldcup-2026/index.json")
+    ref = load("reference/index.json")
     stale = sum(1 for l in ofw.get("leagues", []) if l.get("stale"))
     datasets = [
         {"id": "core", "name": "Sii-Football Core", "name_ar": "البيانات الأساسية",
@@ -73,6 +74,13 @@ def main():
          "updated_at": ifc.get("updated_at"),
          "counts": {"tournaments": ifc.get("count"), "matches": ifc.get("matches")},
          "endpoints": {"index": "/api/ifcpf/index.json", "tournament": "/api/ifcpf/tournaments/{id}.json", "page": "/ifcpf.html"}},
+        {"id": "reference", "name": "Reference library - countries, clubs, competitions", "name_ar": "مكتبة المراجع - دول وأندية وبطولات",
+         "description": "Names in Arabic, English, French and Spanish, flags, crests and Wikidata ids for countries, clubs and competitions. Exact matching only; unresolved names are listed, never guessed.",
+         "description_ar": "أسماء بالعربية والإنجليزية والفرنسية والإسبانية مع الأعلام والشعارات ومعرّفات Wikidata للدول والأندية والبطولات. مطابقة دقيقة فقط، وما لا يطابق يُسجَّل ولا يُخمَّن.",
+         "license": "Names: CC0 (Wikidata). Flags: flagcdn.com. Crests: football-data.org", "attribution": "Names: Wikidata; flags: flagcdn.com; crests: football-data.org",
+         "update": "weekly", "status": "live", "updated_at": ref.get("updated_at"), "counts": ref.get("counts", {}),
+         "endpoints": {"index": "/api/reference/index.json", "countries": "/api/reference/countries.json", "clubs": "/api/reference/clubs.json",
+                       "competitions": "/api/reference/competitions.json", "lookup": "/api/reference/lookup.json", "page": "/reference.html"}},
     ]
     cov = {}
     for l in ofw.get("leagues", []):
@@ -87,7 +95,7 @@ def main():
     with open(os.path.join(API, "datasets.json"), "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
     day = now[:10]
-    pages = ["/", "/live.html", "/datasets.html", "/ifcpf.html", "/worldcup-2026.html"]
+    pages = ["/", "/live.html", "/datasets.html", "/ifcpf.html", "/worldcup-2026.html", "/reference.html"]
     with open(os.path.join(ROOT, "docs", "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for pg in pages:
