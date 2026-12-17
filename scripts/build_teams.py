@@ -93,6 +93,12 @@ def add_names(teams: dict, root: str = None) -> None:
     for t in teams.values():
         if t["category"] != "football":
             continue
+        c = lib.resolve(t["name"]) if lib else None   # منتخب وطني (اسمه الكامل اسم دولة)
+        if c and "FC" not in t["name"]:
+            t["names"] = {k: v for k, v in c["names"].items() if v}
+            t["country_code"] = c["code"]
+            t["national"] = True
+            continue
         cc = None
         if lib and t.get("country"):
             c = lib.resolve(t["country"])

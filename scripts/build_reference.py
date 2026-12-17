@@ -43,7 +43,7 @@ ALIASES = {
     "east timor": "tl", "uae": "ae", "united arab emirates": "ae", "syria": "sy", "vietnam": "vn", "laos": "la", "moldova": "md",
     "tanzania": "tz", "venezuela": "ve", "bolivia": "bo", "brunei": "bn", "palestine": "ps", "gambia": "gm", "the gambia": "gm",
     "curacao": "cw", "st. kitts and nevis": "kn", "st. lucia": "lc", "st. vincent and the grenadines": "vc", "saint kitts and nevis": "kn",
-    "trinidad & tobago": "tt", "antigua & barbuda": "ag", "sao tome and principe": "st", "kyrgyz republic": "kg", "kyrgyzstan": "kg",
+    "trinidad & tobago": "tt", "antigua & barbuda": "ag", "sao tome and principe": "st", "kyrgyz republic": "kg", "bosnia herzegovina": "ba", "bosnia-herzegovina": "ba", "us": "us", "united states": "us", "netherlands": "nl", "holland": "nl", "cape verde islands": "cv", "kyrgyzstan": "kg",
     "england": "gb-eng", "scotland": "gb-sct", "wales": "gb-wls", "northern ireland": "gb-nir", "catalonia": "es-ct", "kosovo": "xk",
 }
 

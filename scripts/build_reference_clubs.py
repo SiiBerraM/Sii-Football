@@ -37,8 +37,8 @@ Q_CLUB = """SELECT DISTINCT ?q ?c ?iso2 ?sl ?en ?ar ?fr ?es WHERE {
 Q_COMP = """SELECT DISTINCT ?q ?c ?iso2 ?sl ?en ?ar ?fr ?es WHERE {
   VALUES ?q { %s }
   ?c (rdfs:label|skos:altLabel) ?q .
-  ?c wdt:P641 wd:Q2736 .
-  { ?c wdt:P31/wdt:P279* wd:Q13406554 } UNION { ?c wdt:P31/wdt:P279* wd:Q623109 }
+  { ?c wdt:P641 wd:Q2736 . { ?c wdt:P31/wdt:P279* wd:Q13406554 } UNION { ?c wdt:P31/wdt:P279* wd:Q623109 } }
+  UNION { ?c wdt:P31/wdt:P279* wd:Q15991303 }
   OPTIONAL { ?c wdt:P17 ?k . ?k wdt:P297 ?iso2 . }
   ?c wikibase:sitelinks ?sl .
   ?c rdfs:label ?en . FILTER(LANG(?en) = "en")
@@ -68,7 +68,9 @@ def lit(s):
 
 
 COMP_VARIANTS = {"Primera Division": ["Primera División", "La Liga"], "Championship": ["EFL Championship"],
-                 "European Championship": ["UEFA European Championship"]}
+                 "European Championship": ["UEFA European Championship"], "Brasileiro Série A": ["Campeonato Brasileiro Série A"]}
+DEMONYMS = {"english", "german", "deutsche", "spanish", "italian", "french", "dutch", "portuguese", "brazilian", "netherlands",
+            "spain", "italy", "germany", "france", "portugal", "brazil", "england"}
 STOP = {"fc", "cf", "afc", "sk", "fk"}
 
 
@@ -80,7 +82,7 @@ def variants(name, cc):
     if len(toks) > 1 and any(t in STOP for t in low):
         v.append(" ".join(t for t, l in zip(toks, low) if l not in STOP))
     v.append(" ".join({"FC": "F.C.", "CF": "C.F.", "AFC": "A.F.C."}.get(t, t) for t in toks))
-    if cc and len(toks) >= 3:
+    if cc and len(toks) >= 2 and low[0] in DEMONYMS:
         v.append(" ".join(toks[1:]))
     v += COMP_VARIANTS.get(name, [])
     out = []
