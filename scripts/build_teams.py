@@ -76,6 +76,37 @@ def add_flags(teams: dict, root: str = None) -> None:
                 json.dump({"note": "أسماء لم تطابق مكتبتنا بيقين (غالبًا أندية). لا تُخمَّن.", "count": len(unresolved), "teams": unresolved}, f, ensure_ascii=False, indent=1)
 
 
+def add_names(teams: dict, root: str = None) -> None:
+    """أسماء الأندية بأربع لغات + معرّف Wikidata من مكتبتنا (clubs.json). مطابقة دقيقة؛ لا يغيّر شيئًا إن لم توجد."""
+    if not root:
+        return
+    try:
+        import library
+        lib = library.load()
+        items = json.load(open(os.path.join(root, "docs", "api", "reference", "clubs.json"), encoding="utf-8"))["items"]
+    except Exception:
+        return
+    from build_reference import norm
+    idx = {}
+    for it in items:
+        idx.setdefault(norm(it["source_name"]), []).append(it)
+    for t in teams.values():
+        if t["category"] != "football":
+            continue
+        cc = None
+        if lib and t.get("country"):
+            c = lib.resolve(t["country"])
+            cc = c["code"] if c else None
+        for key in (t["name"], t.get("short_name")):
+            hit = [i for i in idx.get(norm(key), []) if not i.get("cc") or not cc or i["cc"] == cc] if key else []
+            if len(hit) == 1:
+                t["names"] = hit[0]["names"]
+                t["wikidata"] = hit[0]["wikidata"]
+                if cc:
+                    t["country_code"] = cc
+                break
+
+
 def build_teams(api_dir: str) -> dict:
     matches_path = os.path.join(api_dir, "matches.json")
     with open(matches_path, "r", encoding="utf-8") as f:
@@ -119,6 +150,7 @@ def build_teams(api_dir: str) -> dict:
 
     enrich(teams, api_dir)
     add_flags(teams, os.path.dirname(os.path.abspath(api_dir)))
+    add_names(teams, os.path.dirname(os.path.abspath(api_dir)))
     tdata = {
         "project": "Sii-Football",
         "attribution": "Club data and crests: football-data.org",
