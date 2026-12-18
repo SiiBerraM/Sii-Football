@@ -499,16 +499,6 @@
  ],
  "upcoming": [
   {
-   "date_utc": "2026-12-18T20:00:00Z",
-   "home": "West Bromwich Albion FC",
-   "away": "Sheffield United FC",
-   "home_crest": "https://crests.football-data.org/74.png",
-   "away_crest": "https://crests.football-data.org/356.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
    "date_utc": "2026-12-19T12:30:00Z",
    "home": "Bristol City FC",
    "away": "Cardiff City FC",
@@ -617,6 +607,16 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-26T12:30:00Z",
+   "home": "Bolton Wanderers FC",
+   "away": "Burnley FC",
+   "home_crest": "https://crests.football-data.org/60.png",
+   "away_crest": "https://crests.football-data.org/328.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -703,5 +703,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-18T16:05:30Z"
+ "updated_at": "2026-12-18T20:43:29Z"
 }

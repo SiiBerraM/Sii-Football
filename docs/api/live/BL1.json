@@ -409,16 +409,6 @@
  ],
  "upcoming": [
   {
-   "date_utc": "2026-12-18T19:30:00Z",
-   "home": "FC Bayern München",
-   "away": "SV Werder Bremen",
-   "home_crest": "https://crests.football-data.org/5.png",
-   "away_crest": "https://crests.football-data.org/12.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
    "date_utc": "2026-12-19T14:30:00Z",
    "home": "SV 07 Elversberg",
    "away": "Hamburger SV",
@@ -527,6 +517,16 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-09T14:30:00Z",
+   "home": "Eintracht Frankfurt",
+   "away": "FC Schalke 04",
+   "home_crest": "https://crests.football-data.org/19.png",
+   "away_crest": "https://crests.football-data.org/6.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-18T16:05:30Z"
+ "updated_at": "2026-12-18T20:43:29Z"
 }
