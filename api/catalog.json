@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18T09:59:23Z",
+  "updated_at": "2026-12-18T16:05:29Z",
   "sports_count": 2,
   "sports": [
     {
       "id": "football",
       "name": "Football",
       "competitions_count": 12,
-      "matches_count": 3627,
+      "matches_count": 3637,
       "competitions": [
         {
           "id": "football:championship",
@@ -58,9 +58,9 @@
           "name": "Bundesliga",
           "country": "Germany",
           "discipline": null,
-          "matches": 310,
+          "matches": 320,
           "finished": 117,
-          "upcoming": 193
+          "upcoming": 203
         },
         {
           "id": "football:eredivisie",
