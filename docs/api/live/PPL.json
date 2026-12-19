@@ -409,16 +409,6 @@
  ],
  "upcoming": [
   {
-   "date_utc": "2026-12-19T18:00:00Z",
-   "home": "FC Alverca",
-   "away": "Gil Vicente FC",
-   "home_crest": "https://crests.football-data.org/7822.png",
-   "away_crest": "https://crests.football-data.org/5533.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
    "date_utc": "2026-12-19T20:30:00Z",
    "home": "FC Arouca",
    "away": "Casa Pia AC",
@@ -527,6 +517,16 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-28T20:45:00Z",
+   "home": "FC Porto",
+   "away": "CD Nacional",
+   "home_crest": "https://crests.football-data.org/503.png",
+   "away_crest": "https://crests.football-data.org/5529.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-19T16:00:36Z"
+ "updated_at": "2026-12-19T19:37:44Z"
 }

@@ -287,6 +287,56 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-19T17:30:00Z",
+   "home": "RB Leipzig",
+   "away": "Borussia Dortmund",
+   "home_crest": "https://crests.football-data.org/721.png",
+   "away_crest": "https://crests.football-data.org/4.png",
+   "home_score": 2,
+   "away_score": 0,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-19T14:30:00Z",
+   "home": "SV 07 Elversberg",
+   "away": "Hamburger SV",
+   "home_crest": "https://crests.football-data.org/719.png",
+   "away_crest": "https://crests.football-data.org/7.png",
+   "home_score": 1,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-19T14:30:00Z",
+   "home": "Bayer 04 Leverkusen",
+   "away": "Eintracht Frankfurt",
+   "home_crest": "https://crests.football-data.org/3.png",
+   "away_crest": "https://crests.football-data.org/19.png",
+   "home_score": 4,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-19T14:30:00Z",
+   "home": "1. FSV Mainz 05",
+   "away": "1. FC Köln",
+   "home_crest": "https://crests.football-data.org/15.png",
+   "away_crest": "https://crests.football-data.org/1.png",
+   "home_score": 2,
+   "away_score": 2,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-19T14:30:00Z",
+   "home": "FC Augsburg",
+   "away": "SC Paderborn 07",
+   "home_crest": "https://crests.football-data.org/16.png",
+   "away_crest": "https://crests.football-data.org/29.png",
+   "home_score": 3,
+   "away_score": 2,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-18T19:30:00Z",
    "home": "FC Bayern München",
    "away": "SV Werder Bremen",
@@ -355,69 +405,9 @@
    "home_score": 2,
    "away_score": 1,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-12T14:30:00Z",
-   "home": "Borussia Dortmund",
-   "away": "FC Augsburg",
-   "home_crest": "https://crests.football-data.org/4.png",
-   "away_crest": "https://crests.football-data.org/16.png",
-   "home_score": 4,
-   "away_score": 2,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-12T14:30:00Z",
-   "home": "1. FC Köln",
-   "away": "RB Leipzig",
-   "home_crest": "https://crests.football-data.org/1.png",
-   "away_crest": "https://crests.football-data.org/721.png",
-   "home_score": 4,
-   "away_score": 1,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-11T19:30:00Z",
-   "home": "Hamburger SV",
-   "away": "FC Schalke 04",
-   "home_crest": "https://crests.football-data.org/7.png",
-   "away_crest": "https://crests.football-data.org/6.png",
-   "home_score": 1,
-   "away_score": 3,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-06T16:30:00Z",
-   "home": "SV 07 Elversberg",
-   "away": "VfB Stuttgart",
-   "home_crest": "https://crests.football-data.org/719.png",
-   "away_crest": "https://crests.football-data.org/10.png",
-   "home_score": 5,
-   "away_score": 2,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-06T14:30:00Z",
-   "home": "FC Schalke 04",
-   "away": "Borussia Dortmund",
-   "home_crest": "https://crests.football-data.org/6.png",
-   "away_crest": "https://crests.football-data.org/4.png",
-   "home_score": 0,
-   "away_score": 1,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-19T17:30:00Z",
-   "home": "RB Leipzig",
-   "away": "Borussia Dortmund",
-   "home_crest": "https://crests.football-data.org/721.png",
-   "away_crest": "https://crests.football-data.org/4.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-20T14:30:00Z",
    "home": "SC Freiburg",
@@ -527,6 +517,16 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-10T16:30:00Z",
+   "home": "Hamburger SV",
+   "away": "Bayer 04 Leverkusen",
+   "home_crest": "https://crests.football-data.org/7.png",
+   "away_crest": "https://crests.football-data.org/3.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-19T16:00:36Z"
+ "updated_at": "2026-12-19T19:37:44Z"
 }

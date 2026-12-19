@@ -419,6 +419,16 @@
    "status": "scheduled"
   },
   {
+   "date_utc": "2026-12-19T15:30:00Z",
+   "home": "SBV Excelsior",
+   "away": "AZ",
+   "home_crest": "https://crests.football-data.org/670.png",
+   "away_crest": "https://crests.football-data.org/682.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
    "date_utc": "2026-12-19T17:45:00Z",
    "home": "Fortuna Sittard",
    "away": "Sparta Rotterdam",
@@ -517,16 +527,6 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
-  },
-  {
-   "date_utc": "2027-01-09T19:00:00Z",
-   "home": "Willem II Tilburg",
-   "away": "AFC Ajax",
-   "home_crest": "https://crests.football-data.org/672.png",
-   "away_crest": "https://crests.football-data.org/678.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-19T16:00:36Z"
+ "updated_at": "2026-12-19T19:37:44Z"
 }
