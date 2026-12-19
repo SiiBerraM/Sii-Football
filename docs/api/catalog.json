@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T05:34:06Z",
+  "updated_at": "2026-12-19T11:20:42Z",
   "sports_count": 2,
   "sports": [
     {
       "id": "football",
       "name": "Football",
       "competitions_count": 12,
-      "matches_count": 3625,
+      "matches_count": 3639,
       "competitions": [
         {
           "id": "football:championship",
@@ -54,6 +54,15 @@
           "upcoming": 230
         },
         {
+          "id": "football:bundesliga",
+          "name": "Bundesliga",
+          "country": "Germany",
+          "discipline": null,
+          "matches": 320,
+          "finished": 118,
+          "upcoming": 202
+        },
+        {
           "id": "football:eredivisie",
           "name": "Eredivisie",
           "country": "Netherlands",
@@ -79,15 +88,6 @@
           "matches": 306,
           "finished": 126,
           "upcoming": 180
-        },
-        {
-          "id": "football:bundesliga",
-          "name": "Bundesliga",
-          "country": "Germany",
-          "discipline": null,
-          "matches": 306,
-          "finished": 117,
-          "upcoming": 189
         },
         {
           "id": "football:champions-league",
