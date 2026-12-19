@@ -7,7 +7,7 @@
   "start": "2026-08-07",
   "end": "2027-05-23"
  },
- "matches_played_by_leaders": 14,
+ "matches_played_by_leaders": 17,
  "tables": [
   {
    "group": null,
@@ -18,73 +18,73 @@
      "short": "PSV",
      "tla": "PSV",
      "crest": "https://crests.football-data.org/674.png",
-     "played": 14,
-     "won": 10,
+     "played": 16,
+     "won": 12,
      "drawn": 2,
      "lost": 2,
-     "gf": 48,
-     "ga": 16,
-     "gd": 32,
-     "points": 32
+     "gf": 54,
+     "ga": 18,
+     "gd": 36,
+     "points": 38
     },
     {
      "position": 2,
-     "team": "FC Twente '65",
-     "short": "Twente",
-     "tla": "TWE",
-     "crest": "https://crests.football-data.org/666.png",
-     "played": 14,
-     "won": 9,
-     "drawn": 3,
-     "lost": 2,
-     "gf": 33,
-     "ga": 13,
-     "gd": 20,
-     "points": 30
-    },
-    {
-     "position": 3,
      "team": "AFC Ajax",
      "short": "Ajax",
      "tla": "AJA",
      "crest": "https://crests.football-data.org/678.png",
-     "played": 14,
-     "won": 8,
+     "played": 16,
+     "won": 10,
      "drawn": 5,
      "lost": 1,
-     "gf": 36,
-     "ga": 16,
-     "gd": 20,
-     "points": 29
+     "gf": 42,
+     "ga": 17,
+     "gd": 25,
+     "points": 35
     },
     {
-     "position": 4,
-     "team": "AZ",
-     "short": "AZ",
-     "tla": "AZ",
-     "crest": "https://crests.football-data.org/682.png",
-     "played": 14,
-     "won": 8,
-     "drawn": 3,
-     "lost": 3,
-     "gf": 30,
-     "ga": 18,
-     "gd": 12,
-     "points": 27
-    },
-    {
-     "position": 5,
+     "position": 3,
      "team": "SC Heerenveen",
      "short": "Heerenveen",
      "tla": "HEE",
      "crest": "https://crests.football-data.org/673.png",
-     "played": 14,
-     "won": 8,
+     "played": 16,
+     "won": 10,
      "drawn": 3,
      "lost": 3,
-     "gf": 29,
-     "ga": 18,
-     "gd": 11,
+     "gf": 34,
+     "ga": 19,
+     "gd": 15,
+     "points": 33
+    },
+    {
+     "position": 4,
+     "team": "FC Twente '65",
+     "short": "Twente",
+     "tla": "TWE",
+     "crest": "https://crests.football-data.org/666.png",
+     "played": 15,
+     "won": 9,
+     "drawn": 3,
+     "lost": 3,
+     "gf": 35,
+     "ga": 16,
+     "gd": 19,
+     "points": 30
+    },
+    {
+     "position": 5,
+     "team": "AZ",
+     "short": "AZ",
+     "tla": "AZ",
+     "crest": "https://crests.football-data.org/682.png",
+     "played": 16,
+     "won": 8,
+     "drawn": 3,
+     "lost": 5,
+     "gf": 31,
+     "ga": 21,
+     "gd": 10,
      "points": 27
     },
     {
@@ -93,13 +93,13 @@
      "short": "Feyenoord",
      "tla": "FEY",
      "crest": "https://crests.football-data.org/675.png",
-     "played": 14,
+     "played": 16,
      "won": 7,
      "drawn": 5,
-     "lost": 2,
-     "gf": 39,
-     "ga": 21,
-     "gd": 18,
+     "lost": 4,
+     "gf": 44,
+     "ga": 28,
+     "gd": 16,
      "points": 26
     },
     {
@@ -108,44 +108,44 @@
      "short": "Sittard",
      "tla": "SIT",
      "crest": "https://crests.football-data.org/1920.png",
-     "played": 14,
+     "played": 16,
      "won": 6,
-     "drawn": 5,
-     "lost": 3,
+     "drawn": 6,
+     "lost": 4,
      "gf": 22,
-     "ga": 22,
-     "gd": 0,
-     "points": 23
+     "ga": 23,
+     "gd": -1,
+     "points": 24
     },
     {
      "position": 8,
-     "team": "SC Cambuur-Leeuwarden",
-     "short": "Cambuur",
-     "tla": "CAM",
-     "crest": "https://crests.football-data.org/1909.png",
-     "played": 14,
+     "team": "FC Groningen",
+     "short": "Groningen",
+     "tla": "GRO",
+     "crest": "https://crests.football-data.org/677.png",
+     "played": 16,
      "won": 5,
-     "drawn": 4,
-     "lost": 5,
-     "gf": 30,
-     "ga": 31,
-     "gd": -1,
-     "points": 19
+     "drawn": 5,
+     "lost": 6,
+     "gf": 38,
+     "ga": 38,
+     "gd": 0,
+     "points": 20
     },
     {
      "position": 9,
-     "team": "Go Ahead Eagles",
-     "short": "Go Ahead",
-     "tla": "GOA",
-     "crest": "https://crests.football-data.org/718.png",
-     "played": 14,
-     "won": 4,
+     "team": "NEC",
+     "short": "NEC",
+     "tla": "NEC",
+     "crest": "https://crests.football-data.org/1915.png",
+     "played": 16,
+     "won": 5,
      "drawn": 5,
-     "lost": 5,
-     "gf": 24,
-     "ga": 32,
-     "gd": -8,
-     "points": 17
+     "lost": 6,
+     "gf": 25,
+     "ga": 26,
+     "gd": -1,
+     "points": 20
     },
     {
      "position": 10,
@@ -153,44 +153,44 @@
      "short": "Excelsior",
      "tla": "EXC",
      "crest": "https://crests.football-data.org/670.png",
-     "played": 14,
-     "won": 5,
+     "played": 15,
+     "won": 6,
      "drawn": 2,
      "lost": 7,
-     "gf": 20,
+     "gf": 22,
      "ga": 31,
-     "gd": -11,
-     "points": 17
+     "gd": -9,
+     "points": 20
     },
     {
      "position": 11,
-     "team": "FC Groningen",
-     "short": "Groningen",
-     "tla": "GRO",
-     "crest": "https://crests.football-data.org/677.png",
-     "played": 14,
-     "won": 4,
-     "drawn": 4,
+     "team": "Go Ahead Eagles",
+     "short": "Go Ahead",
+     "tla": "GOA",
+     "crest": "https://crests.football-data.org/718.png",
+     "played": 16,
+     "won": 5,
+     "drawn": 5,
      "lost": 6,
-     "gf": 31,
-     "ga": 32,
-     "gd": -1,
-     "points": 16
+     "gf": 27,
+     "ga": 37,
+     "gd": -10,
+     "points": 20
     },
     {
      "position": 12,
-     "team": "PEC Zwolle",
-     "short": "Zwolle",
-     "tla": "ZWO",
-     "crest": "https://crests.football-data.org/684.png",
-     "played": 14,
-     "won": 4,
+     "team": "SC Cambuur-Leeuwarden",
+     "short": "Cambuur",
+     "tla": "CAM",
+     "crest": "https://crests.football-data.org/1909.png",
+     "played": 16,
+     "won": 5,
      "drawn": 4,
-     "lost": 6,
-     "gf": 17,
-     "ga": 26,
-     "gd": -9,
-     "points": 16
+     "lost": 7,
+     "gf": 32,
+     "ga": 35,
+     "gd": -3,
+     "points": 19
     },
     {
      "position": 13,
@@ -198,59 +198,59 @@
      "short": "Utrecht",
      "tla": "UTR",
      "crest": "https://crests.football-data.org/676.png",
-     "played": 14,
-     "won": 4,
+     "played": 16,
+     "won": 5,
      "drawn": 3,
-     "lost": 7,
-     "gf": 27,
-     "ga": 40,
-     "gd": -13,
-     "points": 15
+     "lost": 8,
+     "gf": 28,
+     "ga": 44,
+     "gd": -16,
+     "points": 18
     },
     {
      "position": 14,
-     "team": "NEC",
-     "short": "NEC",
-     "tla": "NEC",
-     "crest": "https://crests.football-data.org/1915.png",
-     "played": 14,
-     "won": 3,
+     "team": "PEC Zwolle",
+     "short": "Zwolle",
+     "tla": "ZWO",
+     "crest": "https://crests.football-data.org/684.png",
+     "played": 16,
+     "won": 4,
      "drawn": 5,
-     "lost": 6,
-     "gf": 21,
-     "ga": 26,
-     "gd": -5,
-     "points": 14
+     "lost": 7,
+     "gf": 17,
+     "ga": 28,
+     "gd": -11,
+     "points": 17
     },
     {
      "position": 15,
-     "team": "Sparta Rotterdam",
-     "short": "Sparta",
-     "tla": "SPA",
-     "crest": "https://crests.football-data.org/6806.png",
-     "played": 14,
-     "won": 3,
-     "drawn": 4,
-     "lost": 7,
-     "gf": 24,
-     "ga": 36,
-     "gd": -12,
-     "points": 13
-    },
-    {
-     "position": 16,
      "team": "Telstar 1963",
      "short": "Telstar",
      "tla": "TEL",
      "crest": "https://crests.football-data.org/1912.png",
-     "played": 14,
-     "won": 2,
+     "played": 17,
+     "won": 3,
+     "drawn": 5,
+     "lost": 9,
+     "gf": 23,
+     "ga": 34,
+     "gd": -11,
+     "points": 14
+    },
+    {
+     "position": 16,
+     "team": "Sparta Rotterdam",
+     "short": "Sparta",
+     "tla": "SPA",
+     "crest": "https://crests.football-data.org/6806.png",
+     "played": 15,
+     "won": 3,
      "drawn": 4,
      "lost": 8,
-     "gf": 19,
-     "ga": 29,
-     "gd": -10,
-     "points": 10
+     "gf": 24,
+     "ga": 39,
+     "gd": -15,
+     "points": 13
     },
     {
      "position": 17,
@@ -258,14 +258,14 @@
      "short": "Den Haag",
      "tla": "ADO",
      "crest": "https://crests.football-data.org/680.png",
-     "played": 14,
+     "played": 15,
      "won": 2,
-     "drawn": 3,
+     "drawn": 4,
      "lost": 9,
      "gf": 19,
      "ga": 32,
      "gd": -13,
-     "points": 9
+     "points": 10
     },
     {
      "position": 18,
@@ -273,19 +273,29 @@
      "short": "Willem II",
      "tla": "WII",
      "crest": "https://crests.football-data.org/672.png",
-     "played": 14,
-     "won": 0,
-     "drawn": 4,
-     "lost": 10,
-     "gf": 13,
-     "ga": 43,
-     "gd": -30,
-     "points": 4
+     "played": 17,
+     "won": 1,
+     "drawn": 5,
+     "lost": 11,
+     "gf": 14,
+     "ga": 45,
+     "gd": -31,
+     "points": 8
     }
    ]
   }
  ],
  "recent": [
+  {
+   "date_utc": "2026-12-18T19:00:00Z",
+   "home": "Telstar 1963",
+   "away": "Willem II Tilburg",
+   "home_crest": "https://crests.football-data.org/1912.png",
+   "away_crest": "https://crests.football-data.org/672.png",
+   "home_score": 2,
+   "away_score": 0,
+   "status": "finished"
+  },
   {
    "date_utc": "2026-12-13T19:00:00Z",
    "home": "AFC Ajax",
@@ -395,25 +405,15 @@
    "home_score": 2,
    "away_score": 1,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-05T20:00:00Z",
-   "home": "Fortuna Sittard",
-   "away": "PEC Zwolle",
-   "home_crest": "https://crests.football-data.org/1920.png",
-   "away_crest": "https://crests.football-data.org/684.png",
-   "home_score": 0,
-   "away_score": 0,
-   "status": "finished"
   }
  ],
  "upcoming": [
   {
-   "date_utc": "2026-12-18T19:00:00Z",
-   "home": "Telstar 1963",
-   "away": "Willem II Tilburg",
-   "home_crest": "https://crests.football-data.org/1912.png",
-   "away_crest": "https://crests.football-data.org/672.png",
+   "date_utc": "2026-12-06T15:45:00Z",
+   "home": "ADO Den Haag",
+   "away": "SBV Excelsior",
+   "home_crest": "https://crests.football-data.org/680.png",
+   "away_crest": "https://crests.football-data.org/670.png",
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
@@ -531,11 +531,27 @@
  ],
  "scorers": [
   {
+   "player": "Brynjolfur Darri Willumsson",
+   "team": "Groningen",
+   "crest": "https://crests.football-data.org/677.png",
+   "goals": 12,
+   "assists": 1,
+   "played": 16
+  },
+  {
    "player": "Thom van Bergen",
    "team": "Groningen",
    "crest": "https://crests.football-data.org/677.png",
+   "goals": 12,
+   "assists": 4,
+   "played": 16
+  },
+  {
+   "player": "Sven Mijnans",
+   "team": "PSV",
+   "crest": "https://crests.football-data.org/674.png",
    "goals": 10,
-   "assists": 3,
+   "assists": 4,
    "played": 14
   },
   {
@@ -543,16 +559,16 @@
    "team": "Go Ahead",
    "crest": "https://crests.football-data.org/718.png",
    "goals": 9,
-   "assists": 2,
-   "played": 14
+   "assists": 3,
+   "played": 16
   },
   {
-   "player": "Brynjolfur Darri Willumsson",
-   "team": "Groningen",
-   "crest": "https://crests.football-data.org/677.png",
+   "player": "Julian Brandt",
+   "team": "Ajax",
+   "crest": "https://crests.football-data.org/678.png",
    "goals": 9,
-   "assists": 1,
-   "played": 14
+   "assists": 3,
+   "played": 15
   },
   {
    "player": "Milan Zonneveld",
@@ -560,15 +576,15 @@
    "crest": "https://crests.football-data.org/6806.png",
    "goals": 9,
    "assists": 2,
-   "played": 14
+   "played": 15
   },
   {
-   "player": "Sven Mijnans",
-   "team": "PSV",
-   "crest": "https://crests.football-data.org/674.png",
+   "player": "Toluwalas Arokodare",
+   "team": "Ajax",
+   "crest": "https://crests.football-data.org/678.png",
    "goals": 9,
-   "assists": 4,
-   "played": 13
+   "assists": 1,
+   "played": 16
   },
   {
    "player": "Wout Weghorst",
@@ -576,7 +592,7 @@
    "crest": "https://crests.football-data.org/666.png",
    "goals": 9,
    "assists": 3,
-   "played": 14
+   "played": 15
   },
   {
    "player": "Artem Stepanov",
@@ -584,34 +600,18 @@
    "crest": "https://crests.football-data.org/676.png",
    "goals": 8,
    "assists": null,
-   "played": 11
-  },
-  {
-   "player": "Julian Brandt",
-   "team": "Ajax",
-   "crest": "https://crests.football-data.org/678.png",
-   "goals": 7,
-   "assists": 2,
-   "played": 13
-  },
-  {
-   "player": "Ruben van Bommel",
-   "team": "PSV",
-   "crest": "https://crests.football-data.org/674.png",
-   "goals": 7,
-   "assists": 3,
    "played": 13
   },
   {
    "player": "Rafik el Arguioui",
    "team": "Cambuur",
    "crest": "https://crests.football-data.org/1909.png",
-   "goals": 7,
+   "goals": 8,
    "assists": 4,
-   "played": 14
+   "played": 16
   }
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-18T20:43:29Z"
+ "updated_at": "2026-12-19T00:09:12Z"
 }
