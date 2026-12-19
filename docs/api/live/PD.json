@@ -317,6 +317,16 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-19T13:00:00Z",
+   "home": "Sevilla FC",
+   "away": "Real Racing Club de Santander",
+   "home_crest": "https://crests.football-data.org/559.png",
+   "away_crest": "https://crests.football-data.org/5335.png",
+   "home_score": 4,
+   "away_score": 0,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-14T20:00:00Z",
    "home": "RCD Espanyol de Barcelona",
    "away": "RC Celta de Vigo",
@@ -425,39 +435,9 @@
    "home_score": 0,
    "away_score": 5,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-07T20:00:00Z",
-   "home": "Sevilla FC",
-   "away": "Málaga CF",
-   "home_crest": "https://crests.football-data.org/559.png",
-   "away_crest": "https://crests.football-data.org/84.png",
-   "home_score": 6,
-   "away_score": 1,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-19T13:00:00Z",
-   "home": "Sevilla FC",
-   "away": "Real Racing Club de Santander",
-   "home_crest": "https://crests.football-data.org/559.png",
-   "away_crest": "https://crests.football-data.org/5335.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-19T15:15:00Z",
-   "home": "Valencia CF",
-   "away": "RCD Espanyol de Barcelona",
-   "home_crest": "https://crests.football-data.org/95.png",
-   "away_crest": "https://crests.football-data.org/80.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-19T17:30:00Z",
    "home": "CA Osasuna",
@@ -557,6 +537,26 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-20T17:30:00Z",
+   "home": "Deportivo Alavés",
+   "away": "Elche CF",
+   "home_crest": "https://crests.football-data.org/263.png",
+   "away_crest": "https://crests.football-data.org/285.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-20T20:00:00Z",
+   "home": "RC Deportivo La Coruña",
+   "away": "Real Madrid CF",
+   "home_crest": "https://crests.football-data.org/560.png",
+   "away_crest": "https://crests.football-data.org/86.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -643,5 +643,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-19T11:20:42Z"
+ "updated_at": "2026-12-19T16:00:36Z"
 }

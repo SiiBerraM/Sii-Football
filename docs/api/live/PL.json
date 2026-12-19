@@ -317,6 +317,16 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-19T12:30:00Z",
+   "home": "Brentford FC",
+   "away": "Newcastle United FC",
+   "home_crest": "https://crests.football-data.org/402.png",
+   "away_crest": "https://crests.football-data.org/67.png",
+   "home_score": 1,
+   "away_score": 4,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-14T20:00:00Z",
    "home": "Hull City AFC",
    "away": "Tottenham Hotspur FC",
@@ -425,59 +435,9 @@
    "home_score": 1,
    "away_score": 1,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-06T14:00:00Z",
-   "home": "Newcastle United FC",
-   "away": "Sunderland AFC",
-   "home_crest": "https://crests.football-data.org/67.png",
-   "away_crest": "https://crests.football-data.org/71.png",
-   "home_score": 0,
-   "away_score": 1,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-19T12:30:00Z",
-   "home": "Brentford FC",
-   "away": "Newcastle United FC",
-   "home_crest": "https://crests.football-data.org/402.png",
-   "away_crest": "https://crests.football-data.org/67.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-19T15:00:00Z",
-   "home": "Leeds United FC",
-   "away": "Fulham FC",
-   "home_crest": "https://crests.football-data.org/341.png",
-   "away_crest": "https://crests.football-data.org/63.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-19T15:00:00Z",
-   "home": "Manchester City FC",
-   "away": "Hull City AFC",
-   "home_crest": "https://crests.football-data.org/65.png",
-   "away_crest": "https://crests.football-data.org/322.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-19T15:00:00Z",
-   "home": "AFC Bournemouth",
-   "away": "Coventry City FC",
-   "home_crest": "https://crests.football-data.org/bournemouth.png",
-   "away_crest": "https://crests.football-data.org/1076.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-19T17:30:00Z",
    "home": "Liverpool FC",
@@ -554,6 +514,46 @@
    "away": "Sunderland AFC",
    "home_crest": "https://crests.football-data.org/62.png",
    "away_crest": "https://crests.football-data.org/71.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-26T15:00:00Z",
+   "home": "Fulham FC",
+   "away": "Brighton & Hove Albion FC",
+   "home_crest": "https://crests.football-data.org/63.png",
+   "away_crest": "https://crests.football-data.org/397.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-26T15:00:00Z",
+   "home": "Tottenham Hotspur FC",
+   "away": "AFC Bournemouth",
+   "home_crest": "https://crests.football-data.org/73.png",
+   "away_crest": "https://crests.football-data.org/bournemouth.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-26T15:00:00Z",
+   "home": "Ipswich Town FC",
+   "away": "Brentford FC",
+   "home_crest": "https://crests.football-data.org/349.png",
+   "away_crest": "https://crests.football-data.org/402.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-26T17:30:00Z",
+   "home": "Hull City AFC",
+   "away": "Liverpool FC",
+   "home_crest": "https://crests.football-data.org/322.png",
+   "away_crest": "https://crests.football-data.org/64.png",
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
@@ -643,5 +643,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-19T11:20:42Z"
+ "updated_at": "2026-12-19T16:00:36Z"
 }

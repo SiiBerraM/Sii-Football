@@ -439,16 +439,6 @@
  ],
  "upcoming": [
   {
-   "date_utc": "2026-12-19T14:00:00Z",
-   "home": "US Sassuolo Calcio",
-   "away": "Parma Calcio 1913",
-   "home_crest": "https://crests.football-data.org/471.png",
-   "away_crest": "https://crests.football-data.org/112.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
    "date_utc": "2026-12-19T17:00:00Z",
    "home": "AC Milan",
    "away": "Como 1907",
@@ -557,6 +547,16 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-02T19:45:00Z",
+   "home": "AC Monza",
+   "away": "AC Milan",
+   "home_crest": "https://crests.football-data.org/5911.png",
+   "away_crest": "https://crests.football-data.org/98.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -643,5 +643,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-19T11:20:42Z"
+ "updated_at": "2026-12-19T16:00:36Z"
 }
