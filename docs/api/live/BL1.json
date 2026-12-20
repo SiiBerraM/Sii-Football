@@ -14,21 +14,51 @@
    "rows": [
     {
      "position": 1,
+     "team": "Bayer 04 Leverkusen",
+     "short": "Leverkusen",
+     "tla": "B04",
+     "crest": "https://crests.football-data.org/3.png",
+     "played": 14,
+     "won": 10,
+     "drawn": 1,
+     "lost": 3,
+     "gf": 36,
+     "ga": 20,
+     "gd": 16,
+     "points": 31
+    },
+    {
+     "position": 2,
+     "team": "SC Freiburg",
+     "short": "Freiburg",
+     "tla": "SCF",
+     "crest": "https://crests.football-data.org/17.png",
+     "played": 14,
+     "won": 9,
+     "drawn": 3,
+     "lost": 2,
+     "gf": 30,
+     "ga": 15,
+     "gd": 15,
+     "points": 30
+    },
+    {
+     "position": 3,
      "team": "Borussia Dortmund",
      "short": "Dortmund",
      "tla": "BVB",
      "crest": "https://crests.football-data.org/4.png",
-     "played": 13,
+     "played": 14,
      "won": 9,
      "drawn": 3,
-     "lost": 1,
+     "lost": 2,
      "gf": 23,
-     "ga": 11,
-     "gd": 12,
+     "ga": 13,
+     "gd": 10,
      "points": 30
     },
     {
-     "position": 2,
+     "position": 4,
      "team": "FC Bayern München",
      "short": "Bayern",
      "tla": "FCB",
@@ -43,67 +73,67 @@
      "points": 29
     },
     {
-     "position": 3,
-     "team": "Bayer 04 Leverkusen",
-     "short": "Leverkusen",
-     "tla": "B04",
-     "crest": "https://crests.football-data.org/3.png",
-     "played": 13,
-     "won": 9,
-     "drawn": 1,
-     "lost": 3,
-     "gf": 32,
-     "ga": 19,
-     "gd": 13,
-     "points": 28
-    },
-    {
-     "position": 4,
-     "team": "SC Freiburg",
-     "short": "Freiburg",
-     "tla": "SCF",
-     "crest": "https://crests.football-data.org/17.png",
-     "played": 13,
-     "won": 8,
-     "drawn": 3,
-     "lost": 2,
-     "gf": 28,
-     "ga": 14,
-     "gd": 14,
-     "points": 27
-    },
-    {
      "position": 5,
      "team": "RB Leipzig",
      "short": "RB Leipzig",
      "tla": "RBL",
      "crest": "https://crests.football-data.org/721.png",
-     "played": 13,
-     "won": 7,
+     "played": 14,
+     "won": 8,
      "drawn": 1,
      "lost": 5,
-     "gf": 36,
+     "gf": 38,
      "ga": 23,
-     "gd": 13,
-     "points": 22
+     "gd": 15,
+     "points": 25
     },
     {
      "position": 6,
+     "team": "FC Augsburg",
+     "short": "Augsburg",
+     "tla": "FCA",
+     "crest": "https://crests.football-data.org/16.png",
+     "played": 14,
+     "won": 6,
+     "drawn": 3,
+     "lost": 5,
+     "gf": 34,
+     "ga": 27,
+     "gd": 7,
+     "points": 21
+    },
+    {
+     "position": 7,
+     "team": "SV 07 Elversberg",
+     "short": "Elversberg",
+     "tla": "ELV",
+     "crest": "https://crests.football-data.org/719.png",
+     "played": 14,
+     "won": 6,
+     "drawn": 2,
+     "lost": 6,
+     "gf": 27,
+     "ga": 28,
+     "gd": -1,
+     "points": 20
+    },
+    {
+     "position": 8,
      "team": "Eintracht Frankfurt",
      "short": "Frankfurt",
      "tla": "SGE",
      "crest": "https://crests.football-data.org/19.png",
-     "played": 13,
+     "played": 14,
      "won": 5,
      "drawn": 5,
-     "lost": 3,
-     "gf": 22,
-     "ga": 25,
-     "gd": -3,
+     "lost": 4,
+     "gf": 23,
+     "ga": 29,
+     "gd": -6,
      "points": 20
     },
     {
-     "position": 7,
+     "position": 9,
      "team": "SV Werder Bremen",
      "short": "Bremen",
      "tla": "SVW",
@@ -118,49 +148,19 @@
      "points": 19
     },
     {
-     "position": 8,
-     "team": "SV 07 Elversberg",
-     "short": "Elversberg",
-     "tla": "ELV",
-     "crest": "https://crests.football-data.org/719.png",
-     "played": 13,
+     "position": 10,
+     "team": "TSG 1899 Hoffenheim",
+     "short": "Hoffenheim",
+     "tla": "TSG",
+     "crest": "https://crests.football-data.org/2.png",
+     "played": 14,
      "won": 6,
      "drawn": 1,
-     "lost": 6,
-     "gf": 26,
-     "ga": 27,
-     "gd": -1,
+     "lost": 7,
+     "gf": 24,
+     "ga": 24,
+     "gd": 0,
      "points": 19
-    },
-    {
-     "position": 9,
-     "team": "FC Augsburg",
-     "short": "Augsburg",
-     "tla": "FCA",
-     "crest": "https://crests.football-data.org/16.png",
-     "played": 13,
-     "won": 5,
-     "drawn": 3,
-     "lost": 5,
-     "gf": 31,
-     "ga": 25,
-     "gd": 6,
-     "points": 18
-    },
-    {
-     "position": 10,
-     "team": "VfB Stuttgart",
-     "short": "Stuttgart",
-     "tla": "VFB",
-     "crest": "https://crests.football-data.org/10.png",
-     "played": 13,
-     "won": 5,
-     "drawn": 2,
-     "lost": 6,
-     "gf": 21,
-     "ga": 23,
-     "gd": -2,
-     "points": 17
     },
     {
      "position": 11,
@@ -168,14 +168,14 @@
      "short": "1. FC Köln",
      "tla": "KOE",
      "crest": "https://crests.football-data.org/1.png",
-     "played": 13,
+     "played": 14,
      "won": 4,
-     "drawn": 4,
+     "drawn": 5,
      "lost": 5,
-     "gf": 20,
-     "ga": 18,
+     "gf": 22,
+     "ga": 20,
      "gd": 2,
-     "points": 16
+     "points": 17
     },
     {
      "position": 12,
@@ -183,29 +183,29 @@
      "short": "Mainz",
      "tla": "M05",
      "crest": "https://crests.football-data.org/15.png",
-     "played": 13,
+     "played": 14,
      "won": 5,
-     "drawn": 1,
+     "drawn": 2,
      "lost": 7,
-     "gf": 25,
-     "ga": 28,
+     "gf": 27,
+     "ga": 30,
      "gd": -3,
-     "points": 16
+     "points": 17
     },
     {
      "position": 13,
-     "team": "TSG 1899 Hoffenheim",
-     "short": "Hoffenheim",
-     "tla": "TSG",
-     "crest": "https://crests.football-data.org/2.png",
-     "played": 13,
+     "team": "VfB Stuttgart",
+     "short": "Stuttgart",
+     "tla": "VFB",
+     "crest": "https://crests.football-data.org/10.png",
+     "played": 14,
      "won": 5,
-     "drawn": 1,
+     "drawn": 2,
      "lost": 7,
-     "gf": 20,
-     "ga": 24,
-     "gd": -4,
-     "points": 16
+     "gf": 22,
+     "ga": 25,
+     "gd": -3,
+     "points": 17
     },
     {
      "position": 14,
@@ -213,14 +213,14 @@
      "short": "HSV",
      "tla": "HSV",
      "crest": "https://crests.football-data.org/7.png",
-     "played": 13,
+     "played": 14,
      "won": 5,
-     "drawn": 1,
+     "drawn": 2,
      "lost": 7,
-     "gf": 13,
-     "ga": 28,
+     "gf": 14,
+     "ga": 29,
      "gd": -15,
-     "points": 16
+     "points": 17
     },
     {
      "position": 15,
@@ -228,13 +228,13 @@
      "short": "SC Paderborn",
      "tla": "SCP",
      "crest": "https://crests.football-data.org/29.png",
-     "played": 13,
+     "played": 14,
      "won": 3,
      "drawn": 4,
-     "lost": 6,
-     "gf": 17,
-     "ga": 21,
-     "gd": -4,
+     "lost": 7,
+     "gf": 19,
+     "ga": 24,
+     "gd": -5,
      "points": 13
     },
     {
@@ -258,13 +258,13 @@
      "short": "Union Berlin",
      "tla": "UNB",
      "crest": "https://crests.football-data.org/28.png",
-     "played": 13,
+     "played": 14,
      "won": 1,
      "drawn": 4,
-     "lost": 8,
+     "lost": 9,
      "gf": 11,
-     "ga": 32,
-     "gd": -21,
+     "ga": 36,
+     "gd": -25,
      "points": 7
     },
     {
@@ -534,9 +534,9 @@
    "player": "Patrik Schick",
    "team": "Leverkusen",
    "crest": "https://crests.football-data.org/3.png",
-   "goals": 13,
+   "goals": 14,
    "assists": 2,
-   "played": 13
+   "played": 14
   },
   {
    "player": "Niclas Füllkrug",
@@ -547,12 +547,20 @@
    "played": 14
   },
   {
+   "player": "Phillip Tietz",
+   "team": "Mainz",
+   "crest": "https://crests.football-data.org/15.png",
+   "goals": 9,
+   "assists": null,
+   "played": 14
+  },
+  {
    "player": "Younes Ebnoutalib",
    "team": "Frankfurt",
    "crest": "https://crests.football-data.org/19.png",
    "goals": 8,
    "assists": 2,
-   "played": 13
+   "played": 14
   },
   {
    "player": "Igor Matanovic",
@@ -560,14 +568,22 @@
    "crest": "https://crests.football-data.org/17.png",
    "goals": 8,
    "assists": 1,
-   "played": 13
+   "played": 14
   },
   {
-   "player": "Phillip Tietz",
-   "team": "Mainz",
-   "crest": "https://crests.football-data.org/15.png",
+   "player": "Michael Gregoritsch",
+   "team": "Augsburg",
+   "crest": "https://crests.football-data.org/16.png",
    "goals": 8,
    "assists": null,
+   "played": 14
+  },
+  {
+   "player": "Christopher Nkunku",
+   "team": "RB Leipzig",
+   "crest": "https://crests.football-data.org/721.png",
+   "goals": 8,
+   "assists": 3,
    "played": 13
   },
   {
@@ -579,39 +595,23 @@
    "played": 12
   },
   {
-   "player": "Michael Gregoritsch",
-   "team": "Augsburg",
-   "crest": "https://crests.football-data.org/16.png",
-   "goals": 7,
-   "assists": null,
-   "played": 13
-  },
-  {
-   "player": "Felix Kalu Nmecha",
-   "team": "Dortmund",
-   "crest": "https://crests.football-data.org/4.png",
-   "goals": 7,
-   "assists": null,
-   "played": 13
-  },
-  {
    "player": "Said El Mala",
    "team": "1. FC Köln",
    "crest": "https://crests.football-data.org/1.png",
-   "goals": 6,
+   "goals": 7,
    "assists": 4,
-   "played": 12
+   "played": 13
   },
   {
    "player": "Yuito Suzuki",
    "team": "Freiburg",
    "crest": "https://crests.football-data.org/17.png",
-   "goals": 6,
+   "goals": 7,
    "assists": null,
-   "played": 12
+   "played": 13
   }
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-20T13:39:59Z"
+ "updated_at": "2026-12-20T18:13:12Z"
 }

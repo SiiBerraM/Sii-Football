@@ -7,7 +7,7 @@
   "start": "2026-08-21",
   "end": "2027-05-30"
  },
- "matches_played_by_leaders": 15,
+ "matches_played_by_leaders": 16,
  "tables": [
   {
    "group": null,
@@ -18,14 +18,14 @@
      "short": "Arsenal",
      "tla": "ARS",
      "crest": "https://crests.football-data.org/57.png",
-     "played": 15,
-     "won": 10,
+     "played": 16,
+     "won": 11,
      "drawn": 4,
      "lost": 1,
-     "gf": 25,
-     "ga": 12,
-     "gd": 13,
-     "points": 34
+     "gf": 28,
+     "ga": 14,
+     "gd": 14,
+     "points": 37
     },
     {
      "position": 2,
@@ -33,14 +33,14 @@
      "short": "Man City",
      "tla": "MCI",
      "crest": "https://crests.football-data.org/65.png",
-     "played": 15,
-     "won": 8,
+     "played": 16,
+     "won": 9,
      "drawn": 4,
      "lost": 3,
-     "gf": 30,
-     "ga": 20,
-     "gd": 10,
-     "points": 28
+     "gf": 32,
+     "ga": 21,
+     "gd": 11,
+     "points": 31
     },
     {
      "position": 3,
@@ -48,14 +48,14 @@
      "short": "Brighton Hove",
      "tla": "BHA",
      "crest": "https://crests.football-data.org/397.png",
-     "played": 15,
-     "won": 8,
+     "played": 16,
+     "won": 9,
      "drawn": 3,
      "lost": 4,
-     "gf": 28,
+     "gf": 32,
      "ga": 11,
-     "gd": 17,
-     "points": 27
+     "gd": 21,
+     "points": 30
     },
     {
      "position": 4,
@@ -63,62 +63,77 @@
      "short": "Liverpool",
      "tla": "LIV",
      "crest": "https://crests.football-data.org/64.png",
-     "played": 15,
-     "won": 7,
+     "played": 16,
+     "won": 8,
      "drawn": 5,
      "lost": 3,
-     "gf": 21,
-     "ga": 15,
-     "gd": 6,
-     "points": 26
+     "gf": 23,
+     "ga": 16,
+     "gd": 7,
+     "points": 29
     },
     {
      "position": 5,
-     "team": "Brentford FC",
-     "short": "Brentford",
-     "tla": "BRE",
-     "crest": "https://crests.football-data.org/402.png",
-     "played": 15,
-     "won": 6,
-     "drawn": 7,
-     "lost": 2,
-     "gf": 28,
-     "ga": 13,
-     "gd": 15,
-     "points": 25
-    },
-    {
-     "position": 6,
-     "team": "Hull City AFC",
-     "short": "Hull City",
-     "tla": "HUL",
-     "crest": "https://crests.football-data.org/322.png",
-     "played": 15,
-     "won": 6,
-     "drawn": 6,
-     "lost": 3,
-     "gf": 21,
-     "ga": 14,
-     "gd": 7,
-     "points": 24
-    },
-    {
-     "position": 7,
      "team": "Leeds United FC",
      "short": "Leeds United",
      "tla": "LEE",
      "crest": "https://crests.football-data.org/341.png",
-     "played": 15,
-     "won": 6,
+     "played": 16,
+     "won": 7,
      "drawn": 6,
      "lost": 3,
-     "gf": 19,
+     "gf": 22,
      "ga": 12,
-     "gd": 7,
-     "points": 24
+     "gd": 10,
+     "points": 27
+    },
+    {
+     "position": 6,
+     "team": "Brentford FC",
+     "short": "Brentford",
+     "tla": "BRE",
+     "crest": "https://crests.football-data.org/402.png",
+     "played": 16,
+     "won": 6,
+     "drawn": 7,
+     "lost": 3,
+     "gf": 29,
+     "ga": 17,
+     "gd": 12,
+     "points": 25
+    },
+    {
+     "position": 7,
+     "team": "Newcastle United FC",
+     "short": "Newcastle",
+     "tla": "NEW",
+     "crest": "https://crests.football-data.org/67.png",
+     "played": 16,
+     "won": 7,
+     "drawn": 4,
+     "lost": 5,
+     "gf": 25,
+     "ga": 21,
+     "gd": 4,
+     "points": 25
     },
     {
      "position": 8,
+     "team": "Hull City AFC",
+     "short": "Hull City",
+     "tla": "HUL",
+     "crest": "https://crests.football-data.org/322.png",
+     "played": 16,
+     "won": 6,
+     "drawn": 6,
+     "lost": 4,
+     "gf": 22,
+     "ga": 16,
+     "gd": 6,
+     "points": 24
+    },
+    {
+     "position": 9,
      "team": "Chelsea FC",
      "short": "Chelsea",
      "tla": "CHE",
@@ -133,7 +148,22 @@
      "points": 23
     },
     {
-     "position": 9,
+     "position": 10,
+     "team": "AFC Bournemouth",
+     "short": "Bournemouth",
+     "tla": "BOU",
+     "crest": "https://crests.football-data.org/bournemouth.png",
+     "played": 16,
+     "won": 6,
+     "drawn": 5,
+     "lost": 5,
+     "gf": 22,
+     "ga": 22,
+     "gd": 0,
+     "points": 23
+    },
+    {
+     "position": 11,
      "team": "Aston Villa FC",
      "short": "Aston Villa",
      "tla": "AVL",
@@ -148,60 +178,30 @@
      "points": 22
     },
     {
-     "position": 10,
-     "team": "Newcastle United FC",
-     "short": "Newcastle",
-     "tla": "NEW",
-     "crest": "https://crests.football-data.org/67.png",
-     "played": 15,
-     "won": 6,
-     "drawn": 4,
-     "lost": 5,
-     "gf": 21,
-     "ga": 20,
-     "gd": 1,
-     "points": 22
-    },
-    {
-     "position": 11,
-     "team": "AFC Bournemouth",
-     "short": "Bournemouth",
-     "tla": "BOU",
-     "crest": "https://crests.football-data.org/bournemouth.png",
-     "played": 15,
-     "won": 6,
-     "drawn": 4,
-     "lost": 5,
-     "gf": 21,
-     "ga": 21,
-     "gd": 0,
-     "points": 22
-    },
-    {
      "position": 12,
      "team": "Tottenham Hotspur FC",
      "short": "Tottenham",
      "tla": "TOT",
      "crest": "https://crests.football-data.org/73.png",
-     "played": 15,
+     "played": 16,
      "won": 5,
      "drawn": 5,
-     "lost": 5,
-     "gf": 16,
-     "ga": 15,
-     "gd": 1,
+     "lost": 6,
+     "gf": 17,
+     "ga": 17,
+     "gd": 0,
      "points": 20
     },
     {
      "position": 13,
-     "team": "Everton FC",
-     "short": "Everton",
-     "tla": "EVE",
-     "crest": "https://crests.football-data.org/62.png",
-     "played": 15,
+     "team": "Nottingham Forest FC",
+     "short": "Nottingham",
+     "tla": "NOT",
+     "crest": "https://crests.football-data.org/351.png",
+     "played": 16,
      "won": 4,
      "drawn": 6,
-     "lost": 5,
+     "lost": 6,
      "gf": 17,
      "ga": 21,
      "gd": -4,
@@ -209,18 +209,18 @@
     },
     {
      "position": 14,
-     "team": "Nottingham Forest FC",
-     "short": "Nottingham",
-     "tla": "NOT",
-     "crest": "https://crests.football-data.org/351.png",
-     "played": 15,
-     "won": 3,
+     "team": "Everton FC",
+     "short": "Everton",
+     "tla": "EVE",
+     "crest": "https://crests.football-data.org/62.png",
+     "played": 16,
+     "won": 4,
      "drawn": 6,
      "lost": 6,
-     "gf": 15,
-     "ga": 20,
+     "gf": 18,
+     "ga": 23,
      "gd": -5,
-     "points": 15
+     "points": 18
     },
     {
      "position": 15,
@@ -228,94 +228,124 @@
      "short": "Coventry City",
      "tla": "COV",
      "crest": "https://crests.football-data.org/1076.png",
-     "played": 15,
+     "played": 16,
      "won": 5,
-     "drawn": 0,
+     "drawn": 1,
      "lost": 10,
-     "gf": 16,
-     "ga": 33,
+     "gf": 17,
+     "ga": 34,
      "gd": -17,
-     "points": 15
+     "points": 16
     },
     {
      "position": 16,
-     "team": "Fulham FC",
-     "short": "Fulham",
-     "tla": "FUL",
-     "crest": "https://crests.football-data.org/63.png",
-     "played": 15,
-     "won": 2,
-     "drawn": 7,
-     "lost": 6,
-     "gf": 15,
-     "ga": 20,
-     "gd": -5,
-     "points": 13
-    },
-    {
-     "position": 17,
      "team": "Sunderland AFC",
      "short": "Sunderland",
      "tla": "SUN",
      "crest": "https://crests.football-data.org/71.png",
-     "played": 15,
+     "played": 16,
      "won": 3,
-     "drawn": 4,
+     "drawn": 5,
      "lost": 8,
-     "gf": 12,
-     "ga": 23,
+     "gf": 14,
+     "ga": 25,
      "gd": -11,
+     "points": 14
+    },
+    {
+     "position": 17,
+     "team": "Fulham FC",
+     "short": "Fulham",
+     "tla": "FUL",
+     "crest": "https://crests.football-data.org/63.png",
+     "played": 16,
+     "won": 2,
+     "drawn": 7,
+     "lost": 7,
+     "gf": 15,
+     "ga": 23,
+     "gd": -8,
      "points": 13
     },
     {
      "position": 18,
-     "team": "Ipswich Town FC",
-     "short": "Ipswich Town",
-     "tla": "IPS",
-     "crest": "https://crests.football-data.org/349.png",
-     "played": 15,
-     "won": 3,
-     "drawn": 3,
-     "lost": 9,
-     "gf": 18,
-     "ga": 31,
-     "gd": -13,
-     "points": 12
-    },
-    {
-     "position": 19,
-     "team": "Manchester United FC",
-     "short": "Man United",
-     "tla": "MUN",
-     "crest": "https://crests.football-data.org/66.png",
-     "played": 15,
-     "won": 2,
-     "drawn": 5,
-     "lost": 8,
-     "gf": 19,
-     "ga": 32,
-     "gd": -13,
-     "points": 11
-    },
-    {
-     "position": 20,
      "team": "Crystal Palace FC",
      "short": "Crystal Palace",
      "tla": "CRY",
      "crest": "https://crests.football-data.org/354.png",
-     "played": 15,
+     "played": 16,
      "won": 3,
-     "drawn": 2,
+     "drawn": 3,
      "lost": 10,
-     "gf": 20,
-     "ga": 36,
+     "gf": 22,
+     "ga": 38,
      "gd": -16,
+     "points": 12
+    },
+    {
+     "position": 19,
+     "team": "Ipswich Town FC",
+     "short": "Ipswich Town",
+     "tla": "IPS",
+     "crest": "https://crests.football-data.org/349.png",
+     "played": 16,
+     "won": 3,
+     "drawn": 3,
+     "lost": 10,
+     "gf": 18,
+     "ga": 35,
+     "gd": -17,
+     "points": 12
+    },
+    {
+     "position": 20,
+     "team": "Manchester United FC",
+     "short": "Man United",
+     "tla": "MUN",
+     "crest": "https://crests.football-data.org/66.png",
+     "played": 16,
+     "won": 2,
+     "drawn": 5,
+     "lost": 9,
+     "gf": 21,
+     "ga": 35,
+     "gd": -14,
      "points": 11
     }
    ]
   }
  ],
  "recent": [
+  {
+   "date_utc": "2026-12-20T14:00:00Z",
+   "home": "Brighton & Hove Albion FC",
+   "away": "Ipswich Town FC",
+   "home_crest": "https://crests.football-data.org/397.png",
+   "away_crest": "https://crests.football-data.org/349.png",
+   "home_score": 4,
+   "away_score": 0,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-20T14:00:00Z",
+   "home": "Nottingham Forest FC",
+   "away": "Everton FC",
+   "home_crest": "https://crests.football-data.org/351.png",
+   "away_crest": "https://crests.football-data.org/62.png",
+   "home_score": 2,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-20T14:00:00Z",
+   "home": "Sunderland AFC",
+   "away": "Crystal Palace FC",
+   "home_crest": "https://crests.football-data.org/71.png",
+   "away_crest": "https://crests.football-data.org/354.png",
+   "home_score": 2,
+   "away_score": 2,
+   "status": "finished"
+  },
   {
    "date_utc": "2026-12-19T17:30:00Z",
    "home": "Liverpool FC",
@@ -405,79 +435,9 @@
    "home_score": 2,
    "away_score": 2,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-13T14:00:00Z",
-   "home": "Brighton & Hove Albion FC",
-   "away": "Everton FC",
-   "home_crest": "https://crests.football-data.org/397.png",
-   "away_crest": "https://crests.football-data.org/62.png",
-   "home_score": 2,
-   "away_score": 1,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-13T14:00:00Z",
-   "home": "Arsenal FC",
-   "away": "AFC Bournemouth",
-   "home_crest": "https://crests.football-data.org/57.png",
-   "away_crest": "https://crests.football-data.org/bournemouth.png",
-   "home_score": 4,
-   "away_score": 1,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-12T17:30:00Z",
-   "home": "Manchester City FC",
-   "away": "Chelsea FC",
-   "home_crest": "https://crests.football-data.org/65.png",
-   "away_crest": "https://crests.football-data.org/61.png",
-   "home_score": 3,
-   "away_score": 3,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-20T14:00:00Z",
-   "home": "Brighton & Hove Albion FC",
-   "away": "Ipswich Town FC",
-   "home_crest": "https://crests.football-data.org/397.png",
-   "away_crest": "https://crests.football-data.org/349.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-20T14:00:00Z",
-   "home": "Nottingham Forest FC",
-   "away": "Everton FC",
-   "home_crest": "https://crests.football-data.org/351.png",
-   "away_crest": "https://crests.football-data.org/62.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-20T14:00:00Z",
-   "home": "Sunderland AFC",
-   "away": "Crystal Palace FC",
-   "home_crest": "https://crests.football-data.org/71.png",
-   "away_crest": "https://crests.football-data.org/354.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-20T16:30:00Z",
-   "home": "Arsenal FC",
-   "away": "Manchester United FC",
-   "home_crest": "https://crests.football-data.org/57.png",
-   "away_crest": "https://crests.football-data.org/66.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-21T20:00:00Z",
    "home": "Chelsea FC",
@@ -557,6 +517,46 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-27T14:00:00Z",
+   "home": "Coventry City FC",
+   "away": "Chelsea FC",
+   "home_crest": "https://crests.football-data.org/1076.png",
+   "away_crest": "https://crests.football-data.org/61.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-27T16:30:00Z",
+   "home": "Manchester United FC",
+   "away": "Nottingham Forest FC",
+   "home_crest": "https://crests.football-data.org/66.png",
+   "away_crest": "https://crests.football-data.org/351.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-27T19:00:00Z",
+   "home": "Crystal Palace FC",
+   "away": "Arsenal FC",
+   "home_crest": "https://crests.football-data.org/354.png",
+   "away_crest": "https://crests.football-data.org/57.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-29T19:30:00Z",
+   "home": "Hull City AFC",
+   "away": "Leeds United FC",
+   "home_crest": "https://crests.football-data.org/322.png",
+   "away_crest": "https://crests.football-data.org/341.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -564,9 +564,17 @@
    "player": "Erling Haaland",
    "team": "Man City",
    "crest": "https://crests.football-data.org/65.png",
-   "goals": 13,
+   "goals": 15,
    "assists": null,
-   "played": 15
+   "played": 16
+  },
+  {
+   "player": "Dominic Calvert-Lewin",
+   "team": "Leeds United",
+   "crest": "https://crests.football-data.org/341.png",
+   "goals": 9,
+   "assists": 2,
+   "played": 16
   },
   {
    "player": "Nicolas Jackson",
@@ -577,12 +585,20 @@
    "played": 14
   },
   {
+   "player": "Harvey Barnes",
+   "team": "Newcastle",
+   "crest": "https://crests.football-data.org/67.png",
+   "goals": 8,
+   "assists": 3,
+   "played": 16
+  },
+  {
    "player": "Thierno Barry",
    "team": "Everton",
    "crest": "https://crests.football-data.org/62.png",
    "goals": 7,
    "assists": 2,
-   "played": 15
+   "played": 16
   },
   {
    "player": "Alexander Isak",
@@ -590,15 +606,15 @@
    "crest": "https://crests.football-data.org/64.png",
    "goals": 7,
    "assists": null,
-   "played": 14
+   "played": 15
   },
   {
-   "player": "Dominic Calvert-Lewin",
-   "team": "Leeds United",
-   "crest": "https://crests.football-data.org/341.png",
+   "player": "Bruno Fernandes",
+   "team": "Man United",
+   "crest": "https://crests.football-data.org/66.png",
    "goals": 7,
-   "assists": 2,
-   "played": 15
+   "assists": 4,
+   "played": 16
   },
   {
    "player": "Oliver McBurnie",
@@ -609,39 +625,23 @@
    "played": 14
   },
   {
+   "player": "Kai Havertz",
+   "team": "Arsenal",
+   "crest": "https://crests.football-data.org/57.png",
+   "goals": 6,
+   "assists": 1,
+   "played": 16
+  },
+  {
    "player": "Marcus Tavernier",
    "team": "Bournemouth",
    "crest": "https://crests.football-data.org/bournemouth.png",
    "goals": 6,
    "assists": 1,
-   "played": 15
-  },
-  {
-   "player": "Morgan Rogers",
-   "team": "Chelsea",
-   "crest": "https://crests.football-data.org/61.png",
-   "goals": 6,
-   "assists": 2,
-   "played": 15
-  },
-  {
-   "player": "Harvey Barnes",
-   "team": "Newcastle",
-   "crest": "https://crests.football-data.org/67.png",
-   "goals": 6,
-   "assists": 2,
-   "played": 15
-  },
-  {
-   "player": "Alysson",
-   "team": "Aston Villa",
-   "crest": "https://crests.football-data.org/58.png",
-   "goals": 6,
-   "assists": null,
-   "played": 14
+   "played": 16
   }
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-20T13:39:59Z"
+ "updated_at": "2026-12-20T18:13:12Z"
 }

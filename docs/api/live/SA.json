@@ -48,14 +48,14 @@
      "short": "Milan",
      "tla": "MIL",
      "crest": "https://crests.football-data.org/98.png",
-     "played": 15,
+     "played": 16,
      "won": 10,
-     "drawn": 4,
+     "drawn": 5,
      "lost": 1,
-     "gf": 31,
-     "ga": 15,
+     "gf": 32,
+     "ga": 16,
      "gd": 16,
-     "points": 34
+     "points": 35
     },
     {
      "position": 4,
@@ -63,13 +63,13 @@
      "short": "Roma",
      "tla": "ROM",
      "crest": "https://crests.football-data.org/100.png",
-     "played": 15,
+     "played": 16,
      "won": 10,
      "drawn": 3,
-     "lost": 2,
+     "lost": 3,
      "gf": 41,
-     "ga": 14,
-     "gd": 27,
+     "ga": 17,
+     "gd": 24,
      "points": 33
     },
     {
@@ -78,17 +78,32 @@
      "short": "Como 1907",
      "tla": "COM",
      "crest": "https://crests.football-data.org/7397.png",
-     "played": 15,
+     "played": 16,
      "won": 10,
-     "drawn": 2,
+     "drawn": 3,
      "lost": 3,
-     "gf": 25,
-     "ga": 13,
+     "gf": 26,
+     "ga": 14,
      "gd": 12,
-     "points": 32
+     "points": 33
     },
     {
      "position": 6,
+     "team": "Juventus FC",
+     "short": "Juventus",
+     "tla": "JUV",
+     "crest": "https://crests.football-data.org/109.png",
+     "played": 16,
+     "won": 8,
+     "drawn": 3,
+     "lost": 5,
+     "gf": 27,
+     "ga": 17,
+     "gd": 10,
+     "points": 27
+    },
+    {
+     "position": 7,
      "team": "Frosinone Calcio",
      "short": "Frosinone",
      "tla": "FRO",
@@ -103,34 +118,19 @@
      "points": 27
     },
     {
-     "position": 7,
-     "team": "Juventus FC",
-     "short": "Juventus",
-     "tla": "JUV",
-     "crest": "https://crests.football-data.org/109.png",
-     "played": 15,
-     "won": 7,
-     "drawn": 3,
-     "lost": 5,
-     "gf": 24,
-     "ga": 17,
-     "gd": 7,
-     "points": 24
-    },
-    {
      "position": 8,
      "team": "Bologna FC 1909",
      "short": "Bologna",
      "tla": "BOL",
      "crest": "https://crests.football-data.org/103.png",
-     "played": 15,
-     "won": 6,
+     "played": 16,
+     "won": 7,
      "drawn": 4,
      "lost": 5,
-     "gf": 19,
-     "ga": 17,
-     "gd": 2,
-     "points": 22
+     "gf": 22,
+     "ga": 18,
+     "gd": 4,
+     "points": 25
     },
     {
      "position": 9,
@@ -164,66 +164,81 @@
     },
     {
      "position": 11,
-     "team": "Genoa CFC",
-     "short": "Genoa",
-     "tla": "GEN",
-     "crest": "https://crests.football-data.org/107.png",
-     "played": 15,
-     "won": 5,
-     "drawn": 2,
-     "lost": 8,
-     "gf": 15,
-     "ga": 25,
-     "gd": -10,
-     "points": 17
-    },
-    {
-     "position": 12,
-     "team": "Cagliari Calcio",
-     "short": "Cagliari",
-     "tla": "CAG",
-     "crest": "https://crests.football-data.org/104.png",
-     "played": 15,
-     "won": 5,
-     "drawn": 2,
-     "lost": 8,
-     "gf": 11,
-     "ga": 21,
-     "gd": -10,
-     "points": 17
-    },
-    {
-     "position": 13,
      "team": "Torino FC",
      "short": "Torino",
      "tla": "TOR",
      "crest": "https://crests.football-data.org/586.png",
-     "played": 15,
-     "won": 4,
+     "played": 16,
+     "won": 5,
      "drawn": 4,
      "lost": 7,
-     "gf": 21,
+     "gf": 22,
      "ga": 25,
-     "gd": -4,
-     "points": 16
+     "gd": -3,
+     "points": 19
     },
     {
-     "position": 14,
+     "position": 12,
      "team": "AC Monza",
      "short": "Monza",
      "tla": "MON",
      "crest": "https://crests.football-data.org/5911.png",
-     "played": 15,
-     "won": 5,
+     "played": 16,
+     "won": 6,
      "drawn": 1,
      "lost": 9,
-     "gf": 24,
-     "ga": 30,
-     "gd": -6,
-     "points": 16
+     "gf": 26,
+     "ga": 31,
+     "gd": -5,
+     "points": 19
+    },
+    {
+     "position": 13,
+     "team": "Genoa CFC",
+     "short": "Genoa",
+     "tla": "GEN",
+     "crest": "https://crests.football-data.org/107.png",
+     "played": 16,
+     "won": 5,
+     "drawn": 3,
+     "lost": 8,
+     "gf": 15,
+     "ga": 25,
+     "gd": -10,
+     "points": 18
+    },
+    {
+     "position": 14,
+     "team": "Cagliari Calcio",
+     "short": "Cagliari",
+     "tla": "CAG",
+     "crest": "https://crests.football-data.org/104.png",
+     "played": 16,
+     "won": 5,
+     "drawn": 2,
+     "lost": 9,
+     "gf": 11,
+     "ga": 22,
+     "gd": -11,
+     "points": 17
     },
     {
      "position": 15,
+     "team": "US Sassuolo Calcio",
+     "short": "Sassuolo",
+     "tla": "SAS",
+     "crest": "https://crests.football-data.org/471.png",
+     "played": 16,
+     "won": 4,
+     "drawn": 3,
+     "lost": 9,
+     "gf": 22,
+     "ga": 34,
+     "gd": -12,
+     "points": 15
+    },
+    {
+     "position": 16,
      "team": "US Lecce",
      "short": "Lecce",
      "tla": "USL",
@@ -238,63 +253,48 @@
      "points": 13
     },
     {
-     "position": 16,
+     "position": 17,
      "team": "ACF Fiorentina",
      "short": "Fiorentina",
      "tla": "FIO",
      "crest": "https://crests.football-data.org/99.png",
-     "played": 15,
+     "played": 16,
      "won": 3,
      "drawn": 3,
-     "lost": 9,
-     "gf": 20,
-     "ga": 31,
-     "gd": -11,
-     "points": 12
-    },
-    {
-     "position": 17,
-     "team": "US Sassuolo Calcio",
-     "short": "Sassuolo",
-     "tla": "SAS",
-     "crest": "https://crests.football-data.org/471.png",
-     "played": 15,
-     "won": 3,
-     "drawn": 3,
-     "lost": 9,
-     "gf": 18,
-     "ga": 33,
-     "gd": -15,
+     "lost": 10,
+     "gf": 21,
+     "ga": 34,
+     "gd": -13,
      "points": 12
     },
     {
      "position": 18,
-     "team": "Parma Calcio 1913",
-     "short": "Parma",
-     "tla": "PAR",
-     "crest": "https://crests.football-data.org/112.png",
-     "played": 15,
-     "won": 3,
-     "drawn": 2,
-     "lost": 10,
-     "gf": 11,
-     "ga": 26,
-     "gd": -15,
-     "points": 11
-    },
-    {
-     "position": 19,
      "team": "Venezia FC",
      "short": "Venezia FC",
      "tla": "VEN",
      "crest": "https://crests.football-data.org/454.png",
-     "played": 15,
+     "played": 16,
      "won": 3,
      "drawn": 2,
-     "lost": 10,
-     "gf": 10,
-     "ga": 26,
-     "gd": -16,
+     "lost": 11,
+     "gf": 11,
+     "ga": 28,
+     "gd": -17,
+     "points": 11
+    },
+    {
+     "position": 19,
+     "team": "Parma Calcio 1913",
+     "short": "Parma",
+     "tla": "PAR",
+     "crest": "https://crests.football-data.org/112.png",
+     "played": 16,
+     "won": 3,
+     "drawn": 2,
+     "lost": 11,
+     "gf": 12,
+     "ga": 30,
+     "gd": -18,
      "points": 11
     },
     {
@@ -303,19 +303,39 @@
      "short": "Udinese",
      "tla": "UDI",
      "crest": "https://crests.football-data.org/115.png",
-     "played": 15,
+     "played": 16,
      "won": 2,
-     "drawn": 3,
+     "drawn": 4,
      "lost": 10,
      "gf": 16,
      "ga": 33,
      "gd": -17,
-     "points": 9
+     "points": 10
     }
    ]
   }
  ],
  "recent": [
+  {
+   "date_utc": "2026-12-20T14:00:00Z",
+   "home": "Torino FC",
+   "away": "Cagliari Calcio",
+   "home_crest": "https://crests.football-data.org/586.png",
+   "away_crest": "https://crests.football-data.org/104.png",
+   "home_score": 1,
+   "away_score": 0,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-20T14:00:00Z",
+   "home": "Venezia FC",
+   "away": "AC Monza",
+   "home_crest": "https://crests.football-data.org/454.png",
+   "away_crest": "https://crests.football-data.org/5911.png",
+   "home_score": 1,
+   "away_score": 2,
+   "status": "finished"
+  },
   {
    "date_utc": "2026-12-20T11:30:00Z",
    "home": "ACF Fiorentina",
@@ -415,59 +435,9 @@
    "home_score": 1,
    "away_score": 0,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-13T14:00:00Z",
-   "home": "FC Internazionale Milano",
-   "away": "Torino FC",
-   "home_crest": "https://crests.football-data.org/108.png",
-   "away_crest": "https://crests.football-data.org/586.png",
-   "home_score": 3,
-   "away_score": 3,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-13T11:30:00Z",
-   "home": "SS Lazio",
-   "away": "AS Roma",
-   "home_crest": "https://crests.football-data.org/110.png",
-   "away_crest": "https://crests.football-data.org/100.png",
-   "home_score": 2,
-   "away_score": 1,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-20T14:00:00Z",
-   "home": "Torino FC",
-   "away": "Cagliari Calcio",
-   "home_crest": "https://crests.football-data.org/586.png",
-   "away_crest": "https://crests.football-data.org/104.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-20T14:00:00Z",
-   "home": "Venezia FC",
-   "away": "AC Monza",
-   "home_crest": "https://crests.football-data.org/454.png",
-   "away_crest": "https://crests.football-data.org/5911.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-20T17:00:00Z",
-   "home": "Genoa CFC",
-   "away": "Udinese Calcio",
-   "home_crest": "https://crests.football-data.org/107.png",
-   "away_crest": "https://crests.football-data.org/115.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-20T19:45:00Z",
    "home": "Atalanta BC",
@@ -557,6 +527,36 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-03T17:00:00Z",
+   "home": "Parma Calcio 1913",
+   "away": "SSC Napoli",
+   "home_crest": "https://crests.football-data.org/112.png",
+   "away_crest": "https://crests.football-data.org/113.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-03T19:45:00Z",
+   "home": "Bologna FC 1909",
+   "away": "Juventus FC",
+   "home_crest": "https://crests.football-data.org/103.png",
+   "away_crest": "https://crests.football-data.org/109.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-05T17:30:00Z",
+   "home": "Genoa CFC",
+   "away": "AC Monza",
+   "home_crest": "https://crests.football-data.org/107.png",
+   "away_crest": "https://crests.football-data.org/5911.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -566,15 +566,15 @@
    "crest": "https://crests.football-data.org/100.png",
    "goals": 14,
    "assists": 3,
-   "played": 14
+   "played": 15
   },
   {
    "player": "Gustavo Varela",
    "team": "Monza",
    "crest": "https://crests.football-data.org/5911.png",
-   "goals": 12,
+   "goals": 13,
    "assists": 1,
-   "played": 14
+   "played": 15
   },
   {
    "player": "Nikola Krstović",
@@ -614,7 +614,15 @@
    "crest": "https://crests.football-data.org/7397.png",
    "goals": 7,
    "assists": 1,
-   "played": 15
+   "played": 16
+  },
+  {
+   "player": "Mateo Pellegrino",
+   "team": "Fiorentina",
+   "crest": "https://crests.football-data.org/99.png",
+   "goals": 7,
+   "assists": null,
+   "played": 16
   },
   {
    "player": "Lautaro Martínez",
@@ -631,17 +639,9 @@
    "goals": 7,
    "assists": 5,
    "played": 16
-  },
-  {
-   "player": "Alphadjo Cisse",
-   "team": "Milan",
-   "crest": "https://crests.football-data.org/98.png",
-   "goals": 6,
-   "assists": null,
-   "played": 15
   }
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-20T13:39:59Z"
+ "updated_at": "2026-12-20T18:13:12Z"
 }

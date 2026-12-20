@@ -7,7 +7,7 @@
   "start": "2026-08-08",
   "end": "2027-05-16"
  },
- "matches_played_by_leaders": 14,
+ "matches_played_by_leaders": 15,
  "tables": [
   {
    "group": null,
@@ -74,21 +74,36 @@
     },
     {
      "position": 5,
+     "team": "Gil Vicente FC",
+     "short": "Gil Vicente",
+     "tla": "GIL",
+     "crest": "https://crests.football-data.org/5533.png",
+     "played": 15,
+     "won": 7,
+     "drawn": 3,
+     "lost": 5,
+     "gf": 15,
+     "ga": 14,
+     "gd": 1,
+     "points": 24
+    },
+    {
+     "position": 6,
      "team": "FC Arouca",
      "short": "Arouca",
      "tla": "FCA",
      "crest": "https://crests.football-data.org/712.png",
-     "played": 14,
+     "played": 15,
      "won": 6,
-     "drawn": 4,
+     "drawn": 5,
      "lost": 4,
-     "gf": 16,
-     "ga": 12,
+     "gf": 17,
+     "ga": 13,
      "gd": 4,
-     "points": 22
+     "points": 23
     },
     {
-     "position": 6,
+     "position": 7,
      "team": "Sporting Clube de Braga",
      "short": "Braga",
      "tla": "SCB",
@@ -100,21 +115,6 @@
      "gf": 19,
      "ga": 17,
      "gd": 2,
-     "points": 21
-    },
-    {
-     "position": 7,
-     "team": "Gil Vicente FC",
-     "short": "Gil Vicente",
-     "tla": "GIL",
-     "crest": "https://crests.football-data.org/5533.png",
-     "played": 14,
-     "won": 6,
-     "drawn": 3,
-     "lost": 5,
-     "gf": 14,
-     "ga": 14,
-     "gd": 0,
      "points": 21
     },
     {
@@ -138,13 +138,13 @@
      "short": "Alverca",
      "tla": "ALV",
      "crest": "https://crests.football-data.org/7822.png",
-     "played": 14,
+     "played": 15,
      "won": 5,
      "drawn": 3,
-     "lost": 6,
+     "lost": 7,
      "gf": 21,
-     "ga": 20,
-     "gd": 1,
+     "ga": 21,
+     "gd": 0,
      "points": 18
     },
     {
@@ -168,14 +168,14 @@
      "short": "CD Nacional",
      "tla": "CDN",
      "crest": "https://crests.football-data.org/5529.png",
-     "played": 14,
+     "played": 15,
      "won": 5,
-     "drawn": 1,
+     "drawn": 2,
      "lost": 8,
-     "gf": 14,
-     "ga": 24,
+     "gf": 15,
+     "ga": 25,
      "gd": -10,
-     "points": 16
+     "points": 17
     },
     {
      "position": 12,
@@ -183,17 +183,32 @@
      "short": "Moreirense",
      "tla": "MOR",
      "crest": "https://crests.football-data.org/583.png",
-     "played": 14,
+     "played": 15,
      "won": 4,
-     "drawn": 3,
+     "drawn": 4,
      "lost": 7,
-     "gf": 17,
-     "ga": 26,
+     "gf": 18,
+     "ga": 27,
      "gd": -9,
-     "points": 15
+     "points": 16
     },
     {
      "position": 13,
+     "team": "CF Estrela da Amadora",
+     "short": "Amadora",
+     "tla": "AMA",
+     "crest": "https://crests.football-data.org/9136.png",
+     "played": 15,
+     "won": 3,
+     "drawn": 6,
+     "lost": 6,
+     "gf": 21,
+     "ga": 26,
+     "gd": -5,
+     "points": 15
+    },
+    {
+     "position": 14,
      "team": "Vitória SC",
      "short": "Vitória SC",
      "tla": "GUI",
@@ -205,21 +220,6 @@
      "gf": 14,
      "ga": 14,
      "gd": 0,
-     "points": 14
-    },
-    {
-     "position": 14,
-     "team": "CF Estrela da Amadora",
-     "short": "Amadora",
-     "tla": "AMA",
-     "crest": "https://crests.football-data.org/9136.png",
-     "played": 14,
-     "won": 3,
-     "drawn": 5,
-     "lost": 6,
-     "gf": 21,
-     "ga": 26,
-     "gd": -5,
      "points": 14
     },
     {
@@ -243,14 +243,14 @@
      "short": "Casa Pia",
      "tla": "CAS",
      "crest": "https://crests.football-data.org/6618.png",
-     "played": 14,
+     "played": 15,
      "won": 2,
-     "drawn": 4,
+     "drawn": 5,
      "lost": 8,
-     "gf": 9,
-     "ga": 24,
+     "gf": 10,
+     "ga": 25,
      "gd": -15,
-     "points": 10
+     "points": 11
     },
     {
      "position": 17,
@@ -258,14 +258,14 @@
      "short": "Marítimo",
      "tla": "CSM",
      "crest": "https://crests.football-data.org/5575.png",
-     "played": 13,
+     "played": 14,
      "won": 2,
-     "drawn": 2,
+     "drawn": 3,
      "lost": 9,
      "gf": 13,
      "ga": 28,
      "gd": -15,
-     "points": 8
+     "points": 9
     },
     {
      "position": 18,
@@ -286,6 +286,16 @@
   }
  ],
  "recent": [
+  {
+   "date_utc": "2026-12-20T15:30:00Z",
+   "home": "CD Nacional",
+   "away": "Moreirense FC",
+   "home_crest": "https://crests.football-data.org/5529.png",
+   "away_crest": "https://crests.football-data.org/583.png",
+   "home_score": 1,
+   "away_score": 1,
+   "status": "finished"
+  },
   {
    "date_utc": "2026-12-19T20:30:00Z",
    "home": "FC Arouca",
@@ -395,39 +405,9 @@
    "home_score": 1,
    "away_score": 1,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-07T20:15:00Z",
-   "home": "FC Alverca",
-   "away": "Moreirense FC",
-   "home_crest": "https://crests.football-data.org/7822.png",
-   "away_crest": "https://crests.football-data.org/583.png",
-   "home_score": 4,
-   "away_score": 2,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-20T15:30:00Z",
-   "home": "CD Nacional",
-   "away": "Moreirense FC",
-   "home_crest": "https://crests.football-data.org/5529.png",
-   "away_crest": "https://crests.football-data.org/583.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-20T18:00:00Z",
-   "home": "CF Estrela da Amadora",
-   "away": "CS Marítimo",
-   "home_crest": "https://crests.football-data.org/9136.png",
-   "away_crest": "https://crests.football-data.org/5575.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-20T20:30:00Z",
    "home": "CD Santa Clara",
@@ -527,6 +507,26 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-29T20:45:00Z",
+   "home": "Sport Lisboa e Benfica",
+   "away": "Sporting Clube de Portugal",
+   "home_crest": "https://crests.football-data.org/1903.png",
+   "away_crest": "https://crests.football-data.org/498.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-30T20:15:00Z",
+   "home": "GD Estoril Praia",
+   "away": "FC Alverca",
+   "home_crest": "https://crests.football-data.org/582.png",
+   "away_crest": "https://crests.football-data.org/7822.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -555,19 +555,19 @@
    "played": 14
   },
   {
+   "player": "Barbero",
+   "team": "Arouca",
+   "crest": "https://crests.football-data.org/712.png",
+   "goals": 8,
+   "assists": null,
+   "played": 15
+  },
+  {
    "player": "Gianluca Prestianni",
    "team": "SL Benfica",
    "crest": "https://crests.football-data.org/1903.png",
    "goals": 8,
    "assists": 4,
-   "played": 14
-  },
-  {
-   "player": "Barbero",
-   "team": "Arouca",
-   "crest": "https://crests.football-data.org/712.png",
-   "goals": 7,
-   "assists": null,
    "played": 14
   },
   {
@@ -600,7 +600,7 @@
    "crest": "https://crests.football-data.org/7822.png",
    "goals": 6,
    "assists": null,
-   "played": 10
+   "played": 11
   },
   {
    "player": "Rodrigo Zalazar",
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-20T13:39:59Z"
+ "updated_at": "2026-12-20T18:13:12Z"
 }
