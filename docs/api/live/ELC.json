@@ -377,116 +377,6 @@
  ],
  "recent": [
   {
-   "date_utc": "2026-12-19T15:00:00Z",
-   "home": "Middlesbrough FC",
-   "away": "Portsmouth FC",
-   "home_crest": "https://crests.football-data.org/343.png",
-   "away_crest": "https://crests.football-data.org/325.png",
-   "home_score": 1,
-   "away_score": 0,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-19T15:00:00Z",
-   "home": "Norwich City FC",
-   "away": "Wolverhampton Wanderers FC",
-   "home_crest": "https://crests.football-data.org/68.png",
-   "away_crest": "https://crests.football-data.org/76.png",
-   "home_score": 3,
-   "away_score": 1,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-19T15:00:00Z",
-   "home": "Burnley FC",
-   "away": "Stoke City FC",
-   "home_crest": "https://crests.football-data.org/328.png",
-   "away_crest": "https://crests.football-data.org/70.png",
-   "home_score": 3,
-   "away_score": 3,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-19T15:00:00Z",
-   "home": "Derby County FC",
-   "away": "Lincoln City FC",
-   "home_crest": "https://crests.football-data.org/342.png",
-   "away_crest": "https://crests.football-data.org/1126.png",
-   "home_score": 1,
-   "away_score": 1,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-19T15:00:00Z",
-   "home": "Wrexham AFC",
-   "away": "Queens Park Rangers FC",
-   "home_crest": "https://crests.football-data.org/404.png",
-   "away_crest": "https://crests.football-data.org/69.png",
-   "home_score": 2,
-   "away_score": 1,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-19T15:00:00Z",
-   "home": "Southampton FC",
-   "away": "Blackburn Rovers FC",
-   "home_crest": "https://crests.football-data.org/340.png",
-   "away_crest": "https://crests.football-data.org/59.png",
-   "home_score": 3,
-   "away_score": 2,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-19T12:30:00Z",
-   "home": "Bristol City FC",
-   "away": "Cardiff City FC",
-   "home_crest": "https://crests.football-data.org/387.png",
-   "away_crest": "https://crests.football-data.org/715.png",
-   "home_score": 1,
-   "away_score": 4,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-19T12:30:00Z",
-   "home": "Millwall FC",
-   "away": "Charlton Athletic FC",
-   "home_crest": "https://crests.football-data.org/384.png",
-   "away_crest": "https://crests.football-data.org/348.png",
-   "home_score": 1,
-   "away_score": 1,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-19T12:30:00Z",
-   "home": "Birmingham City FC",
-   "away": "West Ham United FC",
-   "home_crest": "https://crests.football-data.org/332.png",
-   "away_crest": "https://crests.football-data.org/563.png",
-   "home_score": 0,
-   "away_score": 2,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-19T12:30:00Z",
-   "home": "Swansea City AFC",
-   "away": "Preston North End FC",
-   "home_crest": "https://crests.football-data.org/72.png",
-   "away_crest": "https://crests.football-data.org/1081.png",
-   "home_score": 1,
-   "away_score": 1,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-19T12:30:00Z",
-   "home": "Watford FC",
-   "away": "Bolton Wanderers FC",
-   "home_crest": "https://crests.football-data.org/346.png",
-   "away_crest": "https://crests.football-data.org/60.png",
-   "home_score": 3,
-   "away_score": 2,
-   "status": "finished"
-  },
-  {
    "date_utc": "2026-12-18T20:00:00Z",
    "home": "West Bromwich Albion FC",
    "away": "Sheffield United FC",
@@ -495,125 +385,235 @@
    "home_score": 2,
    "away_score": 0,
    "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-13T14:00:00Z",
+   "home": "Lincoln City FC",
+   "away": "Norwich City FC",
+   "home_crest": "https://crests.football-data.org/1126.png",
+   "away_crest": "https://crests.football-data.org/68.png",
+   "home_score": 2,
+   "away_score": 2,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T15:00:00Z",
+   "home": "Charlton Athletic FC",
+   "away": "Swansea City AFC",
+   "home_crest": "https://crests.football-data.org/348.png",
+   "away_crest": "https://crests.football-data.org/72.png",
+   "home_score": 1,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T15:00:00Z",
+   "home": "West Ham United FC",
+   "away": "Bristol City FC",
+   "home_crest": "https://crests.football-data.org/563.png",
+   "away_crest": "https://crests.football-data.org/387.png",
+   "home_score": 2,
+   "away_score": 0,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T15:00:00Z",
+   "home": "Blackburn Rovers FC",
+   "away": "Derby County FC",
+   "home_crest": "https://crests.football-data.org/59.png",
+   "away_crest": "https://crests.football-data.org/342.png",
+   "home_score": 0,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T15:00:00Z",
+   "home": "Portsmouth FC",
+   "away": "Birmingham City FC",
+   "home_crest": "https://crests.football-data.org/325.png",
+   "away_crest": "https://crests.football-data.org/332.png",
+   "home_score": 0,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T15:00:00Z",
+   "home": "Sheffield United FC",
+   "away": "Burnley FC",
+   "home_crest": "https://crests.football-data.org/356.png",
+   "away_crest": "https://crests.football-data.org/328.png",
+   "home_score": 3,
+   "away_score": 0,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T15:00:00Z",
+   "home": "Wolverhampton Wanderers FC",
+   "away": "Millwall FC",
+   "home_crest": "https://crests.football-data.org/76.png",
+   "away_crest": "https://crests.football-data.org/384.png",
+   "home_score": 1,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T15:00:00Z",
+   "home": "Cardiff City FC",
+   "away": "Southampton FC",
+   "home_crest": "https://crests.football-data.org/715.png",
+   "away_crest": "https://crests.football-data.org/340.png",
+   "home_score": 4,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T12:30:00Z",
+   "home": "Preston North End FC",
+   "away": "Middlesbrough FC",
+   "home_crest": "https://crests.football-data.org/1081.png",
+   "away_crest": "https://crests.football-data.org/343.png",
+   "home_score": 1,
+   "away_score": 3,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T12:30:00Z",
+   "home": "Queens Park Rangers FC",
+   "away": "Watford FC",
+   "home_crest": "https://crests.football-data.org/69.png",
+   "away_crest": "https://crests.football-data.org/346.png",
+   "home_score": 3,
+   "away_score": 2,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T12:30:00Z",
+   "home": "Stoke City FC",
+   "away": "West Bromwich Albion FC",
+   "home_crest": "https://crests.football-data.org/70.png",
+   "away_crest": "https://crests.football-data.org/74.png",
+   "home_score": 1,
+   "away_score": 0,
+   "status": "finished"
   }
  ],
  "upcoming": [
+  {
+   "date_utc": "2026-12-19T12:30:00Z",
+   "home": "Bristol City FC",
+   "away": "Cardiff City FC",
+   "home_crest": "https://crests.football-data.org/387.png",
+   "away_crest": "https://crests.football-data.org/715.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-19T12:30:00Z",
+   "home": "Millwall FC",
+   "away": "Charlton Athletic FC",
+   "home_crest": "https://crests.football-data.org/384.png",
+   "away_crest": "https://crests.football-data.org/348.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-19T12:30:00Z",
+   "home": "Birmingham City FC",
+   "away": "West Ham United FC",
+   "home_crest": "https://crests.football-data.org/332.png",
+   "away_crest": "https://crests.football-data.org/563.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-19T12:30:00Z",
+   "home": "Swansea City AFC",
+   "away": "Preston North End FC",
+   "home_crest": "https://crests.football-data.org/72.png",
+   "away_crest": "https://crests.football-data.org/1081.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-19T12:30:00Z",
+   "home": "Watford FC",
+   "away": "Bolton Wanderers FC",
+   "home_crest": "https://crests.football-data.org/346.png",
+   "away_crest": "https://crests.football-data.org/60.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-19T15:00:00Z",
+   "home": "Middlesbrough FC",
+   "away": "Portsmouth FC",
+   "home_crest": "https://crests.football-data.org/343.png",
+   "away_crest": "https://crests.football-data.org/325.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-19T15:00:00Z",
+   "home": "Norwich City FC",
+   "away": "Wolverhampton Wanderers FC",
+   "home_crest": "https://crests.football-data.org/68.png",
+   "away_crest": "https://crests.football-data.org/76.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-19T15:00:00Z",
+   "home": "Burnley FC",
+   "away": "Stoke City FC",
+   "home_crest": "https://crests.football-data.org/328.png",
+   "away_crest": "https://crests.football-data.org/70.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-19T15:00:00Z",
+   "home": "Derby County FC",
+   "away": "Lincoln City FC",
+   "home_crest": "https://crests.football-data.org/342.png",
+   "away_crest": "https://crests.football-data.org/1126.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-19T15:00:00Z",
+   "home": "Wrexham AFC",
+   "away": "Queens Park Rangers FC",
+   "home_crest": "https://crests.football-data.org/404.png",
+   "away_crest": "https://crests.football-data.org/69.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-19T15:00:00Z",
+   "home": "Southampton FC",
+   "away": "Blackburn Rovers FC",
+   "home_crest": "https://crests.football-data.org/340.png",
+   "away_crest": "https://crests.football-data.org/59.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
   {
    "date_utc": "2026-12-26T12:30:00Z",
    "home": "Bolton Wanderers FC",
    "away": "Burnley FC",
    "home_crest": "https://crests.football-data.org/60.png",
    "away_crest": "https://crests.football-data.org/328.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-26T12:30:00Z",
-   "home": "Sheffield United FC",
-   "away": "Middlesbrough FC",
-   "home_crest": "https://crests.football-data.org/356.png",
-   "away_crest": "https://crests.football-data.org/343.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-26T15:00:00Z",
-   "home": "Portsmouth FC",
-   "away": "Watford FC",
-   "home_crest": "https://crests.football-data.org/325.png",
-   "away_crest": "https://crests.football-data.org/346.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-26T15:00:00Z",
-   "home": "Blackburn Rovers FC",
-   "away": "Birmingham City FC",
-   "home_crest": "https://crests.football-data.org/59.png",
-   "away_crest": "https://crests.football-data.org/332.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-26T15:00:00Z",
-   "home": "West Ham United FC",
-   "away": "Norwich City FC",
-   "home_crest": "https://crests.football-data.org/563.png",
-   "away_crest": "https://crests.football-data.org/68.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-26T15:00:00Z",
-   "home": "Wolverhampton Wanderers FC",
-   "away": "Swansea City AFC",
-   "home_crest": "https://crests.football-data.org/76.png",
-   "away_crest": "https://crests.football-data.org/72.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-26T15:00:00Z",
-   "home": "Queens Park Rangers FC",
-   "away": "Bristol City FC",
-   "home_crest": "https://crests.football-data.org/69.png",
-   "away_crest": "https://crests.football-data.org/387.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-26T15:00:00Z",
-   "home": "Stoke City FC",
-   "away": "Wrexham AFC",
-   "home_crest": "https://crests.football-data.org/70.png",
-   "away_crest": "https://crests.football-data.org/404.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-26T15:00:00Z",
-   "home": "Cardiff City FC",
-   "away": "Millwall FC",
-   "home_crest": "https://crests.football-data.org/715.png",
-   "away_crest": "https://crests.football-data.org/384.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-26T15:00:00Z",
-   "home": "Lincoln City FC",
-   "away": "West Bromwich Albion FC",
-   "home_crest": "https://crests.football-data.org/1126.png",
-   "away_crest": "https://crests.football-data.org/74.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-26T15:00:00Z",
-   "home": "Preston North End FC",
-   "away": "Derby County FC",
-   "home_crest": "https://crests.football-data.org/1081.png",
-   "away_crest": "https://crests.football-data.org/342.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-26T15:00:00Z",
-   "home": "Charlton Athletic FC",
-   "away": "Southampton FC",
-   "home_crest": "https://crests.football-data.org/348.png",
-   "away_crest": "https://crests.football-data.org/340.png",
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
@@ -703,5 +703,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-20T07:28:36Z"
+ "updated_at": "2026-12-20T13:39:59Z"
 }

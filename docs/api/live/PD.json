@@ -489,16 +489,6 @@
    "status": "scheduled"
   },
   {
-   "date_utc": "2026-12-20T13:00:00Z",
-   "home": "Rayo Vallecano de Madrid",
-   "away": "Málaga CF",
-   "home_crest": "https://crests.football-data.org/87.png",
-   "away_crest": "https://crests.football-data.org/84.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
    "date_utc": "2026-12-20T15:15:00Z",
    "home": "RC Celta de Vigo",
    "away": "Club Atlético de Madrid",
@@ -554,6 +544,16 @@
    "away": "Club Atlético de Madrid",
    "home_crest": "https://crests.football-data.org/87.png",
    "away_crest": "https://crests.football-data.org/78.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-02T15:15:00Z",
+   "home": "Levante UD",
+   "away": "Valencia CF",
+   "home_crest": "https://crests.football-data.org/88.png",
+   "away_crest": "https://crests.football-data.org/95.png",
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
@@ -643,5 +643,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-20T07:28:36Z"
+ "updated_at": "2026-12-20T13:39:59Z"
 }
