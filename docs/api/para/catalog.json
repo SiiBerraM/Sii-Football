@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:42:55Z",
+  "updated_at": "2026-12-20T01:37:46Z",
   "sports_count": 2,
   "sports": [
     {
@@ -23,8 +23,8 @@
           "country": "Spain",
           "discipline": null,
           "matches": 396,
-          "finished": 166,
-          "upcoming": 230
+          "finished": 162,
+          "upcoming": 234
         },
         {
           "id": "football:serie-a",
@@ -32,8 +32,8 @@
           "country": "Italy",
           "discipline": null,
           "matches": 392,
-          "finished": 155,
-          "upcoming": 237
+          "finished": 152,
+          "upcoming": 240
         },
         {
           "id": "football:brasileirao-serie-a",

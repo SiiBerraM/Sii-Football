@@ -317,36 +317,6 @@
  ],
  "recent": [
   {
-   "date_utc": "2026-12-19T19:45:00Z",
-   "home": "AS Roma",
-   "away": "Juventus FC",
-   "home_crest": "https://crests.football-data.org/100.png",
-   "away_crest": "https://crests.football-data.org/109.png",
-   "home_score": 0,
-   "away_score": 3,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-19T17:00:00Z",
-   "home": "AC Milan",
-   "away": "Como 1907",
-   "home_crest": "https://crests.football-data.org/98.png",
-   "away_crest": "https://crests.football-data.org/7397.png",
-   "home_score": 1,
-   "away_score": 1,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-19T14:00:00Z",
-   "home": "US Sassuolo Calcio",
-   "away": "Parma Calcio 1913",
-   "home_crest": "https://crests.football-data.org/471.png",
-   "away_crest": "https://crests.football-data.org/112.png",
-   "home_score": 4,
-   "away_score": 1,
-   "status": "finished"
-  },
-  {
    "date_utc": "2026-12-18T19:45:00Z",
    "home": "US Lecce",
    "away": "FC Internazionale Milano",
@@ -435,9 +405,69 @@
    "home_score": 2,
    "away_score": 1,
    "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T17:00:00Z",
+   "home": "US Lecce",
+   "away": "US Sassuolo Calcio",
+   "home_crest": "https://crests.football-data.org/5890.png",
+   "away_crest": "https://crests.football-data.org/471.png",
+   "home_score": 0,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-12T14:00:00Z",
+   "home": "Cagliari Calcio",
+   "away": "Venezia FC",
+   "home_crest": "https://crests.football-data.org/104.png",
+   "away_crest": "https://crests.football-data.org/454.png",
+   "home_score": 0,
+   "away_score": 0,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-11T19:45:00Z",
+   "home": "Udinese Calcio",
+   "away": "Frosinone Calcio",
+   "home_crest": "https://crests.football-data.org/115.png",
+   "away_crest": "https://crests.football-data.org/470.png",
+   "home_score": 2,
+   "away_score": 3,
+   "status": "finished"
   }
  ],
  "upcoming": [
+  {
+   "date_utc": "2026-12-19T14:00:00Z",
+   "home": "US Sassuolo Calcio",
+   "away": "Parma Calcio 1913",
+   "home_crest": "https://crests.football-data.org/471.png",
+   "away_crest": "https://crests.football-data.org/112.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-19T17:00:00Z",
+   "home": "AC Milan",
+   "away": "Como 1907",
+   "home_crest": "https://crests.football-data.org/98.png",
+   "away_crest": "https://crests.football-data.org/7397.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-19T19:45:00Z",
+   "home": "AS Roma",
+   "away": "Juventus FC",
+   "home_crest": "https://crests.football-data.org/100.png",
+   "away_crest": "https://crests.football-data.org/109.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
   {
    "date_utc": "2026-12-20T11:30:00Z",
    "home": "ACF Fiorentina",
@@ -527,36 +557,6 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
-  },
-  {
-   "date_utc": "2027-01-02T19:45:00Z",
-   "home": "AC Monza",
-   "away": "AC Milan",
-   "home_crest": "https://crests.football-data.org/5911.png",
-   "away_crest": "https://crests.football-data.org/98.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2027-01-03T11:30:00Z",
-   "home": "FC Internazionale Milano",
-   "away": "US Sassuolo Calcio",
-   "home_crest": "https://crests.football-data.org/108.png",
-   "away_crest": "https://crests.football-data.org/471.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2027-01-03T14:00:00Z",
-   "home": "Udinese Calcio",
-   "away": "Atalanta BC",
-   "home_crest": "https://crests.football-data.org/115.png",
-   "away_crest": "https://crests.football-data.org/102.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -643,5 +643,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-19T22:42:55Z"
+ "updated_at": "2026-12-20T01:37:47Z"
 }
