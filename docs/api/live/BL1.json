@@ -287,6 +287,36 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-20T18:30:00Z",
+   "home": "FC Schalke 04",
+   "away": "Borussia Mönchengladbach",
+   "home_crest": "https://crests.football-data.org/6.png",
+   "away_crest": "https://crests.football-data.org/18.png",
+   "home_score": 2,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-20T16:30:00Z",
+   "home": "1. FC Union Berlin",
+   "away": "TSG 1899 Hoffenheim",
+   "home_crest": "https://crests.football-data.org/28.png",
+   "away_crest": "https://crests.football-data.org/2.png",
+   "home_score": 1,
+   "away_score": 5,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-20T14:30:00Z",
+   "home": "SC Freiburg",
+   "away": "VfB Stuttgart",
+   "home_crest": "https://crests.football-data.org/17.png",
+   "away_crest": "https://crests.football-data.org/10.png",
+   "home_score": 2,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-19T17:30:00Z",
    "home": "RB Leipzig",
    "away": "Borussia Dortmund",
@@ -375,69 +405,9 @@
    "home_score": 1,
    "away_score": 4,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-12T17:30:00Z",
-   "home": "Borussia Mönchengladbach",
-   "away": "Eintracht Frankfurt",
-   "home_crest": "https://crests.football-data.org/18.png",
-   "away_crest": "https://crests.football-data.org/19.png",
-   "home_score": 2,
-   "away_score": 2,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-12T14:30:00Z",
-   "home": "SC Paderborn 07",
-   "away": "SV 07 Elversberg",
-   "home_crest": "https://crests.football-data.org/29.png",
-   "away_crest": "https://crests.football-data.org/719.png",
-   "home_score": 1,
-   "away_score": 4,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-12T14:30:00Z",
-   "home": "VfB Stuttgart",
-   "away": "1. FC Union Berlin",
-   "home_crest": "https://crests.football-data.org/10.png",
-   "away_crest": "https://crests.football-data.org/28.png",
-   "home_score": 2,
-   "away_score": 1,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-20T14:30:00Z",
-   "home": "SC Freiburg",
-   "away": "VfB Stuttgart",
-   "home_crest": "https://crests.football-data.org/17.png",
-   "away_crest": "https://crests.football-data.org/10.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-20T16:30:00Z",
-   "home": "1. FC Union Berlin",
-   "away": "TSG 1899 Hoffenheim",
-   "home_crest": "https://crests.football-data.org/28.png",
-   "away_crest": "https://crests.football-data.org/2.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-20T18:30:00Z",
-   "home": "FC Schalke 04",
-   "away": "Borussia Mönchengladbach",
-   "home_crest": "https://crests.football-data.org/6.png",
-   "away_crest": "https://crests.football-data.org/18.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2027-01-08T19:30:00Z",
    "home": "Borussia Dortmund",
@@ -527,6 +497,36 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-12T17:30:00Z",
+   "home": "RB Leipzig",
+   "away": "VfB Stuttgart",
+   "home_crest": "https://crests.football-data.org/721.png",
+   "away_crest": "https://crests.football-data.org/10.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-12T19:30:00Z",
+   "home": "1. FSV Mainz 05",
+   "away": "TSG 1899 Hoffenheim",
+   "home_crest": "https://crests.football-data.org/15.png",
+   "away_crest": "https://crests.football-data.org/2.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-12T19:30:00Z",
+   "home": "FC Augsburg",
+   "away": "Borussia Mönchengladbach",
+   "home_crest": "https://crests.football-data.org/16.png",
+   "away_crest": "https://crests.football-data.org/18.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-20T18:13:12Z"
+ "updated_at": "2026-12-20T21:51:46Z"
 }

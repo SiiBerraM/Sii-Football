@@ -317,6 +317,16 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-20T16:30:00Z",
+   "home": "Arsenal FC",
+   "away": "Manchester United FC",
+   "home_crest": "https://crests.football-data.org/57.png",
+   "away_crest": "https://crests.football-data.org/66.png",
+   "home_score": 3,
+   "away_score": 2,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-20T14:00:00Z",
    "home": "Brighton & Hove Albion FC",
    "away": "Ipswich Town FC",
@@ -424,16 +434,6 @@
    "away_crest": "https://crests.football-data.org/58.png",
    "home_score": 0,
    "away_score": 6,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-13T14:00:00Z",
-   "home": "Sunderland AFC",
-   "away": "Nottingham Forest FC",
-   "home_crest": "https://crests.football-data.org/71.png",
-   "away_crest": "https://crests.football-data.org/351.png",
-   "home_score": 2,
-   "away_score": 2,
    "status": "finished"
   }
  ],
@@ -643,5 +643,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-20T18:13:12Z"
+ "updated_at": "2026-12-20T21:51:46Z"
 }
