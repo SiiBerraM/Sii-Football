@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:37:46Z",
+  "updated_at": "2026-12-20T07:28:36Z",
   "sports_count": 2,
   "sports": [
     {
@@ -23,8 +23,8 @@
           "country": "Spain",
           "discipline": null,
           "matches": 396,
-          "finished": 162,
-          "upcoming": 234
+          "finished": 166,
+          "upcoming": 230
         },
         {
           "id": "football:serie-a",
@@ -32,8 +32,8 @@
           "country": "Italy",
           "discipline": null,
           "matches": 392,
-          "finished": 152,
-          "upcoming": 240
+          "finished": 155,
+          "upcoming": 237
         },
         {
           "id": "football:brasileirao-serie-a",
@@ -59,8 +59,8 @@
           "country": "Germany",
           "discipline": null,
           "matches": 320,
-          "finished": 118,
-          "upcoming": 202
+          "finished": 123,
+          "upcoming": 197
         },
         {
           "id": "football:eredivisie",
