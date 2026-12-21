@@ -1,0 +1,2214 @@
+{
+ "project": "Sii-Football",
+ "updated_at": "2026-12-21T12:46:48Z",
+ "attribution": "Leagues, clubs and crests: football-data.org. Names: Wikidata (CC0).",
+ "policy": "Only verified data. No logo is shown unless the provider supplies it for that exact team.",
+ "countries": {
+  "gb-eng": [
+   {
+    "code": "PL",
+    "name": "Premier League",
+    "names": {
+     "en": "Premier League",
+     "ar": "الدوري الإنجليزي الممتاز",
+     "fr": "championnat d'Angleterre de football"
+    },
+    "emblem": "https://crests.football-data.org/PL.png",
+    "season": "2026/2027",
+    "teams": [
+     {
+      "id": 1044,
+      "name": "AFC Bournemouth",
+      "short": "Bournemouth",
+      "names": {
+       "en": "AFC Bournemouth",
+       "ar": "نادي بورنموث",
+       "fr": "AFC Bournemouth",
+       "es": "AFC Bournemouth"
+      },
+      "crest": "https://crests.football-data.org/bournemouth.png"
+     },
+     {
+      "id": 57,
+      "name": "Arsenal FC",
+      "short": "Arsenal",
+      "names": {
+       "en": "Arsenal F.C.",
+       "ar": "نادي آرسنال",
+       "fr": "Arsenal FC",
+       "es": "Arsenal Fútbol Club"
+      },
+      "crest": "https://crests.football-data.org/57.png"
+     },
+     {
+      "id": 58,
+      "name": "Aston Villa FC",
+      "short": "Aston Villa",
+      "names": {
+       "en": "Aston Villa F.C.",
+       "ar": "أستون فيلا",
+       "fr": "Aston Villa FC",
+       "es": "Aston Villa Football Club"
+      },
+      "crest": "https://crests.football-data.org/58.png"
+     },
+     {
+      "id": 402,
+      "name": "Brentford FC",
+      "short": "Brentford",
+      "names": {
+       "en": "Brentford F.C.",
+       "ar": "نادي برينتفورد",
+       "fr": "Brentford FC",
+       "es": "Brentford Football Club"
+      },
+      "crest": "https://crests.football-data.org/402.png"
+     },
+     {
+      "id": 397,
+      "name": "Brighton & Hove Albion FC",
+      "short": "Brighton Hove",
+      "names": {
+       "en": "Brighton & Hove Albion F.C.",
+       "ar": "برايتون أند هوف ألبيون",
+       "fr": "Brighton & Hove",
+       "es": "Brighton & Hove Albion Football Club"
+      },
+      "crest": "https://crests.football-data.org/397.png"
+     },
+     {
+      "id": 61,
+      "name": "Chelsea FC",
+      "short": "Chelsea",
+      "names": {
+       "en": "Chelsea F.C.",
+       "ar": "نادي تشيلسي",
+       "fr": "Chelsea FC",
+       "es": "Chelsea Football Club"
+      },
+      "crest": "https://crests.football-data.org/61.png"
+     },
+     {
+      "id": 1076,
+      "name": "Coventry City FC",
+      "short": "Coventry City",
+      "names": {
+       "en": "Coventry City F.C.",
+       "ar": "كوفنتري سيتي",
+       "fr": "Coventry City FC",
+       "es": "Coventry City Football Club"
+      },
+      "crest": "https://crests.football-data.org/1076.png"
+     },
+     {
+      "id": 354,
+      "name": "Crystal Palace FC",
+      "short": "Crystal Palace",
+      "names": {
+       "en": "Crystal Palace F.C.",
+       "ar": "كريستال بالاس",
+       "fr": "Crystal Palace FC",
+       "es": "Crystal Palace Football Club"
+      },
+      "crest": "https://crests.football-data.org/354.png"
+     },
+     {
+      "id": 62,
+      "name": "Everton FC",
+      "short": "Everton",
+      "names": {
+       "en": "Everton F.C.",
+       "ar": "نادي إيفرتون",
+       "fr": "Everton FC",
+       "es": "Everton F.C."
+      },
+      "crest": "https://crests.football-data.org/62.png"
+     },
+     {
+      "id": 63,
+      "name": "Fulham FC",
+      "short": "Fulham",
+      "names": {
+       "en": "Fulham F.C.",
+       "ar": "نادي فولهام",
+       "fr": "Fulham FC",
+       "es": "Fulham Football Club"
+      },
+      "crest": "https://crests.football-data.org/63.png"
+     },
+     {
+      "id": 322,
+      "name": "Hull City AFC",
+      "short": "Hull City",
+      "names": {
+       "en": "Hull City A.F.C.",
+       "ar": "هال سيتي",
+       "fr": "Hull City AFC",
+       "es": "Hull City Association Football Club"
+      },
+      "crest": "https://crests.football-data.org/322.png"
+     },
+     {
+      "id": 349,
+      "name": "Ipswich Town FC",
+      "short": "Ipswich Town",
+      "names": {
+       "en": "Ipswich Town F.C.",
+       "ar": "إيبسويتش تاون",
+       "fr": "Ipswich Town FC",
+       "es": "Ipswich Town Football Club"
+      },
+      "crest": "https://crests.football-data.org/349.png"
+     },
+     {
+      "id": 341,
+      "name": "Leeds United FC",
+      "short": "Leeds United",
+      "names": {
+       "en": "Leeds United F.C.",
+       "ar": "ليدز يونايتد",
+       "fr": "Leeds United",
+       "es": "Leeds United Association Football Club"
+      },
+      "crest": "https://crests.football-data.org/341.png"
+     },
+     {
+      "id": 64,
+      "name": "Liverpool FC",
+      "short": "Liverpool",
+      "names": {
+       "en": "Liverpool F.C.",
+       "ar": "نادي ليفربول",
+       "fr": "Liverpool FC",
+       "es": "Liverpool Fútbol Club"
+      },
+      "crest": "https://crests.football-data.org/64.png"
+     },
+     {
+      "id": 65,
+      "name": "Manchester City FC",
+      "short": "Man City",
+      "names": {
+       "en": "Manchester City F.C.",
+       "ar": "مانشستر سيتي",
+       "fr": "Manchester City FC",
+       "es": "Manchester City Football Club"
+      },
+      "crest": "https://crests.football-data.org/65.png"
+     },
+     {
+      "id": 66,
+      "name": "Manchester United FC",
+      "short": "Man United",
+      "names": {
+       "en": "Manchester United F.C.",
+       "ar": "مانشستر يونايتد",
+       "fr": "Manchester United FC",
+       "es": "Manchester United Football Club"
+      },
+      "crest": "https://crests.football-data.org/66.png"
+     },
+     {
+      "id": 67,
+      "name": "Newcastle United FC",
+      "short": "Newcastle",
+      "names": {
+       "en": "Newcastle United F.C.",
+       "ar": "نيوكاسل يونايتد",
+       "fr": "Newcastle United FC",
+       "es": "Newcastle United Football Club"
+      },
+      "crest": "https://crests.football-data.org/67.png"
+     },
+     {
+      "id": 351,
+      "name": "Nottingham Forest FC",
+      "short": "Nottingham",
+      "names": {
+       "en": "Nottingham Forest F.C.",
+       "ar": "نوتينغهام فورست",
+       "fr": "Nottingham Forest FC",
+       "es": "Nottingham Forest Football Club"
+      },
+      "crest": "https://crests.football-data.org/351.png"
+     },
+     {
+      "id": 71,
+      "name": "Sunderland AFC",
+      "short": "Sunderland",
+      "names": {
+       "en": "Sunderland A.F.C.",
+       "ar": "نادي سندرلاند",
+       "fr": "Sunderland AFC",
+       "es": "Sunderland Association Football Club"
+      },
+      "crest": "https://crests.football-data.org/71.png"
+     },
+     {
+      "id": 73,
+      "name": "Tottenham Hotspur FC",
+      "short": "Tottenham",
+      "names": {
+       "en": "Tottenham Hotspur F.C.",
+       "ar": "توتنهام هوتسبير",
+       "fr": "Tottenham Hotspur",
+       "es": "Tottenham Hotspur Football Club"
+      },
+      "crest": "https://crests.football-data.org/73.png"
+     }
+    ]
+   },
+   {
+    "code": "ELC",
+    "name": "Championship",
+    "names": {
+     "en": "EFL Championship",
+     "ar": "دوري البطولة الإنجليزية",
+     "fr": "championnat d'Angleterre de football de deuxième division",
+     "es": "EFL Championship"
+    },
+    "emblem": "https://crests.football-data.org/ELC.png",
+    "season": "2026/2027",
+    "teams": [
+     {
+      "id": 332,
+      "name": "Birmingham City FC",
+      "short": "Birmingham",
+      "names": {
+       "en": "Birmingham City F.C.",
+       "ar": "برمنغهام سيتي",
+       "fr": "Birmingham City FC",
+       "es": "Birmingham City FC"
+      },
+      "crest": "https://crests.football-data.org/332.png"
+     },
+     {
+      "id": 59,
+      "name": "Blackburn Rovers FC",
+      "short": "Blackburn",
+      "names": {
+       "en": "Blackburn Rovers F.C.",
+       "ar": "بلاكبيرن روفرز",
+       "fr": "Blackburn Rovers FC",
+       "es": "Blackburn Rovers Football Club"
+      },
+      "crest": "https://crests.football-data.org/59.png"
+     },
+     {
+      "id": 60,
+      "name": "Bolton Wanderers FC",
+      "short": "Bolton",
+      "names": {
+       "en": "Bolton Wanderers F.C.",
+       "ar": "بولتون واندررز",
+       "fr": "Bolton Wanderers FC",
+       "es": "Bolton Wanderers Football Club"
+      },
+      "crest": "https://crests.football-data.org/60.png"
+     },
+     {
+      "id": 387,
+      "name": "Bristol City FC",
+      "short": "Bristol City",
+      "names": {
+       "en": "Bristol City F.C.",
+       "ar": "نادي بريستول سيتي",
+       "fr": "Bristol City Football Club",
+       "es": "Bristol City Football Club"
+      },
+      "crest": "https://crests.football-data.org/387.png"
+     },
+     {
+      "id": 328,
+      "name": "Burnley FC",
+      "short": "Burnley",
+      "names": {
+       "en": "Burnley F.C.",
+       "ar": "نادي بيرنلي",
+       "fr": "Burnley FC",
+       "es": "Burnley Football Club"
+      },
+      "crest": "https://crests.football-data.org/328.png"
+     },
+     {
+      "id": 715,
+      "name": "Cardiff City FC",
+      "short": "Cardiff",
+      "names": {
+       "en": "Cardiff City F.C.",
+       "ar": "كارديف سيتي",
+       "fr": "Cardiff City F.C.",
+       "es": "Cardiff City F.C."
+      },
+      "crest": "https://crests.football-data.org/715.png"
+     },
+     {
+      "id": 348,
+      "name": "Charlton Athletic FC",
+      "short": "Charlton",
+      "names": {
+       "en": "Charlton Athletic F.C.",
+       "ar": "تشارلتون أثلتيك",
+       "fr": "Charlton Athletic FC",
+       "es": "Charlton Athletic Football Club"
+      },
+      "crest": "https://crests.football-data.org/348.png"
+     },
+     {
+      "id": 342,
+      "name": "Derby County FC",
+      "short": "Derby County",
+      "names": {
+       "en": "Derby County F.C.",
+       "ar": "ديربي كاونتي",
+       "fr": "Derby County FC",
+       "es": "Derby County Football Club"
+      },
+      "crest": "https://crests.football-data.org/342.png"
+     },
+     {
+      "id": 1126,
+      "name": "Lincoln City FC",
+      "short": "Lincoln City",
+      "names": {
+       "en": "Lincoln City F.C.",
+       "ar": "نادي لينكولن سيتي",
+       "fr": "Lincoln City Football Club",
+       "es": "Lincoln City Football Club"
+      },
+      "crest": "https://crests.football-data.org/1126.png"
+     },
+     {
+      "id": 343,
+      "name": "Middlesbrough FC",
+      "short": "Middlesbrough",
+      "names": {
+       "en": "Middlesbrough F.C.",
+       "ar": "نادي ميدلزبره",
+       "fr": "Middlesbrough FC",
+       "es": "Middlesbrough Football Club"
+      },
+      "crest": "https://crests.football-data.org/343.png"
+     },
+     {
+      "id": 384,
+      "name": "Millwall FC",
+      "short": "Millwall",
+      "names": {
+       "en": "Millwall F.C.",
+       "ar": "نادي ميلوول",
+       "fr": "Millwall FC",
+       "es": "Millwall Football Club"
+      },
+      "crest": "https://crests.football-data.org/384.png"
+     },
+     {
+      "id": 68,
+      "name": "Norwich City FC",
+      "short": "Norwich",
+      "names": {
+       "en": "Norwich City F.C.",
+       "ar": "نورويتش سيتي",
+       "fr": "Norwich City FC",
+       "es": "Norwich City Football Club"
+      },
+      "crest": "https://crests.football-data.org/68.png"
+     },
+     {
+      "id": 325,
+      "name": "Portsmouth FC",
+      "short": "Portsmouth",
+      "names": {
+       "en": "Portsmouth F.C.",
+       "ar": "نادي بورتسموث",
+       "fr": "Portsmouth FC",
+       "es": "Portsmouth Football Club"
+      },
+      "crest": "https://crests.football-data.org/325.png"
+     },
+     {
+      "id": 1081,
+      "name": "Preston North End FC",
+      "short": "Preston NE",
+      "names": {
+       "en": "Preston North End F.C.",
+       "ar": "بريستون نورث إيند",
+       "fr": "Preston North End FC",
+       "es": "Preston North End Football Club"
+      },
+      "crest": "https://crests.football-data.org/1081.png"
+     },
+     {
+      "id": 69,
+      "name": "Queens Park Rangers FC",
+      "short": "QPR",
+      "names": {
+       "en": "Queens Park Rangers F.C.",
+       "ar": "كوينز بارك رينجرز",
+       "fr": "QP Rangers",
+       "es": "Queens Park Rangers Football Club"
+      },
+      "crest": "https://crests.football-data.org/69.png"
+     },
+     {
+      "id": 356,
+      "name": "Sheffield United FC",
+      "short": "Sheffield Utd",
+      "names": {
+       "en": "Sheffield United F.C.",
+       "ar": "شيفيلد يونايتد",
+       "fr": "Sheffield United FC",
+       "es": "Sheffield United Football Club"
+      },
+      "crest": "https://crests.football-data.org/356.png"
+     },
+     {
+      "id": 340,
+      "name": "Southampton FC",
+      "short": "Southampton",
+      "names": {
+       "en": "Southampton F.C.",
+       "ar": "نادي ساوثهامبتون",
+       "fr": "Southampton FC",
+       "es": "Southampton Football Club"
+      },
+      "crest": "https://crests.football-data.org/340.png"
+     },
+     {
+      "id": 70,
+      "name": "Stoke City FC",
+      "short": "Stoke",
+      "names": {
+       "en": "Stoke City F.C.",
+       "ar": "ستوك سيتي",
+       "fr": "Stoke City FC",
+       "es": "Stoke City Football Club"
+      },
+      "crest": "https://crests.football-data.org/70.png"
+     },
+     {
+      "id": 72,
+      "name": "Swansea City AFC",
+      "short": "Swansea",
+      "names": {
+       "en": "Swansea City A.F.C.",
+       "ar": "سوانزي سيتي",
+       "fr": "Swansea City AFC",
+       "es": "Swansea City Association Football Club"
+      },
+      "crest": "https://crests.football-data.org/72.png"
+     },
+     {
+      "id": 346,
+      "name": "Watford FC",
+      "short": "Watford",
+      "names": {
+       "en": "Watford F.C.",
+       "ar": "نادي واتفورد",
+       "fr": "Watford Football Club",
+       "es": "Watford Football Club"
+      },
+      "crest": "https://crests.football-data.org/346.png"
+     },
+     {
+      "id": 74,
+      "name": "West Bromwich Albion FC",
+      "short": "West Brom",
+      "names": {
+       "en": "West Bromwich Albion F.C.",
+       "ar": "وست بروميتش ألبيون",
+       "fr": "West Bromwich Albion",
+       "es": "West Bromwich Albion Football Club"
+      },
+      "crest": "https://crests.football-data.org/74.png"
+     },
+     {
+      "id": 563,
+      "name": "West Ham United FC",
+      "short": "West Ham",
+      "names": {
+       "en": "West Ham United F.C.",
+       "ar": "وست هام يونايتد",
+       "fr": "West Ham United FC",
+       "es": "West Ham United Football Club"
+      },
+      "crest": "https://crests.football-data.org/563.png"
+     },
+     {
+      "id": 76,
+      "name": "Wolverhampton Wanderers FC",
+      "short": "Wolverhampton",
+      "names": {
+       "en": "Wolverhampton Wanderers F.C.",
+       "ar": "وولفرهامبتون واندررز",
+       "fr": "Wolverhampton Wanderers F.C.",
+       "es": "Wolverhampton Wanderers F.C."
+      },
+      "crest": "https://crests.football-data.org/76.png"
+     },
+     {
+      "id": 404,
+      "name": "Wrexham AFC",
+      "short": "Wrexham",
+      "names": {
+       "en": "Wrexham A.F.C.",
+       "ar": "نادي ريكسهام",
+       "fr": "Wrexham FC",
+       "es": "Wrexham Football Club"
+      },
+      "crest": "https://crests.football-data.org/404.png"
+     }
+    ]
+   }
+  ],
+  "es": [
+   {
+    "code": "PD",
+    "name": "Primera Division",
+    "names": {
+     "en": "La Liga",
+     "ar": "الدوري الإسباني",
+     "fr": "championnat d'Espagne de football",
+     "es": "Primera División de España"
+    },
+    "emblem": "https://crests.football-data.org/laliga.png",
+    "season": "2026/2027",
+    "teams": [
+     {
+      "id": 77,
+      "name": "Athletic Club",
+      "short": "Athletic",
+      "names": {
+       "en": "Athletic Club",
+       "ar": "أثلتيك بلباو",
+       "fr": "Athletic Bilbao",
+       "es": "Athletic Club"
+      },
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     {
+      "id": 79,
+      "name": "CA Osasuna",
+      "short": "Osasuna",
+      "names": {
+       "en": "Club Atlético Osasuna",
+       "ar": "أوساسونا",
+       "fr": "Club Atlético Osasuna",
+       "es": "Club Atlético Osasuna"
+      },
+      "crest": "https://crests.football-data.org/79.png"
+     },
+     {
+      "id": 78,
+      "name": "Club Atlético de Madrid",
+      "short": "Atleti",
+      "names": {
+       "en": "Atlético Madrid",
+       "ar": "أتلتيكو مدريد",
+       "fr": "Club Atlético de Madrid",
+       "es": "Atlético de Madrid"
+      },
+      "crest": "https://crests.football-data.org/78.png"
+     },
+     {
+      "id": 263,
+      "name": "Deportivo Alavés",
+      "short": "Alavés",
+      "names": {
+       "en": "Deportivo Alavés",
+       "ar": "ديبورتيفو ألافيس",
+       "fr": "Deportivo Alavés",
+       "es": "Deportivo Alavés"
+      },
+      "crest": "https://crests.football-data.org/263.png"
+     },
+     {
+      "id": 285,
+      "name": "Elche CF",
+      "short": "Elche",
+      "names": {
+       "en": "Elche CF",
+       "ar": "نادي إلتشي",
+       "fr": "Elche CF",
+       "es": "Elche Club de Fútbol"
+      },
+      "crest": "https://crests.football-data.org/285.png"
+     },
+     {
+      "id": 81,
+      "name": "FC Barcelona",
+      "short": "Barça",
+      "names": {
+       "en": "FC Barcelona",
+       "ar": "نادي برشلونة",
+       "fr": "FC Barcelone",
+       "es": "Fútbol Club Barcelona"
+      },
+      "crest": "https://crests.football-data.org/81.png"
+     },
+     {
+      "id": 82,
+      "name": "Getafe CF",
+      "short": "Getafe",
+      "names": {
+       "en": "Getafe CF",
+       "ar": "نادي خيتافي",
+       "fr": "Getafe CF",
+       "es": "Getafe Club de Fútbol"
+      },
+      "crest": "https://crests.football-data.org/82.png"
+     },
+     {
+      "id": 88,
+      "name": "Levante UD",
+      "short": "Levante",
+      "names": {
+       "en": "Levante UD",
+       "ar": "نادي ليفانتي",
+       "fr": "Levante UD",
+       "es": "Levante Unión Deportiva"
+      },
+      "crest": "https://crests.football-data.org/88.png"
+     },
+     {
+      "id": 84,
+      "name": "Málaga CF",
+      "short": "Málaga",
+      "names": {
+       "en": "Málaga CF",
+       "ar": "نادي ملقا",
+       "fr": "Málaga CF",
+       "es": "Málaga Club de Fútbol"
+      },
+      "crest": "https://crests.football-data.org/84.png"
+     },
+     {
+      "id": 558,
+      "name": "RC Celta de Vigo",
+      "short": "Celta",
+      "names": {
+       "en": "RC Celta de Vigo",
+       "ar": "سيلتا فيغو",
+       "fr": "Celta de Vigo",
+       "es": "Real Club Celta de Vigo"
+      },
+      "crest": "https://crests.football-data.org/558.png"
+     },
+     {
+      "id": 560,
+      "name": "RC Deportivo La Coruña",
+      "short": "Deportivo",
+      "names": {
+       "en": "Deportivo de A Coruña",
+       "ar": "ديبورتيفو لاكورونيا",
+       "fr": "Deportivo LC",
+       "es": "Real Club Deportivo de A Coruña"
+      },
+      "crest": "https://crests.football-data.org/560.png"
+     },
+     {
+      "id": 80,
+      "name": "RCD Espanyol de Barcelona",
+      "short": "Espanyol",
+      "names": {
+       "en": "RCD Espanyol de Barcelona",
+       "ar": "إسبانيول",
+       "fr": "RCD Espanyol",
+       "es": "Real Club Deportivo Espanyol de Barcelona"
+      },
+      "crest": "https://crests.football-data.org/80.png"
+     },
+     {
+      "id": 87,
+      "name": "Rayo Vallecano de Madrid",
+      "short": "Rayo Vallecano",
+      "names": {
+       "en": "Rayo Vallecano",
+       "ar": "رايو فايكانو",
+       "fr": "Rayo Vallecano",
+       "es": "Rayo Vallecano"
+      },
+      "crest": "https://crests.football-data.org/87.png"
+     },
+     {
+      "id": 90,
+      "name": "Real Betis Balompié",
+      "short": "Real Betis",
+      "names": {
+       "en": "Real Betis Balompié",
+       "ar": "ريال بيتيس",
+       "fr": "Betis Balompié",
+       "es": "Real Betis Balompié"
+      },
+      "crest": "https://crests.football-data.org/90.png"
+     },
+     {
+      "id": 86,
+      "name": "Real Madrid CF",
+      "short": "Real Madrid",
+      "names": {
+       "en": "Real Madrid Club de Fútbol",
+       "ar": "ريال مدريد",
+       "fr": "Real Madrid CF",
+       "es": "Real Madrid Club de Fútbol"
+      },
+      "crest": "https://crests.football-data.org/86.png"
+     },
+     {
+      "id": 5335,
+      "name": "Real Racing Club de Santander",
+      "short": "Santander",
+      "names": {
+       "en": "Racing de Santander",
+       "ar": "راسينغ سانتاندير",
+       "fr": "Racing de Santander",
+       "es": "Racing de Santander"
+      },
+      "crest": "https://crests.football-data.org/5335.png"
+     },
+     {
+      "id": 92,
+      "name": "Real Sociedad de Fútbol",
+      "short": "Real Sociedad",
+      "names": {
+       "en": "Real Sociedad",
+       "ar": "ريال سوسيداد",
+       "fr": "Real Sociedad",
+       "es": "Real Sociedad de Fútbol"
+      },
+      "crest": "https://crests.football-data.org/92.png"
+     },
+     {
+      "id": 559,
+      "name": "Sevilla FC",
+      "short": "Sevilla FC",
+      "names": {
+       "en": "Sevilla FC",
+       "ar": "نادي إشبيلية",
+       "fr": "Sevilla Fútbol Club",
+       "es": "Sevilla Fútbol Club"
+      },
+      "crest": "https://crests.football-data.org/559.png"
+     },
+     {
+      "id": 95,
+      "name": "Valencia CF",
+      "short": "Valencia",
+      "names": {
+       "en": "Valencia CF",
+       "ar": "نادي فالنسيا",
+       "fr": "Valence CF",
+       "es": "Valencia Club de Fútbol"
+      },
+      "crest": "https://crests.football-data.org/95.png"
+     },
+     {
+      "id": 94,
+      "name": "Villarreal CF",
+      "short": "Villarreal",
+      "names": {
+       "en": "Villarreal CF",
+       "ar": "نادي فياريال",
+       "fr": "Villarreal Club de Fútbol",
+       "es": "Villarreal Club de Fútbol"
+      },
+      "crest": "https://crests.football-data.org/94.png"
+     }
+    ]
+   }
+  ],
+  "it": [
+   {
+    "code": "SA",
+    "name": "Serie A",
+    "names": {
+     "en": "Serie A"
+    },
+    "emblem": "https://crests.football-data.org/c111.png",
+    "season": "2026/2027",
+    "teams": [
+     {
+      "id": 98,
+      "name": "AC Milan",
+      "short": "Milan",
+      "names": {
+       "en": "AC Milan",
+       "ar": "إيه سي ميلان",
+       "fr": "AC Milan",
+       "es": "A.C. Milan"
+      },
+      "crest": "https://crests.football-data.org/98.png"
+     },
+     {
+      "id": 5911,
+      "name": "AC Monza",
+      "short": "Monza",
+      "names": {
+       "en": "AC Monza",
+       "ar": "نادي مونزا",
+       "fr": "AC Monza",
+       "es": "A.C. Monza"
+      },
+      "crest": "https://crests.football-data.org/5911.png"
+     },
+     {
+      "id": 99,
+      "name": "ACF Fiorentina",
+      "short": "Fiorentina",
+      "names": {
+       "en": "ACF Fiorentina",
+       "ar": "نادي فيورنتينا",
+       "fr": "ACF Fiorentina",
+       "es": "ACF Fiorentina"
+      },
+      "crest": "https://crests.football-data.org/99.png"
+     },
+     {
+      "id": 100,
+      "name": "AS Roma",
+      "short": "Roma",
+      "names": {
+       "en": "AS Roma",
+       "ar": "نادي روما",
+       "fr": "AS Rome",
+       "es": "A.S. Roma"
+      },
+      "crest": "https://crests.football-data.org/100.png"
+     },
+     {
+      "id": 102,
+      "name": "Atalanta BC",
+      "short": "Atalanta",
+      "names": {
+       "en": "Atalanta BC",
+       "ar": "أتالانتا",
+       "fr": "Atalanta Bergame",
+       "es": "Atalanta Bergamasca Calcio"
+      },
+      "crest": "https://crests.football-data.org/102.png"
+     },
+     {
+      "id": 103,
+      "name": "Bologna FC 1909",
+      "short": "Bologna",
+      "names": {
+       "en": "Bologna F.C. 1909",
+       "ar": "نادي بولونيا 1909",
+       "fr": "Bologne FC 1909",
+       "es": "Bologna Football Club 1909"
+      },
+      "crest": "https://crests.football-data.org/103.png"
+     },
+     {
+      "id": 104,
+      "name": "Cagliari Calcio",
+      "short": "Cagliari",
+      "names": {
+       "en": "Cagliari Calcio",
+       "ar": "نادي كلياري",
+       "fr": "Cagliari Calcio",
+       "es": "Cagliari Calcio"
+      },
+      "crest": "https://crests.football-data.org/104.png"
+     },
+     {
+      "id": 7397,
+      "name": "Como 1907",
+      "short": "Como 1907",
+      "names": {
+       "en": "Como 1907",
+       "ar": "نادي كومو",
+       "fr": "Côme 1907",
+       "es": "Calcio Como 1907"
+      },
+      "crest": "https://crests.football-data.org/7397.png"
+     },
+     {
+      "id": 108,
+      "name": "FC Internazionale Milano",
+      "short": "Inter",
+      "names": {
+       "en": "Inter Milan",
+       "ar": "نادي إنتر ميلان",
+       "fr": "FC Internazionale Milano",
+       "es": "Inter de Milán"
+      },
+      "crest": "https://crests.football-data.org/108.png"
+     },
+     {
+      "id": 470,
+      "name": "Frosinone Calcio",
+      "short": "Frosinone",
+      "names": {
+       "en": "Frosinone Calcio",
+       "ar": "نادي فروزينوني",
+       "fr": "Frosinone Calcio",
+       "es": "Frosinone Calcio"
+      },
+      "crest": "https://crests.football-data.org/470.png"
+     },
+     {
+      "id": 107,
+      "name": "Genoa CFC",
+      "short": "Genoa",
+      "names": {
+       "en": "Genoa CFC",
+       "ar": "نادي جنوى",
+       "fr": "Genoa CFC",
+       "es": "Genoa Cricket & Football Club"
+      },
+      "crest": "https://crests.football-data.org/107.png"
+     },
+     {
+      "id": 109,
+      "name": "Juventus FC",
+      "short": "Juventus",
+      "names": {
+       "en": "Juventus FC",
+       "ar": "يوفنتوس",
+       "fr": "Juventus FC",
+       "es": "Juventus"
+      },
+      "crest": "https://crests.football-data.org/109.png"
+     },
+     {
+      "id": 112,
+      "name": "Parma Calcio 1913",
+      "short": "Parma",
+      "names": {
+       "en": "Parma Calcio 1913",
+       "ar": "نادي بارما",
+       "fr": "Parme Calcio 1913",
+       "es": "Parma Calcio 1913"
+      },
+      "crest": "https://crests.football-data.org/112.png"
+     },
+     {
+      "id": 110,
+      "name": "SS Lazio",
+      "short": "Lazio",
+      "names": {
+       "en": "SS Lazio",
+       "ar": "نادي لاتسيو",
+       "fr": "Società Sportiva Lazio",
+       "es": "Società Sportiva Lazio"
+      },
+      "crest": "https://crests.football-data.org/110.png"
+     },
+     {
+      "id": 113,
+      "name": "SSC Napoli",
+      "short": "Napoli",
+      "names": {
+       "en": "SSC Napoli",
+       "ar": "نادي نابولي",
+       "fr": "Società Sportiva Calcio Napoli",
+       "es": "Società Sportiva Calcio Napoli"
+      },
+      "crest": "https://crests.football-data.org/113.png"
+     },
+     {
+      "id": 586,
+      "name": "Torino FC",
+      "short": "Torino",
+      "names": {
+       "en": "Torino FC",
+       "ar": "نادي تورينو",
+       "fr": "Torino Football Club",
+       "es": "Torino Football Club"
+      },
+      "crest": "https://crests.football-data.org/586.png"
+     },
+     {
+      "id": 5890,
+      "name": "US Lecce",
+      "short": "Lecce",
+      "names": {
+       "en": "US Lecce",
+       "ar": "نادي ليتشي",
+       "fr": "Unione Sportiva Lecce",
+       "es": "U.S. Lecce"
+      },
+      "crest": "https://crests.football-data.org/5890.png"
+     },
+     {
+      "id": 471,
+      "name": "US Sassuolo Calcio",
+      "short": "Sassuolo",
+      "names": {
+       "en": "US Sassuolo Calcio",
+       "ar": "نادي ساسولو",
+       "fr": "Unione Sportiva Sassuolo Calcio",
+       "es": "Unione Sportiva Sassuolo Calcio"
+      },
+      "crest": "https://crests.football-data.org/471.png"
+     },
+     {
+      "id": 115,
+      "name": "Udinese Calcio",
+      "short": "Udinese",
+      "names": {
+       "en": "Udinese Calcio",
+       "ar": "نادي أودينيزي",
+       "fr": "Udinese Calcio",
+       "es": "Udinese Calcio"
+      },
+      "crest": "https://crests.football-data.org/115.png"
+     },
+     {
+      "id": 454,
+      "name": "Venezia FC",
+      "short": "Venezia FC",
+      "names": {
+       "en": "Venezia F.C.",
+       "ar": "نادي فينيتسيا",
+       "fr": "Venise Football Club",
+       "es": "Venezia F.C."
+      },
+      "crest": "https://crests.football-data.org/454.png"
+     }
+    ]
+   }
+  ],
+  "de": [
+   {
+    "code": "BL1",
+    "name": "Bundesliga",
+    "names": {
+     "en": "Bundesliga",
+     "ar": "الدوري الألماني",
+     "fr": "championnat d'Allemagne de football"
+    },
+    "emblem": "https://crests.football-data.org/BL1.png",
+    "season": "2026/2027",
+    "teams": [
+     {
+      "id": 1,
+      "name": "1. FC Köln",
+      "short": "1. FC Köln",
+      "names": {
+       "en": "1. FC Köln",
+       "ar": "نادي كولن",
+       "fr": "1. FC Cologne",
+       "es": "F. C. Colonia"
+      },
+      "crest": "https://crests.football-data.org/1.png"
+     },
+     {
+      "id": 28,
+      "name": "1. FC Union Berlin",
+      "short": "Union Berlin",
+      "names": {
+       "en": "1. FC Union Berlin",
+       "ar": "يونيون برلين",
+       "fr": "1. FC Union Berlin",
+       "es": "F. C. Unión Berlín"
+      },
+      "crest": "https://crests.football-data.org/28.png"
+     },
+     {
+      "id": 15,
+      "name": "1. FSV Mainz 05",
+      "short": "Mainz",
+      "names": {
+       "en": "1. FSV Mainz 05",
+       "ar": "ماينتس 05",
+       "fr": "1. FSV Mayence 05",
+       "es": "1. FSV Mainz 05"
+      },
+      "crest": "https://crests.football-data.org/15.png"
+     },
+     {
+      "id": 3,
+      "name": "Bayer 04 Leverkusen",
+      "short": "Leverkusen",
+      "names": {
+       "en": "Bayer 04 Leverkusen",
+       "ar": "باير 04 ليفركوزن",
+       "fr": "Bayer Leverkusen",
+       "es": "Bayer 04 Leverkusen"
+      },
+      "crest": "https://crests.football-data.org/3.png"
+     },
+     {
+      "id": 4,
+      "name": "Borussia Dortmund",
+      "short": "Dortmund",
+      "names": {
+       "en": "Borussia Dortmund",
+       "ar": "بوروسيا دورتموند",
+       "fr": "BV 09 Borussia Dortmund",
+       "es": "Borussia Dortmund"
+      },
+      "crest": "https://crests.football-data.org/4.png"
+     },
+     {
+      "id": 18,
+      "name": "Borussia Mönchengladbach",
+      "short": "M'gladbach",
+      "names": {
+       "en": "Borussia Mönchengladbach",
+       "ar": "بوروسيا مونشنغلادباخ",
+       "fr": "Borussia Mönchengladbach",
+       "es": "Borussia Mönchengladbach"
+      },
+      "crest": "https://crests.football-data.org/18.png"
+     },
+     {
+      "id": 19,
+      "name": "Eintracht Frankfurt",
+      "short": "Frankfurt",
+      "names": {
+       "en": "Eintracht Frankfurt",
+       "ar": "آينتراخت فرانكفورت",
+       "fr": "Eintracht Francfort",
+       "es": "Eintracht Frankfurt"
+      },
+      "crest": "https://crests.football-data.org/19.png"
+     },
+     {
+      "id": 16,
+      "name": "FC Augsburg",
+      "short": "Augsburg",
+      "names": {
+       "en": "FC Augsburg",
+       "ar": "نادي آوغسبورغ",
+       "fr": "FC Augsbourg",
+       "es": "F. C. Augsburgo"
+      },
+      "crest": "https://crests.football-data.org/16.png"
+     },
+     {
+      "id": 5,
+      "name": "FC Bayern München",
+      "short": "Bayern",
+      "names": {
+       "en": "FC Bayern Munich",
+       "ar": "بايرن ميونخ",
+       "fr": "Bayern Munich",
+       "es": "F. C. Bayern Múnich"
+      },
+      "crest": "https://crests.football-data.org/5.png"
+     },
+     {
+      "id": 6,
+      "name": "FC Schalke 04",
+      "short": "Schalke",
+      "names": {
+       "en": "Schalke 04",
+       "ar": "شالكه 04",
+       "fr": "FC Schalke 04",
+       "es": "FC Schalke 04"
+      },
+      "crest": "https://crests.football-data.org/6.png"
+     },
+     {
+      "id": 7,
+      "name": "Hamburger SV",
+      "short": "HSV",
+      "names": {
+       "en": "Hamburger SV",
+       "ar": "نادي هامبورغ",
+       "fr": "Hambourg SV",
+       "es": "Hamburgo S.V."
+      },
+      "crest": "https://crests.football-data.org/7.png"
+     },
+     {
+      "id": 721,
+      "name": "RB Leipzig",
+      "short": "RB Leipzig",
+      "names": {
+       "en": "RB Leipzig",
+       "ar": "آر بي لايبزيغ",
+       "fr": "RB Leipzig",
+       "es": "RB Leipzig"
+      },
+      "crest": "https://crests.football-data.org/721.png"
+     },
+     {
+      "id": 17,
+      "name": "SC Freiburg",
+      "short": "Freiburg",
+      "names": {
+       "en": "SC Freiburg",
+       "ar": "نادي فرايبورغ",
+       "fr": "SC Fribourg",
+       "es": "SC Friburgo"
+      },
+      "crest": "https://crests.football-data.org/17.png"
+     },
+     {
+      "id": 29,
+      "name": "SC Paderborn 07",
+      "short": "SC Paderborn",
+      "names": {
+       "en": "SC Paderborn 07",
+       "ar": "بادربورن 07",
+       "fr": "SC Paderborn 07",
+       "es": "SC Paderborn 07"
+      },
+      "crest": "https://crests.football-data.org/29.png"
+     },
+     {
+      "id": 719,
+      "name": "SV 07 Elversberg",
+      "short": "Elversberg",
+      "names": {
+       "en": "SV Elversberg",
+       "ar": "نادي إلفرسبيرغ",
+       "fr": "SV Elversberg",
+       "es": "SV Elversberg"
+      },
+      "crest": "https://crests.football-data.org/719.png"
+     },
+     {
+      "id": 12,
+      "name": "SV Werder Bremen",
+      "short": "Bremen",
+      "names": {
+       "en": "SV Werder Bremen",
+       "ar": "فيردر بريمن",
+       "fr": "Werder Brême",
+       "es": "Werder Bremen"
+      },
+      "crest": "https://crests.football-data.org/12.png"
+     },
+     {
+      "id": 2,
+      "name": "TSG 1899 Hoffenheim",
+      "short": "Hoffenheim",
+      "names": {
+       "en": "TSG 1899 Hoffenheim",
+       "ar": "نادي هوفنهايم",
+       "fr": "TSG 1899 Hoffenheim",
+       "es": "TSG 1899 Hoffenheim"
+      },
+      "crest": "https://crests.football-data.org/2.png"
+     },
+     {
+      "id": 10,
+      "name": "VfB Stuttgart",
+      "short": "Stuttgart",
+      "names": {
+       "en": "VfB Stuttgart",
+       "ar": "نادي شتوتغارت",
+       "fr": "VfB Stuttgart",
+       "es": "VfB Stuttgart"
+      },
+      "crest": "https://crests.football-data.org/10.png"
+     }
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "code": "FL1",
+    "name": "Ligue 1",
+    "names": {
+     "en": "Ligue 1",
+     "ar": "الدوري الفرنسي الدرجة الأولى",
+     "fr": "championnat de France de football"
+    },
+    "emblem": "https://crests.football-data.org/FL1.png",
+    "season": "2026/2027",
+    "teams": [
+     {
+      "id": 519,
+      "name": "AJ Auxerre",
+      "short": "Auxerre",
+      "names": {
+       "en": "AJ Auxerre",
+       "ar": "نادي أوكسير",
+       "fr": "AJ Auxerre",
+       "es": "Association de la Jeunesse Auxerroise"
+      },
+      "crest": "https://crests.football-data.org/519.png"
+     },
+     {
+      "id": 548,
+      "name": "AS Monaco FC",
+      "short": "Monaco",
+      "names": {
+       "en": "AS Monaco FC",
+       "ar": "نادي موناكو",
+       "fr": "AS Monaco FC",
+       "es": "A.S. Monaco F.C."
+      },
+      "crest": "https://crests.football-data.org/548.png"
+     },
+     {
+      "id": 532,
+      "name": "Angers SCO",
+      "short": "Angers SCO",
+      "names": {
+       "en": "Angers SCO",
+       "ar": "نادي أنجيه",
+       "fr": "Angers SCO",
+       "es": "Angers SCO"
+      },
+      "crest": "https://crests.football-data.org/532.png"
+     },
+     {
+      "id": 531,
+      "name": "ES Troyes AC",
+      "short": "Troyes",
+      "names": {
+       "en": "ES Troyes AC",
+       "ar": "نادي تروا",
+       "fr": "ES Troyes AC",
+       "es": "Espérance Sportive Troyes Aube Champagne"
+      },
+      "crest": "https://crests.football-data.org/531.png"
+     },
+     {
+      "id": 525,
+      "name": "FC Lorient",
+      "short": "Lorient",
+      "names": {
+       "en": "F.C. Lorient",
+       "ar": "نادي لوريان",
+       "fr": "FC Lorient",
+       "es": "Football Club Lorient-Bretagne Sud"
+      },
+      "crest": "https://crests.football-data.org/525.png"
+     },
+     {
+      "id": 533,
+      "name": "Le Havre AC",
+      "short": "Le Havre",
+      "names": {
+       "en": "Le Havre AC",
+       "ar": "نادي لوهافر",
+       "fr": "Le Havre AC",
+       "es": "Le Havre Athletic Club Football Association"
+      },
+      "crest": "https://crests.football-data.org/533.png"
+     },
+     {
+      "id": 535,
+      "name": "Le Mans FC",
+      "short": "Le Mans",
+      "names": {
+       "en": "Le Mans F.C.",
+       "ar": "نادي لومان",
+       "fr": "Le Mans Football Club",
+       "es": "Le Mans Football Club"
+      },
+      "crest": "https://crests.football-data.org/535.png"
+     },
+     {
+      "id": 521,
+      "name": "Lille OSC",
+      "short": "Lille",
+      "names": {
+       "en": "Lille OSC",
+       "ar": "نادي ليل",
+       "fr": "Lille OSC",
+       "es": "Lille Olympique Sporting Club"
+      },
+      "crest": "https://crests.football-data.org/521.png"
+     },
+     {
+      "id": 522,
+      "name": "OGC Nice",
+      "short": "Nice",
+      "names": {
+       "en": "OGC Nice",
+       "ar": "نادي نيس",
+       "fr": "OGC Nice",
+       "es": "OGC Niza"
+      },
+      "crest": "https://crests.football-data.org/522.png"
+     },
+     {
+      "id": 523,
+      "name": "Olympique Lyonnais",
+      "short": "Olympique Lyon",
+      "names": {
+       "en": "Olympique Lyonnais",
+       "ar": "أولمبيك ليون",
+       "fr": "Olympique lyonnais",
+       "es": "Olympique de Lyon"
+      },
+      "crest": "https://crests.football-data.org/523.png"
+     },
+     {
+      "id": 516,
+      "name": "Olympique de Marseille",
+      "short": "Marseille",
+      "names": {
+       "en": "Olympique de Marseille",
+       "ar": "أولمبيك مرسيليا",
+       "fr": "Olympique de Marseille",
+       "es": "Olympique de Marsella"
+      },
+      "crest": "https://crests.football-data.org/516.png"
+     },
+     {
+      "id": 1045,
+      "name": "Paris FC",
+      "short": "Paris FC",
+      "names": {
+       "en": "Paris FC"
+      },
+      "crest": "https://crests.football-data.org/1045.png"
+     },
+     {
+      "id": 524,
+      "name": "Paris Saint-Germain FC",
+      "short": "PSG",
+      "names": {
+       "en": "Paris Saint-Germain FC",
+       "ar": "باريس سان جيرمان",
+       "fr": "Paris Saint-Germain FC",
+       "es": "Paris Saint-Germain FC"
+      },
+      "crest": "https://crests.football-data.org/524.png"
+     },
+     {
+      "id": 576,
+      "name": "RC Strasbourg Alsace",
+      "short": "Strasbourg",
+      "names": {
+       "en": "RC Strasbourg Alsace",
+       "ar": "نادي ستراسبورغ",
+       "fr": "RC Strasbourg Alsace",
+       "es": "Racing Estrasburgo"
+      },
+      "crest": "https://crests.football-data.org/576.png"
+     },
+     {
+      "id": 546,
+      "name": "Racing Club de Lens",
+      "short": "RC Lens",
+      "names": {
+       "en": "R.C. Lens",
+       "ar": "نادي لانس",
+       "fr": "RC Lens",
+       "es": "Racing Club de Lens"
+      },
+      "crest": "https://crests.football-data.org/546.png"
+     },
+     {
+      "id": 512,
+      "name": "Stade Brestois 29",
+      "short": "Brest",
+      "names": {
+       "en": "Stade Brestois 29",
+       "ar": "نادي بريست",
+       "fr": "Stade brestois 29",
+       "es": "Stade Brestois 29"
+      },
+      "crest": "https://crests.football-data.org/512.png"
+     },
+     {
+      "id": 529,
+      "name": "Stade Rennais FC 1901",
+      "short": "Stade Rennais",
+      "names": {
+       "en": "Stade Rennais F.C.",
+       "ar": "ستاد رين",
+       "fr": "Stade rennais FC",
+       "es": "Stade Rennais Football Club"
+      },
+      "crest": "https://crests.football-data.org/529.png"
+     },
+     {
+      "id": 511,
+      "name": "Toulouse FC",
+      "short": "Toulouse",
+      "names": {
+       "en": "Toulouse FC",
+       "ar": "نادي تولوز",
+       "fr": "Toulouse FC",
+       "es": "Toulouse Football Club"
+      },
+      "crest": "https://crests.football-data.org/511.png"
+     }
+    ]
+   }
+  ],
+  "nl": [
+   {
+    "code": "DED",
+    "name": "Eredivisie",
+    "names": {
+     "en": "Eredivisie"
+    },
+    "emblem": "https://crests.football-data.org/ED.png",
+    "season": "2026/2027",
+    "teams": [
+     {
+      "id": 680,
+      "name": "ADO Den Haag",
+      "short": "Den Haag",
+      "names": {
+       "en": "ADO Den Haag",
+       "ar": "أدو دين هاغ",
+       "fr": "ADO La Haye",
+       "es": "ADO Den Haag"
+      },
+      "crest": "https://crests.football-data.org/680.png"
+     },
+     {
+      "id": 678,
+      "name": "AFC Ajax",
+      "short": "Ajax",
+      "names": {
+       "en": "AFC Ajax",
+       "ar": "أياكس أمستردام",
+       "fr": "Ajax Amsterdam",
+       "es": "Ajax de Ámsterdam"
+      },
+      "crest": "https://crests.football-data.org/678.png"
+     },
+     {
+      "id": 682,
+      "name": "AZ",
+      "short": "AZ",
+      "names": {
+       "en": "Azerbaijan",
+       "ar": "أذربيجان",
+       "fr": "Azerbaïdjan",
+       "es": "Azerbaiyán"
+      },
+      "crest": "https://crests.football-data.org/682.png"
+     },
+     {
+      "id": 677,
+      "name": "FC Groningen",
+      "short": "Groningen",
+      "names": {
+       "en": "FC Groningen",
+       "ar": "نادي غرونينغن",
+       "fr": "FC Groningue",
+       "es": "FC Groningen"
+      },
+      "crest": "https://crests.football-data.org/677.png"
+     },
+     {
+      "id": 666,
+      "name": "FC Twente '65",
+      "short": "Twente",
+      "names": {
+       "en": "FC Twente '65"
+      },
+      "crest": "https://crests.football-data.org/666.png"
+     },
+     {
+      "id": 676,
+      "name": "FC Utrecht",
+      "short": "Utrecht",
+      "names": {
+       "en": "FC Utrecht",
+       "ar": "نادي أوترخت",
+       "fr": "FC Utrecht",
+       "es": "FC Utrecht"
+      },
+      "crest": "https://crests.football-data.org/676.png"
+     },
+     {
+      "id": 675,
+      "name": "Feyenoord Rotterdam",
+      "short": "Feyenoord",
+      "names": {
+       "en": "Feyenoord Rotterdam",
+       "ar": "فاينورد",
+       "fr": "Feyenoord Rotterdam",
+       "es": "Feyenoord Rotterdam"
+      },
+      "crest": "https://crests.football-data.org/675.png"
+     },
+     {
+      "id": 1920,
+      "name": "Fortuna Sittard",
+      "short": "Sittard",
+      "names": {
+       "en": "Fortuna Sittard",
+       "ar": "فورتونا سيتارد",
+       "fr": "Fortuna Sittard",
+       "es": "Fortuna Sittard"
+      },
+      "crest": "https://crests.football-data.org/1920.png"
+     },
+     {
+      "id": 718,
+      "name": "Go Ahead Eagles",
+      "short": "Go Ahead",
+      "names": {
+       "en": "Go Ahead Eagles",
+       "ar": "غو أهد إيغلز",
+       "fr": "Go Ahead Eagles",
+       "es": "Go Ahead Eagles"
+      },
+      "crest": "https://crests.football-data.org/718.png"
+     },
+     {
+      "id": 1915,
+      "name": "NEC",
+      "short": "NEC",
+      "names": {
+       "en": "N.E.C.",
+       "ar": "إن إي سي نيميخن",
+       "fr": "NEC Nimègue",
+       "es": "NEC Nijmegen"
+      },
+      "crest": "https://crests.football-data.org/1915.png"
+     },
+     {
+      "id": 684,
+      "name": "PEC Zwolle",
+      "short": "Zwolle",
+      "names": {
+       "en": "PEC Zwolle",
+       "ar": "بي إي سي زفوله",
+       "fr": "PEC Zwolle",
+       "es": "PEC Zwolle"
+      },
+      "crest": "https://crests.football-data.org/684.png"
+     },
+     {
+      "id": 674,
+      "name": "PSV",
+      "short": "PSV",
+      "names": {
+       "en": "PSV"
+      },
+      "crest": "https://crests.football-data.org/674.png"
+     },
+     {
+      "id": 670,
+      "name": "SBV Excelsior",
+      "short": "Excelsior",
+      "names": {
+       "en": "Excelsior Rotterdam",
+       "ar": "نادي إكسلسيور",
+       "fr": "Excelsior Rotterdam",
+       "es": "Excelsior Rotterdam"
+      },
+      "crest": "https://crests.football-data.org/670.png"
+     },
+     {
+      "id": 1909,
+      "name": "SC Cambuur-Leeuwarden",
+      "short": "Cambuur",
+      "names": {
+       "en": "SC Cambuur-Leeuwarden"
+      },
+      "crest": "https://crests.football-data.org/1909.png"
+     },
+     {
+      "id": 673,
+      "name": "SC Heerenveen",
+      "short": "Heerenveen",
+      "names": {
+       "en": "SC Heerenveen",
+       "ar": "نادي هيرنفين",
+       "fr": "SC Heerenveen",
+       "es": "SC Heerenveen"
+      },
+      "crest": "https://crests.football-data.org/673.png"
+     },
+     {
+      "id": 6806,
+      "name": "Sparta Rotterdam",
+      "short": "Sparta",
+      "names": {
+       "en": "Sparta Rotterdam",
+       "ar": "سبارتا روتردام",
+       "fr": "Sparta Rotterdam",
+       "es": "Sparta Rotterdam"
+      },
+      "crest": "https://crests.football-data.org/6806.png"
+     },
+     {
+      "id": 1912,
+      "name": "Telstar 1963",
+      "short": "Telstar",
+      "names": {
+       "en": "VVK/Telstar"
+      },
+      "crest": "https://crests.football-data.org/1912.png"
+     },
+     {
+      "id": 672,
+      "name": "Willem II Tilburg",
+      "short": "Willem II",
+      "names": {
+       "en": "Willem II",
+       "ar": "فلم 2 تيلبورخ",
+       "fr": "Willem II Tilburg",
+       "es": "Willem II Tilburg"
+      },
+      "crest": "https://crests.football-data.org/672.png"
+     }
+    ]
+   }
+  ],
+  "pt": [
+   {
+    "code": "PPL",
+    "name": "Primeira Liga",
+    "names": {
+     "en": "Primeira Liga",
+     "ar": "الدوري البرتغالي الممتاز",
+     "fr": "championnat du Portugal de football",
+     "es": "Liga Portugal"
+    },
+    "emblem": "https://crests.football-data.org/PPL.png",
+    "season": "2026/2027",
+    "teams": [
+     {
+      "id": 5527,
+      "name": "Académico de Viseu FC",
+      "short": "Acad. Viseu",
+      "names": {
+       "en": "Académico de Viseu FC",
+       "ar": "أكادميكو دي بازو",
+       "fr": "Académico de Viseu Futebol Clube",
+       "es": "Académico de Viseu FC"
+      },
+      "crest": "https://crests.football-data.org/5527.png"
+     },
+     {
+      "id": 5529,
+      "name": "CD Nacional",
+      "short": "CD Nacional",
+      "names": {
+       "en": "C.D. Nacional",
+       "ar": "ناسيونال ماديرا",
+       "fr": "Clube Desportivo Nacional",
+       "es": "Clube Desportivo Nacional"
+      },
+      "crest": "https://crests.football-data.org/5529.png"
+     },
+     {
+      "id": 5530,
+      "name": "CD Santa Clara",
+      "short": "Santa Clara",
+      "names": {
+       "en": "C.D. Santa Clara",
+       "ar": "نادي سانتا كلارا",
+       "fr": "Clube Desportivo Santa Clara",
+       "es": "Clube Desportivo Santa Clara"
+      },
+      "crest": "https://crests.football-data.org/5530.png"
+     },
+     {
+      "id": 9136,
+      "name": "CF Estrela da Amadora",
+      "short": "Amadora",
+      "names": {
+       "en": "C.F. Estrela da Amadora",
+       "ar": "نادي إستريلا دا أمادورا",
+       "fr": "Clube de Futebol Estrela da Amadora",
+       "es": "Clube de Futebol Estrela da Amadora"
+      },
+      "crest": "https://crests.football-data.org/9136.png"
+     },
+     {
+      "id": 5575,
+      "name": "CS Marítimo",
+      "short": "Marítimo",
+      "names": {
+       "en": "C.S. Marítimo",
+       "ar": "نادي ماريتيمو",
+       "fr": "Club Sport Marítimo",
+       "es": "Club Sport Marítimo"
+      },
+      "crest": "https://crests.football-data.org/5575.png"
+     },
+     {
+      "id": 6618,
+      "name": "Casa Pia AC",
+      "short": "Casa Pia",
+      "names": {
+       "en": "Casa Pia A.C.",
+       "ar": "نادي كاسا بيا",
+       "fr": "Casa Pia Atlético Clube",
+       "es": "Casa Pia Atlético Clube"
+      },
+      "crest": "https://crests.football-data.org/6618.png"
+     },
+     {
+      "id": 7822,
+      "name": "FC Alverca",
+      "short": "Alverca",
+      "names": {
+       "en": "F.C. Alverca",
+       "ar": "ألفيركا",
+       "fr": "FC Alverca",
+       "es": "Futebol Clube de Alverca"
+      },
+      "crest": "https://crests.football-data.org/7822.png"
+     },
+     {
+      "id": 712,
+      "name": "FC Arouca",
+      "short": "Arouca",
+      "names": {
+       "en": "F.C. Arouca",
+       "ar": "نادي أروكا",
+       "fr": "Futebol Clube de Arouca",
+       "es": "F.C. Arouca"
+      },
+      "crest": "https://crests.football-data.org/712.png"
+     },
+     {
+      "id": 5531,
+      "name": "FC Famalicão",
+      "short": "Famalicão",
+      "names": {
+       "en": "FC Famalicão",
+       "ar": "نادي فاماليكاو",
+       "fr": "Futebol Clube Famalicão",
+       "es": "F.C. Famalicão"
+      },
+      "crest": "https://crests.football-data.org/5531.png"
+     },
+     {
+      "id": 503,
+      "name": "FC Porto",
+      "short": "Porto",
+      "names": {
+       "en": "FC Porto",
+       "ar": "نادي بورتو",
+       "fr": "Futebol Clube do Porto",
+       "es": "Fútbol Club Oporto"
+      },
+      "crest": "https://crests.football-data.org/503.png"
+     },
+     {
+      "id": 582,
+      "name": "GD Estoril Praia",
+      "short": "Estoril Praia",
+      "names": {
+       "en": "G.D. Estoril Praia",
+       "ar": "إشتوريل برايا",
+       "fr": "Grupo Desportivo Estoril Praia",
+       "es": "Grupo Desportivo Estoril Praia"
+      },
+      "crest": "https://crests.football-data.org/582.png"
+     },
+     {
+      "id": 5533,
+      "name": "Gil Vicente FC",
+      "short": "Gil Vicente",
+      "names": {
+       "en": "Gil Vicente F.C.",
+       "ar": "نادي جل فيسنتي",
+       "fr": "Gil Vicente FC",
+       "es": "Gil Vicente Futebol Clube"
+      },
+      "crest": "https://crests.football-data.org/5533.png"
+     },
+     {
+      "id": 583,
+      "name": "Moreirense FC",
+      "short": "Moreirense",
+      "names": {
+       "en": "Moreirense F.C.",
+       "ar": "موريرينسي",
+       "fr": "Moreirense Futebol Clube",
+       "es": "Moreirense F.C."
+      },
+      "crest": "https://crests.football-data.org/583.png"
+     },
+     {
+      "id": 496,
+      "name": "Rio Ave FC",
+      "short": "Rio Ave",
+      "names": {
+       "en": "Rio Ave F.C.",
+       "ar": "نادي ريو أفي",
+       "fr": "Rio Ave FC",
+       "es": "Rio Ave Futebol Clube"
+      },
+      "crest": "https://crests.football-data.org/496.png"
+     },
+     {
+      "id": 1903,
+      "name": "Sport Lisboa e Benfica",
+      "short": "SL Benfica",
+      "names": {
+       "en": "S.L. Benfica",
+       "ar": "نادي بنفيكا",
+       "fr": "SL Benfica",
+       "es": "Sport Lisboa e Benfica"
+      },
+      "crest": "https://crests.football-data.org/1903.png"
+     },
+     {
+      "id": 5613,
+      "name": "Sporting Clube de Braga",
+      "short": "Braga",
+      "names": {
+       "en": "S.C. Braga",
+       "ar": "سبورتينغ براغا",
+       "fr": "Sporting Clube de Braga",
+       "es": "Sporting Clube de Braga"
+      },
+      "crest": "https://crests.football-data.org/5613.png"
+     },
+     {
+      "id": 498,
+      "name": "Sporting Clube de Portugal",
+      "short": "Sporting CP",
+      "names": {
+       "en": "Sporting CP",
+       "ar": "سبورتينغ لشبونة",
+       "fr": "Sporting Clube de Portugal",
+       "es": "Sporting Clube de Portugal"
+      },
+      "crest": "https://crests.football-data.org/498.png"
+     },
+     {
+      "id": 5543,
+      "name": "Vitória SC",
+      "short": "Vitória SC",
+      "names": {
+       "en": "Vitória S.C.",
+       "ar": "فيتوريا غيماريش",
+       "fr": "Vitória Sport Clube",
+       "es": "Vitória Sport Clube"
+      },
+      "crest": "https://crests.football-data.org/5543.png"
+     }
+    ]
+   }
+  ],
+  "br": [
+   {
+    "code": "BSA",
+    "name": "Campeonato Brasileiro Série A",
+    "names": {
+     "en": "Campeonato Brasileiro Série A",
+     "ar": "الدوري البرازيلي الدرجة الأولى",
+     "fr": "championnat du Brésil de football",
+     "es": "Campeonato Brasileño de Serie A"
+    },
+    "emblem": null,
+    "season": "2026/2026",
+    "teams": [
+     {
+      "id": 1770,
+      "name": "Botafogo FR",
+      "short": "Botafogo",
+      "names": {
+       "en": "Botafogo FR"
+      },
+      "crest": "https://crests.football-data.org/1770.png"
+     },
+     {
+      "id": 1766,
+      "name": "CA Mineiro",
+      "short": "Mineiro",
+      "names": {
+       "en": "Clube Atlético Mineiro",
+       "ar": "أتلتيكو مينيرو",
+       "fr": "Atlético Mineiro",
+       "es": "Clube Atlético Mineiro"
+      },
+      "crest": "https://crests.football-data.org/1766.png"
+     },
+     {
+      "id": 1768,
+      "name": "CA Paranaense",
+      "short": "Paranaense",
+      "names": {
+       "en": "CA Paranaense"
+      },
+      "crest": "https://crests.football-data.org/1768.png"
+     },
+     {
+      "id": 1783,
+      "name": "CR Flamengo",
+      "short": "Flamengo",
+      "names": {
+       "en": "Clube de Regatas do Flamengo",
+       "ar": "نادي فلامينغو",
+       "fr": "Clube de Regatas do Flamengo",
+       "es": "Clube de Regatas do Flamengo"
+      },
+      "crest": "https://crests.football-data.org/1783.png"
+     },
+     {
+      "id": 1780,
+      "name": "CR Vasco da Gama",
+      "short": "Vasco da Gama",
+      "names": {
+       "en": "CR Vasco da Gama",
+       "ar": "نادي فاسكو دا غاما",
+       "fr": "CR Vasco da Gama",
+       "es": "Club de Regatas Vasco da Gama"
+      },
+      "crest": "https://crests.football-data.org/1780.png"
+     },
+     {
+      "id": 1772,
+      "name": "Chapecoense AF",
+      "short": "Chapecoense",
+      "names": {
+       "en": "Chapecoense AF"
+      },
+      "crest": "https://crests.football-data.org/1772_large.png"
+     },
+     {
+      "id": 4287,
+      "name": "Clube do Remo",
+      "short": "Clube do Remo",
+      "names": {
+       "en": "Clube do Remo",
+       "ar": "نادي ريمو",
+       "fr": "Clube do Remo",
+       "es": "Clube do Remo"
+      },
+      "crest": "https://crests.football-data.org/4287.png"
+     },
+     {
+      "id": 4241,
+      "name": "Coritiba FBC",
+      "short": "Coritiba",
+      "names": {
+       "en": "Coritiba FBC"
+      },
+      "crest": "https://crests.football-data.org/4241.png"
+     },
+     {
+      "id": 1771,
+      "name": "Cruzeiro EC",
+      "short": "Cruzeiro",
+      "names": {
+       "en": "Cruzeiro EC"
+      },
+      "crest": "https://crests.football-data.org/1771.png"
+     },
+     {
+      "id": 1777,
+      "name": "EC Bahia",
+      "short": "Bahia",
+      "names": {
+       "en": "EC Bahia"
+      },
+      "crest": "https://crests.football-data.org/1777.png"
+     },
+     {
+      "id": 1782,
+      "name": "EC Vitória",
+      "short": "Vitória",
+      "names": {
+       "en": "EC Vitória"
+      },
+      "crest": "https://crests.football-data.org/1782.png"
+     },
+     {
+      "id": 1765,
+      "name": "Fluminense FC",
+      "short": "Fluminense",
+      "names": {
+       "en": "Fluminense F.C.",
+       "ar": "نادي فلومينينسي",
+       "fr": "Fluminense FC",
+       "es": "Fluminense Football Club"
+      },
+      "crest": "https://crests.football-data.org/1765.png"
+     },
+     {
+      "id": 1767,
+      "name": "Grêmio FBPA",
+      "short": "Grêmio",
+      "names": {
+       "en": "Grêmio FBPA",
+       "ar": "نادي غريميو",
+       "fr": "Gremio Foot-Ball Porto Alegrense",
+       "es": "Grêmio Foot-Ball Porto Alegrense"
+      },
+      "crest": "https://crests.football-data.org/1767.png"
+     },
+     {
+      "id": 4364,
+      "name": "Mirassol FC",
+      "short": "Mirassol",
+      "names": {
+       "en": "Mirassol FC"
+      },
+      "crest": "https://crests.football-data.org/4364.png"
+     },
+     {
+      "id": 4286,
+      "name": "RB Bragantino",
+      "short": "Bragantino",
+      "names": {
+       "en": "Red Bull Bragantino",
+       "ar": "ريد بول براغانتينو",
+       "fr": "RB Bragantino",
+       "es": "Red Bull Bragantino"
+      },
+      "crest": "https://crests.football-data.org/4286.png"
+     },
+     {
+      "id": 1779,
+      "name": "SC Corinthians Paulista",
+      "short": "Corinthians",
+      "names": {
+       "en": "S.C. Corinthians Paulista",
+       "ar": "نادي كورينثيانز",
+       "fr": "Sport Club Corinthians Paulista",
+       "es": "Sport Club Corinthians Paulista"
+      },
+      "crest": "https://crests.football-data.org/1779.png"
+     },
+     {
+      "id": 6684,
+      "name": "SC Internacional",
+      "short": "Internacional",
+      "names": {
+       "en": "S.C. Internacional",
+       "ar": "نادي إنترناسيونال",
+       "fr": "SC Internacional",
+       "es": "Sport Club Internacional"
+      },
+      "crest": "https://crests.football-data.org/6684.png"
+     },
+     {
+      "id": 1769,
+      "name": "SE Palmeiras",
+      "short": "Palmeiras",
+      "names": {
+       "en": "Sociedade Esportiva Palmeiras",
+       "ar": "بالميراس",
+       "fr": "SE Palmeiras",
+       "es": "Sociedade Esportiva Palmeiras"
+      },
+      "crest": "https://crests.football-data.org/1769.png"
+     },
+     {
+      "id": 6685,
+      "name": "Santos FC",
+      "short": "Santos",
+      "names": {
+       "en": "Santos F.C.",
+       "ar": "نادي سانتوس",
+       "fr": "Santos FC",
+       "es": "Santos Futebol Clube"
+      },
+      "crest": "https://crests.football-data.org/6685.png"
+     },
+     {
+      "id": 1776,
+      "name": "São Paulo FC",
+      "short": "São Paulo",
+      "names": {
+       "en": "São Paulo FC",
+       "ar": "نادي ساو باولو",
+       "fr": "São Paulo FC",
+       "es": "São Paulo Futebol Clube"
+      },
+      "crest": "https://crests.football-data.org/1776.png"
+     }
+    ]
+   }
+  ]
+ }
+}

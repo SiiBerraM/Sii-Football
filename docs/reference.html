@@ -38,6 +38,15 @@ input[type=search]{width:100%;background:var(--card);color:var(--text);border:1p
 .it b{display:block;color:var(--gold2);font-size:1.02rem}
 .it small{display:block;color:var(--muted);direction:ltr;text-align:left;font-size:.82rem}
 .it code{font-size:.75rem;color:var(--muted);background:rgba(255,255,255,.06);padding:1px 6px;border-radius:6px}
+.cc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;cursor:default}
+.cc.has{border-color:var(--gold);cursor:pointer}.cc.has:hover{background:var(--card2)}
+.cc.no{opacity:.55}
+.cc img{width:64px;height:44px;object-fit:cover;border-radius:5px;display:block;margin:0 auto 8px}
+.cc b{display:block;color:var(--gold2)}.cc small{display:block;color:var(--muted);font-size:.8rem}
+.cc .lg{display:block;color:var(--text);font-size:.85rem;margin-top:3px}
+.back{background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px 16px;font:inherit;cursor:pointer;margin:6px 0 10px}
+.lh{display:flex;align-items:center;gap:10px;margin:18px 0 6px}.lh img{width:40px;height:40px;object-fit:contain}.lh h3{margin:0;color:var(--gold);font-size:1.1rem}
+.ph{width:44px;height:44px;border-radius:6px;flex:none;background:rgba(255,255,255,.05);border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.7rem}
 .more[hidden]{display:none}
 .more{display:block;margin:14px auto;background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:10px 22px;font:inherit;cursor:pointer}
 .empty{color:var(--muted);padding:20px 0}
@@ -56,7 +65,8 @@ footer a{color:var(--gold2)}
   <h1>مكتبة المراجع</h1>
   <p class="lead">أسماء الدول والأندية والبطولات بأربع لغات، مع الأعلام والشعارات ومعرّفات Wikidata. تُكمَّل بها بياناتنا تلقائيًا، وهي متاحة للمطورين مجانًا.</p>
   <div class="tabs" role="tablist" id="tabs">
-    <button role="tab" data-t="countries" aria-selected="true">🌍 الدول</button>
+    <button role="tab" data-t="leagues" aria-selected="true">⚽ الدوريات</button>
+    <button role="tab" data-t="countries" aria-selected="false">🌍 الدول</button>
     <button role="tab" data-t="clubs" aria-selected="false">🛡 الأندية</button>
     <button role="tab" data-t="competitions" aria-selected="false">🏆 البطولات</button>
   </div>
@@ -70,13 +80,14 @@ footer a{color:var(--gold2)}
     <a class="ep" href="api/reference/countries.json">/api/reference/countries.json</a>
     <a class="ep" href="api/reference/clubs.json">/api/reference/clubs.json</a>
     <a class="ep" href="api/reference/competitions.json">/api/reference/competitions.json</a>
+    <a class="ep" href="api/reference/league-tree.json">/api/reference/league-tree.json</a>
     <a class="ep" href="api/reference/lookup.json">/api/reference/lookup.json</a>
   </div>
-  <p class="note">الأسماء: Wikidata (ترخيص CC0). الأعلام: flagcdn.com. شعارات الأندية: football-data.org. نطابق الأسماء مطابقة دقيقة فقط، وما لا يطابق بيقين لا نُدخله (يُسجَّل في <a href="api/reference/review.json" style="color:var(--gold2)">review.json</a>).</p>
+  <p class="note">الأسماء: Wikidata (ترخيص CC0). الأعلام: flagcdn.com. الدوريات والأندية وشعاراتها: football-data.org (لا نعرض شعارًا إلا إذا وفّره المصدر لذلك الفريق بعينه، ولا نستخدم العلم أبدًا بديلًا عن الشعار). نطابق الأسماء مطابقة دقيقة فقط، وما لا يطابق بيقين لا نُدخله (يُسجَّل في <a href="api/reference/review.json" style="color:var(--gold2)">review.json</a>).</p>
 </main>
 <footer><div class="wrap">© Sii-Football · البيانات حسب ترخيص كل مصدر</div></footer>
 <script>
-const PAGE = 60, D = {}, S = {tab: "countries", q: "", shown: PAGE};
+const PAGE = 60, D = {}, S = {tab: "leagues", q: "", shown: PAGE, open: null};
 const $ = id => document.getElementById(id);
 const norm = s => String(s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
@@ -84,16 +95,48 @@ const flagUrl = c => c ? "https://flagcdn.com/w80/" + c + ".png" : null;
 async function jget(u) { const r = await fetch(u); if (!r.ok) throw new Error(u); return r.json(); }
 function row(x) {
   const n = x.names || {};
-  const img = x.crest ? '<img src="' + esc(x.crest) + '" alt="" loading="lazy">' : (x.flag ? '<img class="flag" src="' + esc(x.flag) + '" alt="" loading="lazy">' : "");
+  const img = x.crest ? '<img src="' + esc(x.crest) + '" alt="" loading="lazy">' : (x.flag && S.tab === "countries" ? '<img class="flag" src="' + esc(x.flag) + '" alt="" loading="lazy">' : (S.tab === "clubs" ? '<div class="ph" title="لا شعار موثّق">—</div>' : ""));
   const wd = x.wikidata ? ' <a href="https://www.wikidata.org/wiki/' + esc(x.wikidata) + '" target="_blank" rel="noopener noreferrer"><code>' + esc(x.wikidata) + "</code></a>" : "";
   const code = x.code ? " <code>" + esc(String(x.code).toUpperCase()) + "</code>" : "";
   return '<div class="it">' + img + "<div><b>" + esc(n.ar || n.en || x.title) + "</b><small>" + esc([n.en, n.fr, n.es].filter((v, i, a) => v && a.indexOf(v) === i && v !== (n.ar || "")).join(" · ")) + "</small>" + code + wd + "</div></div>";
+}
+const nm = n => (n && (n.ar || n.en)) || "";
+const lgName = l => nm(l.names) || l.name;
+const season = l => { const a = l.season.split("/"); return a[0] === a[1] ? a[0] : l.season; };
+function teamCard(t) {
+  const n = t.names || {};
+  return '<div class="it"><img src="' + esc(t.crest) + '" alt="" loading="lazy" onerror="this.outerHTML=\'<div class=ph>—</div>\'"><div><b>' + esc(n.ar || n.en || t.name) + "</b><small>" + esc(t.name) + "</small></div></div>";
+}
+function renderLeagues() {
+  const T = (D.tree || {}), q = norm(S.q);
+  if (S.open) {
+    const c = D.countries.find(x => x.code === S.open), ls = T[S.open] || [];
+    $("meta").innerHTML = "";
+    $("more").hidden = true;
+    $("out").innerHTML = '<button class="back" id="back">→ كل الدول</button><h2 style="color:var(--gold);margin:4px 0">' + esc(nm(c.names)) + "</h2>" +
+      ls.map(l => '<div class="lh">' + (l.emblem ? '<img src="' + esc(l.emblem) + '" alt="" onerror="this.remove()">' : "") + "<h3>" + esc(lgName(l)) + " <small style=\"color:var(--muted)\">· " + esc(season(l)) + " · " + l.teams.length + " فريق</small></h3></div>" +
+        '<div class="grid">' + l.teams.map(teamCard).join("") + "</div>").join("");
+    $("back").onclick = () => { S.open = null; render(); };
+    return;
+  }
+  const list = D.countries.filter(x => !q || x.hay.includes(q) || (T[x.code] || []).some(l => norm(lgName(l) + " " + l.name).includes(q)));
+  list.sort((a, b) => (!!T[b.code] - !!T[a.code]));
+  const withL = list.filter(x => T[x.code]).length;
+  $("meta").innerHTML = "<span>" + list.length + " دولة</span><span>" + withL + " دولة لها دوريات موثّقة (2026/27)</span>";
+  const shown = list.slice(0, Math.max(S.shown, withL));
+  $("out").innerHTML = '<div class="grid">' + shown.map(x => {
+    const ls = T[x.code], has = !!ls;
+    return '<div class="cc ' + (has ? "has" : "no") + '"' + (has ? ' data-c="' + x.code + '" tabindex="0" role="button"' : "") + '><img src="' + esc(x.flag) + '" alt="" loading="lazy"><b>' + esc(nm(x.names)) + "</b>" +
+      (has ? ls.map(l => '<span class="lg">' + esc(lgName(l)) + "</span>").join("") : "<small>لا دوري موثّق بعد</small>") + "</div>";
+  }).join("") + "</div>";
+  $("more").hidden = list.length <= shown.length;
 }
 function items() {
   const q = norm(S.q);
   return (D[S.tab] || []).filter(x => !q || x.hay.includes(q));
 }
 function render() {
+  if (S.tab === "leagues") return renderLeagues();
   const all = items(), list = all.slice(0, S.shown);
   $("meta").innerHTML = "<span>" + all.length + " نتيجة</span>";
   $("out").innerHTML = list.length ? '<div class="grid">' + list.map(row).join("") + "</div>" : '<p class="empty">لا نتائج.</p>';
@@ -101,17 +144,20 @@ function render() {
 }
 async function init() {
   try {
-    const [c, cl, co, t] = await Promise.all([jget("api/reference/countries.json"), jget("api/reference/clubs.json"), jget("api/reference/competitions.json"), jget("api/teams.json").catch(() => ({teams: []}))]);
+    const [c, cl, co, t, tr] = await Promise.all([jget("api/reference/countries.json"), jget("api/reference/clubs.json"), jget("api/reference/competitions.json"), jget("api/teams.json").catch(() => ({teams: []})), jget("api/reference/league-tree.json").catch(() => ({countries: {}}))]);
+    D.tree = tr.countries;
     const crest = {};
     (t.teams || []).forEach(x => { if (x.wikidata && x.crest) crest[x.wikidata] = x.crest; });
     const hay = (names, extra) => norm(Object.values(names || {}).concat(extra || []).join(" "));
     D.countries = c.countries.map(x => ({...x, flag: x.flag && x.flag.png, hay: hay(x.names, [x.code, x.iso3])}));
-    D.clubs = cl.items.map(x => ({...x, flag: flagUrl(x.cc || x.country_code), crest: crest[x.wikidata], hay: hay(x.names, [x.source_name])}));
-    D.competitions = co.items.map(x => ({...x, flag: flagUrl(x.cc || x.country_code), hay: hay(x.names, [x.source_name])}));
+    D.clubs = cl.items.map(x => ({...x, crest: crest[x.wikidata], hay: hay(x.names, [x.source_name])}));
+    D.competitions = co.items.map(x => ({...x, hay: hay(x.names, [x.source_name])}));
     render();
   } catch (e) { $("out").innerHTML = '<p class="empty">تعذّر تحميل البيانات.</p>'; }
 }
-$("tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; S.tab = b.dataset.t; S.shown = PAGE; document.querySelectorAll("#tabs button").forEach(x => x.setAttribute("aria-selected", x === b)); render(); });
+$("tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; S.tab = b.dataset.t; S.shown = PAGE; S.open = null; document.querySelectorAll("#tabs button").forEach(x => x.setAttribute("aria-selected", x === b)); render(); });
+$("out").addEventListener("click", e => { const c = e.target.closest("[data-c]"); if (c) { S.open = c.dataset.c; render(); window.scrollTo(0, 0); } });
+$("out").addEventListener("keydown", e => { if (e.key === "Enter") { const c = e.target.closest("[data-c]"); if (c) { S.open = c.dataset.c; render(); } } });
 $("q").addEventListener("input", e => { S.q = e.target.value; S.shown = PAGE; render(); });
 $("more").addEventListener("click", () => { S.shown += PAGE; render(); });
 init();
