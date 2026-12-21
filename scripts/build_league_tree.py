@@ -11,6 +11,7 @@ fd = load("api/football/teams.json")["competitions"]
 teams = {t.get("crest"): t for t in load("api/teams.json")["teams"] if t.get("crest") and t["category"] == "football"}
 countries = {c["names"]["en"]: c for c in load("docs/api/reference/countries.json")["countries"]}
 by_code = {c["code"]: c for c in countries.values()}
+by_code_codes = set(by_code)
 comps = {c["source_name"]: c for c in load("docs/api/reference/competitions.json")["items"]}
 tree = {}
 for code in DOMESTIC:
@@ -37,6 +38,49 @@ for code in DOMESTIC:
         lg["teams"].append({"id": t["id"], "name": t["name"], "short": t.get("shortName"),
                             "names": tm.get("names") or {"en": t["name"]}, "crest": t["crest"]})
     tree.setdefault(c["code"], []).append(lg)
+# --- Highlightly leagues already curated in SiiMatchMind (static.json): national leagues with their provider logos ---
+import re, urllib.request
+sys_path = os.path.join(ROOT, "scripts"); import sys; sys.path.insert(0, sys_path)
+APP_URL = "https://raw.githubusercontent.com/SiiBerraM/siimatchmind-ai/main/docs/data/static.json"
+SKIP = re.compile(r"women|feminin|femenin|frauen|nwsl|wsl|u-?\d\d|youth|reserve|premier league 2|olympic|qualif|cup of nations|asian cup", re.I)
+def app_static():
+    try:
+        if os.environ.get("APP_STATIC"): return json.load(open(os.environ["APP_STATIC"], encoding="utf-8"))
+        req = urllib.request.Request(APP_URL, headers={"User-Agent": "Sii-Football"})
+        with urllib.request.urlopen(req, timeout=60) as r: return json.load(r)
+    except Exception as e:
+        print("app static unavailable:", e); return None
+try:
+    from library import load as libload
+    lib = libload()
+except Exception:
+    lib = None
+st = app_static()
+added = 0
+if st and lib:
+    byleague = {}
+    for t in st["teams"]: byleague.setdefault(t["league"], []).append(t)
+    for l in st["leagues"]:
+        m = re.match(r"^(.*) \((.+)\)$", l["name"])
+        if l.get("source") != "highlightly" or not m or SKIP.search(l["name"]): continue
+        if str(l.get("season")) not in ("2026", "2027", "2026/2027", "2026-27", "2026/27"): continue
+        c = lib.resolve(m.group(2))
+        if not c or c["code"] not in by_code_codes: continue
+        ts = byleague.get(l["code"], [])
+        if len(ts) < 8: continue
+        if any(x["name"] == m.group(1) for x in tree.get(c["code"], [])): continue
+        tree.setdefault(c["code"], []).append({"code": l["code"], "wikidata": None, "name": m.group(1), "names": {"en": m.group(1)}, "emblem": None,
+            "season": str(l["season"]), "source": "highlightly",
+            "teams": [{"id": t["id"], "name": t["name"], "short": None, "names": {"en": t["name"]}, "crest": t.get("logo")} for t in sorted(ts, key=lambda x: x["name"])]})
+        added += 1
+    ma = next((l for l in st["leagues"] if l["code"] == "MA-A10"), None)
+    if ma and "ma" in by_code_codes and not any(x["code"] == "MA-A10" for x in tree.get("ma", [])):
+        ts = byleague.get("MA-A10", [])
+        tree.setdefault("ma", []).append({"code": "MA-A10", "wikidata": None, "name": ma["name"], "names": {"ar": ma["name"], "en": ma["name"]}, "emblem": None,
+            "season": str(ma["season"]), "source": "sii-football",
+            "teams": [{"id": t["id"], "name": t["name"], "short": None, "names": {"en": t["name"]}, "crest": t.get("logo")} for t in ts]})
+        added += 1
+print("extra leagues added:", added)
 emblems = {}
 for code, comp in fd.items():
     cm = comps.get(comp["competition"]) or {}

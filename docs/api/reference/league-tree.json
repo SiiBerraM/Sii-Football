@@ -9,7 +9,7 @@
   "Q182994": "https://crests.football-data.org/PPL.png"
  },
  "project": "Sii-Football",
- "updated_at": "2026-12-21T12:56:27Z",
+ "updated_at": "2026-12-21T14:08:58Z",
  "attribution": "Leagues, clubs and crests: football-data.org. Names: Wikidata (CC0).",
  "policy": "Only verified data. No logo is shown unless the provider supplies it for that exact team.",
  "countries": {
@@ -570,6 +570,464 @@
       "crest": "https://crests.football-data.org/404.png"
      }
     ]
+   },
+   {
+    "code": "hl35675",
+    "wikidata": null,
+    "name": "League One",
+    "names": {
+     "en": "League One"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h1135167",
+      "name": "AFC Wimbledon",
+      "short": null,
+      "names": {
+       "en": "AFC Wimbledon"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1135167.png"
+     },
+     {
+      "id": "h636481",
+      "name": "Barnsley",
+      "short": null,
+      "names": {
+       "en": "Barnsley"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/636481.png"
+     },
+     {
+      "id": "h1154740",
+      "name": "Blackpool",
+      "short": null,
+      "names": {
+       "en": "Blackpool"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1154740.png"
+     },
+     {
+      "id": "h1143677",
+      "name": "Bradford",
+      "short": null,
+      "names": {
+       "en": "Bradford"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1143677.png"
+     },
+     {
+      "id": "h1559816",
+      "name": "Bromley",
+      "short": null,
+      "names": {
+       "en": "Bromley"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1559816.png"
+     },
+     {
+      "id": "h637332",
+      "name": "Burton Albion",
+      "short": null,
+      "names": {
+       "en": "Burton Albion"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/637332.png"
+     },
+     {
+      "id": "h1166654",
+      "name": "Cambridge United",
+      "short": null,
+      "names": {
+       "en": "Cambridge United"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1166654.png"
+     },
+     {
+      "id": "h1153038",
+      "name": "Doncaster",
+      "short": null,
+      "names": {
+       "en": "Doncaster"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1153038.png"
+     },
+     {
+      "id": "h32271",
+      "name": "Huddersfield",
+      "short": null,
+      "names": {
+       "en": "Huddersfield"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/32271.png"
+     },
+     {
+      "id": "h39930",
+      "name": "Leicester",
+      "short": null,
+      "names": {
+       "en": "Leicester"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/39930.png"
+     },
+     {
+      "id": "h1169207",
+      "name": "Leyton Orient",
+      "short": null,
+      "names": {
+       "en": "Leyton Orient"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1169207.png"
+     },
+     {
+      "id": "h1157293",
+      "name": "Luton",
+      "short": null,
+      "names": {
+       "en": "Luton"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1157293.png"
+     },
+     {
+      "id": "h1170058",
+      "name": "Mansfield Town FC",
+      "short": null,
+      "names": {
+       "en": "Mansfield Town FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1170058.png"
+     },
+     {
+      "id": "h1147932",
+      "name": "Milton Keynes Dons",
+      "short": null,
+      "names": {
+       "en": "Milton Keynes Dons"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1147932.png"
+     },
+     {
+      "id": "h1171760",
+      "name": "Notts County",
+      "short": null,
+      "names": {
+       "en": "Notts County"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1171760.png"
+     },
+     {
+      "id": "h1139422",
+      "name": "Oxford United",
+      "short": null,
+      "names": {
+       "en": "Oxford United"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1139422.png"
+     },
+     {
+      "id": "h1149634",
+      "name": "Peterborough",
+      "short": null,
+      "names": {
+       "en": "Peterborough"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1149634.png"
+     },
+     {
+      "id": "h1155591",
+      "name": "Plymouth",
+      "short": null,
+      "names": {
+       "en": "Plymouth"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1155591.png"
+     },
+     {
+      "id": "h45887",
+      "name": "Reading FC",
+      "short": null,
+      "names": {
+       "en": "Reading FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/45887.png"
+     },
+     {
+      "id": "h63758",
+      "name": "Sheffield Wednesday FC",
+      "short": null,
+      "names": {
+       "en": "Sheffield Wednesday FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/63758.png"
+     },
+     {
+      "id": "h1164952",
+      "name": "Stevenage",
+      "short": null,
+      "names": {
+       "en": "Stevenage"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1164952.png"
+     },
+     {
+      "id": "h3988570",
+      "name": "Stockport County",
+      "short": null,
+      "names": {
+       "en": "Stockport County"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/3988570.png"
+     },
+     {
+      "id": "h52695",
+      "name": "Wigan",
+      "short": null,
+      "names": {
+       "en": "Wigan"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/52695.png"
+     },
+     {
+      "id": "h1156442",
+      "name": "Wycombe",
+      "short": null,
+      "names": {
+       "en": "Wycombe"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1156442.png"
+     }
+    ]
+   },
+   {
+    "code": "hl36526",
+    "wikidata": null,
+    "name": "League Two",
+    "names": {
+     "en": "League Two"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h1158144",
+      "name": "Accrington ST",
+      "short": null,
+      "names": {
+       "en": "Accrington ST"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1158144.png"
+     },
+     {
+      "id": "h1165803",
+      "name": "Barnet",
+      "short": null,
+      "names": {
+       "en": "Barnet"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1165803.png"
+     },
+     {
+      "id": "h1136018",
+      "name": "Bristol Rovers",
+      "short": null,
+      "names": {
+       "en": "Bristol Rovers"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1136018.png"
+     },
+     {
+      "id": "h1168356",
+      "name": "Cheltenham",
+      "short": null,
+      "names": {
+       "en": "Cheltenham"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1168356.png"
+     },
+     {
+      "id": "h1145379",
+      "name": "Chesterfield",
+      "short": null,
+      "names": {
+       "en": "Chesterfield"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1145379.png"
+     },
+     {
+      "id": "h1158995",
+      "name": "Colchester",
+      "short": null,
+      "names": {
+       "en": "Colchester"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1158995.png"
+     },
+     {
+      "id": "h1159846",
+      "name": "Crawley Town",
+      "short": null,
+      "names": {
+       "en": "Crawley Town"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1159846.png"
+     },
+     {
+      "id": "h1160697",
+      "name": "Crewe",
+      "short": null,
+      "names": {
+       "en": "Crewe"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1160697.png"
+     },
+     {
+      "id": "h1161548",
+      "name": "Exeter City",
+      "short": null,
+      "names": {
+       "en": "Exeter City"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1161548.png"
+     },
+     {
+      "id": "h1137720",
+      "name": "Fleetwood Town",
+      "short": null,
+      "names": {
+       "en": "Fleetwood Town"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1137720.png"
+     },
+     {
+      "id": "h1147081",
+      "name": "Gillingham",
+      "short": null,
+      "names": {
+       "en": "Gillingham"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1147081.png"
+     },
+     {
+      "id": "h1162399",
+      "name": "Grimsby",
+      "short": null,
+      "names": {
+       "en": "Grimsby"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1162399.png"
+     },
+     {
+      "id": "h1164101",
+      "name": "Newport County AFC",
+      "short": null,
+      "names": {
+       "en": "Newport County AFC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1164101.png"
+     },
+     {
+      "id": "h1138571",
+      "name": "Northampton Town FC",
+      "short": null,
+      "names": {
+       "en": "Northampton Town FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1138571.png"
+     },
+     {
+      "id": "h1148783",
+      "name": "Oldham",
+      "short": null,
+      "names": {
+       "en": "Oldham"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1148783.png"
+     },
+     {
+      "id": "h1150485",
+      "name": "Port Vale",
+      "short": null,
+      "names": {
+       "en": "Port Vale"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1150485.png"
+     },
+     {
+      "id": "h1140273",
+      "name": "Rochdale",
+      "short": null,
+      "names": {
+       "en": "Rochdale"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1140273.png"
+     },
+     {
+      "id": "h62907",
+      "name": "Rotherham United",
+      "short": null,
+      "names": {
+       "en": "Rotherham United"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/62907.png"
+     },
+     {
+      "id": "h1570028",
+      "name": "Salford City",
+      "short": null,
+      "names": {
+       "en": "Salford City"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1570028.png"
+     },
+     {
+      "id": "h1151336",
+      "name": "Shrewsbury",
+      "short": null,
+      "names": {
+       "en": "Shrewsbury"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1151336.png"
+     },
+     {
+      "id": "h1152187",
+      "name": "Swindon Town",
+      "short": null,
+      "names": {
+       "en": "Swindon Town"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1152187.png"
+     },
+     {
+      "id": "h1176015",
+      "name": "Tranmere Rovers",
+      "short": null,
+      "names": {
+       "en": "Tranmere Rovers"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1176015.png"
+     },
+     {
+      "id": "h1142826",
+      "name": "Walsall",
+      "short": null,
+      "names": {
+       "en": "Walsall"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1142826.png"
+     },
+     {
+      "id": "h1556412",
+      "name": "York",
+      "short": null,
+      "names": {
+       "en": "York"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1556412.png"
+     }
+    ]
    }
   ],
   "es": [
@@ -827,6 +1285,217 @@
       "crest": "https://crests.football-data.org/94.png"
      }
     ]
+   },
+   {
+    "code": "hl120775",
+    "wikidata": null,
+    "name": "Segunda División",
+    "names": {
+     "en": "Segunda División"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h8629073",
+      "name": "AD Ceuta FC",
+      "short": null,
+      "names": {
+       "en": "AD Ceuta FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/8629073.png"
+     },
+     {
+      "id": "h615206",
+      "name": "Albacete",
+      "short": null,
+      "names": {
+       "en": "Albacete"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/615206.png"
+     },
+     {
+      "id": "h616057",
+      "name": "Almería",
+      "short": null,
+      "names": {
+       "en": "Almería"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/616057.png"
+     },
+     {
+      "id": "h8153364",
+      "name": "Burgos",
+      "short": null,
+      "names": {
+       "en": "Burgos"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/8153364.png"
+     },
+     {
+      "id": "h616908",
+      "name": "Cadiz",
+      "short": null,
+      "names": {
+       "en": "Cadiz"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/616908.png"
+     },
+     {
+      "id": "h4471938",
+      "name": "Castellón",
+      "short": null,
+      "names": {
+       "en": "Castellón"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/4471938.png"
+     },
+     {
+      "id": "h8145705",
+      "name": "Celta de Vigo II",
+      "short": null,
+      "names": {
+       "en": "Celta de Vigo II"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/8145705.png"
+     },
+     {
+      "id": "h607547",
+      "name": "Cordoba",
+      "short": null,
+      "names": {
+       "en": "Cordoba"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/607547.png"
+     },
+     {
+      "id": "h464579",
+      "name": "Eibar",
+      "short": null,
+      "names": {
+       "en": "Eibar"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/464579.png"
+     },
+     {
+      "id": "h8248676",
+      "name": "Eldense",
+      "short": null,
+      "names": {
+       "en": "Eldense"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/8248676.png"
+     },
+     {
+      "id": "h6942391",
+      "name": "FC Andorra",
+      "short": null,
+      "names": {
+       "en": "FC Andorra"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/6942391.png"
+     },
+     {
+      "id": "h466281",
+      "name": "Girona",
+      "short": null,
+      "names": {
+       "en": "Girona"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/466281.png"
+     },
+     {
+      "id": "h609249",
+      "name": "Granada CF",
+      "short": null,
+      "names": {
+       "en": "Granada CF"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/609249.png"
+     },
+     {
+      "id": "h455218",
+      "name": "Las Palmas",
+      "short": null,
+      "names": {
+       "en": "Las Palmas"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/455218.png"
+     },
+     {
+      "id": "h457771",
+      "name": "Leganes",
+      "short": null,
+      "names": {
+       "en": "Leganes"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/457771.png"
+     },
+     {
+      "id": "h679882",
+      "name": "Mallorca",
+      "short": null,
+      "names": {
+       "en": "Mallorca"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/679882.png"
+     },
+     {
+      "id": "h611802",
+      "name": "Oviedo",
+      "short": null,
+      "names": {
+       "en": "Oviedo"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/611802.png"
+     },
+     {
+      "id": "h8157619",
+      "name": "Real Sociedad B",
+      "short": null,
+      "names": {
+       "en": "Real Sociedad B"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/8157619.png"
+     },
+     {
+      "id": "h8164427",
+      "name": "Sabadell",
+      "short": null,
+      "names": {
+       "en": "Sabadell"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/8164427.png"
+     },
+     {
+      "id": "h622865",
+      "name": "Sporting Gijón",
+      "short": null,
+      "names": {
+       "en": "Sporting Gijón"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/622865.png"
+     },
+     {
+      "id": "h612653",
+      "name": "Tenerife",
+      "short": null,
+      "names": {
+       "en": "Tenerife"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/612653.png"
+     },
+     {
+      "id": "h613504",
+      "name": "Valladolid",
+      "short": null,
+      "names": {
+       "en": "Valladolid"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/613504.png"
+     }
+    ]
    }
   ],
   "it": [
@@ -1081,6 +1750,199 @@
       "crest": "https://crests.football-data.org/454.png"
      }
     ]
+   },
+   {
+    "code": "hl116520",
+    "wikidata": null,
+    "name": "Serie B",
+    "names": {
+     "en": "Serie B"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h746260",
+      "name": "Arezzo",
+      "short": null,
+      "names": {
+       "en": "Arezzo"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/746260.png"
+     },
+     {
+      "id": "h432241",
+      "name": "Ascoli",
+      "short": null,
+      "names": {
+       "en": "Ascoli"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/432241.png"
+     },
+     {
+      "id": "h450112",
+      "name": "Avellino",
+      "short": null,
+      "names": {
+       "en": "Avellino"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/450112.png"
+     },
+     {
+      "id": "h431390",
+      "name": "Benevento",
+      "short": null,
+      "names": {
+       "en": "Benevento"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/431390.png"
+     },
+     {
+      "id": "h1346215",
+      "name": "Carrarese",
+      "short": null,
+      "names": {
+       "en": "Carrarese"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1346215.png"
+     },
+     {
+      "id": "h1436421",
+      "name": "Catanzaro",
+      "short": null,
+      "names": {
+       "en": "Catanzaro"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1436421.png"
+     },
+     {
+      "id": "h433943",
+      "name": "Cesena",
+      "short": null,
+      "names": {
+       "en": "Cesena"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/433943.png"
+     },
+     {
+      "id": "h443304",
+      "name": "Cremonese",
+      "short": null,
+      "names": {
+       "en": "Cremonese"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/443304.png"
+     },
+     {
+      "id": "h435645",
+      "name": "Empoli",
+      "short": null,
+      "names": {
+       "en": "Empoli"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/435645.png"
+     },
+     {
+      "id": "h735197",
+      "name": "Juve Stabia",
+      "short": null,
+      "names": {
+       "en": "Juve Stabia"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/735197.png"
+     },
+     {
+      "id": "h1441527",
+      "name": "Mantova",
+      "short": null,
+      "names": {
+       "en": "Mantova"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1441527.png"
+     },
+     {
+      "id": "h765833",
+      "name": "Modena",
+      "short": null,
+      "names": {
+       "en": "Modena"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/765833.png"
+     },
+     {
+      "id": "h741154",
+      "name": "Padova",
+      "short": null,
+      "names": {
+       "en": "Padova"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/741154.png"
+     },
+     {
+      "id": "h445006",
+      "name": "Palermo",
+      "short": null,
+      "names": {
+       "en": "Palermo"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/445006.png"
+     },
+     {
+      "id": "h682435",
+      "name": "Pisa",
+      "short": null,
+      "names": {
+       "en": "Pisa"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/682435.png"
+     },
+     {
+      "id": "h424582",
+      "name": "Sampdoria",
+      "short": null,
+      "names": {
+       "en": "Sampdoria"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/424582.png"
+     },
+     {
+      "id": "h1343662",
+      "name": "Sudtirol",
+      "short": null,
+      "names": {
+       "en": "Sudtirol"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1343662.png"
+     },
+     {
+      "id": "h429688",
+      "name": "Verona",
+      "short": null,
+      "names": {
+       "en": "Verona"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/429688.png"
+     },
+     {
+      "id": "h1348768",
+      "name": "Vicenza Virtus",
+      "short": null,
+      "names": {
+       "en": "Vicenza Virtus"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1348768.png"
+     },
+     {
+      "id": "h449261",
+      "name": "Virtus Entella",
+      "short": null,
+      "names": {
+       "en": "Virtus Entella"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/449261.png"
+     }
+    ]
    }
   ],
   "de": [
@@ -1313,6 +2175,181 @@
       "crest": "https://crests.football-data.org/10.png"
      }
     ]
+   },
+   {
+    "code": "hl68013",
+    "wikidata": null,
+    "name": "2. Bundesliga",
+    "names": {
+     "en": "2. Bundesliga"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h160772",
+      "name": "Arminia Bielefeld",
+      "short": null,
+      "names": {
+       "en": "Arminia Bielefeld"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/160772.png"
+     },
+     {
+      "id": "h156517",
+      "name": "Dynamo Dresden",
+      "short": null,
+      "names": {
+       "en": "Dynamo Dresden"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/156517.png"
+     },
+     {
+      "id": "h633928",
+      "name": "Eintracht Braunschweig",
+      "short": null,
+      "names": {
+       "en": "Eintracht Braunschweig"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/633928.png"
+     },
+     {
+      "id": "h1124104",
+      "name": "Energie Cottbus",
+      "short": null,
+      "names": {
+       "en": "Energie Cottbus"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1124104.png"
+     },
+     {
+      "id": "h153964",
+      "name": "FC Heidenheim",
+      "short": null,
+      "names": {
+       "en": "FC Heidenheim"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/153964.png"
+     },
+     {
+      "id": "h634779",
+      "name": "FC Kaiserslautern",
+      "short": null,
+      "names": {
+       "en": "FC Kaiserslautern"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/634779.png"
+     },
+     {
+      "id": "h153113",
+      "name": "FC Magdeburg",
+      "short": null,
+      "names": {
+       "en": "FC Magdeburg"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/153113.png"
+     },
+     {
+      "id": "h146305",
+      "name": "FC Nurnberg",
+      "short": null,
+      "names": {
+       "en": "FC Nurnberg"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/146305.png"
+     },
+     {
+      "id": "h159070",
+      "name": "FC St. Pauli",
+      "short": null,
+      "names": {
+       "en": "FC St. Pauli"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/159070.png"
+     },
+     {
+      "id": "h142050",
+      "name": "Hannover 96",
+      "short": null,
+      "names": {
+       "en": "Hannover 96"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/142050.png"
+     },
+     {
+      "id": "h136093",
+      "name": "Hertha Berlin",
+      "short": null,
+      "names": {
+       "en": "Hertha Berlin"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/136093.png"
+     },
+     {
+      "id": "h163325",
+      "name": "Holstein Kiel",
+      "short": null,
+      "names": {
+       "en": "Holstein Kiel"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/163325.png"
+     },
+     {
+      "id": "h668819",
+      "name": "Karlsruher SC",
+      "short": null,
+      "names": {
+       "en": "Karlsruher SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/668819.png"
+     },
+     {
+      "id": "h154815",
+      "name": "SV Darmstadt 98",
+      "short": null,
+      "names": {
+       "en": "SV Darmstadt 98"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/154815.png"
+     },
+     {
+      "id": "h152262",
+      "name": "SpVgg Greuther Fürth",
+      "short": null,
+      "names": {
+       "en": "SpVgg Greuther Fürth"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/152262.png"
+     },
+     {
+      "id": "h150560",
+      "name": "VfL Bochum",
+      "short": null,
+      "names": {
+       "en": "VfL Bochum"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/150560.png"
+     },
+     {
+      "id": "h1127508",
+      "name": "VfL Osnabrück",
+      "short": null,
+      "names": {
+       "en": "VfL Osnabrück"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1127508.png"
+     },
+     {
+      "id": "h137795",
+      "name": "VfL Wolfsburg",
+      "short": null,
+      "names": {
+       "en": "VfL Wolfsburg"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/137795.png"
+     }
+    ]
    }
   ],
   "fr": [
@@ -1542,6 +2579,181 @@
       "crest": "https://crests.football-data.org/511.png"
      }
     ]
+   },
+   {
+    "code": "hl53546",
+    "wikidata": null,
+    "name": "Ligue 2",
+    "names": {
+     "en": "Ligue 2"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h2563996",
+      "name": "Annecy",
+      "short": null,
+      "names": {
+       "en": "Annecy"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2563996.png"
+     },
+     {
+      "id": "h1106233",
+      "name": "Boulogne",
+      "short": null,
+      "names": {
+       "en": "Boulogne"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1106233.png"
+     },
+     {
+      "id": "h85033",
+      "name": "Clermont Foot",
+      "short": null,
+      "names": {
+       "en": "Clermont Foot"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/85033.png"
+     },
+     {
+      "id": "h76523",
+      "name": "Dijon",
+      "short": null,
+      "names": {
+       "en": "Dijon"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/76523.png"
+     },
+     {
+      "id": "h1110488",
+      "name": "Dunkerque",
+      "short": null,
+      "names": {
+       "en": "Dunkerque"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1110488.png"
+     },
+     {
+      "id": "h86735",
+      "name": "Grenoble",
+      "short": null,
+      "names": {
+       "en": "Grenoble"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/86735.png"
+     },
+     {
+      "id": "h77374",
+      "name": "Guingamp",
+      "short": null,
+      "names": {
+       "en": "Guingamp"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/77374.png"
+     },
+     {
+      "id": "h369267",
+      "name": "Laval",
+      "short": null,
+      "names": {
+       "en": "Laval"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/369267.png"
+     },
+     {
+      "id": "h96096",
+      "name": "Metz",
+      "short": null,
+      "names": {
+       "en": "Metz"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/96096.png"
+     },
+     {
+      "id": "h70566",
+      "name": "Montpellier HSC",
+      "short": null,
+      "names": {
+       "en": "Montpellier HSC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/70566.png"
+     },
+     {
+      "id": "h87586",
+      "name": "Nancy",
+      "short": null,
+      "names": {
+       "en": "Nancy"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/87586.png"
+     },
+     {
+      "id": "h71417",
+      "name": "Nantes",
+      "short": null,
+      "names": {
+       "en": "Nantes"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/71417.png"
+     },
+     {
+      "id": "h1104531",
+      "name": "Pau FC",
+      "short": null,
+      "names": {
+       "en": "Pau FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1104531.png"
+     },
+     {
+      "id": "h89288",
+      "name": "RED Star FC 93",
+      "short": null,
+      "names": {
+       "en": "RED Star FC 93"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/89288.png"
+     },
+     {
+      "id": "h79927",
+      "name": "Reims",
+      "short": null,
+      "names": {
+       "en": "Reims"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/79927.png"
+     },
+     {
+      "id": "h1107935",
+      "name": "Rodez",
+      "short": null,
+      "names": {
+       "en": "Rodez"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1107935.png"
+     },
+     {
+      "id": "h905397",
+      "name": "Saint-Étienne",
+      "short": null,
+      "names": {
+       "en": "Saint-Étienne"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/905397.png"
+     },
+     {
+      "id": "h98649",
+      "name": "Sochaux",
+      "short": null,
+      "names": {
+       "en": "Sochaux"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/98649.png"
+     }
+    ]
    }
   ],
   "nl": [
@@ -1758,6 +2970,199 @@
        "es": "Willem II Tilburg"
       },
       "crest": "https://crests.football-data.org/672.png"
+     }
+    ]
+   },
+   {
+    "code": "hl76523",
+    "wikidata": null,
+    "name": "Eerste Divisie",
+    "names": {
+     "en": "Eerste Divisie"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h357353",
+      "name": "Almere City",
+      "short": null,
+      "names": {
+       "en": "Almere City"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/357353.png"
+     },
+     {
+      "id": "h170133",
+      "name": "De Graafschap",
+      "short": null,
+      "names": {
+       "en": "De Graafschap"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/170133.png"
+     },
+     {
+      "id": "h359055",
+      "name": "Den Bosch",
+      "short": null,
+      "names": {
+       "en": "Den Bosch"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/359055.png"
+     },
+     {
+      "id": "h348843",
+      "name": "Dordrecht",
+      "short": null,
+      "names": {
+       "en": "Dordrecht"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/348843.png"
+     },
+     {
+      "id": "h177792",
+      "name": "Emmen",
+      "short": null,
+      "names": {
+       "en": "Emmen"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/177792.png"
+     },
+     {
+      "id": "h359906",
+      "name": "FC Eindhoven",
+      "short": null,
+      "names": {
+       "en": "FC Eindhoven"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/359906.png"
+     },
+     {
+      "id": "h360757",
+      "name": "FC OSS",
+      "short": null,
+      "names": {
+       "en": "FC OSS"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/360757.png"
+     },
+     {
+      "id": "h354800",
+      "name": "FC Volendam",
+      "short": null,
+      "names": {
+       "en": "FC Volendam"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/354800.png"
+     },
+     {
+      "id": "h361608",
+      "name": "Helmond Sport",
+      "short": null,
+      "names": {
+       "en": "Helmond Sport"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/361608.png"
+     },
+     {
+      "id": "h176090",
+      "name": "Heracles",
+      "short": null,
+      "names": {
+       "en": "Heracles"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/176090.png"
+     },
+     {
+      "id": "h356502",
+      "name": "Jong AZ",
+      "short": null,
+      "names": {
+       "en": "Jong AZ"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/356502.png"
+     },
+     {
+      "id": "h362459",
+      "name": "Jong Ajax",
+      "short": null,
+      "names": {
+       "en": "Jong Ajax"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/362459.png"
+     },
+     {
+      "id": "h350545",
+      "name": "Jong PSV",
+      "short": null,
+      "names": {
+       "en": "Jong PSV"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/350545.png"
+     },
+     {
+      "id": "h365012",
+      "name": "Jong Utrecht",
+      "short": null,
+      "names": {
+       "en": "Jong Utrecht"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/365012.png"
+     },
+     {
+      "id": "h351396",
+      "name": "MVV Maastricht",
+      "short": null,
+      "names": {
+       "en": "MVV Maastricht"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/351396.png"
+     },
+     {
+      "id": "h173537",
+      "name": "NAC Breda",
+      "short": null,
+      "names": {
+       "en": "NAC Breda"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/173537.png"
+     },
+     {
+      "id": "h353098",
+      "name": "Roda",
+      "short": null,
+      "names": {
+       "en": "Roda"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/353098.png"
+     },
+     {
+      "id": "h174388",
+      "name": "VVV Venlo",
+      "short": null,
+      "names": {
+       "en": "VVV Venlo"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/174388.png"
+     },
+     {
+      "id": "h170984",
+      "name": "Vitesse",
+      "short": null,
+      "names": {
+       "en": "Vitesse"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/170984.png"
+     },
+     {
+      "id": "h355651",
+      "name": "Waalwijk",
+      "short": null,
+      "names": {
+       "en": "Waalwijk"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/355651.png"
      }
     ]
    }
@@ -2224,6 +3629,2396 @@
        "es": "São Paulo Futebol Clube"
       },
       "crest": "https://crests.football-data.org/1776.png"
+     }
+    ]
+   },
+   {
+    "code": "hl62056",
+    "wikidata": null,
+    "name": "Serie B",
+    "names": {
+     "en": "Serie B"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h107159",
+      "name": "América Mineiro",
+      "short": null,
+      "names": {
+       "en": "América Mineiro"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/107159.png"
+     },
+     {
+      "id": "h11893509",
+      "name": "Athletic Club",
+      "short": null,
+      "names": {
+       "en": "Athletic Club"
+      },
+      "crest": "https://crests.football-data.org/77.png"
+     },
+     {
+      "id": "h123328",
+      "name": "Atlético Goianiense",
+      "short": null,
+      "names": {
+       "en": "Atlético Goianiense"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/123328.png"
+     },
+     {
+      "id": "h124179",
+      "name": "Avaí",
+      "short": null,
+      "names": {
+       "en": "Avaí"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/124179.png"
+     },
+     {
+      "id": "h2228702",
+      "name": "Botafogo SP",
+      "short": null,
+      "names": {
+       "en": "Botafogo SP"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2228702.png"
+     },
+     {
+      "id": "h125030",
+      "name": "CRB",
+      "short": null,
+      "names": {
+       "en": "CRB"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/125030.png"
+     },
+     {
+      "id": "h110563",
+      "name": "Ceará",
+      "short": null,
+      "names": {
+       "en": "Ceará"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/110563.png"
+     },
+     {
+      "id": "h119924",
+      "name": "Criciúma",
+      "short": null,
+      "names": {
+       "en": "Criciúma"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/119924.png"
+     },
+     {
+      "id": "h1016027",
+      "name": "Cuiabá",
+      "short": null,
+      "names": {
+       "en": "Cuiabá"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1016027.png"
+     },
+     {
+      "id": "h131838",
+      "name": "Fortaleza",
+      "short": null,
+      "names": {
+       "en": "Fortaleza"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/131838.png"
+     },
+     {
+      "id": "h129285",
+      "name": "Goiás",
+      "short": null,
+      "names": {
+       "en": "Goiás"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/129285.png"
+     },
+     {
+      "id": "h130136",
+      "name": "Juventude",
+      "short": null,
+      "names": {
+       "en": "Juventude"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/130136.png"
+     },
+     {
+      "id": "h126732",
+      "name": "Londrina",
+      "short": null,
+      "names": {
+       "en": "Londrina"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/126732.png"
+     },
+     {
+      "id": "h643289",
+      "name": "Nautico Recife",
+      "short": null,
+      "names": {
+       "en": "Nautico Recife"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/643289.png"
+     },
+     {
+      "id": "h6667518",
+      "name": "Novorizontino",
+      "short": null,
+      "names": {
+       "en": "Novorizontino"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/6667518.png"
+     },
+     {
+      "id": "h1041557",
+      "name": "Operário-PR",
+      "short": null,
+      "names": {
+       "en": "Operário-PR"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1041557.png"
+     },
+     {
+      "id": "h119073",
+      "name": "Ponte Preta",
+      "short": null,
+      "names": {
+       "en": "Ponte Preta"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/119073.png"
+     },
+     {
+      "id": "h105457",
+      "name": "Sport Recife",
+      "short": null,
+      "names": {
+       "en": "Sport Recife"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/105457.png"
+     },
+     {
+      "id": "h6693899",
+      "name": "São Bernardo",
+      "short": null,
+      "names": {
+       "en": "São Bernardo"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/6693899.png"
+     },
+     {
+      "id": "h121626",
+      "name": "Vila Nova",
+      "short": null,
+      "names": {
+       "en": "Vila Nova"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/121626.png"
+     }
+    ]
+   }
+  ],
+  "ma": [
+   {
+    "code": "hl171835",
+    "wikidata": null,
+    "name": "Botola 2",
+    "names": {
+     "en": "Botola 2"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h826254",
+      "name": "Chabab Atlas Khénifra",
+      "short": null,
+      "names": {
+       "en": "Chabab Atlas Khénifra"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/826254.png"
+     },
+     {
+      "id": "h2936734",
+      "name": "Chabab Ben Guerir",
+      "short": null,
+      "names": {
+       "en": "Chabab Ben Guerir"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2936734.png"
+     },
+     {
+      "id": "h5436121",
+      "name": "Chabab Mohammédia",
+      "short": null,
+      "names": {
+       "en": "Chabab Mohammédia"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/5evxcx1609193564.png"
+     },
+     {
+      "id": "h2937585",
+      "name": "El Massira",
+      "short": null,
+      "names": {
+       "en": "El Massira"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2937585.png"
+     },
+     {
+      "id": "h2938436",
+      "name": "Ittihad Khemisset",
+      "short": null,
+      "names": {
+       "en": "Ittihad Khemisset"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2938436.png"
+     },
+     {
+      "id": "h833913",
+      "name": "KAC Kenitra",
+      "short": null,
+      "names": {
+       "en": "KAC Kenitra"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/833913.png"
+     },
+     {
+      "id": "h915609",
+      "name": "Mouloudia Oujda",
+      "short": null,
+      "names": {
+       "en": "Mouloudia Oujda"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/915609.png"
+     },
+     {
+      "id": "h2940138",
+      "name": "Olympique Dcheïra",
+      "short": null,
+      "names": {
+       "en": "Olympique Dcheïra"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2940138.png"
+     },
+     {
+      "id": "h827956",
+      "name": "Olympique Khouribga",
+      "short": null,
+      "names": {
+       "en": "Olympique Khouribga"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/827956.png"
+     },
+     {
+      "id": "h830509",
+      "name": "Olympique Safi",
+      "short": null,
+      "names": {
+       "en": "Olympique Safi"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/830509.png"
+     },
+     {
+      "id": "h2941840",
+      "name": "Riadi Salmi",
+      "short": null,
+      "names": {
+       "en": "Riadi Salmi"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2941840.png"
+     },
+     {
+      "id": "h13232983",
+      "name": "Stade Marocain",
+      "short": null,
+      "names": {
+       "en": "Stade Marocain"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/3emhsc1614982414.png"
+     },
+     {
+      "id": "h15077100",
+      "name": "USM Oujda",
+      "short": null,
+      "names": {
+       "en": "USM Oujda"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/i3zm8q1631198941.png"
+     },
+     {
+      "id": "h22548880",
+      "name": "Union Sportive Boujaad",
+      "short": null,
+      "names": {
+       "en": "Union Sportive Boujaad"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/91hc891757179635.png"
+     },
+     {
+      "id": "h2944393",
+      "name": "Wydad Fès",
+      "short": null,
+      "names": {
+       "en": "Wydad Fès"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2944393.png"
+     },
+     {
+      "id": "h21325142",
+      "name": "Yacoub El Mansour",
+      "short": null,
+      "names": {
+       "en": "Yacoub El Mansour"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/yhort91727195942.png"
+     }
+    ]
+   },
+   {
+    "code": "hl170984",
+    "wikidata": null,
+    "name": "Botola Pro",
+    "names": {
+     "en": "Botola Pro"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h15959587",
+      "name": "Amal Tiznit",
+      "short": null,
+      "names": {
+       "en": "Amal Tiznit"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/yrui4p1788072068.png"
+     },
+     {
+      "id": "h18908302",
+      "name": "CODM Meknès",
+      "short": null,
+      "names": {
+       "en": "CODM Meknès"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/18908302.png"
+     },
+     {
+      "id": "h2935883",
+      "name": "CR Khemis Zemamra",
+      "short": null,
+      "names": {
+       "en": "CR Khemis Zemamra"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2935883.png"
+     },
+     {
+      "id": "h821148",
+      "name": "Difaa El Jadida",
+      "short": null,
+      "names": {
+       "en": "Difaa El Jadida"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/821148.png"
+     },
+     {
+      "id": "h825403",
+      "name": "FAR Rabat",
+      "short": null,
+      "names": {
+       "en": "FAR Rabat"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/jkjp961777421509.png"
+     },
+     {
+      "id": "h832211",
+      "name": "FUS Rabat",
+      "short": null,
+      "names": {
+       "en": "FUS Rabat"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/832211.png"
+     },
+     {
+      "id": "h828807",
+      "name": "Hassania Agadir",
+      "short": null,
+      "names": {
+       "en": "Hassania Agadir"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/828807.png"
+     },
+     {
+      "id": "h829658",
+      "name": "Ittihad Tanger",
+      "short": null,
+      "names": {
+       "en": "Ittihad Tanger"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/829658.png"
+     },
+     {
+      "id": "h827105",
+      "name": "Kawkab Marrakech",
+      "short": null,
+      "names": {
+       "en": "Kawkab Marrakech"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/827105.png"
+     },
+     {
+      "id": "h2939287",
+      "name": "Maghreb de Fès",
+      "short": null,
+      "names": {
+       "en": "Maghreb de Fès"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2939287.png"
+     },
+     {
+      "id": "h821999",
+      "name": "Moghreb Tétouan",
+      "short": null,
+      "names": {
+       "en": "Moghreb Tétouan"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/821999.png"
+     },
+     {
+      "id": "h831360",
+      "name": "Raja Casablanca",
+      "short": null,
+      "names": {
+       "en": "Raja Casablanca"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/1cg64m1551428003.png"
+     },
+     {
+      "id": "h819446",
+      "name": "Renaissance Berkane",
+      "short": null,
+      "names": {
+       "en": "Renaissance Berkane"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/819446.png"
+     },
+     {
+      "id": "h12600690",
+      "name": "UTS Rabat",
+      "short": null,
+      "names": {
+       "en": "UTS Rabat"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/12600690.png"
+     },
+     {
+      "id": "h2943542",
+      "name": "Widad Témara",
+      "short": null,
+      "names": {
+       "en": "Widad Témara"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png"
+     },
+     {
+      "id": "h824552",
+      "name": "Wydad AC",
+      "short": null,
+      "names": {
+       "en": "Wydad AC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/824552.png"
+     }
+    ]
+   },
+   {
+    "code": "MA-A10",
+    "wikidata": null,
+    "name": "البطولة المغربية - قسم الهواة الدرجة 10",
+    "names": {
+     "ar": "البطولة المغربية - قسم الهواة الدرجة 10",
+     "en": "البطولة المغربية - قسم الهواة الدرجة 10"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "sii-football",
+    "teams": [
+     {
+      "id": "ma-a10:najm-ifriquia-04",
+      "name": "AC Ifriquia 04",
+      "short": null,
+      "names": {
+       "en": "AC Ifriquia 04"
+      },
+      "crest": "https://siiberram.github.io/Sii-Football/assets/logos/morocco-amateur-d10/ac-ifriquia-04.webp"
+     },
+     {
+      "id": "ma-a10:nadi-al-raab",
+      "name": "نادي الرعب",
+      "short": null,
+      "names": {
+       "en": "نادي الرعب"
+      },
+      "crest": "https://siiberram.github.io/Sii-Football/assets/logos/morocco-amateur-d10/nadi-al-raab.webp"
+     }
+    ]
+   }
+  ],
+  "be": [
+   {
+    "code": "hl124179",
+    "wikidata": null,
+    "name": "Challenger Pro League",
+    "names": {
+     "en": "Challenger Pro League"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h629673",
+      "name": "AS Eupen",
+      "short": null,
+      "names": {
+       "en": "AS Eupen"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/629673.png"
+     },
+     {
+      "id": "h224597",
+      "name": "Beerschot Wilrijk",
+      "short": null,
+      "names": {
+       "en": "Beerschot Wilrijk"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/224597.png"
+     },
+     {
+      "id": "h12025414",
+      "name": "Club NXT",
+      "short": null,
+      "names": {
+       "en": "Club NXT"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/12025414.png"
+     },
+     {
+      "id": "h5289749",
+      "name": "Dender",
+      "short": null,
+      "names": {
+       "en": "Dender"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/5289749.png"
+     },
+     {
+      "id": "h4013249",
+      "name": "Excelsior Virton",
+      "short": null,
+      "names": {
+       "en": "Excelsior Virton"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/4013249.png"
+     },
+     {
+      "id": "h4940839",
+      "name": "Francs Borains",
+      "short": null,
+      "names": {
+       "en": "Francs Borains"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/4940839.png"
+     },
+     {
+      "id": "h16752719",
+      "name": "KAA Gent II",
+      "short": null,
+      "names": {
+       "en": "KAA Gent II"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/16752719.png"
+     },
+     {
+      "id": "h16208079",
+      "name": "KRC Genk II",
+      "short": null,
+      "names": {
+       "en": "KRC Genk II"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/16208079.png"
+     },
+     {
+      "id": "h5293153",
+      "name": "Lierse Kempenzonen",
+      "short": null,
+      "names": {
+       "en": "Lierse Kempenzonen"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/5293153.png"
+     },
+     {
+      "id": "h5294004",
+      "name": "Liège",
+      "short": null,
+      "names": {
+       "en": "Liège"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/5294004.png"
+     },
+     {
+      "id": "h12023712",
+      "name": "Lokeren-Temse",
+      "short": null,
+      "names": {
+       "en": "Lokeren-Temse"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/12023712.png"
+     },
+     {
+      "id": "h5295706",
+      "name": "Patro Eisden",
+      "short": null,
+      "names": {
+       "en": "Patro Eisden"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/5295706.png"
+     },
+     {
+      "id": "h16208930",
+      "name": "RSC Anderlecht II",
+      "short": null,
+      "names": {
+       "en": "RSC Anderlecht II"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/16208930.png"
+     },
+     {
+      "id": "h8718428",
+      "name": "Seraing United",
+      "short": null,
+      "names": {
+       "en": "Seraing United"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/8718428.png"
+     },
+     {
+      "id": "h5048065",
+      "name": "Sporting Hasselt",
+      "short": null,
+      "names": {
+       "en": "Sporting Hasselt"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/5048065.png"
+     }
+    ]
+   },
+   {
+    "code": "hl123328",
+    "wikidata": null,
+    "name": "Jupiler Pro League",
+    "names": {
+     "en": "Jupiler Pro League"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h472238",
+      "name": "Anderlecht",
+      "short": null,
+      "names": {
+       "en": "Anderlecht"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/472238.png"
+     },
+     {
+      "id": "h630524",
+      "name": "Antwerp",
+      "short": null,
+      "names": {
+       "en": "Antwerp"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/630524.png"
+     },
+     {
+      "id": "h631375",
+      "name": "Cercle Brugge",
+      "short": null,
+      "names": {
+       "en": "Cercle Brugge"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/631375.png"
+     },
+     {
+      "id": "h627120",
+      "name": "Charleroi",
+      "short": null,
+      "names": {
+       "en": "Charleroi"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/627120.png"
+     },
+     {
+      "id": "h485003",
+      "name": "Club Brugge KV",
+      "short": null,
+      "names": {
+       "en": "Club Brugge KV"
+      },
+      "crest": "https://crests.football-data.org/851.png"
+     },
+     {
+      "id": "h632226",
+      "name": "Genk",
+      "short": null,
+      "names": {
+       "en": "Genk"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/632226.png"
+     },
+     {
+      "id": "h537765",
+      "name": "Gent",
+      "short": null,
+      "names": {
+       "en": "Gent"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/537765.png"
+     },
+     {
+      "id": "h227150",
+      "name": "KV Mechelen",
+      "short": null,
+      "names": {
+       "en": "KV Mechelen"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/227150.png"
+     },
+     {
+      "id": "h222895",
+      "name": "KVC Westerlo",
+      "short": null,
+      "names": {
+       "en": "KVC Westerlo"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/222895.png"
+     },
+     {
+      "id": "h625418",
+      "name": "Kortrijk",
+      "short": null,
+      "names": {
+       "en": "Kortrijk"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/625418.png"
+     },
+     {
+      "id": "h221193",
+      "name": "Lommel United",
+      "short": null,
+      "names": {
+       "en": "Lommel United"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/221193.png"
+     },
+     {
+      "id": "h222044",
+      "name": "OH Leuven",
+      "short": null,
+      "names": {
+       "en": "OH Leuven"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/222044.png"
+     },
+     {
+      "id": "h5023386",
+      "name": "RAAL La Louvière",
+      "short": null,
+      "names": {
+       "en": "RAAL La Louvière"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/n64osu1787378903.png"
+     },
+     {
+      "id": "h626269",
+      "name": "St. Truiden",
+      "short": null,
+      "names": {
+       "en": "St. Truiden"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/626269.png"
+     },
+     {
+      "id": "h624567",
+      "name": "Standard Liege",
+      "short": null,
+      "names": {
+       "en": "Standard Liege"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/624567.png"
+     },
+     {
+      "id": "h1186227",
+      "name": "Union Saint-Gilloise",
+      "short": null,
+      "names": {
+       "en": "Union Saint-Gilloise"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1186227.png"
+     },
+     {
+      "id": "h628822",
+      "name": "Waasland-Beveren",
+      "short": null,
+      "names": {
+       "en": "Waasland-Beveren"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/628822.png"
+     },
+     {
+      "id": "h511384",
+      "name": "Zulte Waregem",
+      "short": null,
+      "names": {
+       "en": "Zulte Waregem"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/511384.png"
+     }
+    ]
+   }
+  ],
+  "ar": [
+   {
+    "code": "hl109712",
+    "wikidata": null,
+    "name": "Liga Profesional Argentina",
+    "names": {
+     "en": "Liga Profesional Argentina"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h394797",
+      "name": "Aldosivi",
+      "short": null,
+      "names": {
+       "en": "Aldosivi"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/394797.png"
+     },
+     {
+      "id": "h390542",
+      "name": "Argentinos Juniors",
+      "short": null,
+      "names": {
+       "en": "Argentinos Juniors"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/390542.png"
+     },
+     {
+      "id": "h387989",
+      "name": "Atlético Tucumán",
+      "short": null,
+      "names": {
+       "en": "Atlético Tucumán"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/387989.png"
+     },
+     {
+      "id": "h382883",
+      "name": "Banfield",
+      "short": null,
+      "names": {
+       "en": "Banfield"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/382883.png"
+     },
+     {
+      "id": "h2070416",
+      "name": "Barracas Central",
+      "short": null,
+      "names": {
+       "en": "Barracas Central"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2070416.png"
+     },
+     {
+      "id": "h375224",
+      "name": "Belgrano Cordoba",
+      "short": null,
+      "names": {
+       "en": "Belgrano Cordoba"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/375224.png"
+     },
+     {
+      "id": "h384585",
+      "name": "Boca Juniors",
+      "short": null,
+      "names": {
+       "en": "Boca Juniors"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/384585.png"
+     },
+     {
+      "id": "h907099",
+      "name": "Central Cordoba de Santiago",
+      "short": null,
+      "names": {
+       "en": "Central Cordoba de Santiago"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/907099.png"
+     },
+     {
+      "id": "h376926",
+      "name": "Defensa y Justicia",
+      "short": null,
+      "names": {
+       "en": "Defensa y Justicia"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/376926.png"
+     },
+     {
+      "id": "h405860",
+      "name": "Deportivo Riestra",
+      "short": null,
+      "names": {
+       "en": "Deportivo Riestra"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/405860.png"
+     },
+     {
+      "id": "h383734",
+      "name": "Estudiantes de La Plata",
+      "short": null,
+      "names": {
+       "en": "Estudiantes de La Plata"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/383734.png"
+     },
+     {
+      "id": "h2063608",
+      "name": "Estudiantes de Rio Cuarto",
+      "short": null,
+      "names": {
+       "en": "Estudiantes de Rio Cuarto"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2063608.png"
+     },
+     {
+      "id": "h370118",
+      "name": "Gimnasia La Plata",
+      "short": null,
+      "names": {
+       "en": "Gimnasia La Plata"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/370118.png"
+     },
+     {
+      "id": "h907950",
+      "name": "Gimnasia M.",
+      "short": null,
+      "names": {
+       "en": "Gimnasia M."
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/907950.png"
+     },
+     {
+      "id": "h379479",
+      "name": "Huracan",
+      "short": null,
+      "names": {
+       "en": "Huracan"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/379479.png"
+     },
+     {
+      "id": "h403307",
+      "name": "Independ. Rivadavia",
+      "short": null,
+      "names": {
+       "en": "Independ. Rivadavia"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/403307.png"
+     },
+     {
+      "id": "h386287",
+      "name": "Independiente",
+      "short": null,
+      "names": {
+       "en": "Independiente"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/386287.png"
+     },
+     {
+      "id": "h407562",
+      "name": "Instituto Cordoba",
+      "short": null,
+      "names": {
+       "en": "Instituto Cordoba"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/407562.png"
+     },
+     {
+      "id": "h380330",
+      "name": "Lanús",
+      "short": null,
+      "names": {
+       "en": "Lanús"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/380330.png"
+     },
+     {
+      "id": "h389691",
+      "name": "Newell’s Old Boys",
+      "short": null,
+      "names": {
+       "en": "Newell’s Old Boys"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/389691.png"
+     },
+     {
+      "id": "h906248",
+      "name": "Platense",
+      "short": null,
+      "names": {
+       "en": "Platense"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/906248.png"
+     },
+     {
+      "id": "h371820",
+      "name": "Racing Club",
+      "short": null,
+      "names": {
+       "en": "Racing Club"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/371820.png"
+     },
+     {
+      "id": "h370969",
+      "name": "River Plate",
+      "short": null,
+      "names": {
+       "en": "River Plate"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/370969.png"
+     },
+     {
+      "id": "h372671",
+      "name": "Rosario Central",
+      "short": null,
+      "names": {
+       "en": "Rosario Central"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/372671.png"
+     },
+     {
+      "id": "h392244",
+      "name": "San Lorenzo de Almagro",
+      "short": null,
+      "names": {
+       "en": "San Lorenzo de Almagro"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/392244.png"
+     },
+     {
+      "id": "h404158",
+      "name": "Sarmiento de Junín",
+      "short": null,
+      "names": {
+       "en": "Sarmiento de Junín"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/404158.png"
+     },
+     {
+      "id": "h388840",
+      "name": "Talleres Córdoba",
+      "short": null,
+      "names": {
+       "en": "Talleres Córdoba"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/388840.png"
+     },
+     {
+      "id": "h385436",
+      "name": "Tigre",
+      "short": null,
+      "names": {
+       "en": "Tigre"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/385436.png"
+     },
+     {
+      "id": "h376075",
+      "name": "Unión Santa Fe",
+      "short": null,
+      "names": {
+       "en": "Unión Santa Fe"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/376075.png"
+     },
+     {
+      "id": "h373522",
+      "name": "Vélez Sarsfield",
+      "short": null,
+      "names": {
+       "en": "Vélez Sarsfield"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/373522.png"
+     }
+    ]
+   }
+  ],
+  "us": [
+   {
+    "code": "hl216087",
+    "wikidata": null,
+    "name": "Major League Soccer",
+    "names": {
+     "en": "Major League Soccer"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h1369192",
+      "name": "Atlanta United FC",
+      "short": null,
+      "names": {
+       "en": "Atlanta United FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1369192.png"
+     },
+     {
+      "id": "h14032923",
+      "name": "Austin",
+      "short": null,
+      "names": {
+       "en": "Austin"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/14032923.png"
+     },
+     {
+      "id": "h15582594",
+      "name": "Charlotte",
+      "short": null,
+      "names": {
+       "en": "Charlotte"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/15582594.png"
+     },
+     {
+      "id": "h1368341",
+      "name": "Chicago Fire",
+      "short": null,
+      "names": {
+       "en": "Chicago Fire"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1368341.png"
+     },
+     {
+      "id": "h1370894",
+      "name": "Colorado Rapids",
+      "short": null,
+      "names": {
+       "en": "Colorado Rapids"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1370894.png"
+     },
+     {
+      "id": "h1373447",
+      "name": "Columbus Crew",
+      "short": null,
+      "names": {
+       "en": "Columbus Crew"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1373447.png"
+     },
+     {
+      "id": "h1375149",
+      "name": "DC United",
+      "short": null,
+      "names": {
+       "en": "DC United"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1375149.png"
+     },
+     {
+      "id": "h1908726",
+      "name": "FC Cincinnati",
+      "short": null,
+      "names": {
+       "en": "FC Cincinnati"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1908726.png"
+     },
+     {
+      "id": "h1359831",
+      "name": "FC Dallas",
+      "short": null,
+      "names": {
+       "en": "FC Dallas"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1359831.png"
+     },
+     {
+      "id": "h1362384",
+      "name": "Houston Dynamo",
+      "short": null,
+      "names": {
+       "en": "Houston Dynamo"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1362384.png"
+     },
+     {
+      "id": "h8143152",
+      "name": "Inter Miami",
+      "short": null,
+      "names": {
+       "en": "Inter Miami"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/8143152.png"
+     },
+     {
+      "id": "h15032848",
+      "name": "Liga MX All-Stars",
+      "short": null,
+      "names": {
+       "en": "Liga MX All-Stars"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/15032848.png"
+     },
+     {
+      "id": "h1376000",
+      "name": "Los Angeles FC",
+      "short": null,
+      "names": {
+       "en": "Los Angeles FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1376000.png"
+     },
+     {
+      "id": "h1366639",
+      "name": "Los Angeles Galaxy",
+      "short": null,
+      "names": {
+       "en": "Los Angeles Galaxy"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1366639.png"
+     },
+     {
+      "id": "h15033699",
+      "name": "MLS All-Stars",
+      "short": null,
+      "names": {
+       "en": "MLS All-Stars"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/15033699.png"
+     },
+     {
+      "id": "h1372596",
+      "name": "Minnesota United",
+      "short": null,
+      "names": {
+       "en": "Minnesota United"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1372596.png"
+     },
+     {
+      "id": "h1374298",
+      "name": "Montréal Impact",
+      "short": null,
+      "names": {
+       "en": "Montréal Impact"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1374298.png"
+     },
+     {
+      "id": "h8144003",
+      "name": "Nashville SC",
+      "short": null,
+      "names": {
+       "en": "Nashville SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/8144003.png"
+     },
+     {
+      "id": "h1370043",
+      "name": "New England Revolution",
+      "short": null,
+      "names": {
+       "en": "New England Revolution"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1370043.png"
+     },
+     {
+      "id": "h1365788",
+      "name": "New York City FC",
+      "short": null,
+      "names": {
+       "en": "New York City FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1365788.png"
+     },
+     {
+      "id": "h1364086",
+      "name": "New York Red Bulls",
+      "short": null,
+      "names": {
+       "en": "New York Red Bulls"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1364086.png"
+     },
+     {
+      "id": "h1360682",
+      "name": "Orlando City",
+      "short": null,
+      "names": {
+       "en": "Orlando City"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1360682.png"
+     },
+     {
+      "id": "h1361533",
+      "name": "Philadelphia Union",
+      "short": null,
+      "names": {
+       "en": "Philadelphia Union"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1361533.png"
+     },
+     {
+      "id": "h1376851",
+      "name": "Portland Timbers",
+      "short": null,
+      "names": {
+       "en": "Portland Timbers"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1376851.png"
+     },
+     {
+      "id": "h1367490",
+      "name": "Real Salt Lake",
+      "short": null,
+      "names": {
+       "en": "Real Salt Lake"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1367490.png"
+     },
+     {
+      "id": "h21687668",
+      "name": "San Diego",
+      "short": null,
+      "names": {
+       "en": "San Diego"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/21687668.png"
+     },
+     {
+      "id": "h1358980",
+      "name": "San Jose Earthquakes",
+      "short": null,
+      "names": {
+       "en": "San Jose Earthquakes"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1358980.png"
+     },
+     {
+      "id": "h1358129",
+      "name": "Seattle Sounders",
+      "short": null,
+      "names": {
+       "en": "Seattle Sounders"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1358129.png"
+     },
+     {
+      "id": "h1371745",
+      "name": "Sporting Kansas City",
+      "short": null,
+      "names": {
+       "en": "Sporting Kansas City"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1371745.png"
+     },
+     {
+      "id": "h17690521",
+      "name": "St. Louis City SC",
+      "short": null,
+      "names": {
+       "en": "St. Louis City SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/17690521.png"
+     },
+     {
+      "id": "h1363235",
+      "name": "Toronto FC",
+      "short": null,
+      "names": {
+       "en": "Toronto FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1363235.png"
+     },
+     {
+      "id": "h1364937",
+      "name": "Vancouver Whitecaps",
+      "short": null,
+      "names": {
+       "en": "Vancouver Whitecaps"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1364937.png"
+     }
+    ]
+   }
+  ],
+  "eg": [
+   {
+    "code": "hl199067",
+    "wikidata": null,
+    "name": "Premier League",
+    "names": {
+     "en": "Premier League"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h13387865",
+      "name": "Abu Qair Semad",
+      "short": null,
+      "names": {
+       "en": "Abu Qair Semad"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/13387865.png"
+     },
+     {
+      "id": "h1342811",
+      "name": "Al Ahly",
+      "short": null,
+      "names": {
+       "en": "Al Ahly"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png"
+     },
+     {
+      "id": "h882420",
+      "name": "Al Assiouty Sport",
+      "short": null,
+      "names": {
+       "en": "Al Assiouty Sport"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/882420.png"
+     },
+     {
+      "id": "h1338556",
+      "name": "Al Ittihad",
+      "short": null,
+      "names": {
+       "en": "Al Ittihad"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1338556.png"
+     },
+     {
+      "id": "h878165",
+      "name": "Al-Masry SC",
+      "short": null,
+      "names": {
+       "en": "Al-Masry SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/878165.png"
+     },
+     {
+      "id": "h15336655",
+      "name": "Asyut Petroleum",
+      "short": null,
+      "names": {
+       "en": "Asyut Petroleum"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/15336655.png"
+     },
+     {
+      "id": "h12468785",
+      "name": "Cerâmica Cleopatra",
+      "short": null,
+      "names": {
+       "en": "Cerâmica Cleopatra"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/12468785.png"
+     },
+     {
+      "id": "h884973",
+      "name": "El Geish",
+      "short": null,
+      "names": {
+       "en": "El Geish"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/884973.png"
+     },
+     {
+      "id": "h1340258",
+      "name": "El Gouna",
+      "short": null,
+      "names": {
+       "en": "El Gouna"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1340258.png"
+     },
+     {
+      "id": "h1341109",
+      "name": "El Mokawloon",
+      "short": null,
+      "names": {
+       "en": "El Mokawloon"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1341109.png"
+     },
+     {
+      "id": "h883271",
+      "name": "Enppi",
+      "short": null,
+      "names": {
+       "en": "Enppi"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/883271.png"
+     },
+     {
+      "id": "h11760753",
+      "name": "Ghazl El Mehalla",
+      "short": null,
+      "names": {
+       "en": "Ghazl El Mehalla"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/11760753.png"
+     },
+     {
+      "id": "h13983565",
+      "name": "Modern Sport",
+      "short": null,
+      "names": {
+       "en": "Modern Sport"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/13983565.png"
+     },
+     {
+      "id": "h13250854",
+      "name": "National Bank of Egypt",
+      "short": null,
+      "names": {
+       "en": "National Bank of Egypt"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/13250854.png"
+     },
+     {
+      "id": "h11763306",
+      "name": "Olympic El Qanah",
+      "short": null,
+      "names": {
+       "en": "Olympic El Qanah"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/11763306.png"
+     },
+     {
+      "id": "h886675",
+      "name": "Petrojet",
+      "short": null,
+      "names": {
+       "en": "Petrojet"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/886675.png"
+     },
+     {
+      "id": "h889228",
+      "name": "Smouha SC",
+      "short": null,
+      "names": {
+       "en": "Smouha SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/889228.png"
+     },
+     {
+      "id": "h890930",
+      "name": "Wadi Degla",
+      "short": null,
+      "names": {
+       "en": "Wadi Degla"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/890930.png"
+     },
+     {
+      "id": "h6400304",
+      "name": "ZED FC",
+      "short": null,
+      "names": {
+       "en": "ZED FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/6400304.png"
+     },
+     {
+      "id": "h885824",
+      "name": "Zamalek SC",
+      "short": null,
+      "names": {
+       "en": "Zamalek SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/885824.png"
+     }
+    ]
+   }
+  ],
+  "gb-sct": [
+   {
+    "code": "hl153113",
+    "wikidata": null,
+    "name": "Premiership",
+    "names": {
+     "en": "Premiership"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h215236",
+      "name": "Aberdeen",
+      "short": null,
+      "names": {
+       "en": "Aberdeen"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/215236.png"
+     },
+     {
+      "id": "h210981",
+      "name": "Celtic",
+      "short": null,
+      "names": {
+       "en": "Celtic"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/210981.png"
+     },
+     {
+      "id": "h216087",
+      "name": "Dundee",
+      "short": null,
+      "names": {
+       "en": "Dundee"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/216087.png"
+     },
+     {
+      "id": "h1180270",
+      "name": "Dundee Utd",
+      "short": null,
+      "names": {
+       "en": "Dundee Utd"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1180270.png"
+     },
+     {
+      "id": "h1182823",
+      "name": "Falkirk",
+      "short": null,
+      "names": {
+       "en": "Falkirk"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1182823.png"
+     },
+     {
+      "id": "h216938",
+      "name": "Heart of Midlothian",
+      "short": null,
+      "names": {
+       "en": "Heart of Midlothian"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/216938.png"
+     },
+     {
+      "id": "h212683",
+      "name": "Hibernian",
+      "short": null,
+      "names": {
+       "en": "Hibernian"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/212683.png"
+     },
+     {
+      "id": "h213534",
+      "name": "Kilmarnock",
+      "short": null,
+      "names": {
+       "en": "Kilmarnock"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/213534.png"
+     },
+     {
+      "id": "h218640",
+      "name": "Motherwell",
+      "short": null,
+      "names": {
+       "en": "Motherwell"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/218640.png"
+     },
+     {
+      "id": "h219491",
+      "name": "Rangers FC",
+      "short": null,
+      "names": {
+       "en": "Rangers FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/219491.png"
+     },
+     {
+      "id": "h220342",
+      "name": "ST Johnstone",
+      "short": null,
+      "names": {
+       "en": "ST Johnstone"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/220342.png"
+     },
+     {
+      "id": "h214385",
+      "name": "St. Mirren",
+      "short": null,
+      "names": {
+       "en": "St. Mirren"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/214385.png"
+     }
+    ]
+   }
+  ],
+  "sa": [
+   {
+    "code": "hl262041",
+    "wikidata": null,
+    "name": "Pro League",
+    "names": {
+     "en": "Pro League"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h2512085",
+      "name": "Abha",
+      "short": null,
+      "names": {
+       "en": "Abha"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2512085.png"
+     },
+     {
+      "id": "h22754822",
+      "name": "Al Diriyah",
+      "short": null,
+      "names": {
+       "en": "Al Diriyah"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/22754822.png"
+     },
+     {
+      "id": "h2492512",
+      "name": "Al Khaleej Saihat",
+      "short": null,
+      "names": {
+       "en": "Al Khaleej Saihat"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2492512.png"
+     },
+     {
+      "id": "h8943943",
+      "name": "Al Kholood",
+      "short": null,
+      "names": {
+       "en": "Al Kholood"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/8943943.png"
+     },
+     {
+      "id": "h8945645",
+      "name": "Al Riyadh",
+      "short": null,
+      "names": {
+       "en": "Al Riyadh"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/8945645.png"
+     },
+     {
+      "id": "h2502724",
+      "name": "Al Shabab",
+      "short": null,
+      "names": {
+       "en": "Al Shabab"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2502724.png"
+     },
+     {
+      "id": "h2499320",
+      "name": "Al Taawoun FC",
+      "short": null,
+      "names": {
+       "en": "Al Taawoun FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2499320.png"
+     },
+     {
+      "id": "h2493363",
+      "name": "Al-Ahli Saudi",
+      "short": null,
+      "names": {
+       "en": "Al-Ahli Saudi"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2493363.png"
+     },
+     {
+      "id": "h2497618",
+      "name": "Al-Ettifaq",
+      "short": null,
+      "names": {
+       "en": "Al-Ettifaq"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2497618.png"
+     },
+     {
+      "id": "h2494214",
+      "name": "Al-Faisaly",
+      "short": null,
+      "names": {
+       "en": "Al-Faisaly"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2494214.png"
+     },
+     {
+      "id": "h2495065",
+      "name": "Al-Fateh SC",
+      "short": null,
+      "names": {
+       "en": "Al-Fateh SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2495065.png"
+     },
+     {
+      "id": "h2506128",
+      "name": "Al-Fayha FC",
+      "short": null,
+      "names": {
+       "en": "Al-Fayha FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2506128.png"
+     },
+     {
+      "id": "h2506979",
+      "name": "Al-Hazem",
+      "short": null,
+      "names": {
+       "en": "Al-Hazem"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2506979.png"
+     },
+     {
+      "id": "h2495916",
+      "name": "Al-Hilal Saudi",
+      "short": null,
+      "names": {
+       "en": "Al-Hilal Saudi"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2495916.png"
+     },
+     {
+      "id": "h2501022",
+      "name": "Al-Ittihad FC",
+      "short": null,
+      "names": {
+       "en": "Al-Ittihad FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2501022.png"
+     },
+     {
+      "id": "h2501873",
+      "name": "Al-Nassr",
+      "short": null,
+      "names": {
+       "en": "Al-Nassr"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2501873.png"
+     },
+     {
+      "id": "h2496767",
+      "name": "Al-Qadisiyah",
+      "short": null,
+      "names": {
+       "en": "Al-Qadisiyah"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2496767.png"
+     },
+     {
+      "id": "h8947347",
+      "name": "NEOM SC",
+      "short": null,
+      "names": {
+       "en": "NEOM SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/8947347.png"
+     }
+    ]
+   }
+  ],
+  "ae": [
+   {
+    "code": "hl256935",
+    "wikidata": null,
+    "name": "Pro League",
+    "names": {
+     "en": "Pro League"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h2450813",
+      "name": "Ajman",
+      "short": null,
+      "names": {
+       "en": "Ajman"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2450813.png"
+     },
+     {
+      "id": "h2438899",
+      "name": "Al Ain",
+      "short": null,
+      "names": {
+       "en": "Al Ain"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2438899.png"
+     },
+     {
+      "id": "h2448260",
+      "name": "Al Ittihad Kalba",
+      "short": null,
+      "names": {
+       "en": "Al Ittihad Kalba"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2448260.png"
+     },
+     {
+      "id": "h4180896",
+      "name": "Al Khaleej",
+      "short": null,
+      "names": {
+       "en": "Al Khaleej"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/4180896.png"
+     },
+     {
+      "id": "h8642689",
+      "name": "Al Nasr",
+      "short": null,
+      "names": {
+       "en": "Al Nasr"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/8642689.png"
+     },
+     {
+      "id": "h2447409",
+      "name": "Al Wahda FC",
+      "short": null,
+      "names": {
+       "en": "Al Wahda FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2447409.png"
+     },
+     {
+      "id": "h2444856",
+      "name": "Al Wasl SC",
+      "short": null,
+      "names": {
+       "en": "Al Wasl SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2444856.png"
+     },
+     {
+      "id": "h2445707",
+      "name": "Al-Dhafra",
+      "short": null,
+      "names": {
+       "en": "Al-Dhafra"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2445707.png"
+     },
+     {
+      "id": "h2444005",
+      "name": "Al-Jazira",
+      "short": null,
+      "names": {
+       "en": "Al-Jazira"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2444005.png"
+     },
+     {
+      "id": "h2449111",
+      "name": "Baniyas SC",
+      "short": null,
+      "names": {
+       "en": "Baniyas SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2449111.png"
+     },
+     {
+      "id": "h18995955",
+      "name": "Dubai United",
+      "short": null,
+      "names": {
+       "en": "Dubai United"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/18995955.png"
+     },
+     {
+      "id": "h2442303",
+      "name": "Hatta SC",
+      "short": null,
+      "names": {
+       "en": "Hatta SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2442303.png"
+     },
+     {
+      "id": "h2443154",
+      "name": "Shabab Al Ahli Dubai",
+      "short": null,
+      "names": {
+       "en": "Shabab Al Ahli Dubai"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2443154.png"
+     },
+     {
+      "id": "h2446558",
+      "name": "Sharjah FC",
+      "short": null,
+      "names": {
+       "en": "Sharjah FC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2446558.png"
+     }
+    ]
+   }
+  ],
+  "qa": [
+   {
+    "code": "hl260339",
+    "wikidata": null,
+    "name": "Stars League",
+    "names": {
+     "en": "Stars League"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h2465280",
+      "name": "Al Ahli Doha",
+      "short": null,
+      "names": {
+       "en": "Al Ahli Doha"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2465280.png"
+     },
+     {
+      "id": "h2466982",
+      "name": "Al Sailiya SC",
+      "short": null,
+      "names": {
+       "en": "Al Sailiya SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2466982.png"
+     },
+     {
+      "id": "h2462727",
+      "name": "Al Shahaniya SC",
+      "short": null,
+      "names": {
+       "en": "Al Shahaniya SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2462727.png"
+     },
+     {
+      "id": "h2482300",
+      "name": "Al Shamal SC",
+      "short": null,
+      "names": {
+       "en": "Al Shamal SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2482300.png"
+     },
+     {
+      "id": "h2468684",
+      "name": "Al Wakrah",
+      "short": null,
+      "names": {
+       "en": "Al Wakrah"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2468684.png"
+     },
+     {
+      "id": "h2472939",
+      "name": "Al-Arabi SC",
+      "short": null,
+      "names": {
+       "en": "Al-Arabi SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2472939.png"
+     },
+     {
+      "id": "h2472088",
+      "name": "Al-Duhail",
+      "short": null,
+      "names": {
+       "en": "Al-Duhail"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2472088.png"
+     },
+     {
+      "id": "h2471237",
+      "name": "Al-Gharafa",
+      "short": null,
+      "names": {
+       "en": "Al-Gharafa"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2471237.png"
+     },
+     {
+      "id": "h2466131",
+      "name": "Al-Rayyan",
+      "short": null,
+      "names": {
+       "en": "Al-Rayyan"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2466131.png"
+     },
+     {
+      "id": "h2464429",
+      "name": "Al-Sadd SC",
+      "short": null,
+      "names": {
+       "en": "Al-Sadd SC"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/2464429.png"
+     },
+     {
+      "id": "h6406261",
+      "name": "Lusail City",
+      "short": null,
+      "names": {
+       "en": "Lusail City"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/6406261.png"
+     },
+     {
+      "id": "h2474641",
+      "name": "Qatar SC",
+      "short": null,
+      "names": {
+       "en": "Qatar SC"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/3c07ob1774579037.png"
+     }
+    ]
+   }
+  ],
+  "tr": [
+   {
+    "code": "hl173537",
+    "wikidata": null,
+    "name": "Süper Lig",
+    "names": {
+     "en": "Süper Lig"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h848380",
+      "name": "Alanyaspor",
+      "short": null,
+      "names": {
+       "en": "Alanyaspor"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/848380.png"
+     },
+     {
+      "id": "h3046513",
+      "name": "Amed",
+      "short": null,
+      "names": {
+       "en": "Amed"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/3046513.png"
+     },
+     {
+      "id": "h467983",
+      "name": "Besiktas",
+      "short": null,
+      "names": {
+       "en": "Besiktas"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/467983.png"
+     },
+     {
+      "id": "h859443",
+      "name": "Erzurum BB",
+      "short": null,
+      "names": {
+       "en": "Erzurum BB"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/859443.png"
+     },
+     {
+      "id": "h3054172",
+      "name": "Eyüpspor",
+      "short": null,
+      "names": {
+       "en": "Eyüpspor"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/3054172.png"
+     },
+     {
+      "id": "h520745",
+      "name": "Fenerbahce",
+      "short": null,
+      "names": {
+       "en": "Fenerbahce"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/520745.png"
+     },
+     {
+      "id": "h549679",
+      "name": "Galatasaray",
+      "short": null,
+      "names": {
+       "en": "Galatasaray"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/549679.png"
+     },
+     {
+      "id": "h3041407",
+      "name": "Gazişehir Gaziantep",
+      "short": null,
+      "names": {
+       "en": "Gazişehir Gaziantep"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/3041407.png"
+     },
+     {
+      "id": "h849231",
+      "name": "Genclerbirligi",
+      "short": null,
+      "names": {
+       "en": "Genclerbirligi"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/849231.png"
+     },
+     {
+      "id": "h846678",
+      "name": "Goztepe",
+      "short": null,
+      "names": {
+       "en": "Goztepe"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/846678.png"
+     },
+     {
+      "id": "h855188",
+      "name": "Kasımpaşa",
+      "short": null,
+      "names": {
+       "en": "Kasımpaşa"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/855188.png"
+     },
+     {
+      "id": "h6307545",
+      "name": "Kocaelispor FK",
+      "short": null,
+      "names": {
+       "en": "Kocaelispor FK"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/6307545.png"
+     },
+     {
+      "id": "h517341",
+      "name": "Konyaspor",
+      "short": null,
+      "names": {
+       "en": "Konyaspor"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/517341.png"
+     },
+     {
+      "id": "h857741",
+      "name": "Rizespor",
+      "short": null,
+      "names": {
+       "en": "Rizespor"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/857741.png"
+     },
+     {
+      "id": "h3066937",
+      "name": "Samsunspor",
+      "short": null,
+      "names": {
+       "en": "Samsunspor"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/3066937.png"
+     },
+     {
+      "id": "h850082",
+      "name": "Trabzonspor",
+      "short": null,
+      "names": {
+       "en": "Trabzonspor"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/850082.png"
+     },
+     {
+      "id": "h5398677",
+      "name": "Yeni Çorumspor",
+      "short": null,
+      "names": {
+       "en": "Yeni Çorumspor"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/5398677.png"
+     },
+     {
+      "id": "h480748",
+      "name": "İstanbul Başakşehir",
+      "short": null,
+      "names": {
+       "en": "İstanbul Başakşehir"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/480748.png"
      }
     ]
    }
