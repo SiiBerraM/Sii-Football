@@ -287,6 +287,16 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-20T20:30:00Z",
+   "home": "CD Santa Clara",
+   "away": "Vitória SC",
+   "home_crest": "https://crests.football-data.org/5530.png",
+   "away_crest": "https://crests.football-data.org/5543.png",
+   "home_score": 1,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-20T18:00:00Z",
    "home": "CF Estrela da Amadora",
    "away": "CS Marítimo",
@@ -394,16 +404,6 @@
    "away_crest": "https://crests.football-data.org/496.png",
    "home_score": 1,
    "away_score": 2,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-12T15:30:00Z",
-   "home": "GD Estoril Praia",
-   "away": "CD Santa Clara",
-   "home_crest": "https://crests.football-data.org/582.png",
-   "away_crest": "https://crests.football-data.org/5530.png",
-   "home_score": 2,
-   "away_score": 0,
    "status": "finished"
   }
  ],
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-20T21:51:46Z"
+ "updated_at": "2026-12-21T00:53:53Z"
 }
