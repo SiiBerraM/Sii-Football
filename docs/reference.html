@@ -150,8 +150,12 @@ async function init() {
     (t.teams || []).forEach(x => { if (x.wikidata && x.crest) crest[x.wikidata] = x.crest; });
     const hay = (names, extra) => norm(Object.values(names || {}).concat(extra || []).join(" "));
     D.countries = c.countries.map(x => ({...x, flag: x.flag && x.flag.png, hay: hay(x.names, [x.code, x.iso3])}));
+    const dedupe = arr => { const m = new Map(); arr.forEach(x => { const k = x.wikidata || x.source_name; if (m.has(k)) { m.get(k).hay += " " + x.hay; } else m.set(k, x); }); return [...m.values()]; };
+    const emb = {...(tr.emblems || {})};
+    Object.values(D.tree).flat().forEach(l => { if (l.wikidata && l.emblem) emb[l.wikidata] = l.emblem; });
     D.clubs = cl.items.map(x => ({...x, crest: crest[x.wikidata], hay: hay(x.names, [x.source_name])}));
-    D.competitions = co.items.map(x => ({...x, hay: hay(x.names, [x.source_name])}));
+    D.clubs = dedupe(D.clubs);
+    D.competitions = dedupe(co.items.map(x => ({...x, crest: emb[x.wikidata], hay: hay(x.names, [x.source_name])})));
     render();
   } catch (e) { $("out").innerHTML = '<p class="empty">تعذّر تحميل البيانات.</p>'; }
 }

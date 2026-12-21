@@ -28,7 +28,7 @@ for code in DOMESTIC:
             if r.get("code") == code and r.get("emblem"): emblem = r["emblem"]
         if emblem: break
     cm = comps.get(comp["competition"]) or {}
-    lg = {"code": code, "name": comp["competition"], "names": cm.get("names") or {"en": comp["competition"]},
+    lg = {"code": code, "wikidata": cm.get("wikidata"), "name": comp["competition"], "names": cm.get("names") or {"en": comp["competition"]},
           "emblem": emblem, "season": "%s/%s" % (comp["season"]["startDate"][:4], comp["season"]["endDate"][:4]),
           "teams": []}
     for t in sorted(comp["teams"], key=lambda x: x["name"]):
@@ -37,7 +37,14 @@ for code in DOMESTIC:
         lg["teams"].append({"id": t["id"], "name": t["name"], "short": t.get("shortName"),
                             "names": tm.get("names") or {"en": t["name"]}, "crest": t["crest"]})
     tree.setdefault(c["code"], []).append(lg)
-out = {"project": "Sii-Football", "updated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+emblems = {}
+for code, comp in fd.items():
+    cm = comps.get(comp["competition"]) or {}
+    if not cm.get("wikidata"): continue
+    for t in comp.get("teams", []):
+        for r in t.get("runningCompetitions", []):
+            if r.get("code") == code and r.get("emblem"): emblems[cm["wikidata"]] = r["emblem"]
+out = {"emblems": emblems, "project": "Sii-Football", "updated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
        "attribution": "Leagues, clubs and crests: football-data.org. Names: Wikidata (CC0).",
        "policy": "Only verified data. No logo is shown unless the provider supplies it for that exact team.",
        "countries": tree}
