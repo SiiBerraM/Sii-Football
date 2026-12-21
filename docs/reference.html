@@ -81,6 +81,7 @@ footer a{color:var(--gold2)}
     <a class="ep" href="api/reference/clubs.json">/api/reference/clubs.json</a>
     <a class="ep" href="api/reference/competitions.json">/api/reference/competitions.json</a>
     <a class="ep" href="api/reference/league-tree.json">/api/reference/league-tree.json</a>
+    <a class="ep" href="api/reference/leagues-world.json">/api/reference/leagues-world.json</a>
     <a class="ep" href="api/reference/lookup.json">/api/reference/lookup.json</a>
   </div>
   <p class="note">الأسماء: Wikidata (ترخيص CC0). الأعلام: flagcdn.com. الدوريات والأندية وشعاراتها: football-data.org (لا نعرض شعارًا إلا إذا وفّره المصدر لذلك الفريق بعينه، ولا نستخدم العلم أبدًا بديلًا عن الشعار). نطابق الأسماء مطابقة دقيقة فقط، وما لا يطابق بيقين لا نُدخله (يُسجَّل في <a href="api/reference/review.json" style="color:var(--gold2)">review.json</a>).</p>
@@ -108,26 +109,28 @@ function teamCard(t) {
   return '<div class="it"><img src="' + esc(t.crest) + '" alt="" loading="lazy" onerror="this.outerHTML=\'<div class=ph>—</div>\'"><div><b>' + esc(n.ar || n.en || t.name) + "</b><small>" + esc(t.name) + "</small></div></div>";
 }
 function renderLeagues() {
-  const T = (D.tree || {}), q = norm(S.q);
+  const T = (D.tree || {}), W = (D.world || {}), q = norm(S.q);
+  const wl = x => (W[x.code] || []).map(l => ({names: l.names, name: (l.names || {}).en || ""}));
   if (S.open) {
-    const c = D.countries.find(x => x.code === S.open), ls = T[S.open] || [];
+    const c = D.countries.find(x => x.code === S.open), ls = T[S.open] || [], wls = T[S.open] ? [] : wl(c);
     $("meta").innerHTML = "";
     $("more").hidden = true;
     $("out").innerHTML = '<button class="back" id="back">→ كل الدول</button><h2 style="color:var(--gold);margin:4px 0">' + esc(nm(c.names)) + "</h2>" +
+      (wls.length ? '<p class="lead">' + wls.map(l => "• " + esc(lgName(l))).join("<br>") + '</p><p class="note" style="border:0;margin-top:4px">أسماء الدوريات من Wikidata. الأندية وشعاراتها غير متاحة بعد لهذه الدولة، ولن نعرض إلا ما يؤكّده مصدر موثوق.</p>' : "") +
       ls.map(l => '<div class="lh">' + (l.emblem ? '<img src="' + esc(l.emblem) + '" alt="" onerror="this.remove()">' : "") + "<h3>" + esc(lgName(l)) + " <small style=\"color:var(--muted)\">· " + esc(season(l)) + " · " + l.teams.length + " فريق</small></h3></div>" +
         '<div class="grid">' + l.teams.map(teamCard).join("") + "</div>").join("");
     $("back").onclick = () => { S.open = null; render(); };
     return;
   }
   const list = D.countries.filter(x => !q || x.hay.includes(q) || (T[x.code] || []).some(l => norm(lgName(l) + " " + l.name).includes(q)));
-  list.sort((a, b) => (!!T[b.code] - !!T[a.code]));
-  const withL = list.filter(x => T[x.code]).length;
-  $("meta").innerHTML = "<span>" + list.length + " دولة</span><span>" + withL + " دولة لها دوريات موثّقة (2026/27)</span>";
+  list.sort((a, b) => ((!!T[b.code] * 2 + !!W[b.code]) - (!!T[a.code] * 2 + !!W[a.code])));
+  const withL = list.filter(x => T[x.code] || W[x.code]).length;
+  $("meta").innerHTML = "<span>" + list.length + " دولة</span><span>" + withL + " دولة لها دوريات</span><span>" + list.filter(x => T[x.code]).length + " منها بأنديتها وشعاراتها (2026/27)</span>";
   const shown = list.slice(0, Math.max(S.shown, withL));
   $("out").innerHTML = '<div class="grid">' + shown.map(x => {
-    const ls = T[x.code], has = !!ls;
+    const ls = T[x.code] || wl(x), has = ls.length > 0;
     return '<div class="cc ' + (has ? "has" : "no") + '"' + (has ? ' data-c="' + x.code + '" tabindex="0" role="button"' : "") + '><img src="' + esc(x.flag) + '" alt="" loading="lazy"><b>' + esc(nm(x.names)) + "</b>" +
-      (has ? ls.map(l => '<span class="lg">' + esc(lgName(l)) + "</span>").join("") : "<small>لا دوري موثّق بعد</small>") + "</div>";
+      (has ? ls.map(l => '<span class="lg">' + esc(lgName(l)) + "</span>").join("") : "<small>لا دوري مسجّل بعد</small>") + "</div>";
   }).join("") + "</div>";
   $("more").hidden = list.length <= shown.length;
 }
@@ -144,8 +147,8 @@ function render() {
 }
 async function init() {
   try {
-    const [c, cl, co, t, tr] = await Promise.all([jget("api/reference/countries.json"), jget("api/reference/clubs.json"), jget("api/reference/competitions.json"), jget("api/teams.json").catch(() => ({teams: []})), jget("api/reference/league-tree.json").catch(() => ({countries: {}}))]);
-    D.tree = tr.countries;
+    const [c, cl, co, t, tr, wd] = await Promise.all([jget("api/reference/countries.json"), jget("api/reference/clubs.json"), jget("api/reference/competitions.json"), jget("api/teams.json").catch(() => ({teams: []})), jget("api/reference/league-tree.json").catch(() => ({countries: {}})), jget("api/reference/leagues-world.json").catch(() => null)]);
+    D.tree = tr.countries; D.world = (wd || {}).countries || {};
     const crest = {};
     (t.teams || []).forEach(x => { if (x.wikidata && x.crest) crest[x.wikidata] = x.crest; });
     const hay = (names, extra) => norm(Object.values(names || {}).concat(extra || []).join(" "));
