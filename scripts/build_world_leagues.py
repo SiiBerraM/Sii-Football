@@ -32,10 +32,18 @@ def main(rows=None):
         if not code: continue
         lq = v(r, "l").rsplit("/", 1)[-1]
         names = {k: v(r, k) for k in ("en", "ar", "fr", "es") if v(r, k)}
+        if any(w in (names.get("en", "") + names.get("ar", "")).lower() for w in ("women", "سيدات", "féminin", "femenin", "youth", "reserve", "u-21", "u21")): continue
         d = res.setdefault(code, {})
         if lq not in d or int(v(r, "sl")) > d[lq]["sitelinks"]:
             d[lq] = {"wikidata": lq, "names": names, "sitelinks": int(v(r, "sl"))}
-    out = {k: sorted(d.values(), key=lambda x: -x["sitelinks"])[:4] for k, d in res.items()}
+    out = {}
+    for k, d in res.items():
+        seen, lst = set(), []
+        for x in sorted(d.values(), key=lambda x: -x["sitelinks"]):
+            key = x["names"].get("ar") or x["names"]["en"]
+            if key in seen: continue
+            seen.add(key); lst.append(x)
+        out[k] = lst[:4]
     if len(out) < 20:
         print("suspicious result, keeping old file:", len(out)); return 1
     json.dump({"project": "Sii-Football", "updated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),

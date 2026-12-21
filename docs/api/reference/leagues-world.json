@@ -1,6 +1,6 @@
 {
  "project": "Sii-Football",
- "updated_at": "2026-12-21T13:28:48Z",
+ "updated_at": "2026-12-21T13:35:45Z",
  "attribution": "League names: Wikidata (CC0). Names only: clubs and logos are shown only when a provider verifies them.",
  "countries": {
   "de": [
@@ -34,14 +34,14 @@
     "sitelinks": 42
    },
    {
-    "wikidata": "Q609757",
+    "wikidata": "Q2188121",
     "names": {
-     "en": "Frauen-Bundesliga",
-     "ar": "الدوري الألماني لكرة القدم للسيدات",
-     "fr": "championnat d'Allemagne féminin de football",
-     "es": "Bundesliga Femenina"
+     "en": "Regionalliga",
+     "ar": "الدوري الألماني الدرجة الرابعة",
+     "fr": "championnat d'Allemagne de football de quatrième division",
+     "es": "Regionalliga"
     },
-    "sitelinks": 33
+    "sitelinks": 30
    }
   ],
   "mt": [
@@ -76,28 +76,425 @@
     "sitelinks": 6
    }
   ],
-  "hn": [
+  "cn": [
    {
-    "wikidata": "Q1418739",
+    "wikidata": "Q209318",
     "names": {
-     "en": "Liga Nacional de Fútbol de Honduras",
-     "ar": "الدوري الهندوراسي الدرجة الأولى لكرة القدم",
-     "fr": "championnat du Honduras de football",
-     "es": "Liga Nacional de Fútbol de Honduras"
+     "en": "Chinese Super League",
+     "ar": "دوري السوبر الصيني",
+     "fr": "championnat de Chine de football",
+     "es": "Super Liga China"
+    },
+    "sitelinks": 47
+   },
+   {
+    "wikidata": "Q5360175",
+    "names": {
+     "en": "Hong Kong Premier League",
+     "ar": "دوري هونغ كونغ الممتاز",
+     "fr": "championnat de Hong Kong de football",
+     "es": "Liga Premier de Hong Kong"
+    },
+    "sitelinks": 26
+   },
+   {
+    "wikidata": "Q935872",
+    "names": {
+     "en": "Liga de Elite",
+     "ar": "دوري ماكاو لكرة القدم",
+     "fr": "championnat de Macao de football",
+     "es": "Primera División de Macao"
+    },
+    "sitelinks": 21
+   },
+   {
+    "wikidata": "Q1207912",
+    "names": {
+     "en": "China League One",
+     "ar": "الدوري الصيني الدرجة الأولى",
+     "fr": "championnat de Chine de football de deuxième division",
+     "es": "Primera Liga China"
+    },
+    "sitelinks": 21
+   }
+  ],
+  "br": [
+   {
+    "wikidata": "Q206813",
+    "names": {
+     "en": "Campeonato Brasileiro Série A",
+     "ar": "الدوري البرازيلي الدرجة الأولى",
+     "fr": "championnat du Brésil de football",
+     "es": "Campeonato Brasileño de Serie A"
+    },
+    "sitelinks": 52
+   },
+   {
+    "wikidata": "Q610175",
+    "names": {
+     "en": "Campeonato Brasileiro Série B",
+     "ar": "الدوري البرازيلي الدرجة الثانية",
+     "fr": "championnat du Brésil de football de deuxième division",
+     "es": "Campeonato Brasileño de Serie B"
+    },
+    "sitelinks": 31
+   },
+   {
+    "wikidata": "Q1348155",
+    "names": {
+     "en": "Campeonato Paulista de Futebol",
+     "ar": "بطولة باوليستا",
+     "fr": "championnat de São Paulo de football",
+     "es": "Campeonato Paulista de Futebol"
+    },
+    "sitelinks": 27
+   },
+   {
+    "wikidata": "Q2037826",
+    "names": {
+     "en": "Campeonato Brasileiro Série C",
+     "ar": "الدوري البرازيلي الدرجة الثالثة",
+     "fr": "championnat du Brésil de football de troisième division",
+     "es": "Campeonato Brasileño de Serie C"
     },
     "sitelinks": 22
    }
   ],
-  "ms": [
+  "mm": [
    {
-    "wikidata": "Q1423762",
+    "wikidata": "Q2740424",
     "names": {
-     "en": "Montserrat Championship",
-     "ar": "دوري مونتسرات لكرة القدم",
-     "fr": "championnat de Montserrat de football",
-     "es": "Campeonato de fútbol de Montserrat"
+     "en": "Myanmar National League",
+     "ar": "دوري ميانمار الوطني",
+     "fr": "championnat de Birmanie de football",
+     "es": "Liga Nacional de Birmania"
     },
-    "sitelinks": 10
+    "sitelinks": 25
+   }
+  ],
+  "pe": [
+   {
+    "wikidata": "Q2742611",
+    "names": {
+     "en": "Copa Perú",
+     "ar": "كوبا بيرو",
+     "fr": "Copa Perú",
+     "es": "Copa Perú"
+    },
+    "sitelinks": 9
+   },
+   {
+    "wikidata": "Q507576",
+    "names": {
+     "en": "Peruvian Segunda División",
+     "ar": "دوري الدرجة الثانية البيروفي",
+     "fr": "championnat du Pérou de football de deuxième division",
+     "es": "Segunda División del Perú"
+    },
+    "sitelinks": 8
+   }
+  ],
+  "ec": [
+   {
+    "wikidata": "Q2758334",
+    "names": {
+     "en": "Ecuadorian Serie B",
+     "fr": "championnat d'Équateur de football de deuxième division",
+     "es": "Serie B de Ecuador"
+    },
+    "sitelinks": 8
+   }
+  ],
+  "cy": [
+   {
+    "wikidata": "Q155965",
+    "names": {
+     "en": "Cypriot First Division",
+     "ar": "الدوري القبرصي الدرجة الأولى",
+     "fr": "championnat de Chypre de football",
+     "es": "Primera División de Chipre"
+    },
+    "sitelinks": 41
+   },
+   {
+    "wikidata": "Q2186582",
+    "names": {
+     "en": "Cypriot Second Division",
+     "ar": "الدوري القبرصي الدرجة الثانية",
+     "fr": "championnat de Chypre de football de deuxième division",
+     "es": "Segunda División de Chipre"
+    },
+    "sitelinks": 18
+   },
+   {
+    "wikidata": "Q2130426",
+    "names": {
+     "en": "Cypriot Third Division",
+     "ar": "الدوري القبرصي الدرجة الثالثة",
+     "es": "Tercera División de Chipre"
+    },
+    "sitelinks": 8
+   }
+  ],
+  "dk": [
+   {
+    "wikidata": "Q204752",
+    "names": {
+     "en": "Danish Superliga",
+     "ar": "دوري السوبر الدنماركي",
+     "fr": "championnat du Danemark de football",
+     "es": "Superligaen"
+    },
+    "sitelinks": 54
+   },
+   {
+    "wikidata": "Q739479",
+    "names": {
+     "en": "Faroe Islands Premier League",
+     "ar": "دوري جزر فارو الممتاز",
+     "fr": "championnat des îles Féroé de football",
+     "es": "Primera División de las Islas Feroe"
+    },
+    "sitelinks": 43
+   },
+   {
+    "wikidata": "Q162031",
+    "names": {
+     "en": "Danish 1st Division",
+     "ar": "دوري الدرجة الأولى الدانماركي",
+     "fr": "championnat du Danemark de football de deuxième division",
+     "es": "Primera División de Dinamarca"
+    },
+    "sitelinks": 24
+   },
+   {
+    "wikidata": "Q229458",
+    "names": {
+     "en": "A-Liga",
+     "fr": "championnat du Danemark féminin de football",
+     "es": "Elitedivisionen"
+    },
+    "sitelinks": 22
+   }
+  ],
+  "bh": [
+   {
+    "wikidata": "Q115821",
+    "names": {
+     "en": "Bahraini Premier League",
+     "ar": "الدوري البحريني الممتاز",
+     "fr": "championnat de Bahreïn de football",
+     "es": "Liga Premier de Baréin"
+    },
+    "sitelinks": 30
+   }
+  ],
+  "al": [
+   {
+    "wikidata": "Q116909",
+    "names": {
+     "en": "Albanian First Division",
+     "ar": "دوري كرة القدم الألباني الدرجة الأولى",
+     "fr": "championnat d'Albanie de football de deuxième division",
+     "es": "Kategoria e Parë"
+    },
+    "sitelinks": 23
+   },
+   {
+    "wikidata": "Q1383952",
+    "names": {
+     "en": "Kategoria e Dytë",
+     "ar": "دوري كرة القدم الألباني الدرجة الثانية",
+     "es": "Kategoria e Dytë"
+    },
+    "sitelinks": 14
+   },
+   {
+    "wikidata": "Q1349507",
+    "names": {
+     "en": "Albanian Third Division",
+     "ar": "دوري كرة القدم الألباني الدرجة الثالثة",
+     "fr": "Kategoria e Tretë",
+     "es": "Kategoria e Tretë"
+    },
+    "sitelinks": 12
+   }
+  ],
+  "fr": [
+   {
+    "wikidata": "Q13394",
+    "names": {
+     "en": "Ligue 1",
+     "ar": "الدوري الفرنسي الدرجة الأولى",
+     "fr": "championnat de France de football"
+    },
+    "sitelinks": 86
+   },
+   {
+    "wikidata": "Q217374",
+    "names": {
+     "en": "Ligue 2",
+     "ar": "الدوري الفرنسي الدرجة الثانية",
+     "fr": "championnat de France de football de deuxième division",
+     "es": "Ligue 2"
+    },
+    "sitelinks": 46
+   },
+   {
+    "wikidata": "Q864298",
+    "names": {
+     "en": "Ligue 3",
+     "ar": "الدوري الفرنسي الدرجة الثالثة",
+     "fr": "championnat de France de football de troisième division",
+     "es": "Championnat National"
+    },
+    "sitelinks": 31
+   },
+   {
+    "wikidata": "Q1061291",
+    "names": {
+     "en": "Championnat National 1",
+     "ar": "الدوري الفرنسي الدرجة الرابعة",
+     "fr": "championnat de France de football de quatrième division",
+     "es": "Championnat de France Amateurs"
+    },
+    "sitelinks": 26
+   }
+  ],
+  "th": [
+   {
+    "wikidata": "Q1874074",
+    "names": {
+     "en": "Thai League 1",
+     "ar": "الدوري التايلاندي الممتاز",
+     "fr": "championnat de Thaïlande de football",
+     "es": "Liga de Tailandia"
+    },
+    "sitelinks": 31
+   },
+   {
+    "wikidata": "Q842888",
+    "names": {
+     "en": "Thai League 2",
+     "ar": "دوري الدرجة الثانية التايلاندي",
+     "fr": "championnat de Thaïlande de football de deuxième division",
+     "es": "Liga 2 de Tailandia"
+    },
+    "sitelinks": 13
+   },
+   {
+    "wikidata": "Q2138270",
+    "names": {
+     "en": "Thai League 4",
+     "es": "Thai League 4"
+    },
+    "sitelinks": 6
+   }
+  ],
+  "ar": [
+   {
+    "wikidata": "Q223170",
+    "names": {
+     "en": "Argentine Primera División",
+     "ar": "دوري الدرجة الأولى الأرجنتيني",
+     "fr": "championnat d'Argentine de football",
+     "es": "Primera División de Argentina"
+    },
+    "sitelinks": 52
+   },
+   {
+    "wikidata": "Q934724",
+    "names": {
+     "en": "Primera Nacional",
+     "ar": "دوري الدرجة الثانية الأرجنتيني",
+     "fr": "championnat d'Argentine de football de deuxième division",
+     "es": "Primera Nacional"
+    },
+    "sitelinks": 23
+   },
+   {
+    "wikidata": "Q1146403",
+    "names": {
+     "en": "Primera B Metropolitana",
+     "fr": "championnat d'Argentine de football de troisième division",
+     "es": "Primera B Metropolitana"
+    },
+    "sitelinks": 12
+   },
+   {
+    "wikidata": "Q2949116",
+    "names": {
+     "en": "Primera División A",
+     "fr": "championnat d'Argentine féminin de football",
+     "es": "Primera División A"
+    },
+    "sitelinks": 9
+   }
+  ],
+  "cm": [
+   {
+    "wikidata": "Q850132",
+    "names": {
+     "en": "Elite One",
+     "ar": "الدوري الكاميروني الممتاز",
+     "fr": "championnat du Cameroun de football",
+     "es": "Primera División de Camerún"
+    },
+    "sitelinks": 29
+   }
+  ],
+  "bw": [
+   {
+    "wikidata": "Q86891",
+    "names": {
+     "en": "Botswana Premier League",
+     "ar": "دوري بوتسوانا الممتاز",
+     "fr": "championnat du Botswana de football",
+     "es": "Liga botswanesa de fútbol"
+    },
+    "sitelinks": 23
+   }
+  ],
+  "es": [
+   {
+    "wikidata": "Q324867",
+    "names": {
+     "en": "La Liga",
+     "ar": "الدوري الإسباني",
+     "fr": "championnat d'Espagne de football",
+     "es": "Primera División de España"
+    },
+    "sitelinks": 107
+   },
+   {
+    "wikidata": "Q35615",
+    "names": {
+     "en": "LaLiga 2",
+     "ar": "الدوري الإسباني الدرجة الثانية",
+     "fr": "championnat d'Espagne de football de deuxième division",
+     "es": "Segunda División de España"
+    },
+    "sitelinks": 55
+   },
+   {
+    "wikidata": "Q751826",
+    "names": {
+     "en": "Segunda División B",
+     "ar": "الدوري الإسباني الدرجة الثانية ب",
+     "fr": "Championnat d'Espagne de football de troisième division",
+     "es": "Segunda División B de España"
+    },
+    "sitelinks": 35
+   },
+   {
+    "wikidata": "Q100146559",
+    "names": {
+     "en": "Primera Federación",
+     "ar": "الدوري الإسباني الدرجة الثالثة",
+     "fr": "championnat d'Espagne de football de troisième division",
+     "es": "Primera Federación"
+    },
+    "sitelinks": 32
    }
   ],
   "me": [
@@ -129,14 +526,231 @@
      "es": "Tercera División de Montenegro"
     },
     "sitelinks": 10
+   }
+  ],
+  "gf": [
+   {
+    "wikidata": "Q891072",
+    "names": {
+     "en": "French Guiana Championnat National",
+     "ar": "دوري غويانا الفرنسية لكرة القدم",
+     "fr": "championnat de Guyane de football",
+     "es": "Liga de Fútbol de la Guayana Francesa"
+    },
+    "sitelinks": 12
+   }
+  ],
+  "dj": [
+   {
+    "wikidata": "Q912116",
+    "names": {
+     "en": "Djibouti Premier League",
+     "ar": "دوري جيبوتي الممتاز",
+     "fr": "championnat de Djibouti de football",
+     "es": "Primera División de Yibuti"
+    },
+    "sitelinks": 19
+   }
+  ],
+  "us": [
+   {
+    "wikidata": "Q18543",
+    "names": {
+     "en": "Major League Soccer",
+     "ar": "الدوري الأمريكي لكرة القدم",
+     "fr": "Major League Soccer",
+     "es": "Major League Soccer"
+    },
+    "sitelinks": 71
    },
    {
-    "wikidata": "Q2953291",
+    "wikidata": "Q1362411",
     "names": {
-     "en": "Montenegrin Women's League",
-     "fr": "championnat du Monténégro féminin de football"
+     "en": "USL Championship",
+     "ar": "دوري الولايات المتحدة - البطولة",
+     "fr": "USL Championship",
+     "es": "USL Championship"
+    },
+    "sitelinks": 23
+   },
+   {
+    "wikidata": "Q667209",
+    "names": {
+     "en": "Guam Men's Soccer League",
+     "ar": "دوري غوام لكرة القدم",
+     "fr": "championnat de Guam de football",
+     "es": "Guam Men's Soccer League"
+    },
+    "sitelinks": 18
+   },
+   {
+    "wikidata": "Q30636616",
+    "names": {
+     "en": "USL League One",
+     "ar": "بطولة الدوري الأمريكي الدرجة الأولى",
+     "fr": "USL League One",
+     "es": "USL League One"
+    },
+    "sitelinks": 14
+   }
+  ],
+  "ca": [
+   {
+    "wikidata": "Q18543",
+    "names": {
+     "en": "Major League Soccer",
+     "ar": "الدوري الأمريكي لكرة القدم",
+     "fr": "Major League Soccer",
+     "es": "Major League Soccer"
+    },
+    "sitelinks": 71
+   },
+   {
+    "wikidata": "Q923316",
+    "names": {
+     "en": "Canadian Soccer League",
+     "fr": "Ligue canadienne de soccer",
+     "es": "Canadian Soccer League"
+    },
+    "sitelinks": 28
+   },
+   {
+    "wikidata": "Q25000566",
+    "names": {
+     "en": "Canadian Premier League",
+     "ar": "الدوري الكندي الممتاز",
+     "fr": "Première ligue canadienne de soccer",
+     "es": "Liga Premier Canadiense"
+    },
+    "sitelinks": 26
+   },
+   {
+    "wikidata": "Q1362411",
+    "names": {
+     "en": "USL Championship",
+     "ar": "دوري الولايات المتحدة - البطولة",
+     "fr": "USL Championship",
+     "es": "USL Championship"
+    },
+    "sitelinks": 23
+   }
+  ],
+  "sa": [
+   {
+    "wikidata": "Q255633",
+    "names": {
+     "en": "Saudi Pro League",
+     "ar": "الدوري السعودي للمحترفين",
+     "fr": "Championnat d'Arabie saoudite de football",
+     "es": "Primera División de Arabia Saudita"
+    },
+    "sitelinks": 48
+   },
+   {
+    "wikidata": "Q2656109",
+    "names": {
+     "en": "Saudi First Division League",
+     "ar": "دوري الدرجة الأولى السعودي",
+     "fr": "Championnat d'Arabie saoudite de football de deuxième division",
+     "es": "Segunda División de Arabia Saudita"
+    },
+    "sitelinks": 17
+   },
+   {
+    "wikidata": "Q7427162",
+    "names": {
+     "en": "Saudi The first Division",
+     "ar": "دوري الدرجة الثانية السعودي"
     },
     "sitelinks": 6
+   }
+  ],
+  "id": [
+   {
+    "wikidata": "Q2683718",
+    "names": {
+     "en": "Super League",
+     "ar": "دوري السوبر الإندونيسي",
+     "fr": "championnat d'Indonésie de football",
+     "es": "Liga Indonesia"
+    },
+    "sitelinks": 33
+   },
+   {
+    "wikidata": "Q5371804",
+    "names": {
+     "en": "Liga 2",
+     "ar": "الدوري الإندونيسي الممتاز",
+     "es": "Primera División de Indonesia"
+    },
+    "sitelinks": 13
+   }
+  ],
+  "cl": [
+   {
+    "wikidata": "Q606832",
+    "names": {
+     "en": "Chilean Primera División",
+     "ar": "الدوري التشيلي لكرة القدم",
+     "fr": "championnat du Chili de football",
+     "es": "Primera División de Chile"
+    },
+    "sitelinks": 35
+   },
+   {
+    "wikidata": "Q2686290",
+    "names": {
+     "en": "Chilean First B Division",
+     "ar": "الدوري التشيلي الدرجة الأولى",
+     "fr": "Championnat du Chili de football de deuxième division",
+     "es": "Liga de Ascenso"
+    },
+    "sitelinks": 14
+   },
+   {
+    "wikidata": "Q622060",
+    "names": {
+     "en": "Third Division B - South Zone",
+     "ar": "الدوري التشيلي الدرجة الثانية",
+     "es": "Liga de Segunda"
+    },
+    "sitelinks": 10
+   }
+  ],
+  "im": [
+   {
+    "wikidata": "Q2691913",
+    "names": {
+     "en": "Isle of Man Football League",
+     "ar": "دوري جزيرة مان لكرة القدم",
+     "fr": "championnat de l'île de Man de football",
+     "es": "Liga de Fútbol de la Isla de Man"
+    },
+    "sitelinks": 11
+   }
+  ],
+  "hn": [
+   {
+    "wikidata": "Q1418739",
+    "names": {
+     "en": "Liga Nacional de Fútbol de Honduras",
+     "ar": "الدوري الهندوراسي الدرجة الأولى لكرة القدم",
+     "fr": "championnat du Honduras de football",
+     "es": "Liga Nacional de Fútbol de Honduras"
+    },
+    "sitelinks": 22
+   }
+  ],
+  "ms": [
+   {
+    "wikidata": "Q1423762",
+    "names": {
+     "en": "Montserrat Championship",
+     "ar": "دوري مونتسرات لكرة القدم",
+     "fr": "championnat de Montserrat de football",
+     "es": "Campeonato de fútbol de Montserrat"
+    },
+    "sitelinks": 10
    }
   ],
   "fi": [
@@ -208,120 +822,241 @@
      "es": "Gamma Ethniki"
     },
     "sitelinks": 14
+   }
+  ],
+  "gb": [
+   {
+    "wikidata": "Q9448",
+    "names": {
+     "en": "Premier League",
+     "ar": "الدوري الإنجليزي الممتاز",
+     "fr": "championnat d'Angleterre de football"
+    },
+    "sitelinks": 115
    },
    {
-    "wikidata": "Q2951606",
+    "wikidata": "Q19510",
     "names": {
-     "en": "Greek A Women's Football League",
-     "fr": "championnat de Grèce féminin de football"
+     "en": "EFL Championship",
+     "ar": "دوري البطولة الإنجليزية",
+     "fr": "championnat d'Angleterre de football de deuxième division",
+     "es": "EFL Championship"
     },
-    "sitelinks": 7
+    "sitelinks": 67
+   },
+   {
+    "wikidata": "Q19565",
+    "names": {
+     "en": "EFL League One",
+     "ar": "الدوري الإنجليزي الدرجة الأولى",
+     "fr": "championnat d'Angleterre de football de troisième division",
+     "es": "Football League One"
+    },
+    "sitelinks": 51
+   },
+   {
+    "wikidata": "Q14377162",
+    "names": {
+     "en": "Scottish Premiership",
+     "ar": "الدوري الإسكتلندي الممتاز",
+     "fr": "championnat d'Écosse de football",
+     "es": "Scottish Premiership"
+    },
+    "sitelinks": 48
    }
   ],
-  "bw": [
+  "qa": [
    {
-    "wikidata": "Q86891",
+    "wikidata": "Q60681",
     "names": {
-     "en": "Botswana Premier League",
-     "ar": "دوري بوتسوانا الممتاز",
-     "fr": "championnat du Botswana de football",
-     "es": "Liga botswanesa de fútbol"
+     "en": "Qatar Stars League",
+     "ar": "دوري نجوم قطر",
+     "fr": "championnat du Qatar de football",
+     "es": "Liga de fútbol de Catar"
     },
-    "sitelinks": 23
+    "sitelinks": 39
+   },
+   {
+    "wikidata": "Q2914098",
+    "names": {
+     "en": "Qatar Stars League 2",
+     "ar": "دوري الدرجة الثانية القطري",
+     "fr": "championnat du Qatar de football de deuxième division",
+     "es": "Segunda División de Catar"
+    },
+    "sitelinks": 10
    }
   ],
-  "ws": [
+  "ni": [
    {
-    "wikidata": "Q2009289",
+    "wikidata": "Q926330",
     "names": {
-     "en": "Samoa National League",
-     "ar": "دوري ساموا لكرة القدم",
-     "fr": "championnat des Samoa de football",
-     "es": "Liga Nacional de Samoa"
+     "en": "Liga Primera",
+     "ar": "دوري نيكاراغوا لكرة القدم",
+     "fr": "championnat du Nicaragua de football",
+     "es": "Liga Primera"
     },
     "sitelinks": 19
    }
   ],
-  "rs": [
+  "ml": [
    {
-    "wikidata": "Q235307",
+    "wikidata": "Q932747",
     "names": {
-     "en": "Serbian SuperLiga",
-     "ar": "الدوري الصربي لكرة القدم",
-     "fr": "championnat de Serbie de football",
-     "es": "SuperLiga Serbia"
+     "en": "Malian Première Division",
+     "ar": "دوري الدرجة الأولى المالي",
+     "fr": "championnat du Mali de football",
+     "es": "Primera División de Malí"
     },
-    "sitelinks": 46
-   },
+    "sitelinks": 19
+   }
+  ],
+  "np": [
    {
-    "wikidata": "Q1813595",
+    "wikidata": "Q163928",
     "names": {
-     "en": "Serbian First League",
-     "ar": "دوري كرة القدم الصربي الدرجة الأولى",
-     "fr": "championnat de Serbie de football de deuxième division",
-     "es": "Prva Liga Srbija"
+     "en": "Martyr's Memorial A-Division League",
+     "ar": "دوري نيبال لكرة القدم",
+     "fr": "championnat du Népal de football",
+     "es": "Liga de Fútbol de Nepal"
     },
     "sitelinks": 18
    },
    {
-    "wikidata": "Q2031674",
+    "wikidata": "Q106528919",
     "names": {
-     "en": "Serbian League",
-     "fr": "championnat de Serbie de football de troisième division",
-     "es": "Srpska Liga"
+     "en": "Nepal Super League",
+     "es": "Superliga de Nepal"
     },
-    "sitelinks": 11
+    "sitelinks": 6
+   }
+  ],
+  "uz": [
+   {
+    "wikidata": "Q856855",
+    "names": {
+     "en": "Uzbekistan Super League",
+     "ar": "دوري السوبر الأوزبكي",
+     "fr": "championnat d'Ouzbékistan de football",
+     "es": "Liga de fútbol de Uzbekistán"
+    },
+    "sitelinks": 32
    },
    {
-    "wikidata": "Q2952095",
+    "wikidata": "Q304228",
     "names": {
-     "en": "Prva ženska liga",
-     "fr": "championnat de Serbie féminin de football",
-     "es": "Prva Ženska Liga"
+     "en": "Uzbekistan Pro League",
+     "ar": "الدوري الأوزبكي للمحترفين",
+     "fr": "Première ligue d'Ouzbékistan",
+     "es": "Primera Liga de Uzbekistán"
     },
     "sitelinks": 11
    }
   ],
-  "br": [
+  "td": [
    {
-    "wikidata": "Q206813",
+    "wikidata": "Q874990",
     "names": {
-     "en": "Campeonato Brasileiro Série A",
-     "ar": "الدوري البرازيلي الدرجة الأولى",
-     "fr": "championnat du Brésil de football",
-     "es": "Campeonato Brasileño de Serie A"
+     "en": "Chad Premier League",
+     "ar": "دوري تشاد الممتاز",
+     "fr": "championnat du Tchad de football",
+     "es": "Primera División de Chad"
     },
-    "sitelinks": 52
-   },
+    "sitelinks": 16
+   }
+  ],
+  "zm": [
    {
-    "wikidata": "Q610175",
+    "wikidata": "Q145554",
     "names": {
-     "en": "Campeonato Brasileiro Série B",
-     "ar": "الدوري البرازيلي الدرجة الثانية",
-     "fr": "championnat du Brésil de football de deuxième division",
-     "es": "Campeonato Brasileño de Serie B"
-    },
-    "sitelinks": 31
-   },
-   {
-    "wikidata": "Q1348155",
-    "names": {
-     "en": "Campeonato Paulista de Futebol",
-     "ar": "بطولة باوليستا",
-     "fr": "championnat de São Paulo de football",
-     "es": "Campeonato Paulista de Futebol"
-    },
-    "sitelinks": 27
-   },
-   {
-    "wikidata": "Q2037826",
-    "names": {
-     "en": "Campeonato Brasileiro Série C",
-     "ar": "الدوري البرازيلي الدرجة الثالثة",
-     "fr": "championnat du Brésil de football de troisième division",
-     "es": "Campeonato Brasileño de Serie C"
+     "en": "Zambia Super League",
+     "ar": "الدوري الزامبي الممتاز",
+     "fr": "championnat de Zambie de football",
+     "es": "Primera División de Zambia"
     },
     "sitelinks": 22
+   }
+  ],
+  "ru": [
+   {
+    "wikidata": "Q182165",
+    "names": {
+     "en": "Russian Premier League",
+     "ar": "الدوري الروسي الممتاز",
+     "fr": "championnat de Russie de football",
+     "es": "Russia Premier Liga"
+    },
+    "sitelinks": 73
+   },
+   {
+    "wikidata": "Q162533",
+    "names": {
+     "en": "Russian First League",
+     "ar": "الدوري الوطني الروسي لكرة القدم",
+     "fr": "championnat de Russie de football de deuxième division",
+     "es": "Campeonato de Fútbol de la Liga Nacional"
+    },
+    "sitelinks": 34
+   },
+   {
+    "wikidata": "Q209955",
+    "names": {
+     "en": "Russian Second League",
+     "ar": "دوري كرة القدم الروسي للمحترفين",
+     "fr": "championnat de Russie de football de troisième division",
+     "es": "Liga de Fútbol Profesional de Rusia"
+    },
+    "sitelinks": 25
+   },
+   {
+    "wikidata": "Q25020",
+    "names": {
+     "en": "Russian Amateur Football League Competition",
+     "fr": "championnat de Russie amateur de football",
+     "es": "Liga de Fútbol Amateur de Rusia"
+    },
+    "sitelinks": 17
+   }
+  ],
+  "pl": [
+   {
+    "wikidata": "Q44763",
+    "names": {
+     "en": "Ekstraklasa",
+     "ar": "الدوري البولندي الممتاز",
+     "fr": "championnat de Pologne de football",
+     "es": "Ekstraklasa"
+    },
+    "sitelinks": 58
+   },
+   {
+    "wikidata": "Q163046",
+    "names": {
+     "en": "I liga",
+     "ar": "الدوري البولندي الدرجة الثانية",
+     "fr": "championnat de Pologne de football de deuxième division",
+     "es": "I Liga (Polonia)"
+    },
+    "sitelinks": 28
+   },
+   {
+    "wikidata": "Q210262",
+    "names": {
+     "en": "II liga",
+     "ar": "الدوري البولندي الدرجة الثالثة",
+     "fr": "championnat de Pologne de football de troisième division",
+     "es": "II Liga (Polonia)"
+    },
+    "sitelinks": 16
+   },
+   {
+    "wikidata": "Q1124776",
+    "names": {
+     "en": "III liga",
+     "ar": "الدوري البولندي الدرجة الرابعة",
+     "es": "III Liga"
+    },
+    "sitelinks": 12
    }
   ],
   "lv": [
@@ -353,179 +1088,6 @@
      "es": "Segunda Liga de Letonia"
     },
     "sitelinks": 8
-   }
-  ],
-  "tr": [
-   {
-    "wikidata": "Q485568",
-    "names": {
-     "en": "Süper Lig",
-     "ar": "الدوري التركي الممتاز",
-     "fr": "championnat de Turquie de football",
-     "es": "Superliga de Turquía"
-    },
-    "sitelinks": 64
-   },
-   {
-    "wikidata": "Q1141692",
-    "names": {
-     "en": "TFF First League",
-     "ar": "دوري الدرجة الأولى التركي",
-     "fr": "championnat de Turquie de football de deuxième division",
-     "es": "Bank Asya 1. lig"
-    },
-    "sitelinks": 27
-   },
-   {
-    "wikidata": "Q1780954",
-    "names": {
-     "en": "TFF Second League",
-     "fr": "championnat de Turquie de football de troisième division",
-     "es": "TFF Segunda División"
-    },
-    "sitelinks": 14
-   },
-   {
-    "wikidata": "Q1470401",
-    "names": {
-     "en": "TFF Third League",
-     "fr": "championnat de Turquie de football de quatrième division",
-     "es": "TFF Tercera División"
-    },
-    "sitelinks": 13
-   }
-  ],
-  "fj": [
-   {
-    "wikidata": "Q1520528",
-    "names": {
-     "en": "Fiji National Football League",
-     "ar": "دوري فيجي لكرة القدم",
-     "fr": "championnat des Fidji de football",
-     "es": "Liga Nacional de Fútbol de Fiyi"
-    },
-    "sitelinks": 19
-   }
-  ],
-  "is": [
-   {
-    "wikidata": "Q210836",
-    "names": {
-     "en": "Besta deild karla",
-     "ar": "دوري آيسلندا الممتاز",
-     "fr": "championnat d'Islande de football",
-     "es": "Úrvalsdeild Karla"
-    },
-    "sitelinks": 44
-   },
-   {
-    "wikidata": "Q2427770",
-    "names": {
-     "en": "1. deild karla",
-     "fr": "championnat d'Islande de football de deuxième division",
-     "es": "1. deild karla"
-    },
-    "sitelinks": 18
-   },
-   {
-    "wikidata": "Q1567733",
-    "names": {
-     "en": "Besta deild kvenna",
-     "fr": "championnat d'Islande féminin de football",
-     "es": "Besta-deild kvenna"
-    },
-    "sitelinks": 15
-   },
-   {
-    "wikidata": "Q2105017",
-    "names": {
-     "en": "2. deild karla",
-     "fr": "championnat d'Islande de football de troisième division",
-     "es": "2. deild karla"
-    },
-    "sitelinks": 14
-   }
-  ],
-  "tt": [
-   {
-    "wikidata": "Q2083774",
-    "names": {
-     "en": "TT Premier Football League",
-     "ar": "دوري محترفين تي تي",
-     "fr": "championnat de Trinité-et-Tobago de football",
-     "es": "TT Pro League"
-    },
-    "sitelinks": 21
-   }
-  ],
-  "cy": [
-   {
-    "wikidata": "Q155965",
-    "names": {
-     "en": "Cypriot First Division",
-     "ar": "الدوري القبرصي الدرجة الأولى",
-     "fr": "championnat de Chypre de football",
-     "es": "Primera División de Chipre"
-    },
-    "sitelinks": 41
-   },
-   {
-    "wikidata": "Q2186582",
-    "names": {
-     "en": "Cypriot Second Division",
-     "ar": "الدوري القبرصي الدرجة الثانية",
-     "fr": "championnat de Chypre de football de deuxième division",
-     "es": "Segunda División de Chipre"
-    },
-    "sitelinks": 18
-   },
-   {
-    "wikidata": "Q2130426",
-    "names": {
-     "en": "Cypriot Third Division",
-     "ar": "الدوري القبرصي الدرجة الثالثة",
-     "es": "Tercera División de Chipre"
-    },
-    "sitelinks": 8
-   },
-   {
-    "wikidata": "Q2950612",
-    "names": {
-     "en": "Cypriot First Division (women)",
-     "fr": "championnat de Chypre féminin de football",
-     "es": "Primera División de Chipre"
-    },
-    "sitelinks": 8
-   }
-  ],
-  "th": [
-   {
-    "wikidata": "Q1874074",
-    "names": {
-     "en": "Thai League 1",
-     "ar": "الدوري التايلاندي الممتاز",
-     "fr": "championnat de Thaïlande de football",
-     "es": "Liga de Tailandia"
-    },
-    "sitelinks": 31
-   },
-   {
-    "wikidata": "Q842888",
-    "names": {
-     "en": "Thai League 2",
-     "ar": "دوري الدرجة الثانية التايلاندي",
-     "fr": "championnat de Thaïlande de football de deuxième division",
-     "es": "Liga 2 de Tailandia"
-    },
-    "sitelinks": 13
-   },
-   {
-    "wikidata": "Q2138270",
-    "names": {
-     "en": "Thai League 4",
-     "es": "Thai League 4"
-    },
-    "sitelinks": 6
    }
   ],
   "ga": [
@@ -601,16 +1163,6 @@
     "sitelinks": 26
    },
    {
-    "wikidata": "Q2301428",
-    "names": {
-     "en": "Toppserien",
-     "ar": "الدوري النرويجي الممتاز للسيدات",
-     "fr": "championnat de Norvège féminin de football",
-     "es": "Toppserien"
-    },
-    "sitelinks": 21
-   },
-   {
     "wikidata": "Q46582",
     "names": {
      "en": "Norwegian Second Division",
@@ -618,777 +1170,148 @@
      "es": "Oddsenligaen"
     },
     "sitelinks": 14
-   }
-  ],
-  "mx": [
-   {
-    "wikidata": "Q764690",
-    "names": {
-     "en": "Liga MX",
-     "ar": "الدوري المكسيكي الممتاز",
-     "fr": "championnat du Mexique de football",
-     "es": "Primera División de México"
-    },
-    "sitelinks": 45
    },
    {
-    "wikidata": "Q29613430",
+    "wikidata": "Q2792041",
     "names": {
-     "en": "Liga MX Femenil",
-     "ar": "بطولة كرة القدم المكسيكية للسيدات",
-     "fr": "championnat du Mexique féminin de football",
-     "es": "LIGA MX Femenil"
-    },
-    "sitelinks": 11
-   },
-   {
-    "wikidata": "Q1396622",
-    "names": {
-     "en": "Primera Fuerza",
-     "fr": "Liga Amateur del Distrito Federal",
-     "es": "Liga Mexicana de Football Amateur Association"
-    },
-    "sitelinks": 9
-   },
-   {
-    "wikidata": "Q1809510",
-    "names": {
-     "en": "Segunda División de México",
-     "es": "Segunda División de México"
+     "en": "Norwegian Third Division",
+     "fr": "championnat de Norvège de football de troisième division"
     },
     "sitelinks": 8
    }
   ],
-  "gb": [
+  "py": [
    {
-    "wikidata": "Q9448",
+    "wikidata": "Q954911",
     "names": {
-     "en": "Premier League",
-     "ar": "الدوري الإنجليزي الممتاز",
-     "fr": "championnat d'Angleterre de football"
-    },
-    "sitelinks": 115
-   },
-   {
-    "wikidata": "Q19510",
-    "names": {
-     "en": "EFL Championship",
-     "ar": "دوري البطولة الإنجليزية",
-     "fr": "championnat d'Angleterre de football de deuxième division",
-     "es": "EFL Championship"
-    },
-    "sitelinks": 67
-   },
-   {
-    "wikidata": "Q19565",
-    "names": {
-     "en": "EFL League One",
-     "ar": "الدوري الإنجليزي الدرجة الأولى",
-     "fr": "championnat d'Angleterre de football de troisième division",
-     "es": "Football League One"
-    },
-    "sitelinks": 51
-   },
-   {
-    "wikidata": "Q14377162",
-    "names": {
-     "en": "Scottish Premiership",
-     "ar": "الدوري الإسكتلندي الممتاز",
-     "fr": "championnat d'Écosse de football",
-     "es": "Scottish Premiership"
-    },
-    "sitelinks": 48
-   }
-  ],
-  "gt": [
-   {
-    "wikidata": "Q1536706",
-    "names": {
-     "en": "Liga Nacional de Fútbol de Guatemala",
-     "ar": "دوري غواتيمالا لكرة القدم",
-     "fr": "Championnat du Guatemala de football",
-     "es": "Liga Nacional de Fútbol de Guatemala"
-    },
-    "sitelinks": 23
-   }
-  ],
-  "xk": [
-   {
-    "wikidata": "Q978160",
-    "names": {
-     "en": "Football Superleague of Kosovo",
-     "ar": "دوري كوسوفو لكرة القدم",
-     "fr": "championnat du Kosovo de football",
-     "es": "Superliga de fútbol de Kosovo"
-    },
-    "sitelinks": 40
-   },
-   {
-    "wikidata": "Q1549827",
-    "names": {
-     "en": "First Football League of Kosovo",
-     "ar": "دوري كرة القدم الدرجة الأولى",
-     "fr": "championnat du Kosovo de football de D2",
-     "es": "Liga e Parë"
-    },
-    "sitelinks": 13
-   },
-   {
-    "wikidata": "Q17627414",
-    "names": {
-     "en": "Second Football League of Kosovo",
-     "ar": "دوري كرة القدم الدرجة الثانية",
-     "es": "Liga e Dytë"
-    },
-    "sitelinks": 8
-   }
-  ],
-  "md": [
-   {
-    "wikidata": "Q384531",
-    "names": {
-     "en": "Moldovan National Division",
-     "ar": "الدوري المولدوفي الوطني",
-     "fr": "championnat de Moldavie de football",
-     "es": "Divizia Națională"
-    },
-    "sitelinks": 44
-   },
-   {
-    "wikidata": "Q370184",
-    "names": {
-     "en": "Moldovan Liga 1",
-     "fr": "championnat de Moldavie de football de deuxième division",
-     "es": "Divizia A"
-    },
-    "sitelinks": 14
-   },
-   {
-    "wikidata": "Q2951924",
-    "names": {
-     "en": "Moldovan women's football championship",
-     "fr": "championnat de Moldavie féminin de football"
-    },
-    "sitelinks": 8
-   },
-   {
-    "wikidata": "Q2617140",
-    "names": {
-     "en": "Moldovan \"B\" Division",
-     "es": "Divizia B"
-    },
-    "sitelinks": 6
-   }
-  ],
-  "dk": [
-   {
-    "wikidata": "Q204752",
-    "names": {
-     "en": "Danish Superliga",
-     "ar": "دوري السوبر الدنماركي",
-     "fr": "championnat du Danemark de football",
-     "es": "Superligaen"
-    },
-    "sitelinks": 54
-   },
-   {
-    "wikidata": "Q739479",
-    "names": {
-     "en": "Faroe Islands Premier League",
-     "ar": "دوري جزر فارو الممتاز",
-     "fr": "championnat des îles Féroé de football",
-     "es": "Primera División de las Islas Feroe"
-    },
-    "sitelinks": 43
-   },
-   {
-    "wikidata": "Q162031",
-    "names": {
-     "en": "Danish 1st Division",
-     "ar": "دوري الدرجة الأولى الدانماركي",
-     "fr": "championnat du Danemark de football de deuxième division",
-     "es": "Primera División de Dinamarca"
-    },
-    "sitelinks": 24
-   },
-   {
-    "wikidata": "Q229458",
-    "names": {
-     "en": "A-Liga",
-     "fr": "championnat du Danemark féminin de football",
-     "es": "Elitedivisionen"
-    },
-    "sitelinks": 22
-   }
-  ],
-  "vu": [
-   {
-    "wikidata": "Q384073",
-    "names": {
-     "en": "Vanuatu Premia Divisen",
-     "ar": "دوري فانواتو لكرة القدم",
-     "fr": "championnat du Vanuatu de football",
-     "es": "Primera División de Vanuatu"
-    },
-    "sitelinks": 14
-   },
-   {
-    "wikidata": "Q17632439",
-    "names": {
-     "en": "VFF Champions League",
-     "es": "VFF Champions League"
-    },
-    "sitelinks": 7
-   }
-  ],
-  "ug": [
-   {
-    "wikidata": "Q761083",
-    "names": {
-     "en": "Uganda Premier League",
-     "ar": "الدوري الأوغندي الممتاز",
-     "fr": "championnat d'Ouganda de football",
-     "es": "Liga Premier de Uganda"
-    },
-    "sitelinks": 25
-   },
-   {
-    "wikidata": "Q2184364",
-    "names": {
-     "en": "Uganda Cup",
-     "ar": "كأس أوغندة",
-     "fr": "Coupe d'Ouganda de football",
-     "es": "Copa de Uganda"
-    },
-    "sitelinks": 8
-   }
-  ],
-  "be": [
-   {
-    "wikidata": "Q216022",
-    "names": {
-     "en": "Belgian Pro League",
-     "ar": "الدوري البلجيكي للمحترفين",
-     "fr": "Championnat de Belgique de football",
-     "es": "Primera División de Bélgica"
-    },
-    "sitelinks": 57
-   },
-   {
-    "wikidata": "Q23925620",
-    "names": {
-     "en": "Challenger Pro League",
-     "ar": "دوري تشالنجر للمحترفين",
-     "es": "Segunda División de Bélgica"
-    },
-    "sitelinks": 19
-   },
-   {
-    "wikidata": "Q2186316",
-    "names": {
-     "en": "Belgian Provincial leagues",
-     "fr": "Séries provinciales du championnat de Belgique de football",
-     "es": "ligas provinciales belgas"
-    },
-    "sitelinks": 6
-   },
-   {
-    "wikidata": "Q420970",
-    "names": {
-     "en": "Belgian Third Division",
-     "ar": "الدوري البلجيكي الدرجة الثالثة",
-     "fr": "championnat de Belgique de football de troisième division",
-     "es": "Tercera División de Bélgica"
-    },
-    "sitelinks": 6
-   }
-  ],
-  "qa": [
-   {
-    "wikidata": "Q60681",
-    "names": {
-     "en": "Qatar Stars League",
-     "ar": "دوري نجوم قطر",
-     "fr": "championnat du Qatar de football",
-     "es": "Liga de fútbol de Catar"
-    },
-    "sitelinks": 39
-   },
-   {
-    "wikidata": "Q2914098",
-    "names": {
-     "en": "Qatar Stars League 2",
-     "ar": "دوري الدرجة الثانية القطري",
-     "fr": "championnat du Qatar de football de deuxième division",
-     "es": "Segunda División de Catar"
-    },
-    "sitelinks": 10
-   }
-  ],
-  "ar": [
-   {
-    "wikidata": "Q223170",
-    "names": {
-     "en": "Argentine Primera División",
-     "ar": "دوري الدرجة الأولى الأرجنتيني",
-     "fr": "championnat d'Argentine de football",
-     "es": "Primera División de Argentina"
-    },
-    "sitelinks": 52
-   },
-   {
-    "wikidata": "Q934724",
-    "names": {
-     "en": "Primera Nacional",
-     "ar": "دوري الدرجة الثانية الأرجنتيني",
-     "fr": "championnat d'Argentine de football de deuxième division",
-     "es": "Primera Nacional"
-    },
-    "sitelinks": 23
-   },
-   {
-    "wikidata": "Q1146403",
-    "names": {
-     "en": "Primera B Metropolitana",
-     "fr": "championnat d'Argentine de football de troisième division",
-     "es": "Primera B Metropolitana"
-    },
-    "sitelinks": 12
-   },
-   {
-    "wikidata": "Q2949116",
-    "names": {
-     "en": "Primera División A",
-     "fr": "championnat d'Argentine féminin de football",
-     "es": "Primera División A"
-    },
-    "sitelinks": 9
-   }
-  ],
-  "ua": [
-   {
-    "wikidata": "Q206073",
-    "names": {
-     "en": "Premier League",
-     "ar": "الدوري الأوكراني الممتاز",
-     "fr": "championnat d'Ukraine de football",
-     "es": "Liga Premier de Ucrania"
-    },
-    "sitelinks": 53
-   },
-   {
-    "wikidata": "Q1561244",
-    "names": {
-     "en": "Ukrainian First League",
-     "ar": "دوري الدرجة الأولى الأوكراني",
-     "fr": "championnat d'Ukraine de football de deuxième division",
-     "es": "Persha Liha"
-    },
-    "sitelinks": 23
-   },
-   {
-    "wikidata": "Q2532727",
-    "names": {
-     "en": "Ukrainian Second League",
-     "ar": "دوري كرة القدم الأوكراني الدرجة الثانية",
-     "fr": "championnat d'Ukraine de football de troisième division",
-     "es": "Druha Liha"
-    },
-    "sitelinks": 15
-   },
-   {
-    "wikidata": "Q2497403",
-    "names": {
-     "en": "Ukrainian Women's League",
-     "fr": "championnat d'Ukraine féminin de football"
-    },
-    "sitelinks": 8
-   }
-  ],
-  "cn": [
-   {
-    "wikidata": "Q209318",
-    "names": {
-     "en": "Chinese Super League",
-     "ar": "دوري السوبر الصيني",
-     "fr": "championnat de Chine de football",
-     "es": "Super Liga China"
-    },
-    "sitelinks": 47
-   },
-   {
-    "wikidata": "Q5360175",
-    "names": {
-     "en": "Hong Kong Premier League",
-     "ar": "دوري هونغ كونغ الممتاز",
-     "fr": "championnat de Hong Kong de football",
-     "es": "Liga Premier de Hong Kong"
-    },
-    "sitelinks": 26
-   },
-   {
-    "wikidata": "Q935872",
-    "names": {
-     "en": "Liga de Elite",
-     "ar": "دوري ماكاو لكرة القدم",
-     "fr": "championnat de Macao de football",
-     "es": "Primera División de Macao"
-    },
-    "sitelinks": 21
-   },
-   {
-    "wikidata": "Q1207912",
-    "names": {
-     "en": "China League One",
-     "ar": "الدوري الصيني الدرجة الأولى",
-     "fr": "championnat de Chine de football de deuxième division",
-     "es": "Primera Liga China"
-    },
-    "sitelinks": 21
-   }
-  ],
-  "sr": [
-   {
-    "wikidata": "Q1627391",
-    "names": {
-     "en": "Hoofdklasse",
-     "ar": "دوري سورينام لكرة القدم",
-     "fr": "championnat du Suriname de football",
-     "es": "SVB-Hoofdklasse"
-    },
-    "sitelinks": 15
-   },
-   {
-    "wikidata": "Q124856427",
-    "names": {
-     "en": "Suriname Major League",
-     "es": "Liga Mayor de Surinam"
-    },
-    "sitelinks": 6
-   }
-  ],
-  "ie": [
-   {
-    "wikidata": "Q831202",
-    "names": {
-     "en": "League of Ireland Premier Division",
-     "ar": "دوري الدرجة الممتازة الأيرلندي",
-     "fr": "League of Ireland Premier Division",
-     "es": "Premier League de Irlanda"
-    },
-    "sitelinks": 41
-   },
-   {
-    "wikidata": "Q312370",
-    "names": {
-     "en": "League of Ireland",
-     "ar": "الدوري الأيرلندي",
-     "fr": "championnat d'Irlande de football",
-     "es": "Liga irlandesa de fútbol"
-    },
-    "sitelinks": 25
-   },
-   {
-    "wikidata": "Q2474177",
-    "names": {
-     "en": "League of Ireland First Division",
-     "ar": "الدوري الأيرلندي الدرجة الأولى",
-     "fr": "Ligue d'Irlande de première division",
-     "es": "Primera División de Irlanda"
-    },
-    "sitelinks": 20
-   },
-   {
-    "wikidata": "Q2949699",
-    "names": {
-     "en": "Women's National League",
-     "ar": "الدوري الأيرلندي لكرة القدم للسيدات",
-     "fr": "championnat d'Irlande féminin de football",
-     "es": "Liga femenina de fútbol de Irlanda"
-    },
-    "sitelinks": 8
-   }
-  ],
-  "fr": [
-   {
-    "wikidata": "Q13394",
-    "names": {
-     "en": "Ligue 1",
-     "ar": "الدوري الفرنسي الدرجة الأولى",
-     "fr": "championnat de France de football"
-    },
-    "sitelinks": 86
-   },
-   {
-    "wikidata": "Q217374",
-    "names": {
-     "en": "Ligue 2",
-     "ar": "الدوري الفرنسي الدرجة الثانية",
-     "fr": "championnat de France de football de deuxième division",
-     "es": "Ligue 2"
-    },
-    "sitelinks": 46
-   },
-   {
-    "wikidata": "Q864298",
-    "names": {
-     "en": "Ligue 3",
-     "ar": "الدوري الفرنسي الدرجة الثالثة",
-     "fr": "championnat de France de football de troisième division",
-     "es": "Championnat National"
-    },
-    "sitelinks": 31
-   },
-   {
-    "wikidata": "Q1231102",
-    "names": {
-     "en": "Première Ligue",
-     "ar": "الدوري الفرنسي لكرة القدم للسيدات",
-     "fr": "Première Ligue",
-     "es": "Première Ligue"
-    },
-    "sitelinks": 30
-   }
-  ],
-  "sa": [
-   {
-    "wikidata": "Q255633",
-    "names": {
-     "en": "Saudi Pro League",
-     "ar": "الدوري السعودي للمحترفين",
-     "fr": "Championnat d'Arabie saoudite de football",
-     "es": "Primera División de Arabia Saudita"
-    },
-    "sitelinks": 48
-   },
-   {
-    "wikidata": "Q2656109",
-    "names": {
-     "en": "Saudi First Division League",
-     "ar": "دوري الدرجة الأولى السعودي",
-     "fr": "Championnat d'Arabie saoudite de football de deuxième division",
-     "es": "Segunda División de Arabia Saudita"
-    },
-    "sitelinks": 17
-   },
-   {
-    "wikidata": "Q109560403",
-    "names": {
-     "en": "Saudi Women's Football League",
-     "ar": "الدوري السعودي الممتاز للسيدات",
-     "fr": "championnat d'Arabie saoudite féminin de football",
-     "es": "Saudi Women's Premier League"
-    },
-    "sitelinks": 9
-   },
-   {
-    "wikidata": "Q7427162",
-    "names": {
-     "en": "Saudi The first Division",
-     "ar": "دوري الدرجة الثانية السعودي"
-    },
-    "sitelinks": 6
-   }
-  ],
-  "id": [
-   {
-    "wikidata": "Q2683718",
-    "names": {
-     "en": "Super League",
-     "ar": "دوري السوبر الإندونيسي",
-     "fr": "championnat d'Indonésie de football",
-     "es": "Liga Indonesia"
+     "en": "Paraguayan Primera División",
+     "ar": "الدوري الباراغواياني",
+     "fr": "championnat du Paraguay de football",
+     "es": "Primera División de Paraguay"
     },
     "sitelinks": 33
    },
    {
-    "wikidata": "Q5371804",
+    "wikidata": "Q786925",
     "names": {
-     "en": "Liga 2",
-     "ar": "الدوري الإندونيسي الممتاز",
-     "es": "Primera División de Indonesia"
-    },
-    "sitelinks": 13
-   }
-  ],
-  "cl": [
-   {
-    "wikidata": "Q606832",
-    "names": {
-     "en": "Chilean Primera División",
-     "ar": "الدوري التشيلي لكرة القدم",
-     "fr": "championnat du Chili de football",
-     "es": "Primera División de Chile"
-    },
-    "sitelinks": 35
-   },
-   {
-    "wikidata": "Q2686290",
-    "names": {
-     "en": "Chilean First B Division",
-     "ar": "الدوري التشيلي الدرجة الأولى",
-     "fr": "Championnat du Chili de football de deuxième division",
-     "es": "Liga de Ascenso"
-    },
-    "sitelinks": 14
-   },
-   {
-    "wikidata": "Q622060",
-    "names": {
-     "en": "Third Division B - South Zone",
-     "ar": "الدوري التشيلي الدرجة الثانية",
-     "es": "Liga de Segunda"
-    },
-    "sitelinks": 10
-   },
-   {
-    "wikidata": "Q2952695",
-    "names": {
-     "en": "Chilean women's football championship",
-     "fr": "championnat du Chili féminin de football",
-     "es": "Primera División de fútbol femenino de Chile"
-    },
-    "sitelinks": 8
-   }
-  ],
-  "im": [
-   {
-    "wikidata": "Q2691913",
-    "names": {
-     "en": "Isle of Man Football League",
-     "ar": "دوري جزيرة مان لكرة القدم",
-     "fr": "championnat de l'île de Man de football",
-     "es": "Liga de Fútbol de la Isla de Man"
-    },
-    "sitelinks": 11
-   }
-  ],
-  "bh": [
-   {
-    "wikidata": "Q115821",
-    "names": {
-     "en": "Bahraini Premier League",
-     "ar": "الدوري البحريني الممتاز",
-     "fr": "championnat de Bahreïn de football",
-     "es": "Liga Premier de Baréin"
-    },
-    "sitelinks": 30
-   }
-  ],
-  "al": [
-   {
-    "wikidata": "Q116909",
-    "names": {
-     "en": "Albanian First Division",
-     "ar": "دوري كرة القدم الألباني الدرجة الأولى",
-     "fr": "championnat d'Albanie de football de deuxième division",
-     "es": "Kategoria e Parë"
-    },
-    "sitelinks": 23
-   },
-   {
-    "wikidata": "Q1383952",
-    "names": {
-     "en": "Kategoria e Dytë",
-     "ar": "دوري كرة القدم الألباني الدرجة الثانية",
-     "es": "Kategoria e Dytë"
-    },
-    "sitelinks": 14
-   },
-   {
-    "wikidata": "Q1349507",
-    "names": {
-     "en": "Albanian Third Division",
-     "ar": "دوري كرة القدم الألباني الدرجة الثالثة",
-     "fr": "Kategoria e Tretë",
-     "es": "Kategoria e Tretë"
-    },
-    "sitelinks": 12
-   }
-  ],
-  "pw": [
-   {
-    "wikidata": "Q1816968",
-    "names": {
-     "en": "Palau Soccer League",
-     "fr": "championnat de Palaos de football",
-     "es": "Liga de fútbol de Palaos"
-    },
-    "sitelinks": 13
-   }
-  ],
-  "ro": [
-   {
-    "wikidata": "Q237753",
-    "names": {
-     "en": "Liga I",
-     "ar": "دوري الدرجة الأولى الروماني",
-     "fr": "championnat de Roumanie de football",
-     "es": "Liga 1"
-    },
-    "sitelinks": 43
-   },
-   {
-    "wikidata": "Q386384",
-    "names": {
-     "en": "Liga II",
-     "ar": "دوري الدرجة الثانية الروماني",
-     "fr": "championnat de Roumanie de football de deuxième division",
-     "es": "Liga 2"
-    },
-    "sitelinks": 17
-   },
-   {
-    "wikidata": "Q1707697",
-    "names": {
-     "en": "Liga III",
-     "ar": "دوري الدرجة الثالثة الروماني",
-     "fr": "Liga III",
-     "es": "Liga III"
-    },
-    "sitelinks": 12
-   },
-   {
-    "wikidata": "Q1824566",
-    "names": {
-     "en": "Liga IV",
-     "fr": "Liga IV",
-     "es": "Liga IV"
+     "en": "Paraguayan División Intermedia",
+     "fr": "championnat du Paraguay de football de deuxième division",
+     "es": "Segunda División de Paraguay"
     },
     "sitelinks": 9
    }
   ],
-  "il": [
+  "se": [
    {
-    "wikidata": "Q477309",
+    "wikidata": "Q202243",
     "names": {
-     "en": "Israeli Premier League",
-     "ar": "الدوري الإسرائيلي الممتاز",
-     "fr": "championnat d'Israël de football",
-     "es": "Ligat ha'Al"
+     "en": "Allsvenskan",
+     "ar": "الدوري السويدي الممتاز",
+     "fr": "championnat de Suède de football",
+     "es": "Allsvenskan"
     },
-    "sitelinks": 42
+    "sitelinks": 52
    },
    {
-    "wikidata": "Q1824581",
+    "wikidata": "Q692009",
     "names": {
-     "en": "Liga Leumit",
-     "fr": "championnat d'Israël de football de deuxième division",
-     "es": "Liga Leumit"
+     "en": "Superettan",
+     "ar": "سوبرتان",
+     "fr": "championnat de Suède de football de deuxième division",
+     "es": "Superettan"
     },
-    "sitelinks": 15
+    "sitelinks": 32
+   },
+   {
+    "wikidata": "Q959186",
+    "names": {
+     "en": "Ettan Fotboll",
+     "ar": "الدوري السويدي الدرجة الأولى",
+     "fr": "championnat de Suède de football de troisième division",
+     "es": "Primera División de Suecia"
+    },
+    "sitelinks": 20
+   },
+   {
+    "wikidata": "Q10481593",
+    "names": {
+     "en": "Elitettan",
+     "fr": "Elitettan",
+     "es": "Elitettan"
+    },
+    "sitelinks": 16
    }
   ],
-  "cw": [
+  "rw": [
    {
-    "wikidata": "Q1824922",
+    "wikidata": "Q960171",
     "names": {
-     "en": "Curaçao League",
-     "ar": "دوري كوراساو لكرة القدم",
-     "fr": "championnat de Curaçao de football",
-     "es": "Liga de Curazao"
+     "en": "Rwanda Premier League",
+     "ar": "الدوري الرواندي الممتاز",
+     "fr": "championnat du Rwanda de football",
+     "es": "Primera División de Ruanda"
     },
-    "sitelinks": 17
+    "sitelinks": 22
+   }
+  ],
+  "ly": [
+   {
+    "wikidata": "Q938286",
+    "names": {
+     "en": "Libyan Premier League",
+     "ar": "الدوري الليبي الممتاز",
+     "fr": "championnat de Libye de football",
+     "es": "Liga Premier de Libia"
+    },
+    "sitelinks": 20
+   }
+  ],
+  "cd": [
+   {
+    "wikidata": "Q980467",
+    "names": {
+     "en": "Linafoot",
+     "ar": "الدوري الوطني الكونغوي",
+     "fr": "championnat de république démocratique du Congo de football",
+     "es": "Linafoot"
+    },
+    "sitelinks": 29
+   }
+  ],
+  "gq": [
+   {
+    "wikidata": "Q988084",
+    "names": {
+     "en": "Equatorial Guinea Football Ligue",
+     "ar": "الدوري الغيني الاستوائي الممتاز",
+     "fr": "championnat de Guinée équatoriale de football",
+     "es": "Liga de Fútbol de Guinea Ecuatorial"
+    },
+    "sitelinks": 14
+   }
+  ],
+  "ci": [
+   {
+    "wikidata": "Q988698",
+    "names": {
+     "en": "Ligue 1",
+     "ar": "دوري ساحل العاج الممتاز",
+     "fr": "championnat de Côte d'Ivoire de football",
+     "es": "Primera División de Costa de Marfil"
+    },
+    "sitelinks": 25
+   }
+  ],
+  "er": [
+   {
+    "wikidata": "Q990787",
+    "names": {
+     "en": "Eritrean Premier League",
+     "ar": "الدوري الإرتري الممتاز",
+     "fr": "championnat d'Érythrée de football",
+     "es": "Primera División de Eritrea"
+    },
+    "sitelinks": 19
    }
   ],
   "kz": [
@@ -1410,15 +1333,6 @@
      "es": "Birinszi Liga"
     },
     "sitelinks": 16
-   },
-   {
-    "wikidata": "Q2952948",
-    "names": {
-     "en": "Kazakhstani women's football championship",
-     "fr": "championnat du Kazakhstan féminin de football",
-     "es": "Liga femenina de fútbol de Kazajistán"
-    },
-    "sitelinks": 12
    }
   ],
   "az": [
@@ -1450,46 +1364,44 @@
     "sitelinks": 6
    }
   ],
-  "jp": [
+  "rs": [
    {
-    "wikidata": "Q276445",
+    "wikidata": "Q235307",
     "names": {
-     "en": "J1 League",
-     "ar": "الدوري الياباني",
-     "fr": "championnat du Japon de football",
-     "es": "J1 League"
+     "en": "Serbian SuperLiga",
+     "ar": "الدوري الصربي لكرة القدم",
+     "fr": "championnat de Serbie de football",
+     "es": "SuperLiga Serbia"
     },
-    "sitelinks": 48
+    "sitelinks": 46
    },
    {
-    "wikidata": "Q1140581",
+    "wikidata": "Q1813595",
     "names": {
-     "en": "J2 League",
-     "ar": "الدوري الياباني الدرجة الثانية",
-     "fr": "championnat du Japon de football de deuxième division",
-     "es": "J2 League"
+     "en": "Serbian First League",
+     "ar": "دوري كرة القدم الصربي الدرجة الأولى",
+     "fr": "championnat de Serbie de football de deuxième division",
+     "es": "Prva Liga Srbija"
     },
-    "sitelinks": 29
+    "sitelinks": 18
    },
    {
-    "wikidata": "Q575453",
+    "wikidata": "Q2952095",
     "names": {
-     "en": "J.League",
-     "ar": "رابطة كرة القدم اليابانية للمحترفين",
-     "fr": "J.League",
-     "es": "J. League"
+     "en": "Prva ženska liga",
+     "fr": "championnat de Serbie féminin de football",
+     "es": "Prva Ženska Liga"
     },
-    "sitelinks": 21
+    "sitelinks": 11
    },
    {
-    "wikidata": "Q6106324",
+    "wikidata": "Q2031674",
     "names": {
-     "en": "J3 League",
-     "ar": "دوري الدرجة الثالثة الياباني",
-     "fr": "championnat du Japon de football de troisième division",
-     "es": "J3 League"
+     "en": "Serbian League",
+     "fr": "championnat de Serbie de football de troisième division",
+     "es": "Srpska Liga"
     },
-    "sitelinks": 21
+    "sitelinks": 11
    }
   ],
   "it": [
@@ -1572,497 +1484,207 @@
     "sitelinks": 6
    }
   ],
-  "au": [
+  "kw": [
    {
-    "wikidata": "Q219586",
+    "wikidata": "Q168018",
     "names": {
-     "en": "A-League Men",
-     "ar": "الدوري الأسترالي لكرة القدم",
-     "fr": "championnat d'Australie de football",
-     "es": "A-League"
+     "en": "Kuwaiti Premier League",
+     "ar": "الدوري الكويتي",
+     "fr": "championnat du Koweït de football",
+     "es": "Liga Premier de Kuwait"
     },
-    "sitelinks": 43
-   },
-   {
-    "wikidata": "Q518802",
-    "names": {
-     "en": "A-League Women",
-     "ar": "الدوري الأسترالي للسيدات",
-     "fr": "championnat d'Australie féminin de football",
-     "es": "A-League Women"
-    },
-    "sitelinks": 20
-   },
-   {
-    "wikidata": "Q1852347",
-    "names": {
-     "en": "National Premier Leagues Victoria",
-     "ar": "الدوري الفيكتوري الممتاز",
-     "fr": "Victorian Premier League",
-     "es": "Victorian Premier League"
-    },
-    "sitelinks": 7
-   },
-   {
-    "wikidata": "Q929341",
-    "names": {
-     "en": "National Premier Leagues NSW"
-    },
-    "sitelinks": 7
+    "sitelinks": 26
    }
   ],
-  "bg": [
+  "af": [
    {
-    "wikidata": "Q12837728",
+    "wikidata": "Q170215",
     "names": {
-     "en": "First Professional Football League",
-     "ar": "الدوري البلغاري الممتاز",
-     "fr": "championnat de Bulgarie de football",
-     "es": "Liga Profesional de Bulgaria"
-    },
-    "sitelinks": 44
-   },
-   {
-    "wikidata": "Q797414",
-    "names": {
-     "en": "Bulgarian B Professional Football Group",
-     "ar": "دوري الدرجة الثانية للمحترفين البلغاري",
-     "fr": "Championnat de Bulgarie de football de deuxième division",
-     "es": "B PFG"
-    },
-    "sitelinks": 16
-   },
-   {
-    "wikidata": "Q1981593",
-    "names": {
-     "en": "Third Amateur Football League",
-     "es": "Tercera División Bulgaria V AFG"
-    },
-    "sitelinks": 9
-   },
-   {
-    "wikidata": "Q1003880",
-    "names": {
-     "en": "Bulgarian women's football championship",
-     "fr": "championnat de Bulgarie féminin de football"
-    },
-    "sitelinks": 6
-   }
-  ],
-  "mm": [
-   {
-    "wikidata": "Q2740424",
-    "names": {
-     "en": "Myanmar National League",
-     "ar": "دوري ميانمار الوطني",
-     "fr": "championnat de Birmanie de football",
-     "es": "Liga Nacional de Birmania"
-    },
-    "sitelinks": 25
-   }
-  ],
-  "pe": [
-   {
-    "wikidata": "Q2742611",
-    "names": {
-     "en": "Copa Perú",
-     "ar": "كوبا بيرو",
-     "fr": "Copa Perú",
-     "es": "Copa Perú"
-    },
-    "sitelinks": 9
-   },
-   {
-    "wikidata": "Q507576",
-    "names": {
-     "en": "Peruvian Segunda División",
-     "ar": "دوري الدرجة الثانية البيروفي",
-     "fr": "championnat du Pérou de football de deuxième division",
-     "es": "Segunda División del Perú"
-    },
-    "sitelinks": 8
-   }
-  ],
-  "ec": [
-   {
-    "wikidata": "Q2758334",
-    "names": {
-     "en": "Ecuadorian Serie B",
-     "fr": "championnat d'Équateur de football de deuxième division",
-     "es": "Serie B de Ecuador"
-    },
-    "sitelinks": 8
-   }
-  ],
-  "es": [
-   {
-    "wikidata": "Q324867",
-    "names": {
-     "en": "La Liga",
-     "ar": "الدوري الإسباني",
-     "fr": "championnat d'Espagne de football",
-     "es": "Primera División de España"
-    },
-    "sitelinks": 107
-   },
-   {
-    "wikidata": "Q35615",
-    "names": {
-     "en": "LaLiga 2",
-     "ar": "الدوري الإسباني الدرجة الثانية",
-     "fr": "championnat d'Espagne de football de deuxième division",
-     "es": "Segunda División de España"
-    },
-    "sitelinks": 55
-   },
-   {
-    "wikidata": "Q751826",
-    "names": {
-     "en": "Segunda División B",
-     "ar": "الدوري الإسباني الدرجة الثانية ب",
-     "fr": "Championnat d'Espagne de football de troisième division",
-     "es": "Segunda División B de España"
-    },
-    "sitelinks": 35
-   },
-   {
-    "wikidata": "Q40068",
-    "names": {
-     "en": "Liga F",
-     "ar": "الدوري الإسباني لكرة القدم للسيدات",
-     "fr": "championnat d'Espagne féminin de football",
-     "es": "Primera División Femenina de España"
-    },
-    "sitelinks": 33
-   }
-  ],
-  "zm": [
-   {
-    "wikidata": "Q145554",
-    "names": {
-     "en": "Zambia Super League",
-     "ar": "الدوري الزامبي الممتاز",
-     "fr": "championnat de Zambie de football",
-     "es": "Primera División de Zambia"
-    },
-    "sitelinks": 22
-   }
-  ],
-  "hr": [
-   {
-    "wikidata": "Q209967",
-    "names": {
-     "en": "Prva nogometna liga",
-     "ar": "الدوري الكرواتي الدرجة الثانية",
-     "fr": "championnat de Croatie de football de deuxième division",
-     "es": "Druga HNL"
-    },
-    "sitelinks": 24
-   },
-   {
-    "wikidata": "Q3511878",
-    "names": {
-     "en": "Treća HNL",
-     "es": "3. HNL"
-    },
-    "sitelinks": 13
-   },
-   {
-    "wikidata": "Q2950625",
-    "names": {
-     "en": "Croatian First League",
-     "ar": "دوري كرة القدم الكرواتي الدرجة الأولى للسيدات",
-     "fr": "championnat de Croatie féminin de football"
-    },
-    "sitelinks": 10
-   }
-  ],
-  "bt": [
-   {
-    "wikidata": "Q3639298",
-    "names": {
-     "en": "Bhutan National League",
-     "ar": "دوري بوتان الوطني لكرة القدم",
-     "fr": "Bhutan Premier League",
-     "es": "Bhutan National League"
-    },
-    "sitelinks": 21
-   },
-   {
-    "wikidata": "Q277786",
-    "names": {
-     "en": "A-Division",
-     "ar": "دوري الدرجة الأولى البوتاني",
-     "fr": "championnat du Bhoutan de football",
-     "es": "Superliga de Bután"
-    },
-    "sitelinks": 16
-   }
-  ],
-  "ss": [
-   {
-    "wikidata": "Q3930173",
-    "names": {
-     "en": "South Sudan Football Championship",
-     "ar": "بطولة جنوب السودان لكرة القدم",
-     "fr": "championnat du Soudan du Sud de football",
-     "es": "Campeonato de fútbol de Sudán del Sur"
-    },
-    "sitelinks": 13
-   }
-  ],
-  "my": [
-   {
-    "wikidata": "Q194180",
-    "names": {
-     "en": "Malaysia Super League",
-     "ar": "دوري السوبر الماليزي",
-     "fr": "championnat de Malaisie de football",
-     "es": "Super Liga de Malasia"
+     "en": "Afghan Premier League",
+     "ar": "الدوري الأفغاني الممتاز",
+     "fr": "championnat d'Afghanistan de football",
+     "es": "Liga de Fútbol de Afganistán"
     },
     "sitelinks": 29
    },
    {
-    "wikidata": "Q5371526",
+    "wikidata": "Q124735366",
     "names": {
-     "en": "Malaysia Premier League",
-     "ar": "دوري كرة القدم الماليزيي الممتاز",
-     "es": "Premier League de Malasia"
+     "en": "Afghanistan Champions League",
+     "ar": "دوري أبطال أفغانستان",
+     "es": "Liga de Campeones de Afganistán"
     },
     "sitelinks": 10
    }
   ],
-  "to": [
+  "mx": [
    {
-    "wikidata": "Q2290420",
+    "wikidata": "Q764690",
     "names": {
-     "en": "Tonga Major League",
-     "ar": "دوري تونغا لكرة القدم",
-     "fr": "championnat des Tonga de football",
-     "es": "Primera División de Tonga"
+     "en": "Liga MX",
+     "ar": "الدوري المكسيكي الممتاز",
+     "fr": "championnat du Mexique de football",
+     "es": "Primera División de México"
     },
-    "sitelinks": 16
+    "sitelinks": 45
+   },
+   {
+    "wikidata": "Q1396622",
+    "names": {
+     "en": "Primera Fuerza",
+     "fr": "Liga Amateur del Distrito Federal",
+     "es": "Liga Mexicana de Football Amateur Association"
+    },
+    "sitelinks": 9
+   },
+   {
+    "wikidata": "Q1809510",
+    "names": {
+     "en": "Segunda División de México",
+     "es": "Segunda División de México"
+    },
+    "sitelinks": 8
+   },
+   {
+    "wikidata": "Q92292023",
+    "names": {
+     "en": "MX Expansion League",
+     "fr": "Championnat du Mexique de football de deuxième division",
+     "es": "Liga de Expansión MX"
+    },
+    "sitelinks": 8
    }
   ],
-  "am": [
+  "md": [
    {
-    "wikidata": "Q237181",
+    "wikidata": "Q384531",
     "names": {
-     "en": "Armenian Premier League",
-     "ar": "الدوري الأرمني الممتاز",
-     "fr": "championnat d'Arménie de football",
-     "es": "Liga Premier de Armenia"
+     "en": "Moldovan National Division",
+     "ar": "الدوري المولدوفي الوطني",
+     "fr": "championnat de Moldavie de football",
+     "es": "Divizia Națională"
     },
-    "sitelinks": 47
+    "sitelinks": 44
    },
    {
-    "wikidata": "Q2299810",
+    "wikidata": "Q370184",
     "names": {
-     "en": "Armenian First League",
-     "ar": "دوري كرة القدم الأرميني الدرجة الأولى",
-     "fr": "championnat d'Arménie de football de deuxième division",
-     "es": "Primera Liga de Armenia"
+     "en": "Moldovan Liga 1",
+     "fr": "championnat de Moldavie de football de deuxième division",
+     "es": "Divizia A"
     },
-    "sitelinks": 18
+    "sitelinks": 14
+   },
+   {
+    "wikidata": "Q2617140",
+    "names": {
+     "en": "Moldovan \"B\" Division",
+     "es": "Divizia B"
+    },
+    "sitelinks": 6
    }
   ],
-  "mk": [
+  "vu": [
    {
-    "wikidata": "Q2306229",
+    "wikidata": "Q384073",
     "names": {
-     "en": "Macedonian Second Football League",
-     "fr": "championnat de Macédoine du Nord de football de deuxième division",
-     "es": "Segunda Liga de Macedonia del Norte"
+     "en": "Vanuatu Premia Divisen",
+     "ar": "دوري فانواتو لكرة القدم",
+     "fr": "championnat du Vanuatu de football",
+     "es": "Primera División de Vanuatu"
     },
-    "sitelinks": 18
+    "sitelinks": 14
+   },
+   {
+    "wikidata": "Q17632439",
+    "names": {
+     "en": "VFF Champions League",
+     "es": "VFF Champions League"
+    },
+    "sitelinks": 7
    }
   ],
-  "ba": [
+  "xk": [
    {
-    "wikidata": "Q391006",
+    "wikidata": "Q978160",
     "names": {
-     "en": "Premier League of Bosnia and Herzegovina",
-     "ar": "دوري البوسنة والهرسك الممتاز",
-     "fr": "championnat de Bosnie-Herzégovine de football",
-     "es": "Premijer Liga"
+     "en": "Football Superleague of Kosovo",
+     "ar": "دوري كوسوفو لكرة القدم",
+     "fr": "championnat du Kosovo de football",
+     "es": "Superliga de fútbol de Kosovo"
     },
-    "sitelinks": 42
+    "sitelinks": 40
    },
    {
-    "wikidata": "Q1361974",
+    "wikidata": "Q1549827",
     "names": {
-     "en": "First League of the Republika Srpska",
-     "ar": "دوري البوسنة والهرسك لكرة القدم الدرجة الأولى",
-     "fr": "championnat de Bosnie-Herzégovine de football de deuxième division",
-     "es": "Primera Liga de la República Srpska"
+     "en": "First Football League of Kosovo",
+     "ar": "دوري كرة القدم الدرجة الأولى",
+     "fr": "championnat du Kosovo de football de D2",
+     "es": "Liga e Parë"
     },
-    "sitelinks": 22
+    "sitelinks": 13
    },
    {
-    "wikidata": "Q1361966",
+    "wikidata": "Q17627414",
     "names": {
-     "en": "First League of the Federation of Bosnia and Herzegovina",
-     "ar": "دوري البوسنة والهرسك لكرة القدم",
-     "es": "Primera Liga de la Federación de Bosnia y Herzegovina"
+     "en": "Second Football League of Kosovo",
+     "ar": "دوري كرة القدم الدرجة الثانية",
+     "es": "Liga e Dytë"
     },
-    "sitelinks": 16
-   },
-   {
-    "wikidata": "Q233279",
-    "names": {
-     "en": "Second League of the Federation of Bosnia and Herzegovina",
-     "es": "Segunda Liga de la Federación de Bosnia y Herzegovina"
-    },
-    "sitelinks": 10
+    "sitelinks": 8
    }
   ],
-  "pk": [
+  "ua": [
    {
-    "wikidata": "Q450561",
+    "wikidata": "Q206073",
     "names": {
-     "en": "Pakistan Premier League",
-     "ar": "دوري باكستان الممتاز",
-     "fr": "championnat du Pakistan de football",
-     "es": "Liga Premier de Pakistán"
+     "en": "Premier League",
+     "ar": "الدوري الأوكراني الممتاز",
+     "fr": "championnat d'Ukraine de football",
+     "es": "Liga Premier de Ucrania"
     },
-    "sitelinks": 22
+    "sitelinks": 53
+   },
+   {
+    "wikidata": "Q1561244",
+    "names": {
+     "en": "Ukrainian First League",
+     "ar": "دوري الدرجة الأولى الأوكراني",
+     "fr": "championnat d'Ukraine de football de deuxième division",
+     "es": "Persha Liha"
+    },
+    "sitelinks": 23
+   },
+   {
+    "wikidata": "Q2532727",
+    "names": {
+     "en": "Ukrainian Second League",
+     "ar": "دوري كرة القدم الأوكراني الدرجة الثانية",
+     "fr": "championnat d'Ukraine de football de troisième division",
+     "es": "Druha Liha"
+    },
+    "sitelinks": 15
+   },
+   {
+    "wikidata": "Q4271632",
+    "names": {
+     "en": "Ukrainian football championship among amateurs",
+     "ar": "بطولة كرة القدم الأوكرانية للهواة"
+    },
+    "sitelinks": 7
    }
   ],
-  "cv": [
+  "gt": [
    {
-    "wikidata": "Q463663",
+    "wikidata": "Q1536706",
     "names": {
-     "en": "Campeonato Nacional de Cabo Verde",
-     "ar": "البطولة الوطنية للرأس الأخضر",
-     "fr": "championnat du Cap-Vert de football",
-     "es": "Campeonato Caboverdiano de Fútbol"
+     "en": "Liga Nacional de Fútbol de Guatemala",
+     "ar": "دوري غواتيمالا لكرة القدم",
+     "fr": "Championnat du Guatemala de football",
+     "es": "Liga Nacional de Fútbol de Guatemala"
     },
-    "sitelinks": 20
-   }
-  ],
-  "ru": [
-   {
-    "wikidata": "Q182165",
-    "names": {
-     "en": "Russian Premier League",
-     "ar": "الدوري الروسي الممتاز",
-     "fr": "championnat de Russie de football",
-     "es": "Russia Premier Liga"
-    },
-    "sitelinks": 73
-   },
-   {
-    "wikidata": "Q162533",
-    "names": {
-     "en": "Russian First League",
-     "ar": "الدوري الوطني الروسي لكرة القدم",
-     "fr": "championnat de Russie de football de deuxième division",
-     "es": "Campeonato de Fútbol de la Liga Nacional"
-    },
-    "sitelinks": 34
-   },
-   {
-    "wikidata": "Q209955",
-    "names": {
-     "en": "Russian Second League",
-     "ar": "دوري كرة القدم الروسي للمحترفين",
-     "fr": "championnat de Russie de football de troisième division",
-     "es": "Liga de Fútbol Profesional de Rusia"
-    },
-    "sitelinks": 25
-   },
-   {
-    "wikidata": "Q25019",
-    "names": {
-     "en": "Russian Women's Football Championship",
-     "ar": "الدوري الروسي الممتاز للسيدات",
-     "fr": "championnat de Russie féminin de football",
-     "es": "Campeonato Ruso de fútbol femenino"
-    },
-    "sitelinks": 21
-   }
-  ],
-  "pl": [
-   {
-    "wikidata": "Q44763",
-    "names": {
-     "en": "Ekstraklasa",
-     "ar": "الدوري البولندي الممتاز",
-     "fr": "championnat de Pologne de football",
-     "es": "Ekstraklasa"
-    },
-    "sitelinks": 58
-   },
-   {
-    "wikidata": "Q163046",
-    "names": {
-     "en": "I liga",
-     "ar": "الدوري البولندي الدرجة الثانية",
-     "fr": "championnat de Pologne de football de deuxième division",
-     "es": "I Liga (Polonia)"
-    },
-    "sitelinks": 28
-   },
-   {
-    "wikidata": "Q210262",
-    "names": {
-     "en": "II liga",
-     "ar": "الدوري البولندي الدرجة الثالثة",
-     "fr": "championnat de Pologne de football de troisième division",
-     "es": "II Liga (Polonia)"
-    },
-    "sitelinks": 16
-   },
-   {
-    "wikidata": "Q1124776",
-    "names": {
-     "en": "III liga",
-     "ar": "الدوري البولندي الدرجة الرابعة",
-     "es": "III Liga"
-    },
-    "sitelinks": 12
-   }
-  ],
-  "se": [
-   {
-    "wikidata": "Q202243",
-    "names": {
-     "en": "Allsvenskan",
-     "ar": "الدوري السويدي الممتاز",
-     "fr": "championnat de Suède de football",
-     "es": "Allsvenskan"
-    },
-    "sitelinks": 52
-   },
-   {
-    "wikidata": "Q1158138",
-    "names": {
-     "en": "Damallsvenskan",
-     "ar": "الدوري السويدي لكرة القدم للسيدات",
-     "fr": "championnat de Suède féminin de football",
-     "es": "Damallsvenskan"
-    },
-    "sitelinks": 34
-   },
-   {
-    "wikidata": "Q692009",
-    "names": {
-     "en": "Superettan",
-     "ar": "سوبرتان",
-     "fr": "championnat de Suède de football de deuxième division",
-     "es": "Superettan"
-    },
-    "sitelinks": 32
-   },
-   {
-    "wikidata": "Q959186",
-    "names": {
-     "en": "Ettan Fotboll",
-     "ar": "الدوري السويدي الدرجة الأولى",
-     "fr": "championnat de Suède de football de troisième division",
-     "es": "Primera División de Suecia"
-    },
-    "sitelinks": 20
+    "sitelinks": 23
    }
   ],
   "li": [
@@ -2099,15 +1721,6 @@
     "sitelinks": 30
    },
    {
-    "wikidata": "Q24448",
-    "names": {
-     "en": "2. Liga",
-     "fr": "championnat de Suisse de football de sixième division",
-     "es": "2. Liga"
-    },
-    "sitelinks": 9
-   },
-   {
     "wikidata": "Q694394",
     "names": {
      "en": "2. Liga Interregional",
@@ -2115,581 +1728,128 @@
      "es": "2. Liga Interregional"
     },
     "sitelinks": 9
-   }
-  ],
-  "kw": [
-   {
-    "wikidata": "Q168018",
-    "names": {
-     "en": "Kuwaiti Premier League",
-     "ar": "الدوري الكويتي",
-     "fr": "championnat du Koweït de football",
-     "es": "Liga Premier de Kuwait"
-    },
-    "sitelinks": 26
-   }
-  ],
-  "af": [
-   {
-    "wikidata": "Q170215",
-    "names": {
-     "en": "Afghan Premier League",
-     "ar": "الدوري الأفغاني الممتاز",
-     "fr": "championnat d'Afghanistan de football",
-     "es": "Liga de Fútbol de Afganistán"
-    },
-    "sitelinks": 29
    },
    {
-    "wikidata": "Q124735366",
+    "wikidata": "Q24448",
     "names": {
-     "en": "Afghanistan Champions League",
-     "ar": "دوري أبطال أفغانستان",
-     "es": "Liga de Campeones de Afganistán"
+     "en": "2. Liga",
+     "fr": "championnat de Suisse de football de sixième division",
+     "es": "2. Liga"
     },
-    "sitelinks": 10
+    "sitelinks": 9
    }
   ],
-  "za": [
+  "hr": [
    {
-    "wikidata": "Q603439",
+    "wikidata": "Q209967",
     "names": {
-     "en": "Premier Soccer League",
-     "ar": "دوري جنوب أفريقيا لكرة القدم",
-     "fr": "Championnat d'Afrique du Sud de football",
-     "es": "Premier Soccer League"
+     "en": "Prva nogometna liga",
+     "ar": "الدوري الكرواتي الدرجة الثانية",
+     "fr": "championnat de Croatie de football de deuxième division",
+     "es": "Druga HNL"
     },
     "sitelinks": 24
    },
    {
-    "wikidata": "Q16056559",
+    "wikidata": "Q3511878",
     "names": {
-     "en": "South African Premier Division",
-     "ar": "دوري جنوب إفريقيا الممتاز",
-     "fr": "championnat d'Afrique du Sud de football",
-     "es": "Primera división de fútbol sudafricano"
+     "en": "Treća HNL",
+     "es": "3. HNL"
     },
-    "sitelinks": 17
+    "sitelinks": 13
+   }
+  ],
+  "bt": [
+   {
+    "wikidata": "Q3639298",
+    "names": {
+     "en": "Bhutan National League",
+     "ar": "دوري بوتان الوطني لكرة القدم",
+     "fr": "Bhutan Premier League",
+     "es": "Bhutan National League"
+    },
+    "sitelinks": 21
    },
    {
-    "wikidata": "Q2217353",
+    "wikidata": "Q277786",
     "names": {
-     "en": "National First Division",
-     "fr": "championnat d'Afrique du Sud de football de deuxième division",
-     "es": "Primera División de Sudáfrica"
+     "en": "A-Division",
+     "ar": "دوري الدرجة الأولى البوتاني",
+     "fr": "championnat du Bhoutan de football",
+     "es": "Superliga de Bután"
     },
-    "sitelinks": 9
+    "sitelinks": 16
    }
   ],
-  "kn": [
+  "ss": [
    {
-    "wikidata": "Q2288509",
+    "wikidata": "Q3930173",
     "names": {
-     "en": "B-Mobile SKNFA Premier League",
-     "ar": "دوري سانت كيتس ونيفيس لكرة القدم",
-     "fr": "championnat de Saint-Christophe-et-Niévès de football",
-     "es": "SKNFA Superliga"
+     "en": "South Sudan Football Championship",
+     "ar": "بطولة جنوب السودان لكرة القدم",
+     "fr": "championnat du Soudan du Sud de football",
+     "es": "Campeonato de fútbol de Sudán del Sur"
     },
-    "sitelinks": 9
+    "sitelinks": 13
    }
   ],
-  "si": [
+  "bd": [
    {
-    "wikidata": "Q275005",
+    "wikidata": "Q211461",
     "names": {
-     "en": "Slovenian PrvaLiga",
-     "ar": "دوري سلوفينيا لكرة القدم",
-     "fr": "championnat de Slovénie de football",
-     "es": "Prva SNL"
+     "en": "Bangladesh Premier League",
+     "ar": "دوري بنغلادش الممتاز",
+     "fr": "championnat du Bangladesh de football",
+     "es": "Liga de Fútbol de Bangladesh"
     },
-    "sitelinks": 45
+    "sitelinks": 25
    },
    {
-    "wikidata": "Q2548558",
+    "wikidata": "Q4855283",
     "names": {
-     "en": "Slovenian Second League",
-     "ar": "دوري كرة القدم السلوفيني الدرجة الثانية",
-     "fr": "Championnat de Slovénie de football de deuxième division",
-     "es": "Segunda Liga de Eslovenia"
+     "en": "Bangladesh Championship League",
+     "ar": "الدوري البنجلاديشي لكرة القدم",
+     "es": "Bangladesh Championship League"
     },
-    "sitelinks": 18
+    "sitelinks": 6
+   }
+  ],
+  "be": [
+   {
+    "wikidata": "Q216022",
+    "names": {
+     "en": "Belgian Pro League",
+     "ar": "الدوري البلجيكي للمحترفين",
+     "fr": "Championnat de Belgique de football",
+     "es": "Primera División de Bélgica"
+    },
+    "sitelinks": 57
    },
    {
-    "wikidata": "Q2313134",
+    "wikidata": "Q23925620",
     "names": {
-     "en": "Slovenian Third League",
-     "ar": "دوري كرة القدم السلوفيني الدرجة الثالثة",
-     "es": "3. SNL"
-    },
-    "sitelinks": 10
-   }
-  ],
-  "gy": [
-   {
-    "wikidata": "Q2333731",
-    "names": {
-     "en": "GFF National Super League",
-     "ar": "دوري غويانا لكرة القدم",
-     "fr": "Championnat du Guyana de football",
-     "es": "GFF Superliga"
-    },
-    "sitelinks": 10
-   },
-   {
-    "wikidata": "Q25044359",
-    "names": {
-     "en": "GFF Elite League",
-     "ar": "دوري غيانا لكرة القدم",
-     "fr": "championnat du Guyana de football",
-     "es": "GFF Elite League"
-    },
-    "sitelinks": 10
-   }
-  ],
-  "cu": [
-   {
-    "wikidata": "Q2334124",
-    "names": {
-     "en": "Liga Nacional de Fútbol de Cuba",
-     "ar": "البطولة الوطنية لكرة القدم كوبا",
-     "fr": "championnat de Cuba de football",
-     "es": "Campeonato Nacional de Fútbol de Cuba"
-    },
-    "sitelinks": 22
-   }
-  ],
-  "kr": [
-   {
-    "wikidata": "Q2386334",
-    "names": {
-     "en": "K League 1",
-     "ar": "كي ليغ كلاسيك",
-     "fr": "championnat de Corée du Sud de football",
-     "es": "K League 1"
-    },
-    "sitelinks": 40
-   },
-   {
-    "wikidata": "Q5100359",
-    "names": {
-     "en": "K League 2",
-     "ar": "دوري كوريا الجنوبية الدرجة الثانية",
-     "fr": "championnat de Corée du Sud de football de deuxième division",
-     "es": "K League 2"
-    },
-    "sitelinks": 23
-   },
-   {
-    "wikidata": "Q482403",
-    "names": {
-     "en": "K League",
-     "ar": "دوري كوريا الجنوبية لكرة القدم",
-     "fr": "Championnat de Corée du Sud de football",
-     "es": "K League"
-    },
-    "sitelinks": 14
-   },
-   {
-    "wikidata": "Q486033",
-    "names": {
-     "en": "WK League",
-     "fr": "championnat de Corée du Sud féminin de football",
-     "es": "WK-League"
-    },
-    "sitelinks": 12
-   }
-  ],
-  "sm": [
-   {
-    "wikidata": "Q387662",
-    "names": {
-     "en": "Campionato Sammarinese di Calcio",
-     "ar": "دوري سان مارينو",
-     "fr": "championnat de Saint-Marin de football",
-     "es": "Campeonato sanmarinense de fútbol"
-    },
-    "sitelinks": 37
-   }
-  ],
-  "gf": [
-   {
-    "wikidata": "Q891072",
-    "names": {
-     "en": "French Guiana Championnat National",
-     "ar": "دوري غويانا الفرنسية لكرة القدم",
-     "fr": "championnat de Guyane de football",
-     "es": "Liga de Fútbol de la Guayana Francesa"
-    },
-    "sitelinks": 12
-   }
-  ],
-  "dj": [
-   {
-    "wikidata": "Q912116",
-    "names": {
-     "en": "Djibouti Premier League",
-     "ar": "دوري جيبوتي الممتاز",
-     "fr": "championnat de Djibouti de football",
-     "es": "Primera División de Yibuti"
+     "en": "Challenger Pro League",
+     "ar": "دوري تشالنجر للمحترفين",
+     "es": "Segunda División de Bélgica"
     },
     "sitelinks": 19
-   }
-  ],
-  "us": [
-   {
-    "wikidata": "Q18543",
-    "names": {
-     "en": "Major League Soccer",
-     "ar": "الدوري الأمريكي لكرة القدم",
-     "fr": "Major League Soccer",
-     "es": "Major League Soccer"
-    },
-    "sitelinks": 71
    },
    {
-    "wikidata": "Q1101443",
+    "wikidata": "Q420970",
     "names": {
-     "en": "National Women's Soccer League",
-     "ar": "الدوري الوطني لكرة القدم للسيدات",
-     "fr": "Championnat des États-Unis féminin de soccer",
-     "es": "National Women's Soccer League"
+     "en": "Belgian Third Division",
+     "ar": "الدوري البلجيكي الدرجة الثالثة",
+     "fr": "championnat de Belgique de football de troisième division",
+     "es": "Tercera División de Bélgica"
     },
-    "sitelinks": 32
+    "sitelinks": 6
    },
    {
-    "wikidata": "Q1362411",
+    "wikidata": "Q2186316",
     "names": {
-     "en": "USL Championship",
-     "ar": "دوري الولايات المتحدة - البطولة",
-     "fr": "USL Championship",
-     "es": "USL Championship"
-    },
-    "sitelinks": 23
-   },
-   {
-    "wikidata": "Q667209",
-    "names": {
-     "en": "Guam Men's Soccer League",
-     "ar": "دوري غوام لكرة القدم",
-     "fr": "championnat de Guam de football",
-     "es": "Guam Men's Soccer League"
-    },
-    "sitelinks": 18
-   }
-  ],
-  "ca": [
-   {
-    "wikidata": "Q18543",
-    "names": {
-     "en": "Major League Soccer",
-     "ar": "الدوري الأمريكي لكرة القدم",
-     "fr": "Major League Soccer",
-     "es": "Major League Soccer"
-    },
-    "sitelinks": 71
-   },
-   {
-    "wikidata": "Q923316",
-    "names": {
-     "en": "Canadian Soccer League",
-     "fr": "Ligue canadienne de soccer",
-     "es": "Canadian Soccer League"
-    },
-    "sitelinks": 28
-   },
-   {
-    "wikidata": "Q25000566",
-    "names": {
-     "en": "Canadian Premier League",
-     "ar": "الدوري الكندي الممتاز",
-     "fr": "Première ligue canadienne de soccer",
-     "es": "Liga Premier Canadiense"
-    },
-    "sitelinks": 26
-   },
-   {
-    "wikidata": "Q1362411",
-    "names": {
-     "en": "USL Championship",
-     "ar": "دوري الولايات المتحدة - البطولة",
-     "fr": "USL Championship",
-     "es": "USL Championship"
-    },
-    "sitelinks": 23
-   }
-  ],
-  "ir": [
-   {
-    "wikidata": "Q194641",
-    "names": {
-     "en": "Persian Gulf Pro League",
-     "ar": "دوري المحترفين الإيراني",
-     "fr": "Championnat d'Iran de football",
-     "es": "Iran Pro League"
-    },
-    "sitelinks": 46
-   },
-   {
-    "wikidata": "Q793457",
-    "names": {
-     "en": "Azadegan League",
-     "ar": "دوري آزادغان",
-     "fr": "Azadegan League",
-     "es": "Liga Azadegan"
-    },
-    "sitelinks": 16
-   },
-   {
-    "wikidata": "Q10881724",
-    "names": {
-     "en": "Iran Football's 2nd Division",
-     "ar": "الدوري الإيراني الدرجة الثانية",
-     "es": "Liga 2 (Irán)"
-    },
-    "sitelinks": 9
-   },
-   {
-    "wikidata": "Q6066799",
-    "names": {
-     "en": "Iran Football's 3rd Division",
-     "ar": "الدوري الإيراني الدرجة الثالثة"
-    },
-    "sitelinks": 7
-   }
-  ],
-  "pt": [
-   {
-    "wikidata": "Q182994",
-    "names": {
-     "en": "Primeira Liga",
-     "ar": "الدوري البرتغالي الممتاز",
-     "fr": "championnat du Portugal de football",
-     "es": "Liga Portugal"
-    },
-    "sitelinks": 66
-   },
-   {
-    "wikidata": "Q754488",
-    "names": {
-     "en": "Liga Portugal 2",
-     "ar": "ليغا برو",
-     "fr": "championnat du Portugal de football de deuxième division",
-     "es": "Segunda División de Portugal"
-    },
-    "sitelinks": 35
-   },
-   {
-    "wikidata": "Q762162",
-    "names": {
-     "en": "Campeonato Nacional de Futebol Feminino",
-     "ar": "بطولة البرتغال الوطنية لكرة القدم للسيدات",
-     "fr": "championnat du Portugal féminin de football",
-     "es": "Campeonato Nacional de Fútbol Femenino de Portugal"
-    },
-    "sitelinks": 16
-   },
-   {
-    "wikidata": "Q106597664",
-    "names": {
-     "en": "Liga 3",
-     "fr": "championnat du Portugal de football de troisième division",
-     "es": "Liga Portugal 3"
-    },
-    "sitelinks": 15
-   }
-  ],
-  "tv": [
-   {
-    "wikidata": "Q188365",
-    "names": {
-     "en": "Tuvalu A-Division",
-     "ar": "دوري توفالو لكرة القدم",
-     "fr": "championnat des Tuvalu de football",
-     "es": "División-A de Tuvalu"
-    },
-    "sitelinks": 16
-   }
-  ],
-  "ly": [
-   {
-    "wikidata": "Q938286",
-    "names": {
-     "en": "Libyan Premier League",
-     "ar": "الدوري الليبي الممتاز",
-     "fr": "championnat de Libye de football",
-     "es": "Liga Premier de Libia"
-    },
-    "sitelinks": 20
-   }
-  ],
-  "uz": [
-   {
-    "wikidata": "Q856855",
-    "names": {
-     "en": "Uzbekistan Super League",
-     "ar": "دوري السوبر الأوزبكي",
-     "fr": "championnat d'Ouzbékistan de football",
-     "es": "Liga de fútbol de Uzbekistán"
-    },
-    "sitelinks": 32
-   },
-   {
-    "wikidata": "Q304228",
-    "names": {
-     "en": "Uzbekistan Pro League",
-     "ar": "الدوري الأوزبكي للمحترفين",
-     "fr": "Première ligue d'Ouzbékistan",
-     "es": "Primera Liga de Uzbekistán"
-    },
-    "sitelinks": 11
-   }
-  ],
-  "td": [
-   {
-    "wikidata": "Q874990",
-    "names": {
-     "en": "Chad Premier League",
-     "ar": "دوري تشاد الممتاز",
-     "fr": "championnat du Tchad de football",
-     "es": "Primera División de Chad"
-    },
-    "sitelinks": 16
-   }
-  ],
-  "py": [
-   {
-    "wikidata": "Q954911",
-    "names": {
-     "en": "Paraguayan Primera División",
-     "ar": "الدوري الباراغواياني",
-     "fr": "championnat du Paraguay de football",
-     "es": "Primera División de Paraguay"
-    },
-    "sitelinks": 33
-   },
-   {
-    "wikidata": "Q786925",
-    "names": {
-     "en": "Paraguayan División Intermedia",
-     "fr": "championnat du Paraguay de football de deuxième division",
-     "es": "Segunda División de Paraguay"
-    },
-    "sitelinks": 9
-   }
-  ],
-  "rw": [
-   {
-    "wikidata": "Q960171",
-    "names": {
-     "en": "Rwanda Premier League",
-     "ar": "الدوري الرواندي الممتاز",
-     "fr": "championnat du Rwanda de football",
-     "es": "Primera División de Ruanda"
-    },
-    "sitelinks": 22
-   }
-  ],
-  "mr": [
-   {
-    "wikidata": "Q582860",
-    "names": {
-     "en": "Mauritanian Premier League",
-     "ar": "الدوري الموريتاني الممتاز",
-     "fr": "championnat de Mauritanie de football",
-     "es": "Liga mauritana de fútbol"
-    },
-    "sitelinks": 18
-   }
-  ],
-  "sd": [
-   {
-    "wikidata": "Q583514",
-    "names": {
-     "en": "Sudani Premier League",
-     "ar": "الدوري السوداني الممتاز",
-     "fr": "championnat du Soudan de football",
-     "es": "Primera División de Sudán"
-    },
-    "sitelinks": 23
-   }
-  ],
-  "by": [
-   {
-    "wikidata": "Q244464",
-    "names": {
-     "en": "Belarusian Premier League",
-     "ar": "الدوري البيلاروسي الممتاز",
-     "fr": "championnat de Biélorussie de football",
-     "es": "Vysshaya Liga"
-    },
-    "sitelinks": 47
-   },
-   {
-    "wikidata": "Q27054",
-    "names": {
-     "en": "Belarusian First League",
-     "ar": "دوري كرة القدم البيلاروسي الدرجة الأولى",
-     "fr": "championnat de Biélorussie de football de deuxième division",
-     "es": "Primera Liga de Bielorrusia"
-    },
-    "sitelinks": 20
-   },
-   {
-    "wikidata": "Q2509164",
-    "names": {
-     "en": "Belarusian Second League",
-     "ar": "دوري كرة القدم البيلاروسي الدرجة الثانية",
-     "es": "Segunda Liga de Bielorrusia"
-    },
-    "sitelinks": 12
-   },
-   {
-    "wikidata": "Q2950526",
-    "names": {
-     "en": "Belarusian Premier League",
-     "fr": "championnat de Biélorussie féminin de football"
-    },
-    "sitelinks": 11
-   }
-  ],
-  "tz": [
-   {
-    "wikidata": "Q761626",
-    "names": {
-     "en": "Tanzanian Premier League",
-     "ar": "الدوري التنزاني الممتاز",
-     "fr": "championnat de Tanzanie de football",
-     "es": "Liga tanzana de fútbol"
-    },
-    "sitelinks": 23
-   },
-   {
-    "wikidata": "Q2538846",
-    "names": {
-     "en": "Zanzibar Premier League",
-     "ar": "دوري زنجبار الممتاز",
-     "fr": "championnat de Zanzibar de football",
-     "es": "Primera División de Zanzíbar"
-    },
-    "sitelinks": 14
-   }
-  ],
-  "np": [
-   {
-    "wikidata": "Q163928",
-    "names": {
-     "en": "Martyr's Memorial A-Division League",
-     "ar": "دوري نيبال لكرة القدم",
-     "fr": "championnat du Népal de football",
-     "es": "Liga de Fútbol de Nepal"
-    },
-    "sitelinks": 18
-   },
-   {
-    "wikidata": "Q106528919",
-    "names": {
-     "en": "Nepal Super League",
-     "es": "Superliga de Nepal"
+     "en": "Belgian Provincial leagues",
+     "fr": "Séries provinciales du championnat de Belgique de football",
+     "es": "ligas provinciales belgas"
     },
     "sitelinks": 6
    }
@@ -2749,6 +1909,102 @@
     "sitelinks": 6
    }
   ],
+  "ve": [
+   {
+    "wikidata": "Q1033339",
+    "names": {
+     "en": "Venezuelan Primera División",
+     "ar": "الدوري الفنزويلي الممتاز",
+     "fr": "Championnat du Venezuela de football",
+     "es": "Primera División de Venezuela"
+    },
+    "sitelinks": 28
+   }
+  ],
+  "co": [
+   {
+    "wikidata": "Q1033349",
+    "names": {
+     "en": "Categoría Primera A",
+     "ar": "الدوري الكولومبي لكرة القدم",
+     "fr": "championnat de Colombie de football",
+     "es": "Categoría Primera A"
+    },
+    "sitelinks": 34
+   },
+   {
+    "wikidata": "Q635198",
+    "names": {
+     "en": "Categoría Primera B",
+     "fr": "championnat de Colombie de football de deuxième division",
+     "es": "Categoría Primera B"
+    },
+    "sitelinks": 15
+   }
+  ],
+  "ae": [
+   {
+    "wikidata": "Q5334350",
+    "names": {
+     "en": "UAE Pro League",
+     "ar": "الدوري الإماراتي للمحترفين",
+     "fr": "championnat des Émirats arabes unis de football",
+     "es": "Liga Árabe de fútbol"
+    },
+    "sitelinks": 32
+   },
+   {
+    "wikidata": "Q1046766",
+    "names": {
+     "en": "UAE Division 1 Group A",
+     "ar": "دوري الدرجة الأولى الإماراتي",
+     "fr": "Championnat des Émirats arabes unis de football de deuxième division",
+     "es": "División 1 de EAU"
+    },
+    "sitelinks": 10
+   }
+  ],
+  "ro": [
+   {
+    "wikidata": "Q237753",
+    "names": {
+     "en": "Liga I",
+     "ar": "دوري الدرجة الأولى الروماني",
+     "fr": "championnat de Roumanie de football",
+     "es": "Liga 1"
+    },
+    "sitelinks": 43
+   },
+   {
+    "wikidata": "Q386384",
+    "names": {
+     "en": "Liga II",
+     "ar": "دوري الدرجة الثانية الروماني",
+     "fr": "championnat de Roumanie de football de deuxième division",
+     "es": "Liga 2"
+    },
+    "sitelinks": 17
+   },
+   {
+    "wikidata": "Q1707697",
+    "names": {
+     "en": "Liga III",
+     "ar": "دوري الدرجة الثالثة الروماني",
+     "fr": "Liga III",
+     "es": "Liga III"
+    },
+    "sitelinks": 12
+   },
+   {
+    "wikidata": "Q1824566",
+    "names": {
+     "en": "Liga IV",
+     "fr": "Liga IV",
+     "es": "Liga IV"
+    },
+    "sitelinks": 9
+   }
+  ],
   "sk": [
    {
     "wikidata": "Q238113",
@@ -2785,94 +2041,45 @@
     "sitelinks": 7
    }
   ],
-  "ni": [
+  "kr": [
    {
-    "wikidata": "Q926330",
+    "wikidata": "Q2386334",
     "names": {
-     "en": "Liga Primera",
-     "ar": "دوري نيكاراغوا لكرة القدم",
-     "fr": "championnat du Nicaragua de football",
-     "es": "Liga Primera"
+     "en": "K League 1",
+     "ar": "كي ليغ كلاسيك",
+     "fr": "championnat de Corée du Sud de football",
+     "es": "K League 1"
     },
-    "sitelinks": 19
-   }
-  ],
-  "ml": [
-   {
-    "wikidata": "Q932747",
-    "names": {
-     "en": "Malian Première Division",
-     "ar": "دوري الدرجة الأولى المالي",
-     "fr": "championnat du Mali de football",
-     "es": "Primera División de Malí"
-    },
-    "sitelinks": 19
-   }
-  ],
-  "bd": [
-   {
-    "wikidata": "Q211461",
-    "names": {
-     "en": "Bangladesh Premier League",
-     "ar": "دوري بنغلادش الممتاز",
-     "fr": "championnat du Bangladesh de football",
-     "es": "Liga de Fútbol de Bangladesh"
-    },
-    "sitelinks": 25
+    "sitelinks": 40
    },
    {
-    "wikidata": "Q4855283",
+    "wikidata": "Q5100359",
     "names": {
-     "en": "Bangladesh Championship League",
-     "ar": "الدوري البنجلاديشي لكرة القدم",
-     "es": "Bangladesh Championship League"
+     "en": "K League 2",
+     "ar": "دوري كوريا الجنوبية الدرجة الثانية",
+     "fr": "championnat de Corée du Sud de football de deuxième division",
+     "es": "K League 2"
     },
-    "sitelinks": 6
-   }
-  ],
-  "cm": [
+    "sitelinks": 23
+   },
    {
-    "wikidata": "Q850132",
+    "wikidata": "Q482403",
     "names": {
-     "en": "Elite One",
-     "ar": "الدوري الكاميروني الممتاز",
-     "fr": "championnat du Cameroun de football",
-     "es": "Primera División de Camerún"
+     "en": "K League",
+     "ar": "دوري كوريا الجنوبية لكرة القدم",
+     "fr": "Championnat de Corée du Sud de football",
+     "es": "K League"
     },
-    "sitelinks": 29
-   }
-  ],
-  "bz": [
+    "sitelinks": 14
+   },
    {
-    "wikidata": "Q7240322",
+    "wikidata": "Q486033",
     "names": {
-     "en": "Premier League of Belize",
-     "fr": "championnat du Belize de football",
-     "es": "Liga Premier de Belice"
+     "en": "WK League",
+     "fr": "championnat de Corée du Sud féminin de football",
+     "es": "WK-League"
     },
     "sitelinks": 12
-   }
-  ],
-  "ae": [
-   {
-    "wikidata": "Q5334350",
-    "names": {
-     "en": "UAE Pro League",
-     "ar": "الدوري الإماراتي للمحترفين",
-     "fr": "championnat des Émirats arabes unis de football",
-     "es": "Liga Árabe de fútbol"
-    },
-    "sitelinks": 32
-   },
-   {
-    "wikidata": "Q1046766",
-    "names": {
-     "en": "UAE Division 1 Group A",
-     "ar": "دوري الدرجة الأولى الإماراتي",
-     "fr": "Championnat des Émirats arabes unis de football de deuxième division",
-     "es": "División 1 de EAU"
-    },
-    "sitelinks": 10
    }
   ],
   "eg": [
@@ -2895,39 +2102,437 @@
      "es": "Segunda División de Egipto"
     },
     "sitelinks": 8
-   },
-   {
-    "wikidata": "Q108544351",
-    "names": {
-     "en": "Egyptian Women's Premier League",
-     "ar": "الدوري المصري الممتاز للسيدات",
-     "fr": "championnat d'Égypte féminin de football"
-    },
-    "sitelinks": 6
    }
   ],
-  "gn": [
+  "my": [
    {
-    "wikidata": "Q585371",
+    "wikidata": "Q194180",
     "names": {
-     "en": "Guinée Championnat National",
-     "ar": "البطولة الوطنية الغينية",
-     "fr": "championnat de Guinée de football",
-     "es": "Campeonato Nacional de Guinea"
+     "en": "Malaysia Super League",
+     "ar": "دوري السوبر الماليزي",
+     "fr": "championnat de Malaisie de football",
+     "es": "Super Liga de Malasia"
+    },
+    "sitelinks": 29
+   },
+   {
+    "wikidata": "Q5371526",
+    "names": {
+     "en": "Malaysia Premier League",
+     "ar": "دوري كرة القدم الماليزيي الممتاز",
+     "es": "Premier League de Malasia"
+    },
+    "sitelinks": 10
+   }
+  ],
+  "jp": [
+   {
+    "wikidata": "Q276445",
+    "names": {
+     "en": "J1 League",
+     "ar": "الدوري الياباني",
+     "fr": "championnat du Japon de football",
+     "es": "J1 League"
+    },
+    "sitelinks": 48
+   },
+   {
+    "wikidata": "Q1140581",
+    "names": {
+     "en": "J2 League",
+     "ar": "الدوري الياباني الدرجة الثانية",
+     "fr": "championnat du Japon de football de deuxième division",
+     "es": "J2 League"
+    },
+    "sitelinks": 29
+   },
+   {
+    "wikidata": "Q575453",
+    "names": {
+     "en": "J.League",
+     "ar": "رابطة كرة القدم اليابانية للمحترفين",
+     "fr": "J.League",
+     "es": "J. League"
+    },
+    "sitelinks": 21
+   },
+   {
+    "wikidata": "Q6106324",
+    "names": {
+     "en": "J3 League",
+     "ar": "دوري الدرجة الثالثة الياباني",
+     "fr": "championnat du Japon de football de troisième division",
+     "es": "J3 League"
+    },
+    "sitelinks": 21
+   }
+  ],
+  "mr": [
+   {
+    "wikidata": "Q582860",
+    "names": {
+     "en": "Mauritanian Premier League",
+     "ar": "الدوري الموريتاني الممتاز",
+     "fr": "championnat de Mauritanie de football",
+     "es": "Liga mauritana de fútbol"
+    },
+    "sitelinks": 18
+   }
+  ],
+  "sd": [
+   {
+    "wikidata": "Q583514",
+    "names": {
+     "en": "Sudani Premier League",
+     "ar": "الدوري السوداني الممتاز",
+     "fr": "championnat du Soudan de football",
+     "es": "Primera División de Sudán"
+    },
+    "sitelinks": 23
+   }
+  ],
+  "pt": [
+   {
+    "wikidata": "Q182994",
+    "names": {
+     "en": "Primeira Liga",
+     "ar": "الدوري البرتغالي الممتاز",
+     "fr": "championnat du Portugal de football",
+     "es": "Liga Portugal"
+    },
+    "sitelinks": 66
+   },
+   {
+    "wikidata": "Q754488",
+    "names": {
+     "en": "Liga Portugal 2",
+     "ar": "ليغا برو",
+     "fr": "championnat du Portugal de football de deuxième division",
+     "es": "Segunda División de Portugal"
+    },
+    "sitelinks": 35
+   },
+   {
+    "wikidata": "Q106597664",
+    "names": {
+     "en": "Liga 3",
+     "fr": "championnat du Portugal de football de troisième division",
+     "es": "Liga Portugal 3"
+    },
+    "sitelinks": 15
+   },
+   {
+    "wikidata": "Q13668768",
+    "names": {
+     "en": "Campeonato de Portugal",
+     "fr": "championnat du Portugal de football de quatrième division",
+     "es": "Campeonato Nacional de Seniores"
+    },
+    "sitelinks": 13
+   }
+  ],
+  "tv": [
+   {
+    "wikidata": "Q188365",
+    "names": {
+     "en": "Tuvalu A-Division",
+     "ar": "دوري توفالو لكرة القدم",
+     "fr": "championnat des Tuvalu de football",
+     "es": "División-A de Tuvalu"
+    },
+    "sitelinks": 16
+   }
+  ],
+  "tr": [
+   {
+    "wikidata": "Q485568",
+    "names": {
+     "en": "Süper Lig",
+     "ar": "الدوري التركي الممتاز",
+     "fr": "championnat de Turquie de football",
+     "es": "Superliga de Turquía"
+    },
+    "sitelinks": 64
+   },
+   {
+    "wikidata": "Q1141692",
+    "names": {
+     "en": "TFF First League",
+     "ar": "دوري الدرجة الأولى التركي",
+     "fr": "championnat de Turquie de football de deuxième division",
+     "es": "Bank Asya 1. lig"
+    },
+    "sitelinks": 27
+   },
+   {
+    "wikidata": "Q1780954",
+    "names": {
+     "en": "TFF Second League",
+     "fr": "championnat de Turquie de football de troisième division",
+     "es": "TFF Segunda División"
+    },
+    "sitelinks": 14
+   },
+   {
+    "wikidata": "Q1470401",
+    "names": {
+     "en": "TFF Third League",
+     "fr": "championnat de Turquie de football de quatrième division",
+     "es": "TFF Tercera División"
+    },
+    "sitelinks": 13
+   }
+  ],
+  "fj": [
+   {
+    "wikidata": "Q1520528",
+    "names": {
+     "en": "Fiji National Football League",
+     "ar": "دوري فيجي لكرة القدم",
+     "fr": "championnat des Fidji de football",
+     "es": "Liga Nacional de Fútbol de Fiyi"
+    },
+    "sitelinks": 19
+   }
+  ],
+  "ba": [
+   {
+    "wikidata": "Q391006",
+    "names": {
+     "en": "Premier League of Bosnia and Herzegovina",
+     "ar": "دوري البوسنة والهرسك الممتاز",
+     "fr": "championnat de Bosnie-Herzégovine de football",
+     "es": "Premijer Liga"
+    },
+    "sitelinks": 42
+   },
+   {
+    "wikidata": "Q1361974",
+    "names": {
+     "en": "First League of the Republika Srpska",
+     "ar": "دوري البوسنة والهرسك لكرة القدم الدرجة الأولى",
+     "fr": "championnat de Bosnie-Herzégovine de football de deuxième division",
+     "es": "Primera Liga de la República Srpska"
+    },
+    "sitelinks": 22
+   },
+   {
+    "wikidata": "Q1361966",
+    "names": {
+     "en": "First League of the Federation of Bosnia and Herzegovina",
+     "ar": "دوري البوسنة والهرسك لكرة القدم",
+     "es": "Primera Liga de la Federación de Bosnia y Herzegovina"
+    },
+    "sitelinks": 16
+   },
+   {
+    "wikidata": "Q233279",
+    "names": {
+     "en": "Second League of the Federation of Bosnia and Herzegovina",
+     "es": "Segunda Liga de la Federación de Bosnia y Herzegovina"
+    },
+    "sitelinks": 10
+   }
+  ],
+  "ir": [
+   {
+    "wikidata": "Q194641",
+    "names": {
+     "en": "Persian Gulf Pro League",
+     "ar": "دوري المحترفين الإيراني",
+     "fr": "Championnat d'Iran de football",
+     "es": "Iran Pro League"
+    },
+    "sitelinks": 46
+   },
+   {
+    "wikidata": "Q793457",
+    "names": {
+     "en": "Azadegan League",
+     "ar": "دوري آزادغان",
+     "fr": "Azadegan League",
+     "es": "Liga Azadegan"
+    },
+    "sitelinks": 16
+   },
+   {
+    "wikidata": "Q10881724",
+    "names": {
+     "en": "Iran Football's 2nd Division",
+     "ar": "الدوري الإيراني الدرجة الثانية",
+     "es": "Liga 2 (Irán)"
+    },
+    "sitelinks": 9
+   },
+   {
+    "wikidata": "Q6066799",
+    "names": {
+     "en": "Iran Football's 3rd Division",
+     "ar": "الدوري الإيراني الدرجة الثالثة"
+    },
+    "sitelinks": 7
+   }
+  ],
+  "nz": [
+   {
+    "wikidata": "Q219586",
+    "names": {
+     "en": "A-League Men",
+     "ar": "الدوري الأسترالي لكرة القدم",
+     "fr": "championnat d'Australie de football",
+     "es": "A-League"
+    },
+    "sitelinks": 43
+   },
+   {
+    "wikidata": "Q1063772",
+    "names": {
+     "en": "New Zealand Football Championship",
+     "ar": "بطولة نيوزيلندا لكرة القدم",
+     "fr": "championnat de Nouvelle-Zélande de football",
+     "es": "Campeonato de Fútbol de Nueva Zelanda"
+    },
+    "sitelinks": 24
+   },
+   {
+    "wikidata": "Q1129600",
+    "names": {
+     "en": "Cook Islands Round Cup",
+     "ar": "دوري جزر كوك لكرة القدم",
+     "fr": "championnat des îles Cook de football",
+     "es": "Primera División de las Islas Cook"
+    },
+    "sitelinks": 18
+   }
+  ],
+  "au": [
+   {
+    "wikidata": "Q219586",
+    "names": {
+     "en": "A-League Men",
+     "ar": "الدوري الأسترالي لكرة القدم",
+     "fr": "championnat d'Australie de football",
+     "es": "A-League"
+    },
+    "sitelinks": 43
+   },
+   {
+    "wikidata": "Q1852347",
+    "names": {
+     "en": "National Premier Leagues Victoria",
+     "ar": "الدوري الفيكتوري الممتاز",
+     "fr": "Victorian Premier League",
+     "es": "Victorian Premier League"
+    },
+    "sitelinks": 7
+   },
+   {
+    "wikidata": "Q929341",
+    "names": {
+     "en": "National Premier Leagues NSW"
+    },
+    "sitelinks": 7
+   }
+  ],
+  "at": [
+   {
+    "wikidata": "Q219592",
+    "names": {
+     "en": "Bundesliga",
+     "ar": "الدوري النمساوي",
+     "fr": "championnat d'Autriche de football",
+     "es": "Bundesliga Austriaca"
+    },
+    "sitelinks": 52
+   },
+   {
+    "wikidata": "Q650236",
+    "names": {
+     "en": "Austrian Football Second League",
+     "ar": "الدوري النمساوي الدرجة الثانية",
+     "fr": "championnat d'Autriche de football de deuxième division",
+     "es": "Segunda Liga de Fútbol Austriaca"
+    },
+    "sitelinks": 30
+   },
+   {
+    "wikidata": "Q687207",
+    "names": {
+     "en": "ÖFB-Frauenliga",
+     "fr": "championnat d'Autriche féminin de football",
+     "es": "Campeonato Austriaco de Fútbol Femenino"
+    },
+    "sitelinks": 21
+   },
+   {
+    "wikidata": "Q683390",
+    "names": {
+     "en": "Austrian Regional League",
+     "ar": "الدوري النمساوي الدرجة الثالثة",
+     "fr": "championnat d'Autriche de football de troisième division",
+     "es": "Austrian Regional League"
+    },
+    "sitelinks": 16
+   }
+  ],
+  "bj": [
+   {
+    "wikidata": "Q611955",
+    "names": {
+     "en": "Benin Premier League",
+     "ar": "دوري بنين الممتاز",
+     "fr": "championnat du Bénin de football",
+     "es": "Premier League de Benín"
+    },
+    "sitelinks": 23
+   }
+  ],
+  "lr": [
+   {
+    "wikidata": "Q628797",
+    "names": {
+     "en": "Liberian Premier League",
+     "ar": "الدوري الليبيري الممتاز",
+     "fr": "championnat du Liberia de football",
+     "es": "Premier League de Liberia"
+    },
+    "sitelinks": 18
+   }
+  ],
+  "bi": [
+   {
+    "wikidata": "Q663736",
+    "names": {
+     "en": "Burundi Premier League",
+     "ar": "دوري بوروندي الممتاز",
+     "fr": "championnat du Burundi de football",
+     "es": "Primera División de Burundi"
     },
     "sitelinks": 24
    }
   ],
-  "ke": [
+  "ls": [
    {
-    "wikidata": "Q589722",
+    "wikidata": "Q667065",
     "names": {
-     "en": "Kenyan Premier League",
-     "ar": "دوري كينيا الممتاز",
-     "fr": "championnat du Kenya de football",
-     "es": "Liga keniata de fútbol"
+     "en": "Lesotho Premier League",
+     "ar": "دوري ليسوتو لكرة القدم",
+     "fr": "championnat du Lesotho de football",
+     "es": "Primera División de Lesoto"
     },
-    "sitelinks": 22
+    "sitelinks": 19
+   }
+  ],
+  "sl": [
+   {
+    "wikidata": "Q1076828",
+    "names": {
+     "en": "Sierra Leone National Premier League",
+     "ar": "دوري سيراليون الوطني الممتاز",
+     "fr": "championnat de Sierra Leone de football",
+     "es": "Liga Premier de Sierra Leona"
+    },
+    "sitelinks": 17
    }
   ],
   "ee": [
@@ -2969,104 +2574,225 @@
     "sitelinks": 7
    }
   ],
-  "ht": [
+  "ps": [
    {
-    "wikidata": "Q2467445",
+    "wikidata": "Q1090396",
     "names": {
-     "en": "Ligue Haïtienne",
-     "ar": "دوري هايتي لكرة القدم",
-     "fr": "championnat d'Haïti de football",
-     "es": "Liga de fútbol de Haití"
+     "en": "Gaza Strip Premier League",
+     "ar": "الدوري الفلسطيني الممتاز لقطاع غزة",
+     "fr": "championnat de la Bande de Gaza de football",
+     "es": "Liga de Fútbol de la Franja de Gaza"
     },
-    "sitelinks": 20
-   }
-  ],
-  "bj": [
-   {
-    "wikidata": "Q611955",
-    "names": {
-     "en": "Benin Premier League",
-     "ar": "دوري بنين الممتاز",
-     "fr": "championnat du Bénin de football",
-     "es": "Premier League de Benín"
-    },
-    "sitelinks": 23
-   }
-  ],
-  "lr": [
-   {
-    "wikidata": "Q628797",
-    "names": {
-     "en": "Liberian Premier League",
-     "ar": "الدوري الليبيري الممتاز",
-     "fr": "championnat du Liberia de football",
-     "es": "Premier League de Liberia"
-    },
-    "sitelinks": 18
-   }
-  ],
-  "dz": [
-   {
-    "wikidata": "Q647746",
-    "names": {
-     "en": "Algerian Ligue Professionnelle 1",
-     "ar": "الرابطة الجزائرية المحترفة الأولى",
-     "fr": "championnat d'Algérie de football",
-     "es": "Championnat National de Première Division"
-    },
-    "sitelinks": 32
+    "sitelinks": 19
    },
    {
-    "wikidata": "Q2573693",
+    "wikidata": "Q1090607",
     "names": {
-     "en": "Algerian Ligue Professionnelle 2",
-     "ar": "الرابطة الجزائرية المحترفة الأولى",
-     "fr": "championnat d'Algérie de football de deuxième division",
-     "es": "Championnat National de Première Division 2"
+     "en": "West Bank Premier League",
+     "ar": "الدوري الفلسطيني الممتاز للضفة الغربية",
+     "fr": "championnat de Cisjordanie de football",
+     "es": "Cisjordania Premier League"
+    },
+    "sitelinks": 19
+   }
+  ],
+  "lk": [
+   {
+    "wikidata": "Q1090595",
+    "names": {
+     "en": "Sri Lanka Football Premier League",
+     "ar": "دوري سريلانكا الممتاز لكرة القدم",
+     "fr": "championnat du Sri Lanka de football",
+     "es": "Liga Premier de Sri Lanka"
+    },
+    "sitelinks": 15
+   },
+   {
+    "wikidata": "Q107490587",
+    "names": {
+     "en": "Sri Lanka Super League",
+     "es": "Super Liga de Sri Lanka"
     },
     "sitelinks": 9
-   },
-   {
-    "wikidata": "Q2948906",
-    "names": {
-     "en": "Algerian Women's League 1",
-     "ar": "الرابطة الجزائرية الأولى للسيدات",
-     "fr": "Ligue 1 d'Algérie féminin de football"
-    },
-    "sitelinks": 6
    }
   ],
-  "aw": [
+  "pw": [
    {
-    "wikidata": "Q511137",
+    "wikidata": "Q1816968",
     "names": {
-     "en": "Aruban Division di Honor",
-     "ar": "دوري أروبا لكرة القدم",
-     "fr": "championnat d'Aruba de football",
-     "es": "Primera División de Aruba"
+     "en": "Palau Soccer League",
+     "fr": "championnat de Palaos de football",
+     "es": "Liga de fútbol de Palaos"
+    },
+    "sitelinks": 13
+   }
+  ],
+  "il": [
+   {
+    "wikidata": "Q477309",
+    "names": {
+     "en": "Israeli Premier League",
+     "ar": "الدوري الإسرائيلي الممتاز",
+     "fr": "championnat d'Israël de football",
+     "es": "Ligat ha'Al"
+    },
+    "sitelinks": 42
+   },
+   {
+    "wikidata": "Q1824581",
+    "names": {
+     "en": "Liga Leumit",
+     "fr": "championnat d'Israël de football de deuxième division",
+     "es": "Liga Leumit"
     },
     "sitelinks": 15
    }
   ],
-  "ad": [
+  "cw": [
    {
-    "wikidata": "Q257282",
+    "wikidata": "Q1824922",
     "names": {
-     "en": "Primera Divisió",
-     "ar": "دوري أندورا الممتاز",
-     "fr": "Championnat d'Andorre de football",
-     "es": "Liga andorrana de fútbol"
+     "en": "Curaçao League",
+     "ar": "دوري كوراساو لكرة القدم",
+     "fr": "championnat de Curaçao de football",
+     "es": "Liga de Curazao"
     },
-    "sitelinks": 43
-   },
+    "sitelinks": 17
+   }
+  ],
+  "bn": [
    {
-    "wikidata": "Q541065",
+    "wikidata": "Q1090617",
     "names": {
-     "en": "Segona Divisió",
-     "fr": "championnat d'Andorre de football de deuxième division",
-     "es": "Segunda División de Andorra"
+     "en": "Brunei Premier League",
+     "ar": "دوري بروناي لكرة القدم",
+     "fr": "Championnat de Brunei de football",
+     "es": "Brunei Premier League"
+    },
+    "sitelinks": 11
+   }
+  ],
+  "la": [
+   {
+    "wikidata": "Q1090623",
+    "names": {
+     "en": "Lao League 1",
+     "ar": "دوري لاوس لكرة القدم",
+     "fr": "championnat du Laos de football",
+     "es": "Liga de Fútbol de Laos"
+    },
+    "sitelinks": 25
+   }
+  ],
+  "kh": [
+   {
+    "wikidata": "Q1090809",
+    "names": {
+     "en": "Cambodian Premier League",
+     "ar": "الدوري الكمبودي الممتاز",
+     "fr": "championnat du Cambodge de football",
+     "es": "Liga C"
+    },
+    "sitelinks": 24
+   }
+  ],
+  "mn": [
+   {
+    "wikidata": "Q1090855",
+    "names": {
+     "en": "Mongolian Premier League",
+     "ar": "الدوري المنغولي لكرة القدم",
+     "fr": "championnat de Mongolie de football",
+     "es": "Liga mongola de fútbol"
+    },
+    "sitelinks": 24
+   }
+  ],
+  "pk": [
+   {
+    "wikidata": "Q450561",
+    "names": {
+     "en": "Pakistan Premier League",
+     "ar": "دوري باكستان الممتاز",
+     "fr": "championnat du Pakistan de football",
+     "es": "Liga Premier de Pakistán"
+    },
+    "sitelinks": 22
+   }
+  ],
+  "cv": [
+   {
+    "wikidata": "Q463663",
+    "names": {
+     "en": "Campeonato Nacional de Cabo Verde",
+     "ar": "البطولة الوطنية للرأس الأخضر",
+     "fr": "championnat du Cap-Vert de football",
+     "es": "Campeonato Caboverdiano de Fútbol"
     },
     "sitelinks": 20
+   }
+  ],
+  "sm": [
+   {
+    "wikidata": "Q387662",
+    "names": {
+     "en": "Campionato Sammarinese di Calcio",
+     "ar": "دوري سان مارينو",
+     "fr": "championnat de Saint-Marin de football",
+     "es": "Campeonato sanmarinense de fútbol"
+    },
+    "sitelinks": 37
+   }
+  ],
+  "is": [
+   {
+    "wikidata": "Q210836",
+    "names": {
+     "en": "Besta deild karla",
+     "ar": "دوري آيسلندا الممتاز",
+     "fr": "championnat d'Islande de football",
+     "es": "Úrvalsdeild Karla"
+    },
+    "sitelinks": 44
+   },
+   {
+    "wikidata": "Q2427770",
+    "names": {
+     "en": "1. deild karla",
+     "fr": "championnat d'Islande de football de deuxième division",
+     "es": "1. deild karla"
+    },
+    "sitelinks": 18
+   },
+   {
+    "wikidata": "Q1567733",
+    "names": {
+     "en": "Besta deild kvenna",
+     "fr": "championnat d'Islande féminin de football",
+     "es": "Besta-deild kvenna"
+    },
+    "sitelinks": 15
+   },
+   {
+    "wikidata": "Q2105017",
+    "names": {
+     "en": "2. deild karla",
+     "fr": "championnat d'Islande de football de troisième division",
+     "es": "2. deild karla"
+    },
+    "sitelinks": 14
+   }
+  ],
+  "et": [
+   {
+    "wikidata": "Q220907",
+    "names": {
+     "en": "Ethiopian Premier League",
+     "ar": "الدوري الإثيوبي الممتاز",
+     "fr": "championnat d'Éthiopie de football",
+     "es": "Liga etíope de fútbol"
+    },
+    "sitelinks": 26
    }
   ],
   "lt": [
@@ -3119,369 +2845,37 @@
     "sitelinks": 11
    }
   ],
-  "nz": [
+  "aw": [
    {
-    "wikidata": "Q219586",
+    "wikidata": "Q511137",
     "names": {
-     "en": "A-League Men",
-     "ar": "الدوري الأسترالي لكرة القدم",
-     "fr": "championnat d'Australie de football",
-     "es": "A-League"
+     "en": "Aruban Division di Honor",
+     "ar": "دوري أروبا لكرة القدم",
+     "fr": "championnat d'Aruba de football",
+     "es": "Primera División de Aruba"
+    },
+    "sitelinks": 15
+   }
+  ],
+  "ad": [
+   {
+    "wikidata": "Q257282",
+    "names": {
+     "en": "Primera Divisió",
+     "ar": "دوري أندورا الممتاز",
+     "fr": "Championnat d'Andorre de football",
+     "es": "Liga andorrana de fútbol"
     },
     "sitelinks": 43
    },
    {
-    "wikidata": "Q1063772",
+    "wikidata": "Q541065",
     "names": {
-     "en": "New Zealand Football Championship",
-     "ar": "بطولة نيوزيلندا لكرة القدم",
-     "fr": "championnat de Nouvelle-Zélande de football",
-     "es": "Campeonato de Fútbol de Nueva Zelanda"
+     "en": "Segona Divisió",
+     "fr": "championnat d'Andorre de football de deuxième division",
+     "es": "Segunda División de Andorra"
     },
-    "sitelinks": 24
-   },
-   {
-    "wikidata": "Q1129600",
-    "names": {
-     "en": "Cook Islands Round Cup",
-     "ar": "دوري جزر كوك لكرة القدم",
-     "fr": "championnat des îles Cook de football",
-     "es": "Primera División de las Islas Cook"
-    },
-    "sitelinks": 18
-   }
-  ],
-  "at": [
-   {
-    "wikidata": "Q219592",
-    "names": {
-     "en": "Bundesliga",
-     "ar": "الدوري النمساوي",
-     "fr": "championnat d'Autriche de football",
-     "es": "Bundesliga Austriaca"
-    },
-    "sitelinks": 52
-   },
-   {
-    "wikidata": "Q650236",
-    "names": {
-     "en": "Austrian Football Second League",
-     "ar": "الدوري النمساوي الدرجة الثانية",
-     "fr": "championnat d'Autriche de football de deuxième division",
-     "es": "Segunda Liga de Fútbol Austriaca"
-    },
-    "sitelinks": 30
-   },
-   {
-    "wikidata": "Q687207",
-    "names": {
-     "en": "ÖFB-Frauenliga",
-     "fr": "championnat d'Autriche féminin de football",
-     "es": "Campeonato Austriaco de Fútbol Femenino"
-    },
-    "sitelinks": 21
-   },
-   {
-    "wikidata": "Q683390",
-    "names": {
-     "en": "Austrian Regional League",
-     "ar": "الدوري النمساوي الدرجة الثالثة",
-     "fr": "championnat d'Autriche de football de troisième division",
-     "es": "Austrian Regional League"
-    },
-    "sitelinks": 16
-   }
-  ],
-  "lk": [
-   {
-    "wikidata": "Q1090595",
-    "names": {
-     "en": "Sri Lanka Football Premier League",
-     "ar": "دوري سريلانكا الممتاز لكرة القدم",
-     "fr": "championnat du Sri Lanka de football",
-     "es": "Liga Premier de Sri Lanka"
-    },
-    "sitelinks": 15
-   },
-   {
-    "wikidata": "Q107490587",
-    "names": {
-     "en": "Sri Lanka Super League",
-     "es": "Super Liga de Sri Lanka"
-    },
-    "sitelinks": 9
-   }
-  ],
-  "cd": [
-   {
-    "wikidata": "Q980467",
-    "names": {
-     "en": "Linafoot",
-     "ar": "الدوري الوطني الكونغوي",
-     "fr": "championnat de république démocratique du Congo de football",
-     "es": "Linafoot"
-    },
-    "sitelinks": 29
-   }
-  ],
-  "gq": [
-   {
-    "wikidata": "Q988084",
-    "names": {
-     "en": "Equatorial Guinea Football Ligue",
-     "ar": "الدوري الغيني الاستوائي الممتاز",
-     "fr": "championnat de Guinée équatoriale de football",
-     "es": "Liga de Fútbol de Guinea Ecuatorial"
-    },
-    "sitelinks": 14
-   }
-  ],
-  "ci": [
-   {
-    "wikidata": "Q988698",
-    "names": {
-     "en": "Ligue 1",
-     "ar": "دوري ساحل العاج الممتاز",
-     "fr": "championnat de Côte d'Ivoire de football",
-     "es": "Primera División de Costa de Marfil"
-    },
-    "sitelinks": 25
-   }
-  ],
-  "er": [
-   {
-    "wikidata": "Q990787",
-    "names": {
-     "en": "Eritrean Premier League",
-     "ar": "الدوري الإرتري الممتاز",
-     "fr": "championnat d'Érythrée de football",
-     "es": "Primera División de Eritrea"
-    },
-    "sitelinks": 19
-   }
-  ],
-  "et": [
-   {
-    "wikidata": "Q220907",
-    "names": {
-     "en": "Ethiopian Premier League",
-     "ar": "الدوري الإثيوبي الممتاز",
-     "fr": "championnat d'Éthiopie de football",
-     "es": "Liga etíope de fútbol"
-    },
-    "sitelinks": 26
-   }
-  ],
-  "sn": [
-   {
-    "wikidata": "Q1188284",
-    "names": {
-     "en": "Senegal Premier League",
-     "ar": "دوري السنغال الممتاز",
-     "fr": "championnat du Sénégal de football",
-     "es": "Liga senegalesa de fútbol"
-    },
-    "sitelinks": 21
-   }
-  ],
-  "lb": [
-   {
-    "wikidata": "Q1189038",
-    "names": {
-     "en": "Lebanese Premier League",
-     "ar": "الدوري اللبناني الممتاز",
-     "fr": "championnat du Liban de football",
-     "es": "Primera División de Líbano"
-    },
-    "sitelinks": 23
-   }
-  ],
-  "lu": [
-   {
-    "wikidata": "Q245252",
-    "names": {
-     "en": "Luxembourg National Division",
-     "ar": "دوري لوكسمبورغ الوطني",
-     "fr": "championnat du Luxembourg de football",
-     "es": "Division Nationale"
-    },
-    "sitelinks": 42
-   },
-   {
-    "wikidata": "Q1300490",
-    "names": {
-     "en": "Luxembourg Division of Honour",
-     "fr": "championnat du Luxembourg de football de deuxième division",
-     "es": "Éirepromotioun"
-    },
-    "sitelinks": 14
-   },
-   {
-    "wikidata": "Q1158416",
-    "names": {
-     "en": "Dames Ligue 1",
-     "fr": "championnat du Luxembourg féminin de football"
-    },
-    "sitelinks": 7
-   }
-  ],
-  "jo": [
-   {
-    "wikidata": "Q247767",
-    "names": {
-     "en": "Jordan Premier League",
-     "ar": "الدوري الأردني للمحترفين",
-     "fr": "championnat de Jordanie de football",
-     "es": "Primera División de Jordania"
-    },
-    "sitelinks": 25
-   }
-  ],
-  "tw": [
-   {
-    "wikidata": "Q28417718",
-    "names": {
-     "en": "Taiwan Football Premier League",
-     "ar": "الدوري التايواني الممتاز لكرة القدم",
-     "fr": "championnat de Taïwan de football",
-     "es": "Liga Premier de Fútbol de Taiwán"
-    },
-    "sitelinks": 17
-   },
-   {
-    "wikidata": "Q17023215",
-    "names": {
-     "en": "Taiwan Mulan Football League",
-     "fr": "championnat de Taïwan féminin de football"
-    },
-    "sitelinks": 6
-   }
-  ],
-  "bi": [
-   {
-    "wikidata": "Q663736",
-    "names": {
-     "en": "Burundi Premier League",
-     "ar": "دوري بوروندي الممتاز",
-     "fr": "championnat du Burundi de football",
-     "es": "Primera División de Burundi"
-    },
-    "sitelinks": 24
-   }
-  ],
-  "ls": [
-   {
-    "wikidata": "Q667065",
-    "names": {
-     "en": "Lesotho Premier League",
-     "ar": "دوري ليسوتو لكرة القدم",
-     "fr": "championnat du Lesotho de football",
-     "es": "Primera División de Lesoto"
-    },
-    "sitelinks": 19
-   }
-  ],
-  "sl": [
-   {
-    "wikidata": "Q1076828",
-    "names": {
-     "en": "Sierra Leone National Premier League",
-     "ar": "دوري سيراليون الوطني الممتاز",
-     "fr": "championnat de Sierra Leone de football",
-     "es": "Liga Premier de Sierra Leona"
-    },
-    "sitelinks": 17
-   }
-  ],
-  "ps": [
-   {
-    "wikidata": "Q1090396",
-    "names": {
-     "en": "Gaza Strip Premier League",
-     "ar": "الدوري الفلسطيني الممتاز لقطاع غزة",
-     "fr": "championnat de la Bande de Gaza de football",
-     "es": "Liga de Fútbol de la Franja de Gaza"
-    },
-    "sitelinks": 19
-   },
-   {
-    "wikidata": "Q1090607",
-    "names": {
-     "en": "West Bank Premier League",
-     "ar": "الدوري الفلسطيني الممتاز للضفة الغربية",
-     "fr": "championnat de Cisjordanie de football",
-     "es": "Cisjordania Premier League"
-    },
-    "sitelinks": 19
-   }
-  ],
-  "kg": [
-   {
-    "wikidata": "Q1090863",
-    "names": {
-     "en": "Kyrgyzstan League",
-     "ar": "دوري قرغيزستان لكرة القدم",
-     "fr": "championnat du Kirghizistan de football",
-     "es": "Liga de fútbol de Kirguistán"
-    },
-    "sitelinks": 28
-   }
-  ],
-  "tm": [
-   {
-    "wikidata": "Q1090867",
-    "names": {
-     "en": "Ýokary Liga",
-     "ar": "دوري تركمانستان",
-     "fr": "championnat du Turkménistan de football",
-     "es": "Ýokary Liga"
-    },
-    "sitelinks": 32
-   }
-  ],
-  "cf": [
-   {
-    "wikidata": "Q1093405",
-    "names": {
-     "en": "Central African Republic League",
-     "ar": "دوري جمهورية إفريقيا الوسطى الممتاز",
-     "fr": "championnat de République centrafricaine de football",
-     "es": "Campeonato de fútbol de la República Centroafricana"
-    },
-    "sitelinks": 16
-   }
-  ],
-  "ao": [
-   {
-    "wikidata": "Q630141",
-    "names": {
-     "en": "Girabola",
-     "ar": "دوري أنغولا الممتاز",
-     "fr": "championnat d'Angola de football",
-     "es": "Girabola"
-    },
-    "sitelinks": 27
-   }
-  ],
-  "co": [
-   {
-    "wikidata": "Q1033349",
-    "names": {
-     "en": "Categoría Primera A",
-     "ar": "الدوري الكولومبي لكرة القدم",
-     "fr": "championnat de Colombie de football",
-     "es": "Categoría Primera A"
-    },
-    "sitelinks": 34
-   },
-   {
-    "wikidata": "Q635198",
-    "names": {
-     "en": "Categoría Primera B",
-     "fr": "championnat de Colombie de football de deuxième division",
-     "es": "Categoría Primera B"
-    },
-    "sitelinks": 15
+    "sitelinks": 20
    }
   ],
   "fo": [
@@ -3542,6 +2936,421 @@
      "es": "Primera Divisional C"
     },
     "sitelinks": 6
+   }
+  ],
+  "sr": [
+   {
+    "wikidata": "Q1627391",
+    "names": {
+     "en": "Hoofdklasse",
+     "ar": "دوري سورينام لكرة القدم",
+     "fr": "championnat du Suriname de football",
+     "es": "SVB-Hoofdklasse"
+    },
+    "sitelinks": 15
+   },
+   {
+    "wikidata": "Q124856427",
+    "names": {
+     "en": "Suriname Major League",
+     "es": "Liga Mayor de Surinam"
+    },
+    "sitelinks": 6
+   }
+  ],
+  "am": [
+   {
+    "wikidata": "Q237181",
+    "names": {
+     "en": "Armenian Premier League",
+     "ar": "الدوري الأرمني الممتاز",
+     "fr": "championnat d'Arménie de football",
+     "es": "Liga Premier de Armenia"
+    },
+    "sitelinks": 47
+   },
+   {
+    "wikidata": "Q2299810",
+    "names": {
+     "en": "Armenian First League",
+     "ar": "دوري كرة القدم الأرميني الدرجة الأولى",
+     "fr": "championnat d'Arménie de football de deuxième division",
+     "es": "Primera Liga de Armenia"
+    },
+    "sitelinks": 18
+   }
+  ],
+  "by": [
+   {
+    "wikidata": "Q244464",
+    "names": {
+     "en": "Belarusian Premier League",
+     "ar": "الدوري البيلاروسي الممتاز",
+     "fr": "championnat de Biélorussie de football",
+     "es": "Vysshaya Liga"
+    },
+    "sitelinks": 47
+   },
+   {
+    "wikidata": "Q27054",
+    "names": {
+     "en": "Belarusian First League",
+     "ar": "دوري كرة القدم البيلاروسي الدرجة الأولى",
+     "fr": "championnat de Biélorussie de football de deuxième division",
+     "es": "Primera Liga de Bielorrusia"
+    },
+    "sitelinks": 20
+   },
+   {
+    "wikidata": "Q2509164",
+    "names": {
+     "en": "Belarusian Second League",
+     "ar": "دوري كرة القدم البيلاروسي الدرجة الثانية",
+     "es": "Segunda Liga de Bielorrusia"
+    },
+    "sitelinks": 12
+   },
+   {
+    "wikidata": "Q2950526",
+    "names": {
+     "en": "Belarusian Premier League",
+     "fr": "championnat de Biélorussie féminin de football"
+    },
+    "sitelinks": 11
+   }
+  ],
+  "ye": [
+   {
+    "wikidata": "Q247788",
+    "names": {
+     "en": "Yemeni League",
+     "ar": "الدوري اليمني",
+     "fr": "championnat du Yémen de football",
+     "es": "Liga Yemení"
+    },
+    "sitelinks": 19
+   }
+  ],
+  "tj": [
+   {
+    "wikidata": "Q247812",
+    "names": {
+     "en": "Tajik League",
+     "ar": "الدوري الطاجيكي",
+     "fr": "championnat du Tadjikistan de football",
+     "es": "Liga de fútbol de Tayikistán"
+    },
+    "sitelinks": 26
+   }
+  ],
+  "om": [
+   {
+    "wikidata": "Q247829",
+    "names": {
+     "en": "Oman Professional League",
+     "ar": "الدوري العماني",
+     "fr": "championnat d'Oman de football",
+     "es": "Liga Omaní de Fútbol"
+    },
+    "sitelinks": 25
+   }
+  ],
+  "sc": [
+   {
+    "wikidata": "Q248005",
+    "names": {
+     "en": "Seychelles First Division",
+     "ar": "دوري سيشل الدرجة الأولى",
+     "fr": "championnat des Seychelles de football",
+     "es": "Campeonato seychelense de fútbol"
+    },
+    "sitelinks": 17
+   }
+  ],
+  "bg": [
+   {
+    "wikidata": "Q12837728",
+    "names": {
+     "en": "First Professional Football League",
+     "ar": "الدوري البلغاري الممتاز",
+     "fr": "championnat de Bulgarie de football",
+     "es": "Liga Profesional de Bulgaria"
+    },
+    "sitelinks": 44
+   },
+   {
+    "wikidata": "Q797414",
+    "names": {
+     "en": "Bulgarian B Professional Football Group",
+     "ar": "دوري الدرجة الثانية للمحترفين البلغاري",
+     "fr": "Championnat de Bulgarie de football de deuxième division",
+     "es": "B PFG"
+    },
+    "sitelinks": 16
+   },
+   {
+    "wikidata": "Q1981593",
+    "names": {
+     "en": "Third Amateur Football League",
+     "es": "Tercera División Bulgaria V AFG"
+    },
+    "sitelinks": 9
+   }
+  ],
+  "ug": [
+   {
+    "wikidata": "Q761083",
+    "names": {
+     "en": "Uganda Premier League",
+     "ar": "الدوري الأوغندي الممتاز",
+     "fr": "championnat d'Ouganda de football",
+     "es": "Liga Premier de Uganda"
+    },
+    "sitelinks": 25
+   },
+   {
+    "wikidata": "Q2184364",
+    "names": {
+     "en": "Uganda Cup",
+     "ar": "كأس أوغندة",
+     "fr": "Coupe d'Ouganda de football",
+     "es": "Copa de Uganda"
+    },
+    "sitelinks": 8
+   }
+  ],
+  "to": [
+   {
+    "wikidata": "Q2290420",
+    "names": {
+     "en": "Tonga Major League",
+     "ar": "دوري تونغا لكرة القدم",
+     "fr": "championnat des Tonga de football",
+     "es": "Primera División de Tonga"
+    },
+    "sitelinks": 16
+   }
+  ],
+  "mk": [
+   {
+    "wikidata": "Q2306229",
+    "names": {
+     "en": "Macedonian Second Football League",
+     "fr": "championnat de Macédoine du Nord de football de deuxième division",
+     "es": "Segunda Liga de Macedonia del Norte"
+    },
+    "sitelinks": 18
+   }
+  ],
+  "in": [
+   {
+    "wikidata": "Q16056350",
+    "names": {
+     "en": "Indian Super League",
+     "ar": "دوري السوبر الهندي",
+     "fr": "Indian Super League",
+     "es": "Superliga de India"
+    },
+    "sitelinks": 43
+   },
+   {
+    "wikidata": "Q15938614",
+    "names": {
+     "en": "Indian Football League",
+     "ar": "الدوري الهندي للمحترفين",
+     "fr": "championnat d'Inde de football",
+     "es": "I-League"
+    },
+    "sitelinks": 35
+   }
+  ],
+  "tt": [
+   {
+    "wikidata": "Q2083774",
+    "names": {
+     "en": "TT Premier Football League",
+     "ar": "دوري محترفين تي تي",
+     "fr": "championnat de Trinité-et-Tobago de football",
+     "es": "TT Pro League"
+    },
+    "sitelinks": 21
+   }
+  ],
+  "gn": [
+   {
+    "wikidata": "Q585371",
+    "names": {
+     "en": "Guinée Championnat National",
+     "ar": "البطولة الوطنية الغينية",
+     "fr": "championnat de Guinée de football",
+     "es": "Campeonato Nacional de Guinea"
+    },
+    "sitelinks": 24
+   }
+  ],
+  "ke": [
+   {
+    "wikidata": "Q589722",
+    "names": {
+     "en": "Kenyan Premier League",
+     "ar": "دوري كينيا الممتاز",
+     "fr": "championnat du Kenya de football",
+     "es": "Liga keniata de fútbol"
+    },
+    "sitelinks": 22
+   }
+  ],
+  "za": [
+   {
+    "wikidata": "Q603439",
+    "names": {
+     "en": "Premier Soccer League",
+     "ar": "دوري جنوب أفريقيا لكرة القدم",
+     "fr": "Championnat d'Afrique du Sud de football",
+     "es": "Premier Soccer League"
+    },
+    "sitelinks": 24
+   },
+   {
+    "wikidata": "Q16056559",
+    "names": {
+     "en": "South African Premier Division",
+     "ar": "دوري جنوب إفريقيا الممتاز",
+     "fr": "championnat d'Afrique du Sud de football",
+     "es": "Primera división de fútbol sudafricano"
+    },
+    "sitelinks": 17
+   },
+   {
+    "wikidata": "Q2217353",
+    "names": {
+     "en": "National First Division",
+     "fr": "championnat d'Afrique du Sud de football de deuxième division",
+     "es": "Primera División de Sudáfrica"
+    },
+    "sitelinks": 9
+   }
+  ],
+  "cr": [
+   {
+    "wikidata": "Q1139408",
+    "names": {
+     "en": "Liga FPD",
+     "ar": "دوري كوستاريكا لكرة القدم",
+     "fr": "championnat du Costa Rica de football",
+     "es": "Primera División de Costa Rica"
+    },
+    "sitelinks": 29
+   }
+  ],
+  "jm": [
+   {
+    "wikidata": "Q1139758",
+    "names": {
+     "en": "National Premier League",
+     "ar": "دوري جامايكا الممتاز",
+     "fr": "championnat de Jamaïque de football",
+     "es": "Liga Premier Nacional de Jamaica"
+    },
+    "sitelinks": 21
+   }
+  ],
+  "tz": [
+   {
+    "wikidata": "Q761626",
+    "names": {
+     "en": "Tanzanian Premier League",
+     "ar": "الدوري التنزاني الممتاز",
+     "fr": "championnat de Tanzanie de football",
+     "es": "Liga tanzana de fútbol"
+    },
+    "sitelinks": 23
+   },
+   {
+    "wikidata": "Q2538846",
+    "names": {
+     "en": "Zanzibar Premier League",
+     "ar": "دوري زنجبار الممتاز",
+     "fr": "championnat de Zanzibar de football",
+     "es": "Primera División de Zanzíbar"
+    },
+    "sitelinks": 14
+   }
+  ],
+  "lu": [
+   {
+    "wikidata": "Q245252",
+    "names": {
+     "en": "Luxembourg National Division",
+     "ar": "دوري لوكسمبورغ الوطني",
+     "fr": "championnat du Luxembourg de football",
+     "es": "Division Nationale"
+    },
+    "sitelinks": 42
+   },
+   {
+    "wikidata": "Q1300490",
+    "names": {
+     "en": "Luxembourg Division of Honour",
+     "fr": "championnat du Luxembourg de football de deuxième division",
+     "es": "Éirepromotioun"
+    },
+    "sitelinks": 14
+   },
+   {
+    "wikidata": "Q1158416",
+    "names": {
+     "en": "Dames Ligue 1",
+     "fr": "championnat du Luxembourg féminin de football"
+    },
+    "sitelinks": 7
+   }
+  ],
+  "jo": [
+   {
+    "wikidata": "Q247767",
+    "names": {
+     "en": "Jordan Premier League",
+     "ar": "الدوري الأردني للمحترفين",
+     "fr": "championnat de Jordanie de football",
+     "es": "Primera División de Jordania"
+    },
+    "sitelinks": 25
+   }
+  ],
+  "bz": [
+   {
+    "wikidata": "Q7240322",
+    "names": {
+     "en": "Premier League of Belize",
+     "fr": "championnat du Belize de football",
+     "es": "Liga Premier de Belice"
+    },
+    "sitelinks": 12
+   }
+  ],
+  "ao": [
+   {
+    "wikidata": "Q630141",
+    "names": {
+     "en": "Girabola",
+     "ar": "دوري أنغولا الممتاز",
+     "fr": "championnat d'Angola de football",
+     "es": "Girabola"
+    },
+    "sitelinks": 27
+   }
+  ],
+  "dz": [
+   {
+    "wikidata": "Q647746",
+    "names": {
+     "en": "Algerian Ligue Professionnelle 1",
+     "ar": "الرابطة الجزائرية المحترفة الأولى",
+     "fr": "championnat d'Algérie de football",
+     "es": "Championnat National de Première Division"
+    },
+    "sitelinks": 32
    }
   ],
   "hu": [
@@ -3606,193 +3415,90 @@
     "sitelinks": 18
    }
   ],
-  "sv": [
+  "ws": [
    {
-    "wikidata": "Q1311336",
+    "wikidata": "Q2009289",
     "names": {
-     "en": "Tercera División de El Salvador",
-     "ar": "دوري السلفادور لكرة القدم",
-     "fr": "championnat du Salvador de football",
-     "es": "Primera División de El Salvador"
+     "en": "Samoa National League",
+     "ar": "دوري ساموا لكرة القدم",
+     "fr": "championnat des Samoa de football",
+     "es": "Liga Nacional de Samoa"
+    },
+    "sitelinks": 19
+   }
+  ],
+  "ie": [
+   {
+    "wikidata": "Q831202",
+    "names": {
+     "en": "League of Ireland Premier Division",
+     "ar": "دوري الدرجة الممتازة الأيرلندي",
+     "fr": "League of Ireland Premier Division",
+     "es": "Premier League de Irlanda"
+    },
+    "sitelinks": 41
+   },
+   {
+    "wikidata": "Q312370",
+    "names": {
+     "en": "League of Ireland",
+     "ar": "الدوري الأيرلندي",
+     "fr": "championnat d'Irlande de football",
+     "es": "Liga irlandesa de fútbol"
+    },
+    "sitelinks": 25
+   },
+   {
+    "wikidata": "Q2474177",
+    "names": {
+     "en": "League of Ireland First Division",
+     "ar": "الدوري الأيرلندي الدرجة الأولى",
+     "fr": "Ligue d'Irlande de première division",
+     "es": "Primera División de Irlanda"
     },
     "sitelinks": 20
    }
   ],
-  "gd": [
+  "gy": [
    {
-    "wikidata": "Q1320341",
+    "wikidata": "Q25044359",
     "names": {
-     "en": "Grenada League",
-     "ar": "دوري غرينادا لكرة القدم",
-     "fr": "championnat de Grenade de football",
-     "es": "Liga de fútbol de Granada"
+     "en": "GFF Elite League",
+     "ar": "دوري غيانا لكرة القدم",
+     "fr": "championnat du Guyana de football",
+     "es": "GFF Elite League"
     },
-    "sitelinks": 11
-   }
-  ],
-  "pg": [
-   {
-    "wikidata": "Q1342351",
-    "names": {
-     "en": "Papua New Guinea National Soccer League",
-     "ar": "دوري بابوا غينيا الجديدة لكرة القدم",
-     "fr": "championnat de Papouasie-Nouvelle-Guinée de football",
-     "es": "Liga Nacional de Fútbol de Papúa Nueva Guinea"
-    },
-    "sitelinks": 19
-   }
-  ],
-  "ye": [
-   {
-    "wikidata": "Q247788",
-    "names": {
-     "en": "Yemeni League",
-     "ar": "الدوري اليمني",
-     "fr": "championnat du Yémen de football",
-     "es": "Liga Yemení"
-    },
-    "sitelinks": 19
-   }
-  ],
-  "tj": [
-   {
-    "wikidata": "Q247812",
-    "names": {
-     "en": "Tajik League",
-     "ar": "الدوري الطاجيكي",
-     "fr": "championnat du Tadjikistan de football",
-     "es": "Liga de fútbol de Tayikistán"
-    },
-    "sitelinks": 26
-   }
-  ],
-  "om": [
-   {
-    "wikidata": "Q247829",
-    "names": {
-     "en": "Oman Professional League",
-     "ar": "الدوري العماني",
-     "fr": "championnat d'Oman de football",
-     "es": "Liga Omaní de Fútbol"
-    },
-    "sitelinks": 25
-   }
-  ],
-  "sc": [
-   {
-    "wikidata": "Q248005",
-    "names": {
-     "en": "Seychelles First Division",
-     "ar": "دوري سيشل الدرجة الأولى",
-     "fr": "championnat des Seychelles de football",
-     "es": "Campeonato seychelense de fútbol"
-    },
-    "sitelinks": 17
-   }
-  ],
-  "ve": [
-   {
-    "wikidata": "Q1033339",
-    "names": {
-     "en": "Venezuelan Primera División",
-     "ar": "الدوري الفنزويلي الممتاز",
-     "fr": "Championnat du Venezuela de football",
-     "es": "Primera División de Venezuela"
-    },
-    "sitelinks": 28
-   }
-  ],
-  "in": [
-   {
-    "wikidata": "Q16056350",
-    "names": {
-     "en": "Indian Super League",
-     "ar": "دوري السوبر الهندي",
-     "fr": "Indian Super League",
-     "es": "Superliga de India"
-    },
-    "sitelinks": 43
+    "sitelinks": 10
    },
    {
-    "wikidata": "Q15938614",
+    "wikidata": "Q2333731",
     "names": {
-     "en": "Indian Football League",
-     "ar": "الدوري الهندي للمحترفين",
-     "fr": "championnat d'Inde de football",
-     "es": "I-League"
+     "en": "GFF National Super League",
+     "ar": "دوري غويانا لكرة القدم",
+     "fr": "Championnat du Guyana de football",
+     "es": "GFF Superliga"
     },
-    "sitelinks": 35
+    "sitelinks": 10
    }
   ],
-  "gi": [
+  "tw": [
    {
-    "wikidata": "Q16619760",
+    "wikidata": "Q28417718",
     "names": {
-     "en": "Gibraltar women's football championship",
-     "fr": "championnat de Gibraltar féminin de football",
-     "es": "Gibraltar Women's League"
-    },
-    "sitelinks": 9
-   }
-  ],
-  "sb": [
-   {
-    "wikidata": "Q1305444",
-    "names": {
-     "en": "Solomon Islands National Club Championship",
-     "ar": "دوري جزر سليمان",
-     "fr": "championnat des Îles Salomon de football",
-     "es": "S-League de las Islas Salomón"
+     "en": "Taiwan Football Premier League",
+     "ar": "الدوري التايواني الممتاز لكرة القدم",
+     "fr": "championnat de Taïwan de football",
+     "es": "Liga Premier de Fútbol de Taiwán"
     },
     "sitelinks": 17
-   }
-  ],
-  "bn": [
+   },
    {
-    "wikidata": "Q1090617",
+    "wikidata": "Q17023215",
     "names": {
-     "en": "Brunei Premier League",
-     "ar": "دوري بروناي لكرة القدم",
-     "fr": "Championnat de Brunei de football",
-     "es": "Brunei Premier League"
+     "en": "Taiwan Mulan Football League",
+     "fr": "championnat de Taïwan féminin de football"
     },
-    "sitelinks": 11
-   }
-  ],
-  "la": [
-   {
-    "wikidata": "Q1090623",
-    "names": {
-     "en": "Lao League 1",
-     "ar": "دوري لاوس لكرة القدم",
-     "fr": "championnat du Laos de football",
-     "es": "Liga de Fútbol de Laos"
-    },
-    "sitelinks": 25
-   }
-  ],
-  "kh": [
-   {
-    "wikidata": "Q1090809",
-    "names": {
-     "en": "Cambodian Premier League",
-     "ar": "الدوري الكمبودي الممتاز",
-     "fr": "championnat du Cambodge de football",
-     "es": "Liga C"
-    },
-    "sitelinks": 24
-   }
-  ],
-  "mn": [
-   {
-    "wikidata": "Q1090855",
-    "names": {
-     "en": "Mongolian Premier League",
-     "ar": "الدوري المنغولي لكرة القدم",
-     "fr": "championnat de Mongolie de football",
-     "es": "Liga mongola de fútbol"
-    },
-    "sitelinks": 24
+    "sitelinks": 6
    }
   ],
   "mz": [
@@ -3805,90 +3511,6 @@
      "es": "Campeonato mozambiqueño de fútbol"
     },
     "sitelinks": 20
-   }
-  ],
-  "kp": [
-   {
-    "wikidata": "Q696269",
-    "names": {
-     "en": "DPR Korea Premier Football League",
-     "ar": "الدوري الكوري الشمالي لكرة القدم",
-     "fr": "championnat de Corée du Nord de football",
-     "es": "Liga de fútbol de Corea del Norte"
-    },
-    "sitelinks": 27
-   }
-  ],
-  "lc": [
-   {
-    "wikidata": "Q734803",
-    "names": {
-     "en": "Saint Lucia Gold Division",
-     "ar": "دوري سانت لوسيا لكرة القدم",
-     "fr": "championnat de Sainte-Lucie de football",
-     "es": "División de Oro de Santa Lucía"
-    },
-    "sitelinks": 10
-   }
-  ],
-  "gl": [
-   {
-    "wikidata": "Q1104981",
-    "names": {
-     "en": "Greenlandic Football Championship",
-     "ar": "دوري جرينلاند لكرة القدم",
-     "fr": "championnat du Groenland de football",
-     "es": "Campeonato de fútbol de Groenlandia"
-    },
-    "sitelinks": 21
-   }
-  ],
-  "cg": [
-   {
-    "wikidata": "Q1118304",
-    "names": {
-     "en": "Congo Premier League",
-     "ar": "دوري الكونغو الممتاز",
-     "fr": "championnat du Congo de football",
-     "es": "Primera División del Congo"
-    },
-    "sitelinks": 19
-   }
-  ],
-  "iq": [
-   {
-    "wikidata": "Q248512",
-    "names": {
-     "en": "Iraq Stars League",
-     "ar": "دوري نجوم العراق",
-     "fr": "championnat d'Irak de football",
-     "es": "Liga Premier de Irak"
-    },
-    "sitelinks": 29
-   }
-  ],
-  "sy": [
-   {
-    "wikidata": "Q248960",
-    "names": {
-     "en": "Prime Premier League",
-     "ar": "دوري برايم للمحترفين",
-     "fr": "championnat de Syrie de football",
-     "es": "Liga Premier de Siria"
-    },
-    "sitelinks": 22
-   }
-  ],
-  "so": [
-   {
-    "wikidata": "Q250638",
-    "names": {
-     "en": "Somali First Division",
-     "ar": "الدوري الصومالي الدرجة الأولى",
-     "fr": "Championnat de Somalie de football",
-     "es": "Primera División de Somalia"
-    },
-    "sitelinks": 21
    }
   ],
   "bf": [
@@ -3937,6 +3559,205 @@
     "sitelinks": 7
    }
   ],
+  "mg": [
+   {
+    "wikidata": "Q252156",
+    "names": {
+     "en": "Orange Pro League",
+     "ar": "دوري أبطال مدغشقر",
+     "fr": "championnat de Madagascar de football",
+     "es": "Campeonato malgache de fútbol"
+    },
+    "sitelinks": 20
+   }
+  ],
+  "kp": [
+   {
+    "wikidata": "Q696269",
+    "names": {
+     "en": "DPR Korea Premier Football League",
+     "ar": "الدوري الكوري الشمالي لكرة القدم",
+     "fr": "championnat de Corée du Nord de football",
+     "es": "Liga de fútbol de Corea del Norte"
+    },
+    "sitelinks": 27
+   }
+  ],
+  "lc": [
+   {
+    "wikidata": "Q734803",
+    "names": {
+     "en": "Saint Lucia Gold Division",
+     "ar": "دوري سانت لوسيا لكرة القدم",
+     "fr": "championnat de Sainte-Lucie de football",
+     "es": "División de Oro de Santa Lucía"
+    },
+    "sitelinks": 10
+   }
+  ],
+  "ng": [
+   {
+    "wikidata": "Q830826",
+    "names": {
+     "en": "Nigeria Premier Football League",
+     "ar": "الدوري النيجيري للمحترفين",
+     "fr": "championnat du Nigeria de football",
+     "es": "Liga Premier de Nigeria"
+    },
+    "sitelinks": 30
+   }
+  ],
+  "ht": [
+   {
+    "wikidata": "Q2467445",
+    "names": {
+     "en": "Ligue Haïtienne",
+     "ar": "دوري هايتي لكرة القدم",
+     "fr": "championnat d'Haïti de football",
+     "es": "Liga de fútbol de Haití"
+    },
+    "sitelinks": 20
+   }
+  ],
+  "sn": [
+   {
+    "wikidata": "Q1188284",
+    "names": {
+     "en": "Senegal Premier League",
+     "ar": "دوري السنغال الممتاز",
+     "fr": "championnat du Sénégal de football",
+     "es": "Liga senegalesa de fútbol"
+    },
+    "sitelinks": 21
+   }
+  ],
+  "lb": [
+   {
+    "wikidata": "Q1189038",
+    "names": {
+     "en": "Lebanese Premier League",
+     "ar": "الدوري اللبناني الممتاز",
+     "fr": "championnat du Liban de football",
+     "es": "Primera División de Líbano"
+    },
+    "sitelinks": 23
+   }
+  ],
+  "kn": [
+   {
+    "wikidata": "Q2288509",
+    "names": {
+     "en": "B-Mobile SKNFA Premier League",
+     "ar": "دوري سانت كيتس ونيفيس لكرة القدم",
+     "fr": "championnat de Saint-Christophe-et-Niévès de football",
+     "es": "SKNFA Superliga"
+    },
+    "sitelinks": 9
+   }
+  ],
+  "sv": [
+   {
+    "wikidata": "Q1311336",
+    "names": {
+     "en": "Tercera División de El Salvador",
+     "ar": "دوري السلفادور لكرة القدم",
+     "fr": "championnat du Salvador de football",
+     "es": "Primera División de El Salvador"
+    },
+    "sitelinks": 20
+   }
+  ],
+  "gd": [
+   {
+    "wikidata": "Q1320341",
+    "names": {
+     "en": "Grenada League",
+     "ar": "دوري غرينادا لكرة القدم",
+     "fr": "championnat de Grenade de football",
+     "es": "Liga de fútbol de Granada"
+    },
+    "sitelinks": 11
+   }
+  ],
+  "pg": [
+   {
+    "wikidata": "Q1342351",
+    "names": {
+     "en": "Papua New Guinea National Soccer League",
+     "ar": "دوري بابوا غينيا الجديدة لكرة القدم",
+     "fr": "championnat de Papouasie-Nouvelle-Guinée de football",
+     "es": "Liga Nacional de Fútbol de Papúa Nueva Guinea"
+    },
+    "sitelinks": 19
+   }
+  ],
+  "iq": [
+   {
+    "wikidata": "Q248512",
+    "names": {
+     "en": "Iraq Stars League",
+     "ar": "دوري نجوم العراق",
+     "fr": "championnat d'Irak de football",
+     "es": "Liga Premier de Irak"
+    },
+    "sitelinks": 29
+   }
+  ],
+  "sy": [
+   {
+    "wikidata": "Q248960",
+    "names": {
+     "en": "Prime Premier League",
+     "ar": "دوري برايم للمحترفين",
+     "fr": "championnat de Syrie de football",
+     "es": "Liga Premier de Siria"
+    },
+    "sitelinks": 22
+   }
+  ],
+  "so": [
+   {
+    "wikidata": "Q250638",
+    "names": {
+     "en": "Somali First Division",
+     "ar": "الدوري الصومالي الدرجة الأولى",
+     "fr": "Championnat de Somalie de football",
+     "es": "Primera División de Somalia"
+    },
+    "sitelinks": 21
+   }
+  ],
+  "si": [
+   {
+    "wikidata": "Q275005",
+    "names": {
+     "en": "Slovenian PrvaLiga",
+     "ar": "دوري سلوفينيا لكرة القدم",
+     "fr": "championnat de Slovénie de football",
+     "es": "Prva SNL"
+    },
+    "sitelinks": 45
+   },
+   {
+    "wikidata": "Q2548558",
+    "names": {
+     "en": "Slovenian Second League",
+     "ar": "دوري كرة القدم السلوفيني الدرجة الثانية",
+     "fr": "Championnat de Slovénie de football de deuxième division",
+     "es": "Segunda Liga de Eslovenia"
+    },
+    "sitelinks": 18
+   },
+   {
+    "wikidata": "Q2313134",
+    "names": {
+     "en": "Slovenian Third League",
+     "ar": "دوري كرة القدم السلوفيني الدرجة الثالثة",
+     "es": "3. SNL"
+    },
+    "sitelinks": 10
+   }
+  ],
   "mu": [
    {
     "wikidata": "Q278371",
@@ -3961,14 +3782,26 @@
     "sitelinks": 14
    }
   ],
-  "mg": [
+  "sg": [
    {
-    "wikidata": "Q252156",
+    "wikidata": "Q285473",
     "names": {
-     "en": "Orange Pro League",
-     "ar": "دوري أبطال مدغشقر",
-     "fr": "championnat de Madagascar de football",
-     "es": "Campeonato malgache de fútbol"
+     "en": "Singapore Premier League",
+     "ar": "الدوري السنغافوري الممتاز",
+     "fr": "championnat de Singapour de football",
+     "es": "S.League"
+    },
+    "sitelinks": 29
+   }
+  ],
+  "pa": [
+   {
+    "wikidata": "Q295606",
+    "names": {
+     "en": "Liga Panameña de Fútbol",
+     "ar": "دوري بنما لكرة القدم",
+     "fr": "championnat du Panama de football",
+     "es": "Primera División de Panamá"
     },
     "sitelinks": 20
    }
@@ -3985,28 +3818,28 @@
     "sitelinks": 12
    }
   ],
-  "bs": [
+  "sz": [
    {
-    "wikidata": "Q788588",
+    "wikidata": "Q763090",
     "names": {
-     "en": "BFA Senior League",
-     "ar": "دوري جزر البهاما لكرة القدم",
-     "fr": "championnat des Bahamas de football",
-     "es": "Liga BFA"
+     "en": "Eswatini Premier League",
+     "ar": "الدوري الإسواتيني الممتاز",
+     "fr": "championnat d'Eswatini de football",
+     "es": "Primera División de Suazilandia"
     },
-    "sitelinks": 13
+    "sitelinks": 19
    }
   ],
-  "zw": [
+  "sb": [
    {
-    "wikidata": "Q794257",
+    "wikidata": "Q1305444",
     "names": {
-     "en": "Zimbabwe Premier Soccer League",
-     "ar": "دوري زيمبابوي الممتاز",
-     "fr": "championnat du Zimbabwe de football",
-     "es": "Liga Premier de Zimbabue"
+     "en": "Solomon Islands National Club Championship",
+     "ar": "دوري جزر سليمان",
+     "fr": "championnat des Îles Salomon de football",
+     "es": "S-League de las Islas Salomón"
     },
-    "sitelinks": 22
+    "sitelinks": 17
    }
   ],
   "vc": [
@@ -4019,30 +3852,6 @@
      "es": "NLA Premier League"
     },
     "sitelinks": 11
-   }
-  ],
-  "cr": [
-   {
-    "wikidata": "Q1139408",
-    "names": {
-     "en": "Liga FPD",
-     "ar": "دوري كوستاريكا لكرة القدم",
-     "fr": "championnat du Costa Rica de football",
-     "es": "Primera División de Costa Rica"
-    },
-    "sitelinks": 29
-   }
-  ],
-  "jm": [
-   {
-    "wikidata": "Q1139758",
-    "names": {
-     "en": "National Premier League",
-     "ar": "دوري جامايكا الممتاز",
-     "fr": "championnat de Jamaïque de football",
-     "es": "Liga Premier Nacional de Jamaica"
-    },
-    "sitelinks": 21
    }
   ],
   "mw": [
@@ -4081,52 +3890,100 @@
     "sitelinks": 13
    }
   ],
-  "ng": [
+  "bs": [
    {
-    "wikidata": "Q830826",
+    "wikidata": "Q788588",
     "names": {
-     "en": "Nigeria Premier Football League",
-     "ar": "الدوري النيجيري للمحترفين",
-     "fr": "championnat du Nigeria de football",
-     "es": "Liga Premier de Nigeria"
+     "en": "BFA Senior League",
+     "ar": "دوري جزر البهاما لكرة القدم",
+     "fr": "championnat des Bahamas de football",
+     "es": "Liga BFA"
     },
-    "sitelinks": 30
+    "sitelinks": 13
    }
   ],
-  "sg": [
+  "zw": [
    {
-    "wikidata": "Q285473",
+    "wikidata": "Q794257",
     "names": {
-     "en": "Singapore Premier League",
-     "ar": "الدوري السنغافوري الممتاز",
-     "fr": "championnat de Singapour de football",
-     "es": "S.League"
+     "en": "Zimbabwe Premier Soccer League",
+     "ar": "دوري زيمبابوي الممتاز",
+     "fr": "championnat du Zimbabwe de football",
+     "es": "Liga Premier de Zimbabue"
     },
-    "sitelinks": 29
+    "sitelinks": 22
    }
   ],
-  "pa": [
+  "cu": [
    {
-    "wikidata": "Q295606",
+    "wikidata": "Q2334124",
     "names": {
-     "en": "Liga Panameña de Fútbol",
-     "ar": "دوري بنما لكرة القدم",
-     "fr": "championnat du Panama de football",
-     "es": "Primera División de Panamá"
+     "en": "Liga Nacional de Fútbol de Cuba",
+     "ar": "البطولة الوطنية لكرة القدم كوبا",
+     "fr": "championnat de Cuba de football",
+     "es": "Campeonato Nacional de Fútbol de Cuba"
     },
-    "sitelinks": 20
+    "sitelinks": 22
    }
   ],
-  "sz": [
+  "gl": [
    {
-    "wikidata": "Q763090",
+    "wikidata": "Q1104981",
     "names": {
-     "en": "Eswatini Premier League",
-     "ar": "الدوري الإسواتيني الممتاز",
-     "fr": "championnat d'Eswatini de football",
-     "es": "Primera División de Suazilandia"
+     "en": "Greenlandic Football Championship",
+     "ar": "دوري جرينلاند لكرة القدم",
+     "fr": "championnat du Groenland de football",
+     "es": "Campeonato de fútbol de Groenlandia"
+    },
+    "sitelinks": 21
+   }
+  ],
+  "cg": [
+   {
+    "wikidata": "Q1118304",
+    "names": {
+     "en": "Congo Premier League",
+     "ar": "دوري الكونغو الممتاز",
+     "fr": "championnat du Congo de football",
+     "es": "Primera División del Congo"
     },
     "sitelinks": 19
+   }
+  ],
+  "kg": [
+   {
+    "wikidata": "Q1090863",
+    "names": {
+     "en": "Kyrgyzstan League",
+     "ar": "دوري قرغيزستان لكرة القدم",
+     "fr": "championnat du Kirghizistan de football",
+     "es": "Liga de fútbol de Kirguistán"
+    },
+    "sitelinks": 28
+   }
+  ],
+  "tm": [
+   {
+    "wikidata": "Q1090867",
+    "names": {
+     "en": "Ýokary Liga",
+     "ar": "دوري تركمانستان",
+     "fr": "championnat du Turkménistan de football",
+     "es": "Ýokary Liga"
+    },
+    "sitelinks": 32
+   }
+  ],
+  "cf": [
+   {
+    "wikidata": "Q1093405",
+    "names": {
+     "en": "Central African Republic League",
+     "ar": "دوري جمهورية إفريقيا الوسطى الممتاز",
+     "fr": "championnat de République centrafricaine de football",
+     "es": "Campeonato de fútbol de la República Centroafricana"
+    },
+    "sitelinks": 16
    }
   ]
  }
