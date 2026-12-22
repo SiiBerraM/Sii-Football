@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22T11:56:25Z",
+  "updated_at": "2026-12-22T18:37:50Z",
   "sports_count": 2,
   "sports": [
     {
       "id": "football",
       "name": "Football",
       "competitions_count": 12,
-      "matches_count": 3639,
+      "matches_count": 3697,
       "competitions": [
         {
           "id": "football:championship",
@@ -22,9 +22,9 @@
           "name": "La Liga",
           "country": "Spain",
           "discipline": null,
-          "matches": 396,
+          "matches": 395,
           "finished": 172,
-          "upcoming": 224
+          "upcoming": 223
         },
         {
           "id": "football:serie-a",
@@ -54,6 +54,15 @@
           "upcoming": 220
         },
         {
+          "id": "football:eredivisie",
+          "name": "Eredivisie",
+          "country": "Netherlands",
+          "discipline": null,
+          "matches": 367,
+          "finished": 151,
+          "upcoming": 216
+        },
+        {
           "id": "football:bundesliga",
           "name": "Bundesliga",
           "country": "Germany",
@@ -61,15 +70,6 @@
           "matches": 320,
           "finished": 126,
           "upcoming": 194
-        },
-        {
-          "id": "football:eredivisie",
-          "name": "Eredivisie",
-          "country": "Netherlands",
-          "discipline": null,
-          "matches": 308,
-          "finished": 151,
-          "upcoming": 157
         },
         {
           "id": "football:primeira-liga",
