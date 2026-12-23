@@ -1,12 +1,12 @@
 {
   "app": "SiiMatchMind",
   "source_project": "Sii-Football",
-  "updated_at": "2026-12-23T05:04:30Z",
+  "updated_at": "2026-12-23T13:15:22Z",
   "totals": {
-    "competitions": 28,
-    "matches": 15,
-    "standings": 95,
-    "news": 45
+    "competitions": 30,
+    "matches": 43,
+    "standings": 119,
+    "news": 52
   },
   "categories": {
     "amputee-football": {
@@ -23,7 +23,7 @@
           "source_url": "https://amputeefootball.org/world-cup-2026/",
           "source_type": "html",
           "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
+          "fetched_at": "2026-12-23T13:13:07Z"
         },
         {
           "id": 2,
@@ -31,105 +31,105 @@
           "source_url": "https://amputeefootball.org/Worldcup-test/",
           "source_type": "html",
           "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
+          "fetched_at": "2026-12-23T13:13:07Z"
         }
       ]
     },
     "blind-football": {
-      "competitions_count": 3,
-      "matches_count": 6,
-      "standings_count": 6,
+      "competitions_count": 5,
+      "matches_count": 34,
+      "standings_count": 30,
       "news_count": 3,
       "latest_matches": [
         {
           "match_id": "bli-1",
           "category": "blind-football",
-          "home_team": "Korea",
-          "away_team": "Poland",
-          "home_score": 6,
-          "away_score": 0,
+          "home_team": "Place Play",
+          "away_team": "Off South Korea",
+          "home_score": 0,
+          "away_score": 1,
           "status": "finished",
-          "source_name": "IBSA Men's Blind Football Nations Cup",
-          "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-12-23T04:59:59Z",
+          "source_name": "IBSA Football Historical Results (PDF)",
+          "source_url": "https://files.ibsasport.org/p/8993303e-45ec-4469-a208-289f128cf92e/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results.pdf",
+          "fetched_at": "2026-12-23T13:13:07Z",
           "sport": "football",
-          "competition": "IBSA Men's Blind Football Nations Cup",
+          "competition": "IBSA Football Historical Results (PDF)",
           "date_utc": null,
           "venue": null,
           "is_stale": false,
-          "source_updated_at": "2026-12-23T04:59:59Z"
+          "source_updated_at": "2026-12-23T13:13:07Z"
         },
         {
           "match_id": "bli-2",
           "category": "blind-football",
-          "home_team": "Korea",
-          "away_team": "India",
-          "home_score": 3,
-          "away_score": 0,
+          "home_team": "Place Play",
+          "away_team": "Off Japan",
+          "home_score": 0,
+          "away_score": 1,
           "status": "finished",
-          "source_name": "IBSA Men's Blind Football Nations Cup",
-          "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-12-23T04:59:59Z",
+          "source_name": "IBSA Football Historical Results (PDF)",
+          "source_url": "https://files.ibsasport.org/p/8993303e-45ec-4469-a208-289f128cf92e/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results.pdf",
+          "fetched_at": "2026-12-23T13:13:07Z",
           "sport": "football",
-          "competition": "IBSA Men's Blind Football Nations Cup",
+          "competition": "IBSA Football Historical Results (PDF)",
           "date_utc": null,
           "venue": null,
           "is_stale": false,
-          "source_updated_at": "2026-12-23T04:59:59Z"
+          "source_updated_at": "2026-12-23T13:13:07Z"
         },
         {
           "match_id": "bli-3",
           "category": "blind-football",
-          "home_team": "Italy",
-          "away_team": "Korea",
-          "home_score": 1,
+          "home_team": "Place Play",
+          "away_team": "Off Colombia",
+          "home_score": 0,
           "away_score": 0,
           "status": "finished",
-          "source_name": "IBSA Men's Blind Football Nations Cup",
-          "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-12-23T04:59:59Z",
+          "source_name": "IBSA Football Historical Results (PDF)",
+          "source_url": "https://files.ibsasport.org/p/8993303e-45ec-4469-a208-289f128cf92e/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results.pdf",
+          "fetched_at": "2026-12-23T13:13:07Z",
           "sport": "football",
-          "competition": "IBSA Men's Blind Football Nations Cup",
+          "competition": "IBSA Football Historical Results (PDF)",
           "date_utc": null,
           "venue": null,
           "is_stale": false,
-          "source_updated_at": "2026-12-23T04:59:59Z"
+          "source_updated_at": "2026-12-23T13:13:07Z"
         },
         {
           "match_id": "bli-4",
           "category": "blind-football",
-          "home_team": "Poland",
-          "away_team": "Iran",
-          "home_score": 2,
+          "home_team": "Place Play",
+          "away_team": "Off China",
+          "home_score": 1,
           "away_score": 0,
           "status": "finished",
-          "source_name": "IBSA Men's Blind Football Nations Cup",
-          "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-12-23T04:59:59Z",
+          "source_name": "IBSA Football Historical Results (PDF)",
+          "source_url": "https://files.ibsasport.org/p/8993303e-45ec-4469-a208-289f128cf92e/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results.pdf",
+          "fetched_at": "2026-12-23T13:13:07Z",
           "sport": "football",
-          "competition": "IBSA Men's Blind Football Nations Cup",
+          "competition": "IBSA Football Historical Results (PDF)",
           "date_utc": null,
           "venue": null,
           "is_stale": false,
-          "source_updated_at": "2026-12-23T04:59:59Z"
+          "source_updated_at": "2026-12-23T13:13:07Z"
         },
         {
           "match_id": "bli-5",
           "category": "blind-football",
-          "home_team": "Poland",
-          "away_team": "India",
-          "home_score": 2,
-          "away_score": 0,
+          "home_team": "England",
+          "away_team": "Spain",
+          "home_score": 0,
+          "away_score": 1,
           "status": "finished",
-          "source_name": "IBSA Men's Blind Football Nations Cup",
-          "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-12-23T04:59:59Z",
+          "source_name": "IBSA Football Historical Results (PDF)",
+          "source_url": "https://files.ibsasport.org/p/8993303e-45ec-4469-a208-289f128cf92e/IBSA-Blind-Football-World-Championships-Futsal-Hereford-2010-results.pdf",
+          "fetched_at": "2026-12-23T13:13:07Z",
           "sport": "football",
-          "competition": "IBSA Men's Blind Football Nations Cup",
+          "competition": "IBSA Football Historical Results (PDF)",
           "date_utc": null,
           "venue": null,
           "is_stale": false,
-          "source_updated_at": "2026-12-23T04:59:59Z"
+          "source_updated_at": "2026-12-23T13:13:07Z"
         }
       ],
       "top_standings": [
@@ -144,8 +144,22 @@
           "points": 13,
           "source_name": "IBSA Men's Blind Football Nations Cup",
           "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-12-23T04:59:59Z",
+          "fetched_at": "2026-12-23T13:13:07Z",
           "logo": "https://flagcdn.com/w80/gb-eng.png"
+        },
+        {
+          "position": 1,
+          "team": "Turkey",
+          "category": "blind-football",
+          "played": 3,
+          "won": 0,
+          "drawn": 1,
+          "lost": 2,
+          "points": 1,
+          "source_name": "IBSA Football Historical Results (PDF)",
+          "source_url": "https://files.ibsasport.org/p/741754d1-46d5-4880-b097-f95cdd54a866/2023-IBSA-Men%C2%B4s-Blind-Football-World-Championship.pdf",
+          "fetched_at": "2026-12-23T13:13:07Z",
+          "logo": "https://flagcdn.com/w80/tr.png"
         },
         {
           "position": 2,
@@ -158,76 +172,62 @@
           "points": 13,
           "source_name": "IBSA Men's Blind Football Nations Cup",
           "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-12-23T04:59:59Z",
+          "fetched_at": "2026-12-23T13:13:07Z",
           "logo": "https://flagcdn.com/w80/ir.png"
         },
         {
-          "position": 3,
-          "team": "Italy",
-          "category": "blind-football",
-          "played": 5,
-          "won": 3,
-          "drawn": 0,
-          "lost": 2,
-          "points": 9,
-          "source_name": "IBSA Men's Blind Football Nations Cup",
-          "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-12-23T04:59:59Z",
-          "logo": "https://flagcdn.com/w80/it.png"
-        },
-        {
-          "position": 4,
-          "team": "India",
-          "category": "blind-football",
-          "played": 5,
-          "won": 2,
-          "drawn": 0,
-          "lost": 3,
-          "points": 6,
-          "source_name": "IBSA Men's Blind Football Nations Cup",
-          "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-12-23T04:59:59Z",
-          "logo": "https://flagcdn.com/w80/in.png"
-        },
-        {
-          "position": 5,
+          "position": 2,
           "team": "South Korea",
           "category": "blind-football",
-          "played": 5,
-          "won": 1,
-          "drawn": 0,
-          "lost": 4,
-          "points": 3,
-          "source_name": "IBSA Men's Blind Football Nations Cup",
-          "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "fetched_at": "2026-12-23T04:59:59Z",
+          "played": 3,
+          "won": 0,
+          "drawn": 1,
+          "lost": 1,
+          "points": 1,
+          "source_name": "IBSA Football Historical Results (PDF)",
+          "source_url": "https://files.ibsasport.org/p/22b00be6-cb3f-4f30-9e59-a2df47f6992b/IBSA-Blind-Football-World-Championships-Madrid-2018-results.pdf",
+          "fetched_at": "2026-12-23T13:13:07Z",
           "logo": "https://flagcdn.com/w80/kr.png"
+        },
+        {
+          "position": 2,
+          "team": "S. Korea",
+          "category": "blind-football",
+          "played": 3,
+          "won": 0,
+          "drawn": 1,
+          "lost": 2,
+          "points": 1,
+          "source_name": "IBSA Football Historical Results (PDF)",
+          "source_url": "https://files.ibsasport.org/p/7ed9043c-172e-4dc6-a9c8-5ac85e8b1ffe/IBSA-Blind-Football-World-Championships-Jerez-Spain-2000-results.pdf",
+          "fetched_at": "2026-12-23T13:13:07Z",
+          "logo": null
         }
       ],
       "latest_news": [
         {
-          "id": 4,
-          "source_name": "IBSA European Blind Football Championship 2026",
-          "source_url": "https://ibsablindeuro2026.com/en/home-2/",
+          "id": 3,
+          "source_name": "IBSA Football Historical Results",
+          "source_url": "https://ibsasport.org/sports/football/about/historical-results/",
           "source_type": "html",
           "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
+          "fetched_at": "2026-12-23T13:13:07Z"
+        },
+        {
+          "id": 4,
+          "source_name": "IBSA Football Historical Results (PDF)",
+          "source_url": "https://files.ibsasport.org/p/741754d1-46d5-4880-b097-f95cdd54a866/2023-IBSA-Men%C2%B4s-Blind-Football-World-Championship.pdf",
+          "source_type": "pdf",
+          "excerpt": "",
+          "fetched_at": "2026-12-23T13:13:07Z"
         },
         {
           "id": 5,
-          "source_name": "IBSA Men's Blind Football Nations Cup",
-          "source_url": "https://www.blindfootball.in/ibsa-mens-2025",
-          "source_type": "html",
-          "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
-        },
-        {
-          "id": 6,
-          "source_name": "IBSA Men's Blind Football Nations Cup (PDF)",
-          "source_url": "https://www.blindfootball.in/pdf/GRASSROOTS_DEVELOPMENT_PLAN.pdf",
+          "source_name": "IBSA Football Historical Results (PDF)",
+          "source_url": "https://files.ibsasport.org/p/22b00be6-cb3f-4f30-9e59-a2df47f6992b/IBSA-Blind-Football-World-Championships-Madrid-2018-results.pdf",
           "source_type": "pdf",
           "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
+          "fetched_at": "2026-12-23T13:13:07Z"
         }
       ]
     },
@@ -247,13 +247,13 @@
           "status": "finished",
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-12-23T04:59:59Z",
+          "fetched_at": "2026-12-23T13:13:07Z",
           "sport": "football",
           "competition": "IFCPF Tournament Standings & Matches (View 121)",
           "date_utc": null,
           "venue": null,
           "is_stale": false,
-          "source_updated_at": "2026-12-23T04:59:59Z"
+          "source_updated_at": "2026-12-23T13:13:07Z"
         },
         {
           "match_id": "cpf-2",
@@ -265,13 +265,13 @@
           "status": "finished",
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-12-23T04:59:59Z",
+          "fetched_at": "2026-12-23T13:13:07Z",
           "sport": "football",
           "competition": "IFCPF Tournament Standings & Matches (View 121)",
           "date_utc": null,
           "venue": null,
           "is_stale": false,
-          "source_updated_at": "2026-12-23T04:59:59Z"
+          "source_updated_at": "2026-12-23T13:13:07Z"
         },
         {
           "match_id": "cpf-3",
@@ -283,13 +283,13 @@
           "status": "finished",
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-12-23T04:59:59Z",
+          "fetched_at": "2026-12-23T13:13:07Z",
           "sport": "football",
           "competition": "IFCPF Tournament Standings & Matches (View 121)",
           "date_utc": null,
           "venue": null,
           "is_stale": false,
-          "source_updated_at": "2026-12-23T04:59:59Z"
+          "source_updated_at": "2026-12-23T13:13:07Z"
         },
         {
           "match_id": "cpf-4",
@@ -301,13 +301,13 @@
           "status": "finished",
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-12-23T04:59:59Z",
+          "fetched_at": "2026-12-23T13:13:07Z",
           "sport": "football",
           "competition": "IFCPF Tournament Standings & Matches (View 121)",
           "date_utc": null,
           "venue": null,
           "is_stale": false,
-          "source_updated_at": "2026-12-23T04:59:59Z"
+          "source_updated_at": "2026-12-23T13:13:07Z"
         },
         {
           "match_id": "cpf-5",
@@ -319,13 +319,13 @@
           "status": "finished",
           "source_name": "IFCPF Tournament Standings & Matches (View 121)",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-12-23T04:59:59Z",
+          "fetched_at": "2026-12-23T13:13:07Z",
           "sport": "football",
           "competition": "IFCPF Tournament Standings & Matches (View 121)",
           "date_utc": null,
           "venue": null,
           "is_stale": false,
-          "source_updated_at": "2026-12-23T04:59:59Z"
+          "source_updated_at": "2026-12-23T13:13:07Z"
         }
       ],
       "top_standings": [
@@ -343,7 +343,7 @@
           "points": 12,
           "source_name": "IFCPF",
           "source_url": "https://www.ifcpf.com/tournaments/view/118",
-          "fetched_at": "2026-12-23T05:04:30Z",
+          "fetched_at": "2026-12-23T13:15:22Z",
           "logo": "https://flagcdn.com/w80/ar.png"
         },
         {
@@ -360,7 +360,7 @@
           "points": 12,
           "source_name": "IFCPF",
           "source_url": "https://www.ifcpf.com/tournaments/view/113",
-          "fetched_at": "2026-12-23T05:04:30Z",
+          "fetched_at": "2026-12-23T13:15:22Z",
           "logo": "https://flagcdn.com/w80/us.png"
         },
         {
@@ -377,7 +377,7 @@
           "points": 12,
           "source_name": "IFCPF",
           "source_url": "https://www.ifcpf.com/tournaments/view/108",
-          "fetched_at": "2026-12-23T05:04:30Z",
+          "fetched_at": "2026-12-23T13:15:22Z",
           "logo": "https://flagcdn.com/w80/au.png"
         },
         {
@@ -394,7 +394,7 @@
           "points": 9,
           "source_name": "IFCPF",
           "source_url": "https://www.ifcpf.com/tournaments/view/122",
-          "fetched_at": "2026-12-23T05:04:30Z",
+          "fetched_at": "2026-12-23T13:15:22Z",
           "logo": "https://flagcdn.com/w80/au.png"
         },
         {
@@ -411,172 +411,132 @@
           "points": 9,
           "source_name": "IFCPF",
           "source_url": "https://www.ifcpf.com/tournaments/view/121",
-          "fetched_at": "2026-12-23T05:04:30Z",
+          "fetched_at": "2026-12-23T13:15:22Z",
           "logo": "https://flagcdn.com/w80/us.png"
         }
       ],
       "latest_news": [
         {
-          "id": 7,
+          "id": 14,
           "source_name": "IFCPF Tournaments & Results",
           "source_url": "https://www.ifcpf.com/tournaments",
           "source_type": "html",
           "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
+          "fetched_at": "2026-12-23T13:13:07Z"
         },
         {
-          "id": 8,
+          "id": 15,
           "source_name": "IFCPF Tournaments & Results (PDF)",
           "source_url": "https://www.ifcpf.com/static/upload/raw/f17c1cb9-92eb-4a5d-b46d-fbb532a7ec87/IFCPF+-+Competition+Rules+-+2022.pdf",
           "source_type": "pdf",
           "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
+          "fetched_at": "2026-12-23T13:13:07Z"
         },
         {
-          "id": 9,
+          "id": 16,
           "source_name": "IFCPF Tournaments & Results (PDF)",
           "source_url": "https://www.ifcpf.com/static/upload/raw/71933712-5882-4625-92cb-24bbacc9067d/IFCPF+-+Modifications+to+the+Laws+of+the+Game+-+2022.pdf",
           "source_type": "pdf",
           "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
+          "fetched_at": "2026-12-23T13:13:07Z"
         }
       ]
     },
     "world-football": {
-      "competitions_count": 2,
+      "competitions_count": 1,
       "matches_count": 0,
       "standings_count": 0,
-      "news_count": 2,
-      "latest_matches": [],
-      "top_standings": [],
-      "latest_news": [
-        {
-          "id": 34,
-          "source_name": "ESPN Soccer News RSS",
-          "source_url": "https://www.espn.com/espn/rss/soccer/news",
-          "source_type": "rss",
-          "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
-        },
-        {
-          "id": 35,
-          "source_name": "BBC Sport Football RSS",
-          "source_url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-          "source_type": "rss",
-          "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
-        }
-      ]
-    },
-    "basketball": {
-      "competitions_count": 2,
-      "matches_count": 0,
-      "standings_count": 0,
-      "news_count": 2,
-      "latest_matches": [],
-      "top_standings": [],
-      "latest_news": [
-        {
-          "id": 36,
-          "source_name": "ESPN NBA News RSS",
-          "source_url": "https://www.espn.com/espn/rss/nba/news",
-          "source_type": "rss",
-          "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
-        },
-        {
-          "id": 37,
-          "source_name": "BBC Sport Basketball RSS",
-          "source_url": "https://feeds.bbci.co.uk/sport/basketball/rss.xml",
-          "source_type": "rss",
-          "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
-        }
-      ]
-    },
-    "motorsport": {
-      "competitions_count": 4,
-      "matches_count": 0,
-      "standings_count": 0,
-      "news_count": 3,
-      "latest_matches": [],
-      "top_standings": [],
-      "latest_news": [
-        {
-          "id": 38,
-          "source_name": "ESPN F1 News RSS",
-          "source_url": "https://www.espn.com/espn/rss/f1/news",
-          "source_type": "rss",
-          "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
-        },
-        {
-          "id": 39,
-          "source_name": "BBC Sport Formula 1 RSS",
-          "source_url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
-          "source_type": "rss",
-          "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
-        },
-        {
-          "id": 44,
-          "source_name": "BBC Sport Motorsport RSS",
-          "source_url": "https://feeds.bbci.co.uk/sport/motorsport/rss.xml",
-          "source_type": "rss",
-          "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
-        }
-      ]
-    },
-    "tennis": {
-      "competitions_count": 2,
-      "matches_count": 0,
-      "standings_count": 0,
-      "news_count": 2,
-      "latest_matches": [],
-      "top_standings": [],
-      "latest_news": [
-        {
-          "id": 40,
-          "source_name": "ESPN Tennis News RSS",
-          "source_url": "https://www.espn.com/espn/rss/tennis/news",
-          "source_type": "rss",
-          "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
-        },
-        {
-          "id": 41,
-          "source_name": "BBC Sport Tennis RSS",
-          "source_url": "https://feeds.bbci.co.uk/sport/tennis/rss.xml",
-          "source_type": "rss",
-          "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
-        }
-      ]
-    },
-    "multi-sport": {
-      "competitions_count": 2,
-      "matches_count": 0,
-      "standings_count": 0,
-      "news_count": 2,
+      "news_count": 1,
       "latest_matches": [],
       "top_standings": [],
       "latest_news": [
         {
           "id": 42,
-          "source_name": "ESPN General Sports RSS",
-          "source_url": "https://www.espn.com/espn/rss/news",
+          "source_name": "BBC Sport Football RSS",
+          "source_url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
           "source_type": "rss",
           "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
+          "fetched_at": "2026-12-23T13:13:07Z"
+        }
+      ]
+    },
+    "basketball": {
+      "competitions_count": 1,
+      "matches_count": 0,
+      "standings_count": 0,
+      "news_count": 1,
+      "latest_matches": [],
+      "top_standings": [],
+      "latest_news": [
+        {
+          "id": 44,
+          "source_name": "BBC Sport Basketball RSS",
+          "source_url": "https://feeds.bbci.co.uk/sport/basketball/rss.xml",
+          "source_type": "rss",
+          "excerpt": "",
+          "fetched_at": "2026-12-23T13:13:07Z"
+        }
+      ]
+    },
+    "motorsport": {
+      "competitions_count": 2,
+      "matches_count": 0,
+      "standings_count": 0,
+      "news_count": 2,
+      "latest_matches": [],
+      "top_standings": [],
+      "latest_news": [
+        {
+          "id": 46,
+          "source_name": "BBC Sport Formula 1 RSS",
+          "source_url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
+          "source_type": "rss",
+          "excerpt": "",
+          "fetched_at": "2026-12-23T13:13:07Z"
         },
         {
-          "id": 43,
+          "id": 51,
+          "source_name": "BBC Sport Motorsport RSS",
+          "source_url": "https://feeds.bbci.co.uk/sport/motorsport/rss.xml",
+          "source_type": "rss",
+          "excerpt": "",
+          "fetched_at": "2026-12-23T13:13:07Z"
+        }
+      ]
+    },
+    "tennis": {
+      "competitions_count": 1,
+      "matches_count": 0,
+      "standings_count": 0,
+      "news_count": 1,
+      "latest_matches": [],
+      "top_standings": [],
+      "latest_news": [
+        {
+          "id": 48,
+          "source_name": "BBC Sport Tennis RSS",
+          "source_url": "https://feeds.bbci.co.uk/sport/tennis/rss.xml",
+          "source_type": "rss",
+          "excerpt": "",
+          "fetched_at": "2026-12-23T13:13:07Z"
+        }
+      ]
+    },
+    "multi-sport": {
+      "competitions_count": 1,
+      "matches_count": 0,
+      "standings_count": 0,
+      "news_count": 1,
+      "latest_matches": [],
+      "top_standings": [],
+      "latest_news": [
+        {
+          "id": 50,
           "source_name": "BBC Sport All Sports RSS",
           "source_url": "https://feeds.bbci.co.uk/sport/rss.xml",
           "source_type": "rss",
           "excerpt": "",
-          "fetched_at": "2026-12-23T04:59:59Z"
+          "fetched_at": "2026-12-23T13:13:07Z"
         }
       ]
     }
