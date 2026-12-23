@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23T11:44:40Z",
+  "updated_at": "2026-12-23T18:32:05Z",
   "sports_count": 2,
   "sports": [
     {
       "id": "football",
       "name": "Football",
       "competitions_count": 12,
-      "matches_count": 3697,
+      "matches_count": 3712,
       "competitions": [
         {
           "id": "football:championship",
@@ -27,6 +27,15 @@
           "upcoming": 223
         },
         {
+          "id": "football:premier-league",
+          "name": "Premier League",
+          "country": "England",
+          "discipline": null,
+          "matches": 395,
+          "finished": 160,
+          "upcoming": 235
+        },
+        {
           "id": "football:serie-a",
           "name": "Serie A",
           "country": "Italy",
@@ -43,15 +52,6 @@
           "matches": 380,
           "finished": 380,
           "upcoming": 0
-        },
-        {
-          "id": "football:premier-league",
-          "name": "Premier League",
-          "country": "England",
-          "discipline": null,
-          "matches": 380,
-          "finished": 160,
-          "upcoming": 220
         },
         {
           "id": "football:eredivisie",
