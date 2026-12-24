@@ -18,14 +18,14 @@
      "short": "PSV",
      "tla": "PSV",
      "crest": "https://crests.football-data.org/674.png",
-     "played": 16,
-     "won": 12,
+     "played": 17,
+     "won": 13,
      "drawn": 2,
      "lost": 2,
-     "gf": 54,
+     "gf": 55,
      "ga": 18,
-     "gd": 36,
-     "points": 38
+     "gd": 37,
+     "points": 41
     },
     {
      "position": 2,
@@ -213,13 +213,13 @@
      "short": "Zwolle",
      "tla": "ZWO",
      "crest": "https://crests.football-data.org/684.png",
-     "played": 16,
+     "played": 17,
      "won": 4,
      "drawn": 5,
-     "lost": 7,
+     "lost": 8,
      "gf": 17,
-     "ga": 28,
-     "gd": -11,
+     "ga": 29,
+     "gd": -12,
      "points": 17
     },
     {
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-24T11:50:10Z"
+ "updated_at": "2026-12-24T18:16:13Z"
 }

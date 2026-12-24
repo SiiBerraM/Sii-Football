@@ -33,14 +33,14 @@
      "short": "Real Madrid",
      "tla": "RMA",
      "crest": "https://crests.football-data.org/86.png",
-     "played": 17,
-     "won": 13,
+     "played": 18,
+     "won": 14,
      "drawn": 1,
      "lost": 3,
-     "gf": 44,
+     "gf": 47,
      "ga": 14,
-     "gd": 30,
-     "points": 40
+     "gd": 33,
+     "points": 43
     },
     {
      "position": 3,
@@ -63,13 +63,13 @@
      "short": "Real Betis",
      "tla": "BET",
      "crest": "https://crests.football-data.org/90.png",
-     "played": 16,
+     "played": 17,
      "won": 9,
      "drawn": 4,
-     "lost": 3,
-     "gf": 28,
-     "ga": 23,
-     "gd": 5,
+     "lost": 4,
+     "gf": 29,
+     "ga": 25,
+     "gd": 4,
      "points": 31
     },
     {
@@ -89,6 +89,21 @@
     },
     {
      "position": 6,
+     "team": "Athletic Club",
+     "short": "Athletic",
+     "tla": "ATH",
+     "crest": "https://crests.football-data.org/77.png",
+     "played": 17,
+     "won": 7,
+     "drawn": 6,
+     "lost": 4,
+     "gf": 28,
+     "ga": 18,
+     "gd": 10,
+     "points": 27
+    },
+    {
+     "position": 7,
      "team": "Villarreal CF",
      "short": "Villarreal",
      "tla": "VIL",
@@ -103,7 +118,7 @@
      "points": 27
     },
     {
-     "position": 7,
+     "position": 8,
      "team": "Real Sociedad de Fútbol",
      "short": "Real Sociedad",
      "tla": "RSO",
@@ -118,34 +133,19 @@
      "points": 25
     },
     {
-     "position": 8,
-     "team": "Athletic Club",
-     "short": "Athletic",
-     "tla": "ATH",
-     "crest": "https://crests.football-data.org/77.png",
-     "played": 16,
-     "won": 6,
-     "drawn": 6,
-     "lost": 4,
-     "gf": 26,
-     "ga": 17,
-     "gd": 9,
-     "points": 24
-    },
-    {
      "position": 9,
      "team": "Deportivo Alavés",
      "short": "Alavés",
      "tla": "ALA",
      "crest": "https://crests.football-data.org/263.png",
      "played": 17,
-     "won": 5,
-     "drawn": 7,
+     "won": 6,
+     "drawn": 6,
      "lost": 5,
-     "gf": 25,
+     "gf": 27,
      "ga": 24,
-     "gd": 1,
-     "points": 22
+     "gd": 3,
+     "points": 24
     },
     {
      "position": 10,
@@ -198,13 +198,13 @@
      "short": "Deportivo",
      "tla": "DEP",
      "crest": "https://crests.football-data.org/560.png",
-     "played": 16,
+     "played": 17,
      "won": 4,
      "drawn": 7,
-     "lost": 5,
+     "lost": 6,
      "gf": 20,
-     "ga": 24,
-     "gd": -4,
+     "ga": 27,
+     "gd": -7,
      "points": 19
     },
     {
@@ -239,6 +239,21 @@
     },
     {
      "position": 16,
+     "team": "Getafe CF",
+     "short": "Getafe",
+     "tla": "GET",
+     "crest": "https://crests.football-data.org/82.png",
+     "played": 17,
+     "won": 4,
+     "drawn": 4,
+     "lost": 9,
+     "gf": 9,
+     "ga": 26,
+     "gd": -17,
+     "points": 16
+    },
+    {
+     "position": 17,
      "team": "RC Celta de Vigo",
      "short": "Celta",
      "tla": "CEL",
@@ -253,34 +268,19 @@
      "points": 14
     },
     {
-     "position": 17,
+     "position": 18,
      "team": "Levante UD",
      "short": "Levante",
      "tla": "LEV",
      "crest": "https://crests.football-data.org/88.png",
      "played": 17,
      "won": 2,
-     "drawn": 8,
-     "lost": 7,
+     "drawn": 7,
+     "lost": 8,
      "gf": 22,
-     "ga": 30,
-     "gd": -8,
-     "points": 14
-    },
-    {
-     "position": 18,
-     "team": "Getafe CF",
-     "short": "Getafe",
-     "tla": "GET",
-     "crest": "https://crests.football-data.org/82.png",
-     "played": 17,
-     "won": 3,
-     "drawn": 5,
-     "lost": 9,
-     "gf": 8,
-     "ga": 26,
-     "gd": -18,
-     "points": 14
+     "ga": 31,
+     "gd": -9,
+     "points": 13
     },
     {
      "position": 19,
@@ -290,12 +290,12 @@
      "crest": "https://crests.football-data.org/285.png",
      "played": 17,
      "won": 2,
-     "drawn": 7,
-     "lost": 8,
+     "drawn": 6,
+     "lost": 9,
      "gf": 17,
-     "ga": 26,
-     "gd": -9,
-     "points": 13
+     "ga": 28,
+     "gd": -11,
+     "points": 12
     },
     {
      "position": 20,
@@ -572,9 +572,9 @@
    "player": "Kylian Mbappé",
    "team": "Real Madrid",
    "crest": "https://crests.football-data.org/86.png",
-   "goals": 15,
-   "assists": 3,
-   "played": 17
+   "goals": 17,
+   "assists": 4,
+   "played": 18
   },
   {
    "player": "Yassir Zabiri",
@@ -633,15 +633,15 @@
    "played": 17
   },
   {
-   "player": "Alejandro Grimaldo",
-   "team": "Atleti",
-   "crest": "https://crests.football-data.org/78.png",
+   "player": "Lucas Boyé",
+   "team": "Alavés",
+   "crest": "https://crests.football-data.org/263.png",
    "goals": 8,
-   "assists": 2,
-   "played": 18
+   "assists": 1,
+   "played": 16
   }
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-24T11:50:10Z"
+ "updated_at": "2026-12-24T18:16:13Z"
 }

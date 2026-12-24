@@ -197,7 +197,7 @@
      "team": "Le Mans FC",
      "short": "Le Mans",
      "tla": "LMF",
-     "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+     "crest": "https://crests.football-data.org/535.png",
      "played": 14,
      "won": 3,
      "drawn": 6,
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-24T11:50:10Z"
+ "updated_at": "2026-12-24T18:16:13Z"
 }

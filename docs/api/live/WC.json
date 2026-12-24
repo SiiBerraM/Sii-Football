@@ -321,7 +321,7 @@
      "position": 4,
      "team": "Curaçao",
      "short": "Curaçao",
-     "tla": "CUR",
+     "tla": "CUW",
      "crest": "https://crests.football-data.org/curacao.svg",
      "played": 3,
      "won": 0,
@@ -997,5 +997,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-24T11:50:10Z"
+ "updated_at": "2026-12-24T18:16:13Z"
 }

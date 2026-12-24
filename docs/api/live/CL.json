@@ -526,7 +526,7 @@
      "position": 35,
      "team": "Sabah FK",
      "short": "Sabah FK",
-     "tla": null,
+     "tla": "SAB",
      "crest": "https://crests.football-data.org/10233.png",
      "played": 6,
      "won": 1,
@@ -883,5 +883,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-24T11:50:10Z"
+ "updated_at": "2026-12-24T18:16:13Z"
 }
