@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-25T13:13:39Z",
+ "updated_at": "2026-12-25T14:07:40Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -17,8 +17,8 @@
    "status": "live",
    "updated_at": "2026-12-25T10:56:46Z",
    "counts": {
-    "matches": 3977,
-    "teams": 308
+    "matches": 3997,
+    "teams": 312
    },
    "endpoints": {
     "index": "/api/index.json",
@@ -64,7 +64,7 @@
    "attribution": "openfootball (not required)",
    "update": "daily 06:30 UTC",
    "status": "live",
-   "updated_at": "2026-12-24T14:10:25Z",
+   "updated_at": "2026-12-25T14:07:35Z",
    "counts": {
     "leagues": 9,
     "teams": 176,
@@ -89,11 +89,11 @@
    "attribution": "openfootball (not required)",
    "update": "daily 06:30 UTC",
    "status": "live",
-   "updated_at": "2026-12-24T14:10:29Z",
+   "updated_at": "2026-12-25T14:07:39Z",
    "counts": {
-    "leagues": 132,
-    "matches": 29462,
-    "stale_leagues": 78
+    "leagues": 159,
+    "matches": 35228,
+    "stale_leagues": 87
    },
    "endpoints": {
     "index": "/api/openfootball-world/index.json",
@@ -111,7 +111,7 @@
    "attribution": "openfootball (not required)",
    "update": "daily 06:30 UTC",
    "status": "live",
-   "updated_at": "2026-12-24T14:10:29Z",
+   "updated_at": "2026-12-25T14:07:40Z",
    "counts": {
     "teams": 48,
     "groups": 12,
@@ -235,23 +235,50 @@
   },
   {
    "region": "africa",
-   "leagues": 17,
-   "current": 11,
-   "matches": 4210,
+   "leagues": 44,
+   "current": 29,
+   "matches": 9976,
    "countries": [
     "african-football-league",
     "algeria",
+    "angola",
+    "benin",
+    "botswana",
+    "burkina-faso",
+    "burundi",
+    "cameroon",
     "champions-league",
+    "congo",
+    "djibouti",
+    "dr-congo",
     "egypt",
+    "eswatini",
+    "ethiopia",
+    "gabon",
     "ghana",
+    "guinea",
+    "guinea-bissau",
+    "ivory-coast",
     "kenya",
+    "liberia",
+    "libya",
     "malawi",
+    "mali",
+    "mauritania",
+    "mauritius",
     "morocco",
+    "mozambique",
+    "namibia",
+    "niger",
     "nigeria",
     "rwanda",
     "senegal",
+    "seychelles",
+    "somalia",
     "south-africa",
+    "sudan",
     "tanzania",
+    "tunisia",
     "uganda",
     "zambia",
     "zimbabwe"
