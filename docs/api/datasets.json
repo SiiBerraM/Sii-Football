@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-26T12:35:48Z",
+ "updated_at": "2026-12-26T13:30:48Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -17,8 +17,8 @@
    "status": "live",
    "updated_at": "2026-12-26T08:57:48Z",
    "counts": {
-    "matches": 3977,
-    "teams": 308
+    "matches": 3997,
+    "teams": 312
    },
    "endpoints": {
     "index": "/api/index.json",
@@ -64,12 +64,12 @@
    "attribution": "openfootball (not required)",
    "update": "daily 06:30 UTC",
    "status": "live",
-   "updated_at": "2026-12-25T14:07:35Z",
+   "updated_at": "2026-12-26T13:30:40Z",
    "counts": {
-    "leagues": 9,
-    "teams": 176,
-    "matches": 3296,
-    "standings": 176
+    "leagues": 8,
+    "teams": 156,
+    "matches": 2916,
+    "standings": 156
    },
    "endpoints": {
     "index": "/api/openfootball/index.json",
@@ -89,10 +89,10 @@
    "attribution": "openfootball (not required)",
    "update": "daily 06:30 UTC",
    "status": "live",
-   "updated_at": "2026-12-25T14:07:39Z",
+   "updated_at": "2026-12-26T13:30:47Z",
    "counts": {
-    "leagues": 159,
-    "matches": 35228,
+    "leagues": 163,
+    "matches": 36196,
     "stale_leagues": 87
    },
    "endpoints": {
@@ -111,7 +111,7 @@
    "attribution": "openfootball (not required)",
    "update": "daily 06:30 UTC",
    "status": "live",
-   "updated_at": "2026-12-25T14:07:40Z",
+   "updated_at": "2026-12-26T13:30:48Z",
    "counts": {
     "teams": 48,
     "groups": 12,
@@ -235,9 +235,9 @@
   },
   {
    "region": "africa",
-   "leagues": 44,
-   "current": 29,
-   "matches": 9976,
+   "leagues": 48,
+   "current": 33,
+   "matches": 10944,
    "countries": [
     "african-football-league",
     "algeria",
@@ -255,11 +255,13 @@
     "eswatini",
     "ethiopia",
     "gabon",
+    "gambia",
     "ghana",
     "guinea",
     "guinea-bissau",
     "ivory-coast",
     "kenya",
+    "lesotho",
     "liberia",
     "libya",
     "malawi",
@@ -274,10 +276,12 @@
     "rwanda",
     "senegal",
     "seychelles",
+    "sierra-leone",
     "somalia",
     "south-africa",
     "sudan",
     "tanzania",
+    "togo",
     "tunisia",
     "uganda",
     "zambia",
