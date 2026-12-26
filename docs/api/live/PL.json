@@ -317,6 +317,16 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-26T20:00:00Z",
+   "home": "Newcastle United FC",
+   "away": "Manchester City FC",
+   "home_crest": "https://crests.football-data.org/67.png",
+   "away_crest": "https://crests.football-data.org/65.png",
+   "home_score": 1,
+   "away_score": 2,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-26T17:30:00Z",
    "home": "Hull City AFC",
    "away": "Liverpool FC",
@@ -425,29 +435,9 @@
    "home_score": 2,
    "away_score": 2,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-19T17:30:00Z",
-   "home": "Liverpool FC",
-   "away": "Tottenham Hotspur FC",
-   "home_crest": "https://crests.football-data.org/64.png",
-   "away_crest": "https://crests.football-data.org/73.png",
-   "home_score": 2,
-   "away_score": 1,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-26T20:00:00Z",
-   "home": "Newcastle United FC",
-   "away": "Manchester City FC",
-   "home_crest": "https://crests.football-data.org/67.png",
-   "away_crest": "https://crests.football-data.org/65.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-27T14:00:00Z",
    "home": "Coventry City FC",
@@ -557,6 +547,16 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2026-12-30T20:15:00Z",
+   "home": "Aston Villa FC",
+   "away": "Liverpool FC",
+   "home_crest": "https://crests.football-data.org/58.png",
+   "away_crest": "https://crests.football-data.org/64.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -643,5 +643,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-26T19:37:30Z"
+ "updated_at": "2026-12-26T23:18:35Z"
 }
