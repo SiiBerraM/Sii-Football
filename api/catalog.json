@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:30:45Z",
+  "updated_at": "2026-12-26T19:37:30Z",
   "sports_count": 2,
   "sports": [
     {
@@ -14,7 +14,7 @@
           "country": "England",
           "discipline": null,
           "matches": 552,
-          "finished": 266,
+          "finished": 276,
           "upcoming": 276
         },
         {
@@ -32,8 +32,8 @@
           "country": "England",
           "discipline": null,
           "matches": 395,
-          "finished": 161,
-          "upcoming": 230
+          "finished": 166,
+          "upcoming": 229
         },
         {
           "id": "football:serie-a",
