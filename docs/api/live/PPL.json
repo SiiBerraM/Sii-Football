@@ -409,16 +409,6 @@
  ],
  "upcoming": [
   {
-   "date_utc": "2026-12-27T15:30:00Z",
-   "home": "CD Santa Clara",
-   "away": "CF Estrela da Amadora",
-   "home_crest": "https://crests.football-data.org/5530.png",
-   "away_crest": "https://crests.football-data.org/9136.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
    "date_utc": "2026-12-28T18:00:00Z",
    "home": "CS Marítimo",
    "away": "Sporting Clube de Braga",
@@ -527,6 +517,16 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-10T00:00:00Z",
+   "home": "Rio Ave FC",
+   "away": "Moreirense FC",
+   "home_crest": "https://crests.football-data.org/496.png",
+   "away_crest": "https://crests.football-data.org/583.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-27T09:44:10Z"
+ "updated_at": "2026-12-27T16:47:11Z"
 }
