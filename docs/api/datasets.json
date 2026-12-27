@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-27T12:48:51Z",
+ "updated_at": "2026-12-27T13:44:05Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -17,8 +17,8 @@
    "status": "live",
    "updated_at": "2026-12-27T09:44:10Z",
    "counts": {
-    "matches": 3977,
-    "teams": 308
+    "matches": 3997,
+    "teams": 312
    },
    "endpoints": {
     "index": "/api/index.json",
@@ -64,12 +64,12 @@
    "attribution": "openfootball (not required)",
    "update": "daily 06:30 UTC",
    "status": "live",
-   "updated_at": "2026-12-26T13:30:40Z",
+   "updated_at": "2026-12-27T13:44:01Z",
    "counts": {
-    "leagues": 8,
-    "teams": 156,
-    "matches": 2916,
-    "standings": 156
+    "leagues": 9,
+    "teams": 176,
+    "matches": 3296,
+    "standings": 176
    },
    "endpoints": {
     "index": "/api/openfootball/index.json",
@@ -89,11 +89,11 @@
    "attribution": "openfootball (not required)",
    "update": "daily 06:30 UTC",
    "status": "live",
-   "updated_at": "2026-12-26T13:30:47Z",
+   "updated_at": "2026-12-27T13:44:04Z",
    "counts": {
     "leagues": 163,
-    "matches": 36196,
-    "stale_leagues": 87
+    "matches": 36203,
+    "stale_leagues": 85
    },
    "endpoints": {
     "index": "/api/openfootball-world/index.json",
@@ -111,7 +111,7 @@
    "attribution": "openfootball (not required)",
    "update": "daily 06:30 UTC",
    "status": "live",
-   "updated_at": "2026-12-26T13:30:48Z",
+   "updated_at": "2026-12-27T13:44:05Z",
    "counts": {
     "teams": 48,
     "groups": 12,
@@ -236,8 +236,8 @@
   {
    "region": "africa",
    "leagues": 48,
-   "current": 33,
-   "matches": 10944,
+   "current": 35,
+   "matches": 10951,
    "countries": [
     "african-football-league",
     "algeria",
