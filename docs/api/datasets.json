@@ -2,7 +2,7 @@
  "name": "Sii-Football Data Library",
  "version": 1,
  "base_url": "https://siiberram.github.io/Sii-Football",
- "updated_at": "2026-12-28T05:07:15Z",
+ "updated_at": "2026-12-28T14:13:36Z",
  "page": "https://siiberram.github.io/Sii-Football/datasets.html",
  "datasets": [
   {
@@ -15,7 +15,7 @@
    "attribution": "Sii-Football; match data and crests by football-data.org",
    "update": "automatic (every 30 min / 6 h)",
    "status": "live",
-   "updated_at": "2026-12-28T01:28:44Z",
+   "updated_at": "2026-12-28T08:37:30Z",
    "counts": {
     "matches": 3977,
     "teams": 308
@@ -156,7 +156,7 @@
    "attribution": "Names: Wikidata; flags: flagcdn.com; crests: football-data.org",
    "update": "weekly",
    "status": "live",
-   "updated_at": "2026-12-17T22:11:25Z",
+   "updated_at": "2026-12-28T14:12:40Z",
    "counts": {
     "countries": 259,
     "lookup_keys": 1371,

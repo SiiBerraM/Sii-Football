@@ -9,7 +9,7 @@
   "Q182994": "https://crests.football-data.org/PPL.png"
  },
  "project": "Sii-Football",
- "updated_at": "2026-12-21T14:08:58Z",
+ "updated_at": "2026-12-28T14:13:31Z",
  "attribution": "Leagues, clubs and crests: football-data.org. Names: Wikidata (CC0).",
  "policy": "Only verified data. No logo is shown unless the provider supplies it for that exact team.",
  "countries": {
@@ -1283,6 +1283,163 @@
        "es": "Villarreal Club de Fútbol"
       },
       "crest": "https://crests.football-data.org/94.png"
+     }
+    ]
+   },
+   {
+    "code": "hl121626",
+    "wikidata": null,
+    "name": "Liga F",
+    "names": {
+     "en": "Liga F"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h1621939",
+      "name": "Athletic Club Women",
+      "short": null,
+      "names": {
+       "en": "Athletic Club Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1621939.png"
+     },
+     {
+      "id": "h1626194",
+      "name": "Atlético Madrid Women",
+      "short": null,
+      "names": {
+       "en": "Atlético Madrid Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1626194.png"
+     },
+     {
+      "id": "h1633002",
+      "name": "Barcelona Women",
+      "short": null,
+      "names": {
+       "en": "Barcelona Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1633002.png"
+     },
+     {
+      "id": "h14610752",
+      "name": "Deportivo Alavés Women",
+      "short": null,
+      "names": {
+       "en": "Deportivo Alavés Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/14610752.png"
+     },
+     {
+      "id": "h5426760",
+      "name": "Deportivo de La Coruña Women",
+      "short": null,
+      "names": {
+       "en": "Deportivo de La Coruña Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/5426760.png"
+     },
+     {
+      "id": "h1637257",
+      "name": "Edf Logroño Women",
+      "short": null,
+      "names": {
+       "en": "Edf Logroño Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1637257.png"
+     },
+     {
+      "id": "h12957259",
+      "name": "Eibar Women",
+      "short": null,
+      "names": {
+       "en": "Eibar Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/12957259.png"
+     },
+     {
+      "id": "h1633853",
+      "name": "Espanyol Women",
+      "short": null,
+      "names": {
+       "en": "Espanyol Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1633853.png"
+     },
+     {
+      "id": "h18738102",
+      "name": "Granada Women",
+      "short": null,
+      "names": {
+       "en": "Granada Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/18738102.png"
+     },
+     {
+      "id": "h1628747",
+      "name": "Granadilla Tenerife Women",
+      "short": null,
+      "names": {
+       "en": "Granadilla Tenerife Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1628747.png"
+     },
+     {
+      "id": "h16932280",
+      "name": "Levante Las Planas Women",
+      "short": null,
+      "names": {
+       "en": "Levante Las Planas Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/16932280.png"
+     },
+     {
+      "id": "h1635555",
+      "name": "Madrid CFF Women",
+      "short": null,
+      "names": {
+       "en": "Madrid CFF Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1635555.png"
+     },
+     {
+      "id": "h12956408",
+      "name": "Real Madrid Women",
+      "short": null,
+      "names": {
+       "en": "Real Madrid Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/12956408.png"
+     },
+     {
+      "id": "h1627896",
+      "name": "Real Sociedad Women",
+      "short": null,
+      "names": {
+       "en": "Real Sociedad Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1627896.png"
+     },
+     {
+      "id": "h1634704",
+      "name": "Sevilla FC Women",
+      "short": null,
+      "names": {
+       "en": "Sevilla FC Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1634704.png"
+     },
+     {
+      "id": "h1625343",
+      "name": "Valencia Women",
+      "short": null,
+      "names": {
+       "en": "Valencia Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1625343.png"
      }
     ]
    },
@@ -2752,6 +2909,127 @@
        "en": "Sochaux"
       },
       "crest": "https://highlightly.net/soccer/images/teams/98649.png"
+     }
+    ]
+   },
+   {
+    "code": "hl55248",
+    "wikidata": null,
+    "name": "Première Ligue",
+    "names": {
+     "en": "Première Ligue"
+    },
+    "emblem": null,
+    "season": "2026",
+    "source": "highlightly",
+    "teams": [
+     {
+      "id": "h1427911",
+      "name": "FC Fleury 91 Women",
+      "short": null,
+      "names": {
+       "en": "FC Fleury 91 Women"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/b6hmjd1752323430.png"
+     },
+     {
+      "id": "h11919890",
+      "name": "Le Havre Women",
+      "short": null,
+      "names": {
+       "en": "Le Havre Women"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/x3xlez1659884978.png"
+     },
+     {
+      "id": "h22325918",
+      "name": "Lens Women",
+      "short": null,
+      "names": {
+       "en": "Lens Women"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/0o3o1h1754327025.png"
+     },
+     {
+      "id": "h1425358",
+      "name": "Lyon Women",
+      "short": null,
+      "names": {
+       "en": "Lyon Women"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/oh4pw11747937818.png"
+     },
+     {
+      "id": "h1424507",
+      "name": "Marseille Women",
+      "short": null,
+      "names": {
+       "en": "Marseille Women"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/c6bazh1779212287.png"
+     },
+     {
+      "id": "h1426209",
+      "name": "Montpellier Women",
+      "short": null,
+      "names": {
+       "en": "Montpellier Women"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/0p7znr1791602175.png"
+     },
+     {
+      "id": "h20861347",
+      "name": "Nantes Women",
+      "short": null,
+      "names": {
+       "en": "Nantes Women"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/hu5rwm1721372923.png"
+     },
+     {
+      "id": "h1427060",
+      "name": "Paris FC Women",
+      "short": null,
+      "names": {
+       "en": "Paris FC Women"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/z8s5ow1629235128.png"
+     },
+     {
+      "id": "h1419401",
+      "name": "Paris Saint-Germain Women",
+      "short": null,
+      "names": {
+       "en": "Paris Saint-Germain Women"
+      },
+      "crest": "https://highlightly.net/soccer/images/teams/1419401.png"
+     },
+     {
+      "id": "h23770916",
+      "name": "Saint-malo Women",
+      "short": null,
+      "names": {
+       "en": "Saint-malo Women"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/vw7pnv1677555871.png"
+     },
+     {
+      "id": "h20862198",
+      "name": "Strasbourg Women",
+      "short": null,
+      "names": {
+       "en": "Strasbourg Women"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/hk6rfv1766625500.png"
+     },
+     {
+      "id": "h23771767",
+      "name": "Toulouse Women",
+      "short": null,
+      "names": {
+       "en": "Toulouse Women"
+      },
+      "crest": "https://r2.thesportsdb.com/images/media/team/badge/17eqox1688449282.png"
      }
     ]
    }
