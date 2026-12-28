@@ -287,16 +287,6 @@
  ],
  "recent": [
   {
-   "date_utc": "2026-12-27T15:30:00Z",
-   "home": "CD Santa Clara",
-   "away": "CF Estrela da Amadora",
-   "home_crest": "https://crests.football-data.org/5530.png",
-   "away_crest": "https://crests.football-data.org/9136.png",
-   "home_score": 4,
-   "away_score": 0,
-   "status": "finished"
-  },
-  {
    "date_utc": "2026-12-22T20:45:00Z",
    "home": "Sporting Clube de Portugal",
    "away": "GD Estoril Praia",
@@ -405,9 +395,29 @@
    "home_score": 3,
    "away_score": 2,
    "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-13T18:00:00Z",
+   "home": "Vitória SC",
+   "away": "FC Alverca",
+   "home_crest": "https://crests.football-data.org/5543.png",
+   "away_crest": "https://crests.football-data.org/7822.png",
+   "home_score": 2,
+   "away_score": 1,
+   "status": "finished"
   }
  ],
  "upcoming": [
+  {
+   "date_utc": "2026-12-27T15:30:00Z",
+   "home": "CD Santa Clara",
+   "away": "CF Estrela da Amadora",
+   "home_crest": "https://crests.football-data.org/5530.png",
+   "away_crest": "https://crests.football-data.org/9136.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
   {
    "date_utc": "2026-12-28T18:00:00Z",
    "home": "CS Marítimo",
@@ -517,16 +527,6 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
-  },
-  {
-   "date_utc": "2027-01-10T00:00:00Z",
-   "home": "Rio Ave FC",
-   "away": "Moreirense FC",
-   "home_crest": "https://crests.football-data.org/496.png",
-   "away_crest": "https://crests.football-data.org/583.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-27T21:14:48Z"
+ "updated_at": "2026-12-28T01:28:44Z"
 }
