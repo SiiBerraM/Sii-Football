@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T10:20:30Z",
+  "updated_at": "2026-12-29T18:18:43Z",
   "sports_count": 2,
   "sports": [
     {
       "id": "football",
       "name": "Football",
       "competitions_count": 12,
-      "matches_count": 3712,
+      "matches_count": 3718,
       "competitions": [
         {
           "id": "football:championship",
@@ -15,16 +15,16 @@
           "discipline": null,
           "matches": 552,
           "finished": 276,
-          "upcoming": 276
+          "upcoming": 275
         },
         {
           "id": "football:la-liga",
           "name": "La Liga",
           "country": "Spain",
           "discipline": null,
-          "matches": 395,
+          "matches": 401,
           "finished": 172,
-          "upcoming": 223
+          "upcoming": 229
         },
         {
           "id": "football:premier-league",

@@ -7,7 +7,7 @@
   "start": "2026-08-08",
   "end": "2027-05-16"
  },
- "matches_played_by_leaders": 15,
+ "matches_played_by_leaders": 16,
  "tables": [
   {
    "group": null,
@@ -18,14 +18,14 @@
      "short": "Porto",
      "tla": "FCP",
      "crest": "https://crests.football-data.org/503.png",
-     "played": 15,
-     "won": 14,
+     "played": 16,
+     "won": 15,
      "drawn": 1,
      "lost": 0,
-     "gf": 38,
-     "ga": 12,
-     "gd": 26,
-     "points": 43
+     "gf": 41,
+     "ga": 13,
+     "gd": 28,
+     "points": 46
     },
     {
      "position": 2,
@@ -63,14 +63,14 @@
      "short": "Santa Clara",
      "tla": "CD ",
      "crest": "https://crests.football-data.org/5530.png",
-     "played": 15,
-     "won": 7,
+     "played": 16,
+     "won": 8,
      "drawn": 5,
      "lost": 3,
-     "gf": 21,
+     "gf": 25,
      "ga": 13,
-     "gd": 8,
-     "points": 26
+     "gd": 12,
+     "points": 29
     },
     {
      "position": 5,
@@ -78,14 +78,14 @@
      "short": "Braga",
      "tla": "SCB",
      "crest": "https://crests.football-data.org/5613.png",
-     "played": 15,
-     "won": 7,
+     "played": 16,
+     "won": 8,
      "drawn": 3,
      "lost": 5,
-     "gf": 22,
+     "gf": 24,
      "ga": 19,
-     "gd": 3,
-     "points": 24
+     "gd": 5,
+     "points": 27
     },
     {
      "position": 6,
@@ -93,14 +93,14 @@
      "short": "Gil Vicente",
      "tla": "GIL",
      "crest": "https://crests.football-data.org/5533.png",
-     "played": 15,
+     "played": 16,
      "won": 7,
-     "drawn": 3,
+     "drawn": 4,
      "lost": 5,
-     "gf": 15,
-     "ga": 14,
+     "gf": 16,
+     "ga": 15,
      "gd": 1,
-     "points": 24
+     "points": 25
     },
     {
      "position": 7,
@@ -108,14 +108,14 @@
      "short": "Arouca",
      "tla": "FCA",
      "crest": "https://crests.football-data.org/712.png",
-     "played": 15,
+     "played": 16,
      "won": 6,
-     "drawn": 5,
+     "drawn": 6,
      "lost": 4,
-     "gf": 17,
-     "ga": 13,
+     "gf": 18,
+     "ga": 14,
      "gd": 4,
-     "points": 23
+     "points": 24
     },
     {
      "position": 8,
@@ -168,13 +168,13 @@
      "short": "CD Nacional",
      "tla": "CDN",
      "crest": "https://crests.football-data.org/5529.png",
-     "played": 15,
+     "played": 16,
      "won": 5,
      "drawn": 2,
-     "lost": 8,
-     "gf": 15,
-     "ga": 25,
-     "gd": -10,
+     "lost": 9,
+     "gf": 16,
+     "ga": 28,
+     "gd": -12,
      "points": 17
     },
     {
@@ -213,13 +213,13 @@
      "short": "Amadora",
      "tla": "AMA",
      "crest": "https://crests.football-data.org/9136.png",
-     "played": 15,
+     "played": 16,
      "won": 3,
      "drawn": 6,
-     "lost": 6,
+     "lost": 7,
      "gf": 22,
-     "ga": 27,
-     "gd": -5,
+     "ga": 31,
+     "gd": -9,
      "points": 15
     },
     {
@@ -258,13 +258,13 @@
      "short": "Marítimo",
      "tla": "CSM",
      "crest": "https://crests.football-data.org/5575.png",
-     "played": 14,
+     "played": 15,
      "won": 2,
      "drawn": 3,
-     "lost": 9,
+     "lost": 10,
      "gf": 14,
-     "ga": 29,
-     "gd": -15,
+     "ga": 31,
+     "gd": -17,
      "points": 9
     },
     {
@@ -539,6 +539,14 @@
    "played": 15
   },
   {
+   "player": "Borja Sainz",
+   "team": "Porto",
+   "crest": "https://crests.football-data.org/503.png",
+   "goals": 9,
+   "assists": 2,
+   "played": 16
+  },
+  {
    "player": "Luis Suárez",
    "team": "Sporting CP",
    "crest": "https://crests.football-data.org/498.png",
@@ -552,15 +560,15 @@
    "crest": "https://crests.football-data.org/5531.png",
    "goals": 8,
    "assists": null,
-   "played": 15
+   "played": 16
   },
   {
    "player": "Barbero",
    "team": "Arouca",
    "crest": "https://crests.football-data.org/712.png",
    "goals": 8,
-   "assists": null,
-   "played": 15
+   "assists": 1,
+   "played": 16
   },
   {
    "player": "Gianluca Prestianni",
@@ -571,20 +579,12 @@
    "played": 15
   },
   {
-   "player": "Borja Sainz",
-   "team": "Porto",
-   "crest": "https://crests.football-data.org/503.png",
-   "goals": 8,
-   "assists": 2,
-   "played": 15
-  },
-  {
    "player": "Gabriel Veiga",
    "team": "Porto",
    "crest": "https://crests.football-data.org/503.png",
    "goals": 7,
-   "assists": 5,
-   "played": 15
+   "assists": 7,
+   "played": 16
   },
   {
    "player": "Pau Victor Delgado",
@@ -592,7 +592,7 @@
    "crest": "https://crests.football-data.org/5613.png",
    "goals": 7,
    "assists": 2,
-   "played": 15
+   "played": 16
   },
   {
    "player": "Rodrigo Zalazar",
@@ -608,10 +608,10 @@
    "crest": "https://crests.football-data.org/9136.png",
    "goals": 6,
    "assists": 1,
-   "played": 15
+   "played": 16
   }
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-29T10:20:30Z"
+ "updated_at": "2026-12-29T18:18:43Z"
 }
