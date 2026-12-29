@@ -287,6 +287,26 @@
  ],
  "recent": [
   {
+   "date_utc": "2026-12-29T20:45:00Z",
+   "home": "Sport Lisboa e Benfica",
+   "away": "Sporting Clube de Portugal",
+   "home_crest": "https://crests.football-data.org/1903.png",
+   "away_crest": "https://crests.football-data.org/498.png",
+   "home_score": 3,
+   "away_score": 1,
+   "status": "finished"
+  },
+  {
+   "date_utc": "2026-12-29T18:45:00Z",
+   "home": "Casa Pia AC",
+   "away": "FC Famalicão",
+   "home_crest": "https://crests.football-data.org/6618.png",
+   "away_crest": "https://crests.football-data.org/5531.png",
+   "home_score": 2,
+   "away_score": 2,
+   "status": "finished"
+  },
+  {
    "date_utc": "2026-12-28T20:45:00Z",
    "home": "FC Porto",
    "away": "CD Nacional",
@@ -385,49 +405,9 @@
    "home_score": 1,
    "away_score": 1,
    "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-20T15:30:00Z",
-   "home": "CD Nacional",
-   "away": "Moreirense FC",
-   "home_crest": "https://crests.football-data.org/5529.png",
-   "away_crest": "https://crests.football-data.org/583.png",
-   "home_score": 1,
-   "away_score": 1,
-   "status": "finished"
-  },
-  {
-   "date_utc": "2026-12-19T20:30:00Z",
-   "home": "FC Arouca",
-   "away": "Casa Pia AC",
-   "home_crest": "https://crests.football-data.org/712.png",
-   "away_crest": "https://crests.football-data.org/6618.png",
-   "home_score": 1,
-   "away_score": 1,
-   "status": "finished"
   }
  ],
  "upcoming": [
-  {
-   "date_utc": "2026-12-29T18:45:00Z",
-   "home": "Casa Pia AC",
-   "away": "FC Famalicão",
-   "home_crest": "https://crests.football-data.org/6618.png",
-   "away_crest": "https://crests.football-data.org/5531.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
-  {
-   "date_utc": "2026-12-29T20:45:00Z",
-   "home": "Sport Lisboa e Benfica",
-   "away": "Sporting Clube de Portugal",
-   "home_crest": "https://crests.football-data.org/1903.png",
-   "away_crest": "https://crests.football-data.org/498.png",
-   "home_score": null,
-   "away_score": null,
-   "status": "scheduled"
-  },
   {
    "date_utc": "2026-12-30T20:15:00Z",
    "home": "GD Estoril Praia",
@@ -527,6 +507,26 @@
    "home_score": null,
    "away_score": null,
    "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-10T20:30:00Z",
+   "home": "Sporting Clube de Braga",
+   "away": "FC Porto",
+   "home_crest": "https://crests.football-data.org/5613.png",
+   "away_crest": "https://crests.football-data.org/503.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-11T18:45:00Z",
+   "home": "FC Famalicão",
+   "away": "Vitória SC",
+   "home_crest": "https://crests.football-data.org/5531.png",
+   "away_crest": "https://crests.football-data.org/5543.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
   }
  ],
  "scorers": [
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-29T18:18:43Z"
+ "updated_at": "2026-12-29T23:51:25Z"
 }
