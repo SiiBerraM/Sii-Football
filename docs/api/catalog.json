@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:40:53Z",
+  "updated_at": "2026-12-29T02:45:00Z",
   "sports_count": 2,
   "sports": [
     {
@@ -77,8 +77,8 @@
           "country": "Portugal",
           "discipline": null,
           "matches": 306,
-          "finished": 135,
-          "upcoming": 169
+          "finished": 138,
+          "upcoming": 168
         },
         {
           "id": "football:ligue-1",
