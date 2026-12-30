@@ -33,14 +33,14 @@
      "short": "SL Benfica",
      "tla": "BEN",
      "crest": "https://crests.football-data.org/1903.png",
-     "played": 15,
-     "won": 13,
+     "played": 16,
+     "won": 14,
      "drawn": 1,
      "lost": 1,
-     "gf": 46,
-     "ga": 14,
-     "gd": 32,
-     "points": 40
+     "gf": 49,
+     "ga": 15,
+     "gd": 34,
+     "points": 43
     },
     {
      "position": 3,
@@ -48,13 +48,13 @@
      "short": "Sporting CP",
      "tla": "SPO",
      "crest": "https://crests.football-data.org/498.png",
-     "played": 15,
+     "played": 16,
      "won": 10,
      "drawn": 3,
-     "lost": 2,
-     "gf": 34,
-     "ga": 16,
-     "gd": 18,
+     "lost": 3,
+     "gf": 35,
+     "ga": 19,
+     "gd": 16,
      "points": 33
     },
     {
@@ -153,14 +153,14 @@
      "short": "Famalicão",
      "tla": "FAM",
      "crest": "https://crests.football-data.org/5531.png",
-     "played": 15,
+     "played": 16,
      "won": 4,
-     "drawn": 5,
+     "drawn": 6,
      "lost": 6,
-     "gf": 23,
-     "ga": 25,
+     "gf": 25,
+     "ga": 27,
      "gd": -2,
-     "points": 17
+     "points": 18
     },
     {
      "position": 11,
@@ -224,6 +224,21 @@
     },
     {
      "position": 15,
+     "team": "Casa Pia AC",
+     "short": "Casa Pia",
+     "tla": "CAS",
+     "crest": "https://crests.football-data.org/6618.png",
+     "played": 16,
+     "won": 2,
+     "drawn": 6,
+     "lost": 8,
+     "gf": 12,
+     "ga": 27,
+     "gd": -15,
+     "points": 12
+    },
+    {
+     "position": 16,
      "team": "Rio Ave FC",
      "short": "Rio Ave",
      "tla": "RIO",
@@ -236,21 +251,6 @@
      "ga": 32,
      "gd": -17,
      "points": 12
-    },
-    {
-     "position": 16,
-     "team": "Casa Pia AC",
-     "short": "Casa Pia",
-     "tla": "CAS",
-     "crest": "https://crests.football-data.org/6618.png",
-     "played": 15,
-     "won": 2,
-     "drawn": 5,
-     "lost": 8,
-     "gf": 10,
-     "ga": 25,
-     "gd": -15,
-     "points": 11
     },
     {
      "position": 17,
@@ -534,9 +534,25 @@
    "player": "Vangelis Pavlidis",
    "team": "SL Benfica",
    "crest": "https://crests.football-data.org/1903.png",
-   "goals": 18,
+   "goals": 19,
    "assists": 5,
-   "played": 15
+   "played": 16
+  },
+  {
+   "player": "Georgios Koutsias",
+   "team": "Famalicão",
+   "crest": "https://crests.football-data.org/5531.png",
+   "goals": 9,
+   "assists": 1,
+   "played": 16
+  },
+  {
+   "player": "Gianluca Prestianni",
+   "team": "SL Benfica",
+   "crest": "https://crests.football-data.org/1903.png",
+   "goals": 9,
+   "assists": 5,
+   "played": 16
   },
   {
    "player": "Borja Sainz",
@@ -552,14 +568,6 @@
    "crest": "https://crests.football-data.org/498.png",
    "goals": 9,
    "assists": 2,
-   "played": 15
-  },
-  {
-   "player": "Georgios Koutsias",
-   "team": "Famalicão",
-   "crest": "https://crests.football-data.org/5531.png",
-   "goals": 8,
-   "assists": null,
    "played": 16
   },
   {
@@ -571,12 +579,12 @@
    "played": 16
   },
   {
-   "player": "Gianluca Prestianni",
-   "team": "SL Benfica",
-   "crest": "https://crests.football-data.org/1903.png",
-   "goals": 8,
-   "assists": 4,
-   "played": 15
+   "player": "Rodrigo Zalazar",
+   "team": "Sporting CP",
+   "crest": "https://crests.football-data.org/498.png",
+   "goals": 7,
+   "assists": 2,
+   "played": 14
   },
   {
    "player": "Gabriel Veiga",
@@ -595,14 +603,6 @@
    "played": 16
   },
   {
-   "player": "Rodrigo Zalazar",
-   "team": "Sporting CP",
-   "crest": "https://crests.football-data.org/498.png",
-   "goals": 6,
-   "assists": 2,
-   "played": 13
-  },
-  {
    "player": "Leandro Antonetti",
    "team": "Amadora",
    "crest": "https://crests.football-data.org/9136.png",
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2026-12-30T04:28:24Z"
+ "updated_at": "2026-12-30T12:14:06Z"
 }

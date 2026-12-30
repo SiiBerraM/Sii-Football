@@ -1,8 +1,8 @@
 {
  "name": "Sii-Football live leagues",
  "source": "football-data.org",
- "updated_at": "2026-12-30T04:28:24Z",
- "count": 10,
+ "updated_at": "2026-12-30T12:14:06Z",
+ "count": 11,
  "leagues": [
   {
    "code": "PL",
@@ -15,6 +15,18 @@
    },
    "teams": 20,
    "file": "/api/live/PL.json"
+  },
+  {
+   "code": "ELC",
+   "name": "Championship",
+   "name_ar": "تشامبيونشيب الإنجليزي",
+   "country": "England",
+   "season": {
+    "start": "2026-08-14",
+    "end": "2027-05-01"
+   },
+   "teams": 24,
+   "file": "/api/live/ELC.json"
   },
   {
    "code": "PD",
@@ -109,7 +121,7 @@
     "start": "2026-09-08",
     "end": "2027-01-27"
    },
-   "teams": 0,
+   "teams": 36,
    "file": "/api/live/CL.json"
   },
   {
