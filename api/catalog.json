@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:14:05Z",
+  "updated_at": "2026-12-30T19:50:22Z",
   "sports_count": 2,
   "sports": [
     {
@@ -33,7 +33,7 @@
           "discipline": null,
           "matches": 395,
           "finished": 173,
-          "upcoming": 222
+          "upcoming": 217
         },
         {
           "id": "football:serie-a",
