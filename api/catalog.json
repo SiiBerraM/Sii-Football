@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T15:56:11Z",
+  "updated_at": "2026-12-31T21:41:57Z",
   "sports_count": 2,
   "sports": [
     {
       "id": "football",
       "name": "Football",
       "competitions_count": 12,
-      "matches_count": 3718,
+      "matches_count": 3721,
       "competitions": [
         {
           "id": "football:championship",
@@ -76,9 +76,9 @@
           "name": "Primeira Liga",
           "country": "Portugal",
           "discipline": null,
-          "matches": 306,
+          "matches": 309,
           "finished": 141,
-          "upcoming": 165
+          "upcoming": 168
         },
         {
           "id": "football:ligue-1",
