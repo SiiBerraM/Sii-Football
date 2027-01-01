@@ -5224,7 +5224,7 @@
     "res": null
   },
   "team|Soccer|1fckoln": {
-    "t": 1796176111.4860559,
+    "t": 1798782275.8021357,
     "res": {
       "name": "Köln",
       "sport": "Soccer",
@@ -5236,7 +5236,7 @@
     }
   },
   "team|Soccer|1fcunionberlin": {
-    "t": 1796176115.6602626,
+    "t": 1798782280.009919,
     "res": {
       "name": "Union Berlin",
       "sport": "Soccer",
@@ -5296,7 +5296,7 @@
     }
   },
   "team|Soccer|acmilan": {
-    "t": 1796176275.0950596,
+    "t": 1798782284.2256205,
     "res": {
       "name": "AC Milan",
       "sport": "Soccer",
@@ -5308,7 +5308,7 @@
     }
   },
   "team|Soccer|acmonza": {
-    "t": 1796176279.260221,
+    "t": 1798782418.505031,
     "res": {
       "name": "Monza",
       "sport": "Soccer",
@@ -5332,7 +5332,7 @@
     "res": null
   },
   "team|Soccer|adodenhaag": {
-    "t": 1796176295.9081979,
+    "t": 1798782422.714108,
     "res": {
       "name": "ADO Den Haag",
       "sport": "Soccer",
@@ -5392,12 +5392,12 @@
     "res": null
   },
   "team|Soccer|ajauxerre": {
-    "t": 1796176463.3576086,
+    "t": 1798782426.931638,
     "res": {
       "name": "Auxerre",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/lzdtbf1658753355.png",
-      "logo": "https://r2.thesportsdb.com/images/media/team/logo/epb8c41680949048.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/5ttqdl1798035605.png",
       "country": "France",
       "tsdb_id": "134788",
       "match": "alias"
@@ -5432,7 +5432,7 @@
     "res": null
   },
   "team|Soccer|asroma": {
-    "t": 1796176618.4504561,
+    "t": 1798782431.1448474,
     "res": {
       "name": "Roma",
       "sport": "Soccer",
@@ -5860,7 +5860,7 @@
     "res": null
   },
   "team|Soccer|albania": {
-    "t": 1796177279.9899883,
+    "t": 1798782435.3367298,
     "res": {
       "name": "Albania",
       "sport": "Soccer",
@@ -5876,7 +5876,7 @@
     "res": null
   },
   "team|Soccer|algeria": {
-    "t": 1796177288.403622,
+    "t": 1798782439.519705,
     "res": {
       "name": "Algeria",
       "sport": "Soccer",
@@ -6136,7 +6136,7 @@
     }
   },
   "team|Soccer|astonvillafc": {
-    "t": 1796177532.5155358,
+    "t": 1798782443.7468522,
     "res": {
       "name": "Aston Villa",
       "sport": "Soccer",
@@ -6148,7 +6148,7 @@
     }
   },
   "team|Soccer|atalantabc": {
-    "t": 1796177536.6915162,
+    "t": 1798782447.9605005,
     "res": {
       "name": "Atalanta",
       "sport": "Soccer",
@@ -6228,7 +6228,7 @@
     }
   },
   "team|Soccer|austria": {
-    "t": 1796177700.5908518,
+    "t": 1798782452.1661215,
     "res": {
       "name": "Austria",
       "sport": "Soccer",
@@ -6396,7 +6396,7 @@
     }
   },
   "team|Soccer|bayer04leverkusen": {
-    "t": 1796177906.0705779,
+    "t": 1798782456.3798509,
     "res": {
       "name": "Bayer Leverkusen",
       "sport": "Soccer",
@@ -6428,7 +6428,7 @@
     "res": null
   },
   "team|Soccer|belgium": {
-    "t": 1796177922.9696457,
+    "t": 1798782460.5831578,
     "res": {
       "name": "Belgium",
       "sport": "Soccer",
@@ -6540,7 +6540,7 @@
     }
   },
   "team|Soccer|bolognafc1909": {
-    "t": 1796178103.6511831,
+    "t": 1798782594.8851376,
     "res": {
       "name": "Bologna",
       "sport": "Soccer",
@@ -6592,7 +6592,7 @@
     }
   },
   "team|Soccer|borussiadortmund": {
-    "t": 1796178124.6744025,
+    "t": 1798782598.9191291,
     "res": {
       "name": "Borussia Dortmund",
       "sport": "Soccer",
@@ -6604,7 +6604,7 @@
     }
   },
   "team|Soccer|borussiamonchengladbach": {
-    "t": 1796178128.8905485,
+    "t": 1798782603.1122394,
     "res": {
       "name": "Borussia Mönchengladbach",
       "sport": "Soccer",
@@ -6652,7 +6652,7 @@
     }
   },
   "team|Soccer|brentfordfc": {
-    "t": 1796178284.2048545,
+    "t": 1798782607.3296342,
     "res": {
       "name": "Brentford",
       "sport": "Soccer",
@@ -6692,7 +6692,7 @@
     }
   },
   "team|Soccer|burnleyfc": {
-    "t": 1796178309.6436446,
+    "t": 1798782611.5385695,
     "res": {
       "name": "Burnley",
       "sport": "Soccer",
@@ -6708,7 +6708,7 @@
     "res": null
   },
   "team|Soccer|caosasuna": {
-    "t": 1796178318.0150847,
+    "t": 1798782615.7584481,
     "res": {
       "name": "Osasuna",
       "sport": "Soccer",
@@ -6804,7 +6804,7 @@
     }
   },
   "team|Soccer|cagliaricalcio": {
-    "t": 1796178514.674329,
+    "t": 1798782619.9843075,
     "res": {
       "name": "Cagliari",
       "sport": "Soccer",
@@ -7004,7 +7004,7 @@
     }
   },
   "team|Soccer|chababmohammedia": {
-    "t": 1796178798.8378408,
+    "t": 1798782246.2671626,
     "res": {
       "name": "Chabab Mohammédia",
       "sport": "Soccer",
@@ -7036,7 +7036,7 @@
     }
   },
   "team|Soccer|chelseafc": {
-    "t": 1796178815.7245865,
+    "t": 1798782624.2004333,
     "res": {
       "name": "Chelsea",
       "sport": "Soccer",
@@ -7080,7 +7080,7 @@
     }
   },
   "team|Soccer|clubatleticodemadrid": {
-    "t": 1796178966.889525,
+    "t": 1798782628.4200106,
     "res": {
       "name": "Atlético Madrid",
       "sport": "Soccer",
@@ -7112,7 +7112,7 @@
     "res": null
   },
   "team|Soccer|clubedoremo": {
-    "t": 1796178983.769254,
+    "t": 1798782632.6239226,
     "res": {
       "name": "Remo",
       "sport": "Soccer",
@@ -7224,7 +7224,7 @@
     }
   },
   "team|Soccer|croatia": {
-    "t": 1796179172.911031,
+    "t": 1798782636.8351214,
     "res": {
       "name": "Croatia",
       "sport": "Soccer",
@@ -7280,7 +7280,7 @@
     }
   },
   "team|Soccer|curacao": {
-    "t": 1796179328.329749,
+    "t": 1798782641.032207,
     "res": {
       "name": "Curaçao",
       "sport": "Soccer",
@@ -7360,7 +7360,7 @@
     }
   },
   "team|Soccer|denmark": {
-    "t": 1796179362.100125,
+    "t": 1798782271.5749743,
     "res": {
       "name": "Denmark",
       "sport": "Soccer",
@@ -7388,7 +7388,7 @@
     "res": null
   },
   "team|Soccer|deportivoalaves": {
-    "t": 1796179504.9017959,
+    "t": 1798782250.4763432,
     "res": {
       "name": "Deportivo Alavés",
       "sport": "Soccer",
@@ -7600,7 +7600,7 @@
     "res": null
   },
   "team|Soccer|ecuador": {
-    "t": 1796179879.4895632,
+    "t": 1798782775.2991276,
     "res": {
       "name": "Ecuador",
       "sport": "Soccer",
@@ -7628,12 +7628,12 @@
     }
   },
   "team|Soccer|eintrachtfrankfurt": {
-    "t": 1796179892.1129,
+    "t": 1798782779.485583,
     "res": {
       "name": "Eintracht Frankfurt",
       "sport": "Soccer",
       "badge": "https://r2.thesportsdb.com/images/media/team/badge/rurwpy1473453269.png",
-      "logo": "https://r2.thesportsdb.com/images/media/team/logo/jp4d3k1540544782.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/q8cjar1798714843.png",
       "country": "Germany",
       "tsdb_id": "133814",
       "match": "exact"
@@ -7648,7 +7648,7 @@
     "res": null
   },
   "team|Soccer|elchecf": {
-    "t": 1796180034.8758864,
+    "t": 1798782783.7035453,
     "res": {
       "name": "Elche",
       "sport": "Soccer",
@@ -7844,7 +7844,7 @@
     "res": null
   },
   "team|Soccer|fcarouca": {
-    "t": 1796180253.5428364,
+    "t": 1798782787.9297485,
     "res": {
       "name": "Arouca",
       "sport": "Soccer",
@@ -7856,7 +7856,7 @@
     }
   },
   "team|Soccer|fcaugsburg": {
-    "t": 1796180257.803391,
+    "t": 1798782792.1374812,
     "res": {
       "name": "Augsburg",
       "sport": "Soccer",
@@ -7872,7 +7872,7 @@
     "res": null
   },
   "team|Soccer|fcbayernmunchen": {
-    "t": 1796180396.337448,
+    "t": 1798782796.346096,
     "res": {
       "name": "Bayern Munich",
       "sport": "Soccer",
@@ -7960,7 +7960,7 @@
     "res": null
   },
   "team|Soccer|fclorient": {
-    "t": 1796180438.6170833,
+    "t": 1798782800.550847,
     "res": {
       "name": "Lorient",
       "sport": "Soccer",
@@ -8408,7 +8408,7 @@
     "res": null
   },
   "team|Soccer|germany": {
-    "t": 1796181325.679109,
+    "t": 1798782263.1486483,
     "res": {
       "name": "Germany",
       "sport": "Soccer",
@@ -11192,7 +11192,7 @@
     }
   },
   "team|Soccer|qatarsc": {
-    "t": 1796186641.2271981,
+    "t": 1798782254.697846,
     "res": {
       "name": "Qatar SC",
       "sport": "Soccer",
@@ -11516,7 +11516,7 @@
     }
   },
   "team|Soccer|romania": {
-    "t": 1796187202.2242765,
+    "t": 1798782267.3463492,
     "res": {
       "name": "Romania",
       "sport": "Soccer",
@@ -11640,7 +11640,7 @@
     "res": null
   },
   "team|Soccer|scfreiburg": {
-    "t": 1796187394.888675,
+    "t": 1798782258.9040742,
     "res": {
       "name": "Freiburg",
       "sport": "Soccer",
@@ -12160,7 +12160,7 @@
     }
   },
   "league|portugueseprimeiraliga": {
-    "t": 1796188270.0034027,
+    "t": 1798782804.7528684,
     "res": {
       "name": "Portuguese Primeira Liga",
       "sport": "Soccer",
@@ -12172,7 +12172,7 @@
     }
   },
   "league|brazilianseriea": {
-    "t": 1796188274.1433547,
+    "t": 1798782808.9569721,
     "res": {
       "name": "Brazilian Serie A",
       "sport": "Soccer",
@@ -12184,7 +12184,7 @@
     }
   },
   "league|uefachampionsleague": {
-    "t": 1796188278.170425,
+    "t": 1798782813.1761014,
     "res": {
       "name": "UEFA Champions League",
       "sport": "Soccer",
@@ -12196,7 +12196,7 @@
     }
   },
   "league|uefaeuropaleague": {
-    "t": 1796188282.2970912,
+    "t": 1798782817.3917413,
     "res": {
       "name": "UEFA Europa League",
       "sport": "Soccer",
@@ -12208,7 +12208,7 @@
     }
   },
   "league|fifaworldcup": {
-    "t": 1796188286.4323676,
+    "t": 1798782821.6113257,
     "res": {
       "name": "FIFA World Cup",
       "sport": "Soccer",
