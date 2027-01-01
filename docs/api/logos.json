@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:39:44Z",
+  "updated_at": "2027-01-01T23:22:13Z",
   "source": "TheSportsDB",
   "attribution": "Logos and badges: TheSportsDB (thesportsdb.com). Trademarks belong to their respective owners.",
   "teams": {
@@ -412,15 +412,77 @@
       "tsdb_id": "143784",
       "match": "exact"
     },
-    "soccer|watfordwomen": {
-      "name": "Watford",
+    "soccer|unionberlinwomen": {
+      "name": "Union Berlin Women",
       "sport": "Soccer",
-      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rsuswy1448813519.png",
-      "logo": "https://r2.thesportsdb.com/images/media/team/logo/bpt0h61549381309.png",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jrxpcz1752519395.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/qew2s41752519410.png",
+      "country": "Germany",
+      "tsdb_id": "152564",
+      "match": "exact"
+    },
+    "soccer|unionsportiveboujaad": {
+      "name": "US Boujaad",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/91hc891757179635.png",
+      "logo": null,
+      "country": "Morocco",
+      "tsdb_id": "153102",
+      "match": "alias"
+    },
+    "soccer|vflwolfsburgwomen": {
+      "name": "Wolfsburg Women",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zpem9u1781998228.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "143637",
+      "match": "alias"
+    },
+    "soccer|watfordwomen": {
+      "name": "Watford Women",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/giyvpc1630019829.png",
+      "logo": null,
       "country": "England",
-      "tsdb_id": "133624",
-      "match": "variant",
-      "note": "base club crest (women's team)"
+      "tsdb_id": "143632",
+      "match": "exact"
+    },
+    "soccer|werderbremenwomen": {
+      "name": "Werder Bremen Women",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3wr3kt1630021103.png",
+      "logo": null,
+      "country": "Germany",
+      "tsdb_id": "143641",
+      "match": "exact"
+    },
+    "soccer|widadtemara": {
+      "name": "Widad Temara",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5vkykt1609282577.png",
+      "logo": null,
+      "country": "Morocco",
+      "tsdb_id": "138846",
+      "match": "exact"
+    },
+    "soccer|yacoubelmansour": {
+      "name": "Yacoub El Mansour",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yhort91727195942.png",
+      "logo": null,
+      "country": "Morocco",
+      "tsdb_id": "149360",
+      "match": "exact"
+    },
+    "soccer|": {
+      "name": "Montenegro",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dywswx1552859263.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/alaqxk1599314829.png",
+      "country": "Montenegro",
+      "tsdb_id": "136462",
+      "match": "alias"
     },
     "soccer|angola": {
       "name": "Angola",
@@ -826,6 +888,26 @@
       "logo": "https://r2.thesportsdb.com/images/media/team/logo/kz9e6m1718110195.png",
       "country": "Scotland",
       "tsdb_id": "136450",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
+    "soccer|ukraine": {
+      "name": "Ukraine",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/k36g2e1591982718.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/m7w6px1591982632.png",
+      "country": "Ukraine",
+      "tsdb_id": "133915",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
+    "soccer|uruguay": {
+      "name": "Uruguay",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6vjbr11726167756.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/3mg0fp1780257477.png",
+      "country": "Uruguay",
+      "tsdb_id": "134504",
       "match": "exact",
       "note": "national team crest, not a para team crest"
     },
@@ -1423,6 +1505,15 @@
       "match": "variant",
       "note": "matched via simplified name"
     },
+    "soccer|feyenoordrotterdam": {
+      "name": "Feyenoord",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uturtx1473534803.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/dvyrvy1764435249.png",
+      "country": "The Netherlands",
+      "tsdb_id": "133758",
+      "match": "alias"
+    },
     "soccer|fluminensefc": {
       "name": "Fluminense",
       "sport": "Soccer",
@@ -1432,6 +1523,51 @@
       "tsdb_id": "134296",
       "match": "variant",
       "note": "matched via simplified name"
+    },
+    "soccer|fortunasittard": {
+      "name": "Fortuna Sittard",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/aqr7it1685596947.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/n0dp1z1722777186.png",
+      "country": "The Netherlands",
+      "tsdb_id": "134264",
+      "match": "exact"
+    },
+    "soccer|fulhamfc": {
+      "name": "Fulham",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/dk83vs1549368400.png",
+      "country": "England",
+      "tsdb_id": "133600",
+      "match": "alias"
+    },
+    "soccer|gdestorilpraia": {
+      "name": "Estoril Praia",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lq9h8m1628854051.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/wpqxxu1420410242.png",
+      "country": "Portugal",
+      "tsdb_id": "134106",
+      "match": "alias"
+    },
+    "soccer|genoacfc": {
+      "name": "Genoa",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/52s8dn1655553600.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/oeln6w1655553599.png",
+      "country": "Italy",
+      "tsdb_id": "133675",
+      "match": "alias"
+    },
+    "soccer|getafecf": {
+      "name": "Getafe",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/eyh2891655594452.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/4fusa31532348058.png",
+      "country": "Spain",
+      "tsdb_id": "133731",
+      "match": "alias"
     },
     "soccer|gilvicentefc": {
       "name": "Gil Vicente",
@@ -1443,6 +1579,25 @@
       "match": "variant",
       "note": "matched via simplified name"
     },
+    "soccer|goaheadeagles": {
+      "name": "Go Ahead Eagles",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3hq2cy1685597026.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/wtsppr1426153479.png",
+      "country": "The Netherlands",
+      "tsdb_id": "134304",
+      "match": "exact"
+    },
+    "soccer|haiti": {
+      "name": "Haiti",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gml8wx1598135302.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/hla5gm1740070974.png",
+      "country": "Haiti",
+      "tsdb_id": "140175",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
     "soccer|hullcityafc": {
       "name": "Hull City",
       "sport": "Soccer",
@@ -1453,6 +1608,16 @@
       "match": "variant",
       "note": "matched via simplified name"
     },
+    "soccer|hungary": {
+      "name": "Hungary",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/czo4md1794972600.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/69eq5g1715945915.png",
+      "country": "Hungary",
+      "tsdb_id": "135987",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
     "soccer|ipswichtownfc": {
       "name": "Ipswich Town",
       "sport": "Soccer",
@@ -1462,6 +1627,43 @@
       "tsdb_id": "133622",
       "match": "variant",
       "note": "matched via simplified name"
+    },
+    "soccer|ivorycoast": {
+      "name": "Ivory Coast",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rwxuuu1455465643.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/nm5l8x1740105862.png",
+      "country": "Ivory Coast",
+      "tsdb_id": "134502",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
+    "soccer|juventusfc": {
+      "name": "Juventus",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uxf0gr1742983727.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/xvltgg1725303959.png",
+      "country": "Italy",
+      "tsdb_id": "133676",
+      "match": "alias"
+    },
+    "soccer|lasklinz": {
+      "name": "LASK",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/oox26l1683556395.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/7jp4nl1683556387.png",
+      "country": "Austria",
+      "tsdb_id": "137261",
+      "match": "alias"
+    },
+    "soccer|lehavreac": {
+      "name": "Le Havre",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/aikowk1546475003.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/m6b18t1797900935.png",
+      "country": "France",
+      "tsdb_id": "133862",
+      "match": "alias"
     },
     "soccer|lemansfc": {
       "name": "Le Mans",
@@ -1482,6 +1684,24 @@
       "tsdb_id": "133635",
       "match": "variant",
       "note": "matched via simplified name"
+    },
+    "soccer|levanteud": {
+      "name": "Levante",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xwtxsx1473503739.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/vstswu1424487300.png",
+      "country": "Spain",
+      "tsdb_id": "133732",
+      "match": "alias"
+    },
+    "soccer|lilleosc": {
+      "name": "Lille",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2giize1534005340.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/xurrss1420578980.png",
+      "country": "France",
+      "tsdb_id": "133711",
+      "match": "alias"
     },
     "soccer|lincolncityfc": {
       "name": "Lincoln City",
@@ -1553,6 +1773,15 @@
       "match": "variant",
       "note": "matched via simplified name"
     },
+    "soccer|moreirensefc": {
+      "name": "Moreirense",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yrquxu1471878153.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/xussxw1424354652.png",
+      "country": "Portugal",
+      "tsdb_id": "134112",
+      "match": "alias"
+    },
     "soccer|malagacf": {
       "name": "Málaga",
       "sport": "Soccer",
@@ -1562,6 +1791,16 @@
       "tsdb_id": "133736",
       "match": "variant",
       "note": "matched via simplified name"
+    },
+    "soccer|newzealand": {
+      "name": "New Zealand",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/91xpk81742982935.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/dyqm6g1740186929.png",
+      "country": "New Zealand",
+      "tsdb_id": "137449",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
     },
     "soccer|newcastleunitedfc": {
       "name": "Newcastle United",
@@ -1573,6 +1812,16 @@
       "match": "variant",
       "note": "matched via simplified name"
     },
+    "soccer|norway": {
+      "name": "Norway",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gyfn811591973155.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/lfdoca1599315067.png",
+      "country": "Norway",
+      "tsdb_id": "136516",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
     "soccer|norwichcityfc": {
       "name": "Norwich City",
       "sport": "Soccer",
@@ -1582,6 +1831,80 @@
       "tsdb_id": "133608",
       "match": "variant",
       "note": "matched via simplified name"
+    },
+    "soccer|ogcnice": {
+      "name": "Nice",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/msy7ly1621593859.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/wutrsu1420595744.png",
+      "country": "France",
+      "tsdb_id": "133712",
+      "match": "alias"
+    },
+    "soccer|olympiquelyonnais": {
+      "name": "Lyon",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/blk9771656932845.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/qktpqy1656932846.png",
+      "country": "France",
+      "tsdb_id": "133713",
+      "match": "alias"
+    },
+    "soccer|peczwolle": {
+      "name": "PEC Zwolle",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qpvqwy1473534822.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/1e82ar1722778451.png",
+      "country": "The Netherlands",
+      "tsdb_id": "133936",
+      "match": "exact"
+    },
+    "soccer|psv": {
+      "name": "PSV Eindhoven",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xfsz6i1721297428.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/okbvs61594450675.png",
+      "country": "The Netherlands",
+      "tsdb_id": "133768",
+      "match": "alias"
+    },
+    "soccer|panama": {
+      "name": "Panama",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/asp2ck1715849700.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/cu6g8j1597947384.png",
+      "country": "Panama",
+      "tsdb_id": "136141",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
+    "soccer|paraguay": {
+      "name": "Paraguay",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/khgav41553419195.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/9oax241780472108.png",
+      "country": "Paraguay",
+      "tsdb_id": "136471",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
+    "soccer|parisfc": {
+      "name": "Paris FC",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yuvtsy1447594254.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/tqqqvp1447594339.png",
+      "country": "France",
+      "tsdb_id": "135465",
+      "match": "exact"
+    },
+    "soccer|parmacalcio1913": {
+      "name": "Parma",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6yiaxs1627406063.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/mp588h1627406061.png",
+      "country": "Italy",
+      "tsdb_id": "135728",
+      "match": "alias"
     },
     "soccer|portsmouthfc": {
       "name": "Portsmouth",
@@ -1593,6 +1916,16 @@
       "match": "variant",
       "note": "matched via simplified name"
     },
+    "soccer|portugal": {
+      "name": "Portugal",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/swqvpy1455466083.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/4jwa1i1599314931.png",
+      "country": "Portugal",
+      "tsdb_id": "133908",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
     "soccer|prestonnorthendfc": {
       "name": "Preston North End",
       "sport": "Soccer",
@@ -1603,6 +1936,16 @@
       "match": "variant",
       "note": "matched via simplified name"
     },
+    "soccer|qatar": {
+      "name": "Qatar",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rs3ir31642708685.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/syrgig1597936164.png",
+      "country": "Qatar",
+      "tsdb_id": "136472",
+      "match": "exact",
+      "note": "national team crest, not a para team crest"
+    },
     "soccer|queensparkrangersfc": {
       "name": "Queens Park Rangers",
       "sport": "Soccer",
@@ -1612,6 +1955,24 @@
       "tsdb_id": "133605",
       "match": "variant",
       "note": "matched via simplified name"
+    },
+    "soccer|rbleipzig": {
+      "name": "RB Leipzig",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zjgapo1594244951.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/wrsq2s1543926409.png",
+      "country": "Germany",
+      "tsdb_id": "134695",
+      "match": "exact"
+    },
+    "soccer|rcstrasbourgalsace": {
+      "name": "Strasbourg",
+      "sport": "Soccer",
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/b8k77w1766625501.png",
+      "logo": "https://r2.thesportsdb.com/images/media/team/logo/9h3xfu1551974271.png",
+      "country": "France",
+      "tsdb_id": "133882",
+      "match": "alias"
     },
     "soccer|realmadridcf": {
       "name": "Real Madrid",
@@ -3156,8 +3517,6 @@
       "FECPC",
       "Loughborough Para Football",
       "SJK",
-      "Ukraine",
-      "Uruguay",
       "1. FSV Mainz 05",
       "ACF Fiorentina",
       "AS Monaco FC",
@@ -3185,50 +3544,20 @@
       "FK Bodø/Glimt",
       "FK Shakhtar Donetsk",
       "Fenerbahçe SK",
-      "Feyenoord Rotterdam",
-      "Fortuna Sittard",
       "Frosinone Calcio",
-      "Fulham FC",
-      "GD Estoril Praia",
       "Galatasaray SK",
-      "Genoa CFC",
       "Georgia",
-      "Getafe CF",
-      "Go Ahead Eagles",
       "Grêmio FBPA",
-      "Haiti",
       "Hamburger SV",
-      "Hungary",
-      "Ivory Coast",
       "Jordan",
-      "Juventus FC",
-      "LASK Linz",
-      "Le Havre AC",
-      "Levante UD",
-      "Lille OSC",
-      "Moreirense FC",
       "NEC",
-      "New Zealand",
-      "Norway",
       "Nottingham Forest FC",
-      "OGC Nice",
-      "Olympique Lyonnais",
       "Olympique de Marseille",
       "PAE AEK",
-      "PEC Zwolle",
-      "PSV",
-      "Panama",
-      "Paraguay",
-      "Paris FC",
       "Paris Saint-Germain FC",
-      "Parma Calcio 1913",
-      "Portugal",
-      "Qatar",
       "RB Bragantino",
-      "RB Leipzig",
       "RC Celta de Vigo",
       "RC Deportivo La Coruña",
-      "RC Strasbourg Alsace",
       "RCD Espanyol de Barcelona",
       "Racing Club de Lens",
       "Rayo Vallecano de Madrid",
@@ -3268,9 +3597,7 @@
       "US Lecce",
       "US Sassuolo Calcio",
       "Udinese Calcio",
-      "Ukraine",
       "United States",
-      "Uruguay",
       "Uzbekistan",
       "Valencia CF",
       "VfB Stuttgart",
