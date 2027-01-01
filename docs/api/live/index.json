@@ -1,7 +1,7 @@
 {
  "name": "Sii-Football live leagues",
  "source": "football-data.org",
- "updated_at": "2027-01-01T10:00:44Z",
+ "updated_at": "2027-01-01T18:05:47Z",
  "count": 11,
  "leagues": [
   {
@@ -106,8 +106,8 @@
    "name_ar": "الدوري البرازيلي",
    "country": "Brazil",
    "season": {
-    "start": "2026-01-28",
-    "end": "2026-12-02"
+    "start": "2027-01-27",
+    "end": "2027-12-01"
    },
    "teams": 20,
    "file": "/api/live/BSA.json"

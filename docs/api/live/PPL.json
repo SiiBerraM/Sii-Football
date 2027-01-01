@@ -138,14 +138,14 @@
      "short": "Alverca",
      "tla": "ALV",
      "crest": "https://crests.football-data.org/7822.png",
-     "played": 15,
+     "played": 16,
      "won": 5,
-     "drawn": 3,
+     "drawn": 4,
      "lost": 7,
-     "gf": 21,
-     "ga": 21,
+     "gf": 22,
+     "ga": 22,
      "gd": 0,
-     "points": 18
+     "points": 19
     },
     {
      "position": 10,
@@ -273,14 +273,14 @@
      "short": "Estoril Praia",
      "tla": "EST",
      "crest": "https://crests.football-data.org/582.png",
-     "played": 14,
+     "played": 15,
      "won": 1,
-     "drawn": 3,
+     "drawn": 4,
      "lost": 10,
-     "gf": 9,
-     "ga": 26,
+     "gf": 10,
+     "ga": 27,
      "gd": -17,
-     "points": 6
+     "points": 7
     }
    ]
   }
@@ -613,5 +613,5 @@
  ],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2027-01-01T10:00:44Z"
+ "updated_at": "2027-01-01T18:05:47Z"
 }

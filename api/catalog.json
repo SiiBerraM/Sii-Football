@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:00:44Z",
+  "updated_at": "2027-01-01T18:05:46Z",
   "sports_count": 2,
   "sports": [
     {
@@ -15,7 +15,7 @@
           "discipline": null,
           "matches": 552,
           "finished": 288,
-          "upcoming": 264
+          "upcoming": 263
         },
         {
           "id": "football:la-liga",
@@ -50,8 +50,8 @@
           "country": "Brazil",
           "discipline": null,
           "matches": 380,
-          "finished": 380,
-          "upcoming": 0
+          "finished": 364,
+          "upcoming": 16
         },
         {
           "id": "football:eredivisie",
