@@ -3,7 +3,7 @@
  "url": "https://github.com/openfootball",
  "license": "CC0 1.0 (public domain)",
  "note": "Fixtures/results from openfootball (Football.TXT); standings computed by Sii-Football.",
- "updated_at": "2026-12-31T14:46:27Z",
+ "updated_at": "2027-01-01T15:12:31Z",
  "endpoints": {
   "leagues": "/api/openfootball-world/leagues.json",
   "league": "/api/openfootball-world/leagues/{id}.json"
