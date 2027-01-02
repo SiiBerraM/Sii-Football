@@ -1,13 +1,22 @@
 {
-  "updated_at": "2027-01-02T03:36:23Z",
+  "updated_at": "2027-01-02T11:02:02Z",
   "sports_count": 2,
   "sports": [
     {
       "id": "football",
       "name": "Football",
       "competitions_count": 12,
-      "matches_count": 3723,
+      "matches_count": 4103,
       "competitions": [
+        {
+          "id": "football:brasileirao-serie-a",
+          "name": "Brasileirão Série A",
+          "country": "Brazil",
+          "discipline": null,
+          "matches": 760,
+          "finished": 364,
+          "upcoming": 396
+        },
         {
           "id": "football:championship",
           "name": "EFL Championship",
@@ -43,15 +52,6 @@
           "matches": 392,
           "finished": 160,
           "upcoming": 232
-        },
-        {
-          "id": "football:brasileirao-serie-a",
-          "name": "Brasileirão Série A",
-          "country": "Brazil",
-          "discipline": null,
-          "matches": 380,
-          "finished": 380,
-          "upcoming": 0
         },
         {
           "id": "football:eredivisie",

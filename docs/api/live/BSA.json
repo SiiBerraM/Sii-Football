@@ -316,9 +316,130 @@
   }
  ],
  "recent": [],
- "upcoming": [],
+ "upcoming": [
+  {
+   "date_utc": "2027-01-27T00:00:00Z",
+   "home": "Fluminense FC",
+   "away": "Mirassol FC",
+   "home_crest": "https://crests.football-data.org/1765.png",
+   "away_crest": "https://crests.football-data.org/4364.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-27T00:00:00Z",
+   "home": "CR Vasco da Gama",
+   "away": "SC Corinthians Paulista",
+   "home_crest": "https://crests.football-data.org/1780.png",
+   "away_crest": "https://crests.football-data.org/1779.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-27T00:00:00Z",
+   "home": "SE Palmeiras",
+   "away": "Fortaleza EC",
+   "home_crest": "https://crests.football-data.org/1769.png",
+   "away_crest": "https://crests.football-data.org/3984.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-27T00:00:00Z",
+   "home": "São Paulo FC",
+   "away": "EC Bahia",
+   "home_crest": "https://crests.football-data.org/1776.png",
+   "away_crest": "https://crests.football-data.org/1777.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-27T00:00:00Z",
+   "home": "Grêmio Novorizontino",
+   "away": "Coritiba FBC",
+   "home_crest": "https://crests.football-data.org/4358.png",
+   "away_crest": "https://crests.football-data.org/4241.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-27T00:00:00Z",
+   "home": "CA Mineiro",
+   "away": "EC Juventude",
+   "home_crest": "https://crests.football-data.org/1766.png",
+   "away_crest": "https://crests.football-data.org/4245_large.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-27T00:00:00Z",
+   "home": "Grêmio FBPA",
+   "away": "RB Bragantino",
+   "home_crest": "https://crests.football-data.org/1767.png",
+   "away_crest": "https://crests.football-data.org/4286.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-27T00:00:00Z",
+   "home": "CA Paranaense",
+   "away": "Santos FC",
+   "home_crest": "https://crests.football-data.org/1768.png",
+   "away_crest": "https://crests.football-data.org/6685.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-27T00:00:00Z",
+   "home": "EC Vitória",
+   "away": "Cruzeiro EC",
+   "home_crest": "https://crests.football-data.org/1782.png",
+   "away_crest": "https://crests.football-data.org/1771.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-01-27T00:00:00Z",
+   "home": "Vila Nova FC",
+   "away": "CR Flamengo",
+   "home_crest": "https://crests.football-data.org/4000.png",
+   "away_crest": "https://crests.football-data.org/1783.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-02-03T00:00:00Z",
+   "home": "CR Flamengo",
+   "away": "CA Paranaense",
+   "home_crest": "https://crests.football-data.org/1783.png",
+   "away_crest": "https://crests.football-data.org/1768.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  },
+  {
+   "date_utc": "2027-02-03T00:00:00Z",
+   "home": "RB Bragantino",
+   "away": "EC Vitória",
+   "home_crest": "https://crests.football-data.org/4286.png",
+   "away_crest": "https://crests.football-data.org/1782.png",
+   "home_score": null,
+   "away_score": null,
+   "status": "scheduled"
+  }
+ ],
  "scorers": [],
  "source": "football-data.org",
  "attribution": "Data and crests: football-data.org",
- "updated_at": "2027-01-02T03:36:23Z"
+ "updated_at": "2027-01-02T11:02:02Z"
 }
