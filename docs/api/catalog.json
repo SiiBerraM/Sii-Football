@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01T23:22:30Z",
+  "updated_at": "2027-01-02T03:36:23Z",
   "sports_count": 2,
   "sports": [
     {
       "id": "football",
       "name": "Football",
       "competitions_count": 12,
-      "matches_count": 3722,
+      "matches_count": 3723,
       "competitions": [
         {
           "id": "football:championship",
@@ -14,8 +14,8 @@
           "country": "England",
           "discipline": null,
           "matches": 552,
-          "finished": 288,
-          "upcoming": 263
+          "finished": 300,
+          "upcoming": 252
         },
         {
           "id": "football:la-liga",
@@ -32,8 +32,8 @@
           "country": "England",
           "discipline": null,
           "matches": 395,
-          "finished": 180,
-          "upcoming": 215
+          "finished": 181,
+          "upcoming": 214
         },
         {
           "id": "football:serie-a",
@@ -50,8 +50,8 @@
           "country": "Brazil",
           "discipline": null,
           "matches": 380,
-          "finished": 364,
-          "upcoming": 16
+          "finished": 380,
+          "upcoming": 0
         },
         {
           "id": "football:eredivisie",
@@ -85,9 +85,9 @@
           "name": "Ligue 1",
           "country": "France",
           "discipline": null,
-          "matches": 306,
+          "matches": 307,
           "finished": 126,
-          "upcoming": 180
+          "upcoming": 181
         },
         {
           "id": "football:champions-league",
